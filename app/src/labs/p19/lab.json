@@ -104,7 +104,7 @@
   },
   {
    "id": "entry",
-   "name": "Entrance · PPE",
+   "name": "Entrance · Safety clothing",
    "x": 130,
    "y": 430,
    "w": 120,
@@ -141,7 +141,7 @@
   {
    "id": "vflask",
    "name": "Volumetric flask 250 cm³",
-   "short": "Vol. flask",
+   "short": "Volumetric flask",
    "needed": true
   },
   {
@@ -159,19 +159,19 @@
   {
    "id": "wbeaker",
    "name": "Waste beaker",
-   "short": "Waste bkr",
+   "short": "Waste beaker",
    "needed": true
   },
   {
    "id": "conical",
    "name": "Conical flask 250 cm³",
-   "short": "Conical",
+   "short": "Conical flask",
    "needed": true
   },
   {
    "id": "mcyl",
    "name": "Measuring cylinder 50 cm³",
-   "short": "Cylinder",
+   "short": "Measuring cylinder",
    "needed": true
   },
   {
@@ -189,7 +189,7 @@
   {
    "id": "wbottle",
    "name": "Weighing bottle",
-   "short": "Weighing",
+   "short": "Weighing bottle",
    "needed": true
   },
   {
@@ -207,13 +207,13 @@
   {
    "id": "tile",
    "name": "White tile",
-   "short": "Tile",
+   "short": "White tile",
    "needed": true
   },
   {
    "id": "clamp",
    "name": "Clamp stand",
-   "short": "Clamp",
+   "short": "Clamp stand",
    "needed": true
   },
   {
@@ -225,7 +225,7 @@
   {
    "id": "sepf",
    "name": "Separating funnel",
-   "short": "Sep. funnel",
+   "short": "Separating funnel",
    "needed": false
   },
   {
@@ -239,53 +239,60 @@
   {
    "id": "kmno4",
    "name": "KMnO₄ 0.0200 mol dm⁻³",
-   "short": "KMnO₄",
+   "short": "Potassium manganate(VII)",
    "colour": "#5E1690",
    "needed": true,
-   "amberBottle": true
+   "amberBottle": true,
+   "label": "KMnO₄"
   },
   {
    "id": "h2so4",
    "name": "Dilute H₂SO₄ 1 mol dm⁻³",
-   "short": "H₂SO₄",
+   "short": "Dilute sulfuric acid",
    "colour": "#E2EEF3",
-   "needed": true
+   "needed": true,
+   "label": "H₂SO₄"
   },
   {
    "id": "mohr",
    "name": "Mohr’s salt (NH₄)₂Fe(SO₄)₂·6H₂O",
-   "short": "Mohr’s",
+   "short": "Ammonium iron(II) sulfate",
    "colour": "#CFE3B8",
    "needed": true,
-   "solid": true
+   "solid": true,
+   "label": "Mohr’s salt"
   },
   {
    "id": "cuso4",
    "name": "CuSO₄ solution",
-   "short": "CuSO₄",
+   "short": "Copper(II) sulfate",
    "colour": "#3E8FD8",
-   "needed": false
+   "needed": false,
+   "label": "CuSO₄"
   },
   {
    "id": "k2cr2o7",
    "name": "K₂Cr₂O₇ solution",
-   "short": "K₂Cr₂O₇",
+   "short": "Potassium dichromate",
    "colour": "#E8781C",
-   "needed": false
+   "needed": false,
+   "label": "K₂Cr₂O₇"
   },
   {
    "id": "fecl3",
    "name": "FeCl₃ solution",
-   "short": "FeCl₃",
+   "short": "Iron(III) chloride",
    "colour": "#C9902A",
-   "needed": false
+   "needed": false,
+   "label": "FeCl₃"
   },
   {
    "id": "naoh",
    "name": "NaOH solution",
-   "short": "NaOH",
+   "short": "Sodium hydroxide",
    "colour": "#E2EEF3",
-   "needed": false
+   "needed": false,
+   "label": "NaOH"
   }
  ],
  "washable": [
@@ -305,7 +312,7 @@
  "steps": [
   {
    "phase": "Get ready",
-   "title": "Put on your PPE",
+   "title": "Put on your lab coat, goggles and gloves",
    "zone": "entry",
    "done": {
     "all": [
@@ -684,35 +691,35 @@
   {
    "label": "Mean of your concordant accurate titres",
    "unit": "cm³",
-   "placeholder": "e.g. 25.05",
+   "placeholder": "for example 25.05",
    "check": "meanConcordant",
    "tolerance": 0.006
   },
   {
    "label": "Moles of MnO₄⁻ used",
    "unit": "mol",
-   "placeholder": "e.g. 5.01e-4",
+   "placeholder": "for example 5.01e-4",
    "check": "molesTitrant",
    "tolerance": 0.01
   },
   {
    "label": "Moles of Fe²⁺ in 25.00 cm³",
    "unit": "mol",
-   "placeholder": "e.g. 2.50e-3",
+   "placeholder": "for example 2.50e-3",
    "check": "molesAnalyte",
    "tolerance": 0.01
   },
   {
    "label": "Concentration of Fe²⁺ in the flask",
    "unit": "mol dm⁻³",
-   "placeholder": "e.g. 0.100",
+   "placeholder": "for example 0.100",
    "check": "concentration",
    "tolerance": 0.01
   },
   {
    "label": "Concentration expected from your weighing",
    "unit": "mol dm⁻³",
-   "placeholder": "e.g. 0.100",
+   "placeholder": "for example 0.100",
    "check": "expectedFromMass",
    "tolerance": 0.01
   }

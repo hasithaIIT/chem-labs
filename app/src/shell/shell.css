@@ -42,3 +42,8 @@ button,input,select,textarea{font:inherit}
 .sh-toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);width:min(520px,calc(100% - 32px));padding:12px 16px;border-radius:14px;background:#16232B;color:#fff;z-index:30;display:none}
 #labHost:empty{display:none}
 @media(max-width:600px){.sh-filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scroll-snap-type:x proximity}.sh-filters button{flex:none}}
+
+.sh-section{display:flex;align-items:center;gap:8px;font-size:1.15rem;margin:22px 0 10px}
+.sh-count{font-size:.8rem;background:#E2EAED;color:#24363F;border-radius:999px;padding:2px 9px}
+.sh-card.ready{border-color:#0E7C74;box-shadow:0 0 0 2px rgba(14,124,116,.15)}
+.tag.play{background:#0E7C74;color:#fff}

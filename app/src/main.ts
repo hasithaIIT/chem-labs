@@ -9,7 +9,7 @@ import { online } from './services/api';
 import { loadSettings } from './services/settings';
 import type { LabResult, LabRuntime } from './engine/types';
 
-const APP_VERSION = '0.1.1';
+const APP_VERSION = '0.1.2';
 const app = document.getElementById('app')!;
 const labHost = document.getElementById('labHost')!;
 let ent: Entitlements = { active: false, plan: null, expiresAt: null };
@@ -21,7 +21,7 @@ function toast(msg: string) { const t = document.getElementById('shToast')!; t.t
 
 function header(active: string) {
   const link = (h: string, label: string) => `<a href="#${h}" ${active === h ? 'aria-current="page"' : ''}>${label}</a>`;
-  return `<header class="sh-top"><div><h1>${CONFIG.appName}</h1><p>GCE A/L Chemistry practicals · 45 virtual labs</p></div><nav class="sh-nav" aria-label="Main">${link('labs', 'Labs')}${CONFIG.subscriptionsEnabled ? link('subscribe', ent.active ? 'My plan' : 'Subscribe') : ''}${link('improve', 'Suggest a change')}</nav></header>`;
+  return `<header class="sh-top"><div><h1>${CONFIG.appName}</h1><p>Advanced Level Chemistry practicals · 45 virtual labs</p></div><nav class="sh-nav" aria-label="Main">${link('labs', 'Labs')}${CONFIG.subscriptionsEnabled ? link('subscribe', ent.active ? 'My plan' : 'Subscribe') : ''}${link('improve', 'Suggest a change')}</nav></header>`;
 }
 
 function tagsFor(e: CatalogueEntry, best: LabResult | undefined) {
@@ -30,18 +30,22 @@ function tagsFor(e: CatalogueEntry, best: LabResult | undefined) {
   if (e.status === 'coming') t.push('<span class="tag soon">Coming soon</span>');
   if (free) t.push('<span class="tag free">Free</span>');
   else if (!canOpen(e.id, ent)) t.push('<span class="tag lock">Subscribers</span>');
-  if (best) t.push(`<span class="tag done">Done · calc ${best.calcScore}/${best.calcOutOf}</span>`);
+  if (best) t.push(`<span class="tag done">Done · calculation ${best.calcScore} out of ${best.calcOutOf}</span>`);
   return t.join('');
 }
 
 async function catalogueScreen() {
   const all = await results();
-  const list = CATALOGUE.filter((e) => unit === 'All' || e.unit === unit);
-  const ready = CATALOGUE.filter((e) => e.status === 'ready').length;
+  const readyLabs = CATALOGUE.filter((e) => e.status === 'ready');
+  const coming = CATALOGUE.filter((e) => e.status !== 'ready' && (unit === 'All' || e.unit === unit));
+  const card = (e: CatalogueEntry) => `<button type="button" class="sh-card${e.status === 'ready' ? ' ready' : ''}" data-lab="${e.id}"><span class="n">${e.number}</span><span class="t">${esc(e.title)}</span><span class="u">Practical ${e.number} · ${esc(e.unit)}</span><span class="tags">${e.status === 'ready' ? '<span class="tag play">Play</span>' : ''}${tagsFor(e, bestFor(all, e.id))}</span></button>`;
   app.innerHTML = header('labs') + `<main class="sh-main">
-    <div class="sh-banner"><span>${!CONFIG.subscriptionsEnabled ? '<b>Every lab is free</b> while we launch. Tell us what to improve.' : ent.active ? `Subscribed${ent.demo ? ' (demo on this device)' : ''}: <b>all labs unlocked</b>` : `<b>${CONFIG.freeLabs.length} labs free.</b> Subscribe to unlock the rest.`}</span><span class="sh-note">${ready} of 45 labs playable now · more added every release</span></div>
+    <div class="sh-banner"><span>${!CONFIG.subscriptionsEnabled ? '<b>Every lab is free</b> while we launch. Tell us what to improve.' : ent.active ? `Subscribed${ent.demo ? ' (demo on this device)' : ''}: <b>all labs unlocked</b>` : `<b>${CONFIG.freeLabs.length} labs free.</b> Subscribe to unlock the rest.`}</span><span class="sh-note">All 45 practicals for the General Certificate of Education Advanced Level, from the National Institute of Education handbook. ${readyLabs.length} ready to play now, with more added every release.</span></div>
+    <h2 class="sh-section">Ready to play <span class="sh-count">${readyLabs.length}</span></h2>
+    <div class="sh-grid">${readyLabs.map(card).join('')}</div>
+    <h2 class="sh-section">Coming soon <span class="sh-count">${45 - readyLabs.length}</span></h2>
     <div class="sh-filters" role="group" aria-label="Filter by unit">${['All', ...UNITS].map((u) => `<button type="button" data-unit="${esc(u)}" aria-pressed="${u === unit}">${esc(u)}</button>`).join('')}</div>
-    <div class="sh-grid">${list.map((e) => `<button type="button" class="sh-card" data-lab="${e.id}"><span class="n">${e.number}</span><span class="t">${esc(e.title)}</span><span class="u">${esc(e.unit)}</span><span class="tags">${tagsFor(e, bestFor(all, e.id))}</span></button>`).join('')}</div>
+    <div class="sh-grid">${coming.length ? coming.map(card).join('') : '<p class="sh-note">Every practical in this unit is ready to play.</p>'}</div>
   </main>`;
 }
 
@@ -67,7 +71,7 @@ async function improveScreen(sent: '' | 'sent' | 'queued' = '') {
     <form id="fb" novalidate>
       <div class="sh-field"><label for="fbKind">What kind of change?</label><select id="fbKind"><option value="improvement">Improve how something works</option><option value="bug">Something is wrong or broken</option><option value="content">Chemistry content (steps, readings, answers)</option><option value="new-lab">A new lab or feature</option></select></div>
       <div class="sh-field" style="margin-top:12px"><label for="fbLab">Which lab? (optional)</label><select id="fbLab"><option value="">Not about one lab</option>${labOpts}</select></div>
-      <div class="sh-field" style="margin-top:12px"><label for="fbTitle">Short title</label><input id="fbTitle" maxlength="120" autocomplete="off" placeholder="e.g. Let me zoom in on the burette scale"></div>
+      <div class="sh-field" style="margin-top:12px"><label for="fbTitle">Short title</label><input id="fbTitle" maxlength="120" autocomplete="off" placeholder="For example: let me zoom in on the burette scale"></div>
       <div class="sh-field" style="margin-top:12px"><label for="fbDetails">Details</label><textarea id="fbDetails" maxlength="4000" placeholder="What happened, what you expected, and why it matters to you."></textarea></div>
       <div class="sh-field" style="margin-top:12px"><label for="fbContact">Email, if you want a reply (optional)</label><input id="fbContact" type="email" maxlength="200" autocomplete="email"></div>
       <p class="sh-err" id="fbErr"></p>

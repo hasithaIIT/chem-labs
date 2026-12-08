@@ -13,6 +13,6 @@ export const CONFIG = {
   apiBase: (import.meta.env.VITE_API_BASE as string | undefined) ?? '',
   plans: [
     { id: 'monthly', name: 'Monthly', price: null as string | null, note: 'All 45 labs, cancel any time' },
-    { id: 'yearly', name: 'Full A/L year', price: null as string | null, note: 'All 45 labs for 12 months' },
+    { id: 'yearly', name: 'Full Advanced Level year', price: null as string | null, note: 'All 45 labs for 12 months' },
   ],
 };

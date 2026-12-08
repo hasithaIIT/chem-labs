@@ -28,7 +28,7 @@ chemlab:
       duration: "Forever"
       months: 1
     yearly:
-      name: "Full A/L year"
+      name: "Full Advanced Level year"
       amount: ${CHEMLAB_PRICE_YEARLY:0.00}
       currency: LKR
       recurrence: "1 Year"
