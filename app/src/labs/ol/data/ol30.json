@@ -1,0 +1,328 @@
+{
+ "id": "ol30",
+ "number": 30,
+ "grade": 11,
+ "area": "Chemistry",
+ "version": 1,
+ "title": "Electrolytes and non-electrolytes",
+ "shortTitle": "Electrolytes",
+ "aim": "Test solutions and liquids for electrical conductivity and sort them into electrolytes and non-electrolytes.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "phys",
+ "zoneName": "Physics and electricity bench",
+ "zoneWhere": "the physics and electricity bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Electrolytes",
+    "paras": [
+     "Electrolytes are used in batteries, electroplating and the purification of metals. Our body fluids are electrolytes too."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "An electrolyte conducts electricity when molten or dissolved because it contains moving ions, and it is decomposed as it conducts. A non-electrolyte has no ions."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Test dilute sulphuric acid.",
+     "Rinse, then test copper(II) sulphate solution.",
+     "Rinse, then test sugar solution and ethanol.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "A list of electrolytes and non-electrolytes, with evidence.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 11 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2011.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "phys"
+ ],
+ "lockText": "Not needed for Practical 30. Everything you need is in the stores and at the physics and electricity bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": true,
+   "why": "Gloves protect your hands from harmful chemicals."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "dry-cells",
+   "name": "Dry cells",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "bulb",
+   "name": "Bulb",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "connecting-wires",
+   "name": "Connecting wires",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "carbon-electrodes",
+   "name": "Carbon electrodes",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "beakers",
+   "name": "Beakers",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "dilute-sulphuric-acid",
+   "name": "Dilute sulphuric acid",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "copper-ii-sulphate-solution",
+   "name": "Copper(II) sulphate solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "sugar-solution",
+   "name": "Sugar solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "ethanol",
+   "name": "Ethanol",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "distilled-water",
+   "name": "Distilled water",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "thermometer",
+   "name": "Thermometer",
+   "needed": false,
+   "zone": "app",
+   "why": "Temperature is not measured."
+  },
+  {
+   "id": "iodine-solution",
+   "name": "Iodine solution",
+   "needed": false,
+   "zone": "chem",
+   "why": "Not used."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "bulb",
+   "kind": "bulb",
+   "label": "Bulb",
+   "props": {}
+  },
+  {
+   "id": "acid",
+   "kind": "beaker",
+   "label": "Dilute sulphuric acid",
+   "props": {
+    "level": 0.5,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "cus",
+   "kind": "beaker",
+   "label": "Copper sulphate",
+   "props": {
+    "level": 0.5,
+    "colour": "#3F8FD2"
+   }
+  },
+  {
+   "id": "sug",
+   "kind": "beaker",
+   "label": "Sugar solution",
+   "props": {
+    "level": 0.5,
+    "colour": "#F2F0E4"
+   }
+  },
+  {
+   "id": "eth",
+   "kind": "beaker",
+   "label": "Ethanol",
+   "props": {
+    "level": 0.5,
+    "colour": "#F6F6F2"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Test dilute sulphuric acid",
+   "do": "Test the acid",
+   "why": "Rinse the electrodes between every test.",
+   "see": "The bulb lights and bubbles form at both electrodes.",
+   "set": {
+    "bulb": {
+     "on": 1
+    },
+    "acid": {
+     "bubbles": true
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Rinse, then test copper(II) sulphate solution",
+   "do": "Rinse, then test copper sulphate",
+   "why": "Copper sulphate is ionic.",
+   "see": "The bulb lights. A pink-brown coating forms on one electrode.",
+   "set": {
+    "bulb": {
+     "on": 1
+    },
+    "cus": {
+     "solid": "#8A4B2A"
+    }
+   },
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Skip rinsing to save time",
+     "text": "Electrodes not rinsed",
+     "why": "Leftover solution contaminates the next beaker and can make a non-electrolyte look like it conducts."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Rinse, then test sugar solution and ethanol",
+   "do": "Rinse, then test sugar solution and ethanol",
+   "why": "Both are covalent.",
+   "see": "The bulb does not light in either.",
+   "set": {
+    "bulb": {
+     "on": 0
+    }
+   },
+   "predict": {
+    "q": "Will ethanol conduct?",
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Which of these is an electrolyte?",
+   "options": [
+    "Copper(II) sulphate solution",
+    "Ethanol",
+    "Sugar solution"
+   ],
+   "answer": 0,
+   "why": "It conducted and was decomposed."
+  },
+  {
+   "q": "Why do electrolytes conduct?",
+   "options": [
+    "They contain moving ions",
+    "They contain free electrons",
+    "They are hot"
+   ],
+   "answer": 0,
+   "why": "Ions carry charge through the liquid."
+  },
+  {
+   "q": "What shows that an electrolyte is decomposed?",
+   "options": [
+    "Gas or metal forms at the electrodes",
+    "The bulb gets hot",
+    "The beaker cracks"
+   ],
+   "answer": 0,
+   "why": "New substances appear at the electrodes."
+  }
+ ]
+}

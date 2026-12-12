@@ -1,0 +1,301 @@
+{
+ "id": "ol27",
+ "number": 27,
+ "grade": 11,
+ "area": "Chemistry",
+ "version": 1,
+ "title": "Preparing a solution of a given concentration",
+ "shortTitle": "Solution of given concentration",
+ "aim": "Calculate, weigh and make up 250 cubic centimetres of 0.1 mole per cubic decimetre sodium chloride solution.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "table",
+ "zoneName": "Balance table",
+ "zoneWhere": "the balance table",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Solution of given concentration",
+    "paras": [
+     "Medicines, fertilisers and lab reagents must be made up to an exact concentration. This is the standard way to do it."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "Moles needed = concentration × volume = 0.1 × 0.250 = 0.025 mole. Mass = moles × molar mass = 0.025 × 58.5 = 1.46 grams.",
+     "The solid is dissolved in a little water, poured into the flask with all the rinsings, and made up to the mark with the bottom of the meniscus level with your eye."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Calculate the mass of sodium chloride needed.",
+     "Weigh 1.46 grams on a watch glass and dissolve it in a little distilled water in the beaker.",
+     "Pour into the flask through the funnel, rinsing the beaker, rod and funnel into it.",
+     "Make up to the mark with distilled water, adding the last drops with a dropper at eye level, then stopper and invert.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "A solution of known concentration, made accurately.",
+     "The calculation from concentration to mass.",
+     "Your own record of what you saw at every step, and the readings you took.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 11 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2011.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "table"
+ ],
+ "lockText": "Not needed for Practical 27. Everything you need is in the stores and at the balance table.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "electronic-balance",
+   "name": "Electronic balance",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "watch-glass",
+   "name": "Watch glass",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "beaker",
+   "name": "Beaker",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "glass-rod",
+   "name": "Glass rod",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "funnel",
+   "name": "Funnel",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "250-cubic-centimetre-volumetric-flask",
+   "name": "250 cubic centimetre volumetric flask",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "dropper",
+   "name": "Dropper",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "sodium-chloride",
+   "name": "Sodium chloride",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "distilled-water",
+   "name": "Distilled water",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "measuring-cylinder",
+   "name": "Measuring cylinder",
+   "needed": false,
+   "zone": "app",
+   "why": "Not accurate enough. A volumetric flask measures exactly 250 cubic centimetres."
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": false,
+   "zone": "app",
+   "why": "Nothing is heated."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "bal",
+   "kind": "meter",
+   "label": "Balance",
+   "props": {
+    "text": "0.00 g"
+   }
+  },
+  {
+   "id": "vf",
+   "kind": "vflask",
+   "label": "Volumetric flask",
+   "props": {
+    "level": 0,
+    "colour": "#EEF6FA"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Calculate the mass of sodium chloride needed",
+   "do": "Work out the mass",
+   "why": "Molar mass of sodium chloride is 58.5 grams per mole.",
+   "see": "0.1 × 0.250 × 58.5 = 1.46 grams.",
+   "set": {},
+   "predict": null,
+   "wrong": [],
+   "read": {
+    "prompt": "Mass of sodium chloride needed, in grams",
+    "value": 1.46,
+    "unit": "g",
+    "tol": 0.01
+   }
+  },
+  {
+   "title": "Weigh 1.46 grams on a watch glass and dissolve it in a little distilled water in the beaker",
+   "do": "Weigh and dissolve",
+   "why": "Dissolve first; it is hard to dissolve in the narrow flask.",
+   "see": "The balance reads 1.46 grams, and the salt dissolves completely.",
+   "set": {
+    "bal": {
+     "text": "1.46 g"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Pour into the flask through the funnel, rinsing the beaker, rod and funnel into it",
+   "do": "Transfer with all the rinsings",
+   "why": "Every grain must reach the flask.",
+   "see": "All the solution and rinsings are in the flask.",
+   "set": {
+    "vf": {
+     "level": 0.6
+    }
+   },
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Pour it in once without rinsing",
+     "text": "Solution left behind",
+     "why": "Some salt stays in the beaker and on the rod, so the concentration is too low."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Make up to the mark with distilled water, adding the last drops with a dropper at eye level, then stopper and invert",
+   "do": "Make up to the mark and mix",
+   "why": "The bottom of the meniscus must sit on the mark.",
+   "see": "The flask holds exactly 250 cubic centimetres of 0.1 mole per cubic decimetre sodium chloride solution.",
+   "set": {
+    "vf": {
+     "level": 1
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "How many moles are in 250 cubic centimetres of 0.1 mole per cubic decimetre solution?",
+   "options": [
+    "0.025 mole",
+    "0.25 mole",
+    "25 moles"
+   ],
+   "answer": 0,
+   "why": "0.1 × 0.250 = 0.025."
+  },
+  {
+   "q": "Why use a volumetric flask instead of a beaker?",
+   "options": [
+    "It measures the volume exactly",
+    "It holds more",
+    "It dissolves faster"
+   ],
+   "answer": 0,
+   "why": "Beakers have only rough markings."
+  },
+  {
+   "q": "Where should your eye be when filling to the mark?",
+   "options": [
+    "Level with the mark",
+    "Above it",
+    "Below it"
+   ],
+   "answer": 0,
+   "why": "Otherwise parallax gives the wrong volume."
+  }
+ ]
+}

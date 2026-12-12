@@ -1,0 +1,301 @@
+{
+ "id": "ol02",
+ "number": 2,
+ "grade": 10,
+ "area": "Biology",
+ "version": 1,
+ "title": "Showing that an enzyme acts as a catalyst",
+ "shortTitle": "Enzyme action",
+ "aim": "Show that an enzyme in fresh potato speeds up the breakdown of hydrogen peroxide, and that boiling stops it.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Enzyme action",
+    "paras": [
+     "Enzymes are proteins that act as biological catalysts. They let the reactions of life happen quickly at body temperature.",
+     "This practical shows an enzyme at work, and what happens when heat destroys it."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "Hydrogen peroxide slowly breaks down into water and oxygen. Potato cells contain an enzyme, catalase, that makes this happen very fast.",
+     "A catalyst speeds up a reaction without being used up. Boiling changes the shape of an enzyme, so it no longer works."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Pour the same volume of hydrogen peroxide into all three tubes.",
+     "Add fresh potato to A and boiled potato to B. Add nothing to C.",
+     "Hold a glowing splint in the mouth of tube A.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "Evidence that enzymes speed up reactions.",
+     "Evidence that heat destroys enzymes.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bench"
+ ],
+ "lockText": "Not needed for Practical 2. Everything you need is in the stores and at your bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": true,
+   "why": "Gloves protect your hands from harmful chemicals."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "three-test-tubes",
+   "name": "Three test tubes",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "test-tube-rack",
+   "name": "Test tube rack",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "wooden-splint",
+   "name": "Wooden splint",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "hydrogen-peroxide-solution",
+   "name": "Hydrogen peroxide solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "fresh-potato-pieces",
+   "name": "Fresh potato pieces",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "boiled-potato-pieces",
+   "name": "Boiled potato pieces",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "iodine-solution",
+   "name": "Iodine solution",
+   "needed": false,
+   "zone": "chem",
+   "why": "Iodine tests for starch. Here you are watching for oxygen gas."
+  },
+  {
+   "id": "thermometer",
+   "name": "Thermometer",
+   "needed": false,
+   "zone": "app",
+   "why": "You are comparing how fast bubbles form, not measuring temperature."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "a",
+   "kind": "tube",
+   "label": "A: fresh potato",
+   "props": {}
+  },
+  {
+   "id": "b",
+   "kind": "tube",
+   "label": "B: boiled potato",
+   "props": {}
+  },
+  {
+   "id": "c",
+   "kind": "tube",
+   "label": "C: no potato",
+   "props": {}
+  }
+ ],
+ "steps": [
+  {
+   "title": "Pour the same volume of hydrogen peroxide into all three tubes",
+   "do": "Pour hydrogen peroxide into A, B and C",
+   "why": "Equal volumes make it a fair comparison.",
+   "see": "Each tube holds a few cubic centimetres of colourless hydrogen peroxide. A few tiny bubbles appear slowly.",
+   "set": {
+    "a": {
+     "level": 0.4,
+     "colour": "#EEF6FA"
+    },
+    "b": {
+     "level": 0.4,
+     "colour": "#EEF6FA"
+    },
+    "c": {
+     "level": 0.4,
+     "colour": "#EEF6FA"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Add fresh potato to A and boiled potato to B. Add nothing to C",
+   "do": "Add the potato pieces",
+   "why": "Tube C is the control: it shows how fast the reaction goes with no enzyme.",
+   "see": "Tube A fizzes strongly and froths up. Tube B shows only a few bubbles, like tube C.",
+   "set": {
+    "a": {
+     "bubbles": true,
+     "solid": "#E9D9A6",
+     "foam": true
+    },
+    "b": {
+     "solid": "#D9C58A"
+    }
+   },
+   "predict": {
+    "q": "Which tube will bubble fastest?",
+    "options": [
+     "A, with fresh potato",
+     "B, with boiled potato",
+     "C, with no potato"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Hold a glowing splint in the mouth of tube A",
+   "do": "Test the gas with a glowing splint",
+   "why": "A glowing splint relights in oxygen.",
+   "see": "The glowing splint bursts back into flame. The gas is oxygen.",
+   "set": {
+    "a": {
+     "flame": true
+    }
+   },
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Use a burning splint instead",
+     "text": "Wrong test for oxygen",
+     "why": "A burning splint is the test for hydrogen. Oxygen is tested with a glowing splint, which relights."
+    }
+   ],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why does tube B hardly bubble?",
+   "options": [
+    "Boiling destroyed the enzyme",
+    "Boiled potato has no water",
+    "The splint was not lit"
+   ],
+   "answer": 0,
+   "why": "Heat changes the shape of an enzyme so it can no longer work."
+  },
+  {
+   "q": "What is the gas given off in tube A?",
+   "options": [
+    "Oxygen",
+    "Hydrogen",
+    "Carbon dioxide"
+   ],
+   "answer": 0,
+   "why": "Hydrogen peroxide breaks down into water and oxygen; the glowing splint relit."
+  },
+  {
+   "q": "Why is tube C included?",
+   "options": [
+    "It is a control to compare with",
+    "To make more oxygen",
+    "To keep the potato fresh"
+   ],
+   "answer": 0,
+   "why": "Without the control you could not tell how much faster the enzyme made the reaction."
+  }
+ ]
+}

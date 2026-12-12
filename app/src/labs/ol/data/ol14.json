@@ -1,0 +1,385 @@
+{
+ "id": "ol14",
+ "number": 14,
+ "grade": 10,
+ "area": "Chemistry",
+ "version": 1,
+ "title": "Factors affecting the rate of reaction",
+ "shortTitle": "Rate of reaction",
+ "aim": "Show how surface area, temperature and a catalyst change the rate of a reaction.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Rate of reaction",
+    "paras": [
+     "Industry and daily life depend on controlling how fast reactions go: food keeps longer in a fridge, and catalysts make industrial processes faster."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "Particles react when they collide with enough energy. Smaller pieces give more surface for collisions; higher temperature makes particles move faster and collide harder; a catalyst gives an easier route.",
+     "The thiosulphate reaction makes a cloudy precipitate of sulphur, so you time how long it takes for a cross under the flask to disappear."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Add the same acid to calcium carbonate chips and to the same mass of powder.",
+     "Add acid to sodium thiosulphate at room temperature over the cross, and time until the cross disappears.",
+     "Repeat with the thiosulphate warmed to 40 degrees Celsius.",
+     "Add a pinch of manganese(IV) oxide to hydrogen peroxide.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "Timed evidence for the effect of temperature.",
+     "Observations for surface area and a catalyst.",
+     "Your own record of what you saw at every step, and the readings you took.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bench"
+ ],
+ "lockText": "Not needed for Practical 14. Everything you need is in the stores and at your bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": true,
+   "why": "Gloves protect your hands from harmful chemicals."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "conical-flasks",
+   "name": "Conical flasks",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "stopwatch",
+   "name": "Stopwatch",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "paper-marked-with-a-cross",
+   "name": "Paper marked with a cross",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "thermometer",
+   "name": "Thermometer",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "water-bath",
+   "name": "Water bath",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "test-tubes",
+   "name": "Test tubes",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "calcium-carbonate-chips",
+   "name": "Calcium carbonate chips",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "calcium-carbonate-powder",
+   "name": "Calcium carbonate powder",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "dilute-hydrochloric-acid",
+   "name": "Dilute hydrochloric acid",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "sodium-thiosulphate-solution",
+   "name": "Sodium thiosulphate solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "hydrogen-peroxide-solution",
+   "name": "Hydrogen peroxide solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "manganese-iv-oxide",
+   "name": "Manganese(IV) oxide",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "microscope",
+   "name": "Microscope",
+   "needed": false,
+   "zone": "app",
+   "why": "The changes are seen by eye and timed."
+  },
+  {
+   "id": "copper-ii-sulphate-solution",
+   "name": "Copper(II) sulphate solution",
+   "needed": false,
+   "zone": "chem",
+   "why": "Not used here."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "chips",
+   "kind": "flask",
+   "label": "Chips + acid",
+   "props": {
+    "level": 0.4,
+    "colour": "#EEF6FA",
+    "solid": "#EDEDED"
+   }
+  },
+  {
+   "id": "powder",
+   "kind": "flask",
+   "label": "Powder + acid",
+   "props": {
+    "level": 0.4,
+    "colour": "#EEF6FA",
+    "solid": "#F6F6F6"
+   }
+  },
+  {
+   "id": "cross",
+   "kind": "flask",
+   "label": "Thiosulphate + acid",
+   "props": {
+    "level": 0.4,
+    "colour": "#F6F6F2"
+   }
+  },
+  {
+   "id": "watch",
+   "kind": "meter",
+   "label": "Stopwatch",
+   "props": {
+    "text": "0 s"
+   }
+  },
+  {
+   "id": "h2o2",
+   "kind": "tube",
+   "label": "Hydrogen peroxide",
+   "props": {
+    "level": 0.4,
+    "colour": "#EEF6FA"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Add the same acid to calcium carbonate chips and to the same mass of powder",
+   "do": "Add acid to chips and to powder",
+   "why": "Same mass, same acid: only the surface area differs.",
+   "see": "The powder fizzes much faster than the chips.",
+   "set": {
+    "chips": {
+     "bubbles": true
+    },
+    "powder": {
+     "bubbles": true,
+     "foam": true
+    }
+   },
+   "predict": {
+    "q": "Which will react faster?",
+    "options": [
+     "The powder",
+     "The chips",
+     "They will be the same"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Add acid to sodium thiosulphate at room temperature over the cross, and time until the cross disappears",
+   "do": "Time the cross at room temperature",
+   "why": "The cloudiness builds up until the cross is hidden.",
+   "see": "The solution turns cloudy yellow. The stopwatch shows 58 seconds when the cross disappears.",
+   "set": {
+    "cross": {
+     "colour": "#E8DFA8"
+    },
+    "watch": {
+     "text": "58 s"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": {
+    "prompt": "How many seconds did the cross take to disappear at room temperature?",
+    "value": 58,
+    "unit": "s",
+    "tol": 0
+   }
+  },
+  {
+   "title": "Repeat with the thiosulphate warmed to 40 degrees Celsius",
+   "do": "Repeat with warm solution",
+   "why": "Only the temperature has changed.",
+   "see": "This time the stopwatch shows 22 seconds.",
+   "set": {
+    "watch": {
+     "text": "22 s"
+    }
+   },
+   "predict": {
+    "q": "Will the cross disappear sooner or later?",
+    "options": [
+     "Sooner",
+     "Later",
+     "At the same time"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": {
+    "prompt": "How many seconds did it take in the warm solution?",
+    "value": 22,
+    "unit": "s",
+    "tol": 0
+   }
+  },
+  {
+   "title": "Add a pinch of manganese(IV) oxide to hydrogen peroxide",
+   "do": "Add the catalyst",
+   "why": "Manganese(IV) oxide is a catalyst for this reaction.",
+   "see": "The peroxide fizzes vigorously, giving oxygen. The black powder is still there afterwards.",
+   "set": {
+    "h2o2": {
+     "bubbles": true,
+     "foam": true,
+     "solid": "#222222"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why did the powder react faster than the chips?",
+   "options": [
+    "It has a larger surface area",
+    "It is a different chemical",
+    "It is warmer"
+   ],
+   "answer": 0,
+   "why": "More surface means more collisions each second."
+  },
+  {
+   "q": "What did warming the thiosulphate do?",
+   "options": [
+    "Made the reaction faster",
+    "Made it slower",
+    "Had no effect"
+   ],
+   "answer": 0,
+   "why": "22 seconds is much less than 58 seconds."
+  },
+  {
+   "q": "How do you know manganese(IV) oxide is a catalyst?",
+   "options": [
+    "It speeds the reaction and is not used up",
+    "It turns the solution black",
+    "It makes hydrogen"
+   ],
+   "answer": 0,
+   "why": "A catalyst remains at the end."
+  }
+ ]
+}

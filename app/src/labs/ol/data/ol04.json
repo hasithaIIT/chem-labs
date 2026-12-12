@@ -1,0 +1,301 @@
+{
+ "id": "ol04",
+ "number": 4,
+ "grade": 10,
+ "area": "Biology",
+ "version": 1,
+ "title": "Natural and artificial vegetative propagation",
+ "shortTitle": "Vegetative propagation",
+ "aim": "Observe the structures plants use to reproduce without seeds, and grow a new plant from a stem cutting.",
+ "demo": false,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Vegetative propagation",
+    "paras": [
+     "Many plants can make new plants from a stem, root or leaf, without seeds. Farmers and gardeners use this to grow plants exactly like the parent.",
+     "This practical shows natural examples and one artificial method you can use at home."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "Buds on stems and leaves can grow into new shoots and roots. A potato eye is a bud on a stem tuber; the notches on a Bryophyllum leaf grow tiny plantlets.",
+     "A stem cutting grows roots from its node when kept moist and warm."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Look at the eyes of a potato tuber with a hand lens.",
+     "Look at the edge of a Bryophyllum leaf.",
+     "Cut a Hibiscus stem just below a node, at a slant.",
+     "Plant the cutting in moist sand, cover it, and check after two weeks.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "Examples of natural vegetative propagation.",
+     "A stem cutting that grows roots.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bench"
+ ],
+ "lockText": "Not needed for Practical 4. Everything you need is in the stores and at your bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": true,
+   "why": "Gloves protect your hands from harmful chemicals."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "sharp-knife",
+   "name": "Sharp knife",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "plant-pot-with-moist-sand",
+   "name": "Plant pot with moist sand",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "clear-polythene-bag",
+   "name": "Clear polythene bag",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "hand-lens",
+   "name": "Hand lens",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "potato-tuber",
+   "name": "Potato tuber",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "bryophyllum-leaf",
+   "name": "Bryophyllum leaf",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "hibiscus-stem",
+   "name": "Hibiscus stem",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "iodine-solution",
+   "name": "Iodine solution",
+   "needed": false,
+   "zone": "chem",
+   "why": "You are not testing for starch today."
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": false,
+   "zone": "app",
+   "why": "Nothing is heated."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "potato",
+   "kind": "device",
+   "label": "Potato tuber",
+   "props": {
+    "text": ""
+   }
+  },
+  {
+   "id": "leaf",
+   "kind": "leaf",
+   "label": "Bryophyllum leaf",
+   "props": {
+    "colour": "#4E9A3E"
+   }
+  },
+  {
+   "id": "pot",
+   "kind": "pot",
+   "label": "Cutting in sand",
+   "props": {}
+  }
+ ],
+ "steps": [
+  {
+   "title": "Look at the eyes of a potato tuber with a hand lens",
+   "do": "Examine the potato eyes",
+   "why": "The eyes show the tuber is a stem, with buds.",
+   "see": "Each eye is a small bud in a shallow dip. Some have begun to sprout pale shoots.",
+   "set": {
+    "potato": {
+     "text": "Buds in the eyes, some sprouting"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Look at the edge of a Bryophyllum leaf",
+   "do": "Examine the leaf edge",
+   "why": "The leaf can make new plants by itself.",
+   "see": "Tiny plantlets with roots grow from the notches along the leaf edge.",
+   "set": {
+    "leaf": {
+     "text": "Plantlets in the notches"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Cut a Hibiscus stem just below a node, at a slant",
+   "do": "Cut the stem below a node",
+   "why": "Roots grow from the node, and a slanted cut gives more surface to take up water.",
+   "see": "You have a cutting about 15 centimetres long with a slanted base.",
+   "set": {},
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Cut towards your fingers",
+     "text": "Unsafe cut",
+     "why": "Always cut away from your body and fingers."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Plant the cutting in moist sand, cover it, and check after two weeks",
+   "do": "Plant, cover, and wait two weeks",
+   "why": "The cover keeps the air moist so the cutting does not dry out.",
+   "see": "After two weeks, gently lifting the cutting shows new white roots growing from the node.",
+   "set": {
+    "pot": {
+     "roots": true
+    }
+   },
+   "predict": {
+    "q": "Where will the new roots grow from?",
+    "options": [
+     "The node",
+     "The leaves",
+     "The cut tip at the top"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is a potato eye?",
+   "options": [
+    "A bud on a stem tuber",
+    "A seed",
+    "A root"
+   ],
+   "answer": 0,
+   "why": "Potatoes are swollen stems, and the eyes are buds."
+  },
+  {
+   "q": "Why do growers use cuttings instead of seeds?",
+   "options": [
+    "New plants are exactly like the parent",
+    "Seeds never grow",
+    "Cuttings need no water"
+   ],
+   "answer": 0,
+   "why": "Vegetative propagation produces identical plants, keeping good qualities."
+  },
+  {
+   "q": "Why cut just below a node?",
+   "options": [
+    "Roots grow from the node",
+    "It is the softest part",
+    "To remove the leaves"
+   ],
+   "answer": 0,
+   "why": "Nodes have cells that can grow into roots."
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "id": "ol28",
+ "number": 28,
+ "grade": 11,
+ "area": "Chemistry",
+ "version": 1,
+ "title": "Separating the components of mixtures",
+ "shortTitle": "Separating mixtures",
+ "aim": "Separate mixtures by filtration, evaporation, distillation and paper chromatography.",
+ "demo": false,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Separating mixtures",
+    "paras": [
+     "Separating mixtures gives us drinking water, salt from the sea, and lets scientists check what a substance contains."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "Filtration separates an insoluble solid from a liquid. Evaporation recovers a dissolved solid. Distillation recovers a pure liquid from a solution. Paper chromatography separates dyes that travel at different speeds."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Stir the sand and salt mixture with water and filter it.",
+     "Heat the filtrate in the evaporating dish until crystals start to form, then stop heating.",
+     "Distil the ink, with the thermometer bulb level with the side arm.",
+     "Spot ink on a pencil line above the solvent level and let the solvent rise.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "Sand, salt crystals, pure water and a separated ink pattern.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 11 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2011.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bench"
+ ],
+ "lockText": "Not needed for Practical 28. Everything you need is in the stores and at your bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "filter-funnel-and-filter-paper",
+   "name": "Filter funnel and filter paper",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "evaporating-dish",
+   "name": "Evaporating dish",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner-tripod-and-gauze",
+   "name": "Bunsen burner, tripod and gauze",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "distillation-flask-and-condenser",
+   "name": "Distillation flask and condenser",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "thermometer",
+   "name": "Thermometer",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "chromatography-paper-and-jar",
+   "name": "Chromatography paper and jar",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "pencil",
+   "name": "Pencil",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "sand-and-salt-mixture",
+   "name": "Sand and salt mixture",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "water",
+   "name": "Water",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "ink",
+   "name": "Ink",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "magnet",
+   "name": "Magnet",
+   "needed": false,
+   "zone": "app",
+   "why": "There is no iron in these mixtures."
+  },
+  {
+   "id": "litmus-paper",
+   "name": "Litmus paper",
+   "needed": false,
+   "zone": "chem",
+   "why": "Not needed."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "filt",
+   "kind": "funnel",
+   "label": "Filtration",
+   "props": {}
+  },
+  {
+   "id": "dish",
+   "kind": "dish",
+   "label": "Evaporating dish",
+   "props": {
+    "level": 0,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "dist",
+   "kind": "flask",
+   "label": "Distillation",
+   "props": {
+    "level": 0.5,
+    "colour": "#3A3A7A"
+   }
+  },
+  {
+   "id": "chrom",
+   "kind": "paper",
+   "label": "Chromatogram",
+   "props": {}
+  }
+ ],
+ "steps": [
+  {
+   "title": "Stir the sand and salt mixture with water and filter it",
+   "do": "Dissolve and filter",
+   "why": "Salt dissolves; sand does not.",
+   "see": "Sand stays on the filter paper as the residue. A clear salty filtrate runs through.",
+   "set": {
+    "filt": {
+     "solid": "#D9C08A"
+    },
+    "dish": {
+     "level": 0.4
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Heat the filtrate in the evaporating dish until crystals start to form, then stop heating",
+   "do": "Evaporate the filtrate",
+   "why": "Stopping early prevents spitting.",
+   "see": "White salt crystals form as the last water evaporates on its own.",
+   "set": {
+    "dish": {
+     "level": 0.05,
+     "solid": "#FFFFFF"
+    }
+   },
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Keep heating until it is bone dry",
+     "text": "Heated to dryness",
+     "why": "The salt spits hot crystals out of the dish. Stop heating when crystals first appear."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Distil the ink, with the thermometer bulb level with the side arm",
+   "do": "Distil the ink",
+   "why": "The thermometer measures the vapour going to the condenser.",
+   "see": "Colourless water drips from the condenser. The dye stays in the flask.",
+   "set": {
+    "dist": {
+     "flame": true
+    }
+   },
+   "predict": {
+    "q": "What colour will the distillate be?",
+    "options": [
+     "Colourless",
+     "The same colour as the ink",
+     "Black"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Spot ink on a pencil line above the solvent level and let the solvent rise",
+   "do": "Run a paper chromatogram",
+   "why": "Pencil does not dissolve; ink would.",
+   "see": "The ink separates into blue, red and yellow spots at different heights.",
+   "set": {
+    "chrom": {
+     "spots": true
+    }
+   },
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Draw the start line in ink pen, below the solvent",
+     "text": "Start line wrong",
+     "why": "An ink line would run too, and spots below the solvent would wash off into it."
+    }
+   ],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Which method separates sand from salt water?",
+   "options": [
+    "Filtration",
+    "Distillation",
+    "Chromatography"
+   ],
+   "answer": 0,
+   "why": "Sand is insoluble and stays on the filter paper."
+  },
+  {
+   "q": "Why draw the start line in pencil?",
+   "options": [
+    "Pencil does not dissolve in the solvent",
+    "It is easier to see",
+    "It is cheaper"
+   ],
+   "answer": 0,
+   "why": "Graphite does not move up the paper."
+  },
+  {
+   "q": "What did chromatography show about the ink?",
+   "options": [
+    "It is a mixture of dyes",
+    "It is a pure substance",
+    "It contains water only"
+   ],
+   "answer": 0,
+   "why": "It split into several spots."
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "id": "ol26",
+ "number": 26,
+ "grade": 11,
+ "area": "Chemistry",
+ "version": 1,
+ "title": "Preparing mixtures and factors affecting solubility",
+ "shortTitle": "Mixtures and solubility",
+ "aim": "Make different kinds of mixture and find what affects how much solid dissolves.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Mixtures and solubility",
+    "paras": [
+     "Mixtures are everywhere: sea water, air, milk and medicines. Knowing how solids dissolve helps in cooking, farming and industry."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "A solution is an even mixture where the solid disappears into the liquid. A suspension has solid particles that settle out.",
+     "More solid dissolves in hot water than in cold, and stirring makes it dissolve faster."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Stir copper(II) sulphate crystals into water.",
+     "Stir chalk powder into water and leave it to stand.",
+     "Add sugar to cold water until no more dissolves, then warm the beaker and add more.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "Examples of a solution and a suspension.",
+     "Temperature increases how much sugar dissolves.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 11 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2011.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bench"
+ ],
+ "lockText": "Not needed for Practical 26. Everything you need is in the stores and at your bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "beakers",
+   "name": "Beakers",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "glass-rod",
+   "name": "Glass rod",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner-tripod-and-gauze",
+   "name": "Bunsen burner, tripod and gauze",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "spatula",
+   "name": "Spatula",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "copper-ii-sulphate-crystals",
+   "name": "Copper(II) sulphate crystals",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "chalk-powder",
+   "name": "Chalk powder",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "sugar",
+   "name": "Sugar",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "water",
+   "name": "Water",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "litmus-paper",
+   "name": "Litmus paper",
+   "needed": false,
+   "zone": "chem",
+   "why": "Acidity is not tested."
+  },
+  {
+   "id": "ammeter",
+   "name": "Ammeter",
+   "needed": false,
+   "zone": "app",
+   "why": "No circuits here."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "cs",
+   "kind": "beaker",
+   "label": "Copper sulphate in water",
+   "props": {
+    "level": 0.6,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "ch",
+   "kind": "beaker",
+   "label": "Chalk in water",
+   "props": {
+    "level": 0.6,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "su",
+   "kind": "beaker",
+   "label": "Sugar in water",
+   "props": {
+    "level": 0.5,
+    "colour": "#EEF6FA"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Stir copper(II) sulphate crystals into water",
+   "do": "Dissolve copper sulphate",
+   "why": "Watch whether the solid disappears.",
+   "see": "The crystals disappear, giving a clear blue solution that does not settle.",
+   "set": {
+    "cs": {
+     "colour": "#3F8FD2"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Stir chalk powder into water and leave it to stand",
+   "do": "Mix chalk with water and wait",
+   "why": "Chalk does not dissolve.",
+   "see": "The water goes cloudy white, then the chalk slowly settles to the bottom: a suspension.",
+   "set": {
+    "ch": {
+     "colour": "#F0F0F0",
+     "solid": "#FFFFFF"
+    }
+   },
+   "predict": {
+    "q": "What will happen to the chalk after standing?",
+    "options": [
+     "It settles to the bottom",
+     "It disappears",
+     "It turns blue"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Add sugar to cold water until no more dissolves, then warm the beaker and add more",
+   "do": "Saturate cold water, then warm it",
+   "why": "Only the temperature changes.",
+   "see": "In cold water, extra sugar stays at the bottom. When warmed, it dissolves and much more sugar can be added.",
+   "set": {
+    "su": {
+     "solid": null,
+     "flame": true
+    }
+   },
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Heat the beaker until it boils dry",
+     "text": "Overheated",
+     "why": "Sugar burns and the hot syrup can cause serious burns. Warm gently."
+    }
+   ],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Copper(II) sulphate in water is a...",
+   "options": [
+    "Solution",
+    "Suspension",
+    "Pure substance"
+   ],
+   "answer": 0,
+   "why": "It is clear and does not settle."
+  },
+  {
+   "q": "Chalk in water is a...",
+   "options": [
+    "Suspension",
+    "Solution",
+    "Compound"
+   ],
+   "answer": 0,
+   "why": "The particles settle out."
+  },
+  {
+   "q": "What did warming the water do?",
+   "options": [
+    "More sugar dissolved",
+    "Less sugar dissolved",
+    "Nothing"
+   ],
+   "answer": 0,
+   "why": "Solubility of most solids rises with temperature."
+  }
+ ]
+}

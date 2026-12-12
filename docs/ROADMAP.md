@@ -43,8 +43,17 @@ This file is the running record of what is built and what is next. Update it in 
 - Pre-lab briefing before the hands-on part of every playable lab (Chemistry Practical 19 and Engineering Technology Practical 3): why we do it, how it works with a diagram, the method step by step, and what the student comes out with. Reopened any time from the Overview button in the lab header (`app/src/toolkit/briefing.ts`).
 - Sources: every playable lab links the documents it is based on at the end of its briefing, and the Chemistry and Technology lists link theirs at the bottom of the page. See "Sources" below.
 
+## Done in 0.2.0
+
+- **Ordinary Level section**: all 38 Grade 10 and Grade 11 Science practicals from the current National Institute of Education syllabi (revised for learning recovery), every one playable. Teacher demonstrations are marked. One school science lab room to explore.
+- One runtime for all of them (`activity-v1`, `app/src/labs/ol`): safety clothing, collecting from the stores, then each step at the work area with a prediction first, unsafe choices that count as technique mistakes, observations written to a notebook, readings the student types, a quiz with explanations, and clearing up. No popups during the practical; the step card is on the page.
+- The lab sheets are plain data in `app/tools/ol_labs_g10.py` and `app/tools/ol_labs_g11.py`; `python3 tools/ol_labs.py` builds the data packs, the list and the room.
+- **Name sign-in**: every section stays locked until the student types a name (2 to 40 letters, any script). Only the name is kept. With a backend connected it is sent once a day, and the admin page (`#admin`, with the admin token) shows total students, new and active in the last 7 days, and the latest 50 names. Backend: `POST /api/me/sign-in`, `GET /api/admin/users/stats`.
+- **Popups on phones**: every lab popup opens as a bottom sheet with the lab still visible above it, and a Hide button shrinks it to a bar. Toasts move to the top of the screen on phones so they never cover buttons.
+
 ## Next
 
+- Deploy the backend (see `docs/DEPLOY.md`) so the user counter and results sync start working; until then the app runs in offline mode.
 - Technology: check both practical lists against the National Institute of Education Grade 12 and Grade 13 Practical Activity Manuals and fix titles and numbers. Engineering Technology is the less certain of the two.
 - Technology: next playable practicals on the room maps. Suggested: Engineering Technology 5 (half-wave rectification with an oscilloscope, reusing the Practical 3 bench) and Bio Systems Technology 3 (soil pH and electrical conductivity).
 
@@ -166,4 +175,48 @@ Every lab and list links the documents it is drawn from. Add a source in the sam
 | Chemistry list, Practical 19 | [G.C.E. (A/L) Chemistry Practical Handbook (2018), National Institute of Education](https://aceacademy.lk/papers/content/files/2022/02/Chemistry-Resource-Book---Chemistry-Practical-Handbook---English-Medium-.pdf) (copy hosted by Ace Academy) |
 | Bio Systems Technology list | [Bio Systems Technology syllabus, Grades 12 and 13, National Institute of Education](https://nie.lk/pdffiles/tg/eALSyl%20BST.pdf); [Practical Activity Manual, listed on the resources page](https://nie.lk/showom3) |
 | Engineering Technology list | [Grade 12 and 13 Practical Activity Manuals, listed on the resources page](https://nie.lk/showom3) (not yet checked); [Mr Tech Practical Center](https://practicals.mrtech.lk/); [StudentLanka practical videos](https://studentlanka.com/2019/01/03/a-l-engineering-technology-et-download-practical-videos/); [Open University of Sri Lanka workshop practice course](https://www.studysrilanka.org/short-course-in-introduction-to-workshop-practice-ousl-2023/) |
+| Ordinary Level Science | [Grade 10 syllabus, revised](https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf); [Grade 10 Teacher's Guide](https://nie.lk/pdffiles/tg/e10tim110.pdf); [Grade 11 syllabus, revised](https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2011.pdf) |
 | Engineering Technology Practical 3 | The manuals above; [Meter check of a transistor, All About Circuits](https://www.allaboutcircuits.com/textbook/semiconductors/chpt-4/meter-check-transistor-bjt/) |
+
+## Ordinary Level Science (all playable)
+
+| # | Grade | Area | Practical | Teacher demonstration |
+|---|---|---|---|---|
+| 1 | 10 | Biology | Testing living matter for carbon, hydrogen and oxygen |  |
+| 2 | 10 | Biology | Showing that an enzyme acts as a catalyst | Yes |
+| 3 | 10 | Biology | Observing plant cells in an onion epidermal peel |  |
+| 4 | 10 | Biology | Natural and artificial vegetative propagation |  |
+| 5 | 10 | Biology | Identifying the parts of a flower |  |
+| 6 | 10 | Biology | Bead experiment on patterns of heredity | Yes |
+| 7 | 10 | Chemistry | Electrical conductivity of salt and sugar solutions |  |
+| 8 | 10 | Chemistry | Comparing the melting points of sodium chloride and wax |  |
+| 9 | 10 | Chemistry | Combination and decomposition reactions |  |
+| 10 | 10 | Chemistry | Displacement and double displacement reactions |  |
+| 11 | 10 | Chemistry | Reactions of metals with air, water and dilute acid | Yes |
+| 12 | 10 | Chemistry | Displacement of copper by iron |  |
+| 13 | 10 | Chemistry | Preparing and testing hydrogen gas | Yes |
+| 14 | 10 | Chemistry | Factors affecting the rate of reaction | Yes |
+| 15 | 10 | Physics | Motion of a trolley down a slope |  |
+| 16 | 10 | Physics | Showing that acceleration is proportional to force |  |
+| 17 | 10 | Physics | Factors affecting limiting friction | Yes |
+| 18 | 10 | Physics | Finding the resultant of two forces | Yes |
+| 19 | 10 | Physics | The turning effect of a force | Yes |
+| 20 | 10 | Physics | Upthrust and Archimedes' principle | Yes |
+| 21 | 10 | Physics | Conditions for sinking and floating | Yes |
+| 22 | 10 | Physics | Relationship between voltage and current | Yes |
+| 23 | 10 | Physics | Factors affecting the resistance of a conductor | Yes |
+| 24 | 11 | Biology | Testing a leaf for starch and showing that oxygen is given off |  |
+| 25 | 11 | Biology | Showing that carbon dioxide, light and chlorophyll are needed for photosynthesis |  |
+| 26 | 11 | Chemistry | Preparing mixtures and factors affecting solubility | Yes |
+| 27 | 11 | Chemistry | Preparing a solution of a given concentration | Yes |
+| 28 | 11 | Chemistry | Separating the components of mixtures |  |
+| 29 | 11 | Chemistry | Exothermic and endothermic reactions | Yes |
+| 30 | 11 | Chemistry | Electrolytes and non-electrolytes | Yes |
+| 31 | 11 | Chemistry | Electrolysis of acidulated water, sodium chloride solution and copper sulphate solution | Yes |
+| 32 | 11 | Chemistry | Electroplating copper on iron | Yes |
+| 33 | 11 | Chemistry | Factors affecting the rusting of iron | Yes |
+| 34 | 11 | Physics | Demonstrating mechanical wave motion | Yes |
+| 35 | 11 | Physics | Images formed by curved mirrors | Yes |
+| 36 | 11 | Physics | Images formed by convex and concave lenses | Yes |
+| 37 | 11 | Physics | Expansion of solids, liquids and gases | Yes |
+| 38 | 11 | Physics | Force on a current-carrying conductor in a magnetic field | Yes |

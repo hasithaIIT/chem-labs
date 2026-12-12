@@ -1,0 +1,52 @@
+import { describe, expect, it } from 'vitest';
+import { OL } from '../../catalogue/ordinary';
+import room from '../../rooms/ol-lab.json';
+import type { ActivityLabData } from './runtime';
+
+const packs = import.meta.glob<{ default: ActivityLabData }>('./data/*.json', { eager: true });
+const labs = Object.values(packs).map((m) => m.default);
+const ABBR = /\b(?!NPN\b|PNP\b)[A-Z]{2,}\b/;
+/** Oxidation states such as copper(II) are part of a chemical's full name, not abbreviations. */
+const full = (t: string) => t.replace(/\((I|II|III|IV|V|VI|VII)\)/g, '');
+const zones = new Set(room.zones.map((z) => z.id));
+
+describe('Ordinary Level Science', () => {
+  it('has a playable data pack for every practical in the list, Grade 10 and Grade 11', () => {
+    expect(labs.length).toBe(OL.length);
+    expect(OL.filter((e) => e.grade === 10).length).toBeGreaterThan(15);
+    expect(OL.filter((e) => e.grade === 11).length).toBeGreaterThan(10);
+    for (const e of OL) expect(labs.some((l) => l.id === e.id), e.id).toBe(true);
+  });
+});
+
+describe.each(labs.map((l) => [l.id, l] as const))('%s', (_id, lab) => {
+  it('uses areas that exist in the science lab', () => {
+    for (const z of lab.activeZones) expect(zones.has(z), z).toBe(true);
+    expect(lab.activeZones).toContain(lab.zone);
+  });
+  it('only changes vessels that are on the bench, with valid predictions and readings', () => {
+    const ids = new Set(lab.vessels.map((v) => v.id));
+    expect(lab.steps.length).toBeGreaterThanOrEqual(2);
+    for (const st of lab.steps) {
+      for (const id of Object.keys(st.set)) expect(ids.has(id), `${st.title}: ${id}`).toBe(true);
+      if (st.predict) { expect(st.predict.options.length).toBeGreaterThan(1); expect(st.predict.answer).toBeLessThan(st.predict.options.length); }
+      if (st.read) { expect(Number.isFinite(st.read.value)).toBe(true); expect(st.read.tol).toBeGreaterThanOrEqual(0); }
+      expect(st.see.length).toBeGreaterThan(10);
+      expect(st.why.length).toBeGreaterThan(5);
+    }
+  });
+  it('has a quiz with explained answers', () => {
+    expect(lab.questions.length).toBeGreaterThanOrEqual(3);
+    for (const q of lab.questions) { expect(q.answer).toBeLessThan(q.options.length); expect(q.why.length).toBeGreaterThan(5); }
+  });
+  it('has needed and not-needed equipment, a briefing and sources', () => {
+    expect(lab.equipment.some((e) => e.needed)).toBe(true);
+    for (const e of lab.equipment.filter((x) => !x.needed)) expect(e.why.length).toBeGreaterThan(5);
+    expect(lab.briefing.pages.map((p) => p.heading)).toEqual(['Why we do it', 'How it works', 'How you will do it', 'What you will come out with']);
+    expect(lab.references.length).toBeGreaterThan(0);
+    for (const r of lab.references) expect(r.url).toMatch(/^https:\/\//);
+  });
+  it('writes names in full', () => {
+    for (const t of [...lab.equipment.map((e) => e.name), ...lab.clothing.map((c) => c.name), ...lab.steps.map((s) => s.title), lab.title]) expect(full(t), t).not.toMatch(ABBR);
+  });
+});

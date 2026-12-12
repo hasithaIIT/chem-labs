@@ -1,0 +1,304 @@
+{
+ "id": "ol01",
+ "number": 1,
+ "grade": 10,
+ "area": "Biology",
+ "version": 1,
+ "title": "Testing living matter for carbon, hydrogen and oxygen",
+ "shortTitle": "Carbon, hydrogen and oxygen in living matter",
+ "aim": "Heat dried leaves to show that living matter contains carbon, hydrogen and oxygen.",
+ "demo": false,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Carbon, hydrogen and oxygen in living matter",
+    "paras": [
+     "Plants and animals are built from compounds such as carbohydrates, proteins and fats. All of them contain the elements carbon, hydrogen and oxygen.",
+     "This practical gives you simple evidence for those elements using only heat and one test chemical."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "When living matter is heated without enough air, its compounds break down. Hydrogen and oxygen leave as water vapour, which condenses on the cool part of the tube. Carbon stays behind as a black residue.",
+     "Anhydrous copper(II) sulphate is white. It turns blue when it takes up water, so it shows the droplets are water."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Put the dried leaf pieces into the dry boiling tube.",
+     "Heat the tube gently, pointing its mouth away from everyone.",
+     "Touch a droplet with anhydrous copper(II) sulphate.",
+     "Heat strongly and look at what is left.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "Evidence that living matter contains carbon, hydrogen and oxygen.",
+     "The safe way to heat a test tube.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bench"
+ ],
+ "lockText": "Not needed for Practical 1. Everything you need is in the stores and at your bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "dry-boiling-tube",
+   "name": "Dry boiling tube",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "test-tube-holder",
+   "name": "Test tube holder",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "watch-glass",
+   "name": "Watch glass",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "dried-leaf-pieces",
+   "name": "Dried leaf pieces",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "anhydrous-copper-ii-sulphate",
+   "name": "Anhydrous copper(II) sulphate",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "microscope",
+   "name": "Microscope",
+   "needed": false,
+   "zone": "app",
+   "why": "Nothing here needs magnifying. You will see the droplets and the black residue with your own eyes."
+  },
+  {
+   "id": "blue-litmus-paper",
+   "name": "Blue litmus paper",
+   "needed": false,
+   "zone": "chem",
+   "why": "Litmus tests for acids and alkalis. You are testing the droplets for water, which needs anhydrous copper(II) sulphate."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "tube",
+   "kind": "tube",
+   "label": "Boiling tube",
+   "props": {
+    "level": 0
+   }
+  },
+  {
+   "id": "dish",
+   "kind": "dish",
+   "label": "Copper(II) sulphate",
+   "props": {
+    "colour": "#F4F4F0",
+    "level": 0.5
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Put the dried leaf pieces into the dry boiling tube",
+   "do": "Add the dried leaf pieces",
+   "why": "The tube must be dry, or you could not tell whether droplets came from the leaves.",
+   "see": "The tube holds a small pile of dry, brown-green leaf pieces.",
+   "set": {
+    "tube": {
+     "solid": "#7A6A3A"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Heat the tube gently, pointing its mouth away from everyone",
+   "do": "Heat gently, mouth pointing away",
+   "why": "Hot vapour and spitting material can shoot out of the mouth of a heated tube.",
+   "see": "Colourless droplets form on the cool upper part of the tube, and the leaves start to darken.",
+   "set": {
+    "tube": {
+     "drops": true,
+     "solid": "#3A2E22",
+     "flame": true
+    }
+   },
+   "predict": {
+    "q": "What do you expect to see near the cool mouth of the tube?",
+    "options": [
+     "Colourless droplets",
+     "A green gas",
+     "Nothing at all"
+    ],
+    "answer": 0
+   },
+   "wrong": [
+    {
+     "label": "Heat it with the mouth pointing at your partner",
+     "text": "Tube pointed at a person",
+     "why": "Hot vapour and spitting material can shoot out of the mouth. Always point it away from everyone."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Touch a droplet with anhydrous copper(II) sulphate",
+   "do": "Touch a droplet to the powder",
+   "why": "This is the test for water.",
+   "see": "The white powder turns blue where the droplet touches it. The droplets are water.",
+   "set": {
+    "dish": {
+     "colour": "#3F8FD2"
+    }
+   },
+   "predict": {
+    "q": "What will the anhydrous copper(II) sulphate do if the droplets are water?",
+    "options": [
+     "Turn from white to blue",
+     "Turn from blue to white",
+     "Stay the same"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Heat strongly and look at what is left",
+   "do": "Heat strongly, then look inside",
+   "why": "Strong heating leaves only what cannot be driven off as vapour.",
+   "see": "A black residue is left in the bottom of the tube. This black solid is carbon.",
+   "set": {
+    "tube": {
+     "solid": "#111111",
+     "flame": false
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "The blue colour with anhydrous copper(II) sulphate shows that the droplets are...",
+   "options": [
+    "Water",
+    "Carbon dioxide",
+    "Oil"
+   ],
+   "answer": 0,
+   "why": "Anhydrous copper(II) sulphate turns from white to blue when it takes up water. Water is made of hydrogen and oxygen, which came from the leaves."
+  },
+  {
+   "q": "What does the black residue show?",
+   "options": [
+    "Living matter contains carbon",
+    "The tube was dirty",
+    "The leaves contained iron"
+   ],
+   "answer": 0,
+   "why": "Carbon cannot leave as a vapour, so it stays behind as a black solid."
+  },
+  {
+   "q": "Why must the mouth of the tube point away from people?",
+   "options": [
+    "Hot material can spit out",
+    "It makes the reaction faster",
+    "So the droplets fall out"
+   ],
+   "answer": 0,
+   "why": "Heated material can spit out suddenly. Pointing the tube away keeps everyone safe."
+  }
+ ]
+}

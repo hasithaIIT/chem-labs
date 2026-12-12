@@ -63,3 +63,17 @@ button,input,select,textarea{font:inherit}
 .sh-sources li{display:flex;flex-direction:column;font-size:14px}
 .sh-sources a{color:var(--steal);font-weight:700;overflow-wrap:anywhere}
 .sh-sources span{color:var(--smute);font-size:13px}
+
+/* Name sign-in and admin */
+.sh-top p a.sh-who{color:#7FE0D3}
+.sh-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sh-row a.sh-btn{text-decoration:none;display:inline-flex;align-items:center}
+.sh-name{margin-top:6vh}
+.sh-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.sh-stats div{border:1px solid var(--sline);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column}
+.sh-stats b{font:600 30px/1.1 Fredoka,Nunito,sans-serif;color:var(--steal)}
+.sh-stats span{font-size:13px;color:var(--smute)}
+.sh-table{border-collapse:collapse;width:100%;font-size:14px}
+.sh-table th,.sh-table td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--sline)}
+.tag.demo{background:#E6E9FB;color:#2E3A8C}
+@media (max-width:700px){ .sh-toast{bottom:auto;top:max(12px,env(safe-area-inset-top))} }

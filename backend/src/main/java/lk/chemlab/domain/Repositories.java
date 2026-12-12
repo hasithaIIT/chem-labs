@@ -11,6 +11,10 @@ public final class Repositories {
 
     public interface Users extends JpaRepository<AppUser, UUID> {
         Optional<AppUser> findByDeviceId(String deviceId);
+        long countByNameIsNotNull();
+        long countByNameIsNotNullAndCreatedAtAfter(Instant after);
+        long countByNameIsNotNullAndLastSeenAtAfter(Instant after);
+        List<AppUser> findTop50ByNameIsNotNullOrderByCreatedAtDesc();
     }
     public interface Subscriptions extends JpaRepository<Subscription, UUID> {
         List<Subscription> findByUserOrderByCreatedAtDesc(AppUser user);

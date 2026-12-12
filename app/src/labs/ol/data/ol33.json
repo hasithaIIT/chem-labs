@@ -1,0 +1,290 @@
+{
+ "id": "ol33",
+ "number": 33,
+ "grade": 11,
+ "area": "Chemistry",
+ "version": 1,
+ "title": "Factors affecting the rusting of iron",
+ "shortTitle": "Rusting of iron",
+ "aim": "Find out what iron needs in order to rust, and what speeds rusting up.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Rusting of iron",
+    "paras": [
+     "Rust costs huge amounts every year in damaged bridges, ships and cars. Knowing its causes is the first step to preventing it."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "Tube A has air and water. Tube B has boiled water, with no dissolved air, under a layer of oil. Tube C has dry air: calcium chloride absorbs the moisture. Tube D has salt water and air."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Set up the four tubes with a clean nail in each, and stopper them.",
+     "Leave the tubes for one week, then look at the nails.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "Rusting needs both water and oxygen, and salt speeds it up.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 11 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2011.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bench"
+ ],
+ "lockText": "Not needed for Practical 33. Everything you need is in the stores and at your bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "four-test-tubes-with-stoppers",
+   "name": "Four test tubes with stoppers",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "test-tube-rack",
+   "name": "Test tube rack",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "four-clean-iron-nails",
+   "name": "Four clean iron nails",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "tap-water",
+   "name": "Tap water",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "boiled-water",
+   "name": "Boiled water",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "oil",
+   "name": "Oil",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "anhydrous-calcium-chloride",
+   "name": "Anhydrous calcium chloride",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "salt-water",
+   "name": "Salt water",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": false,
+   "zone": "app",
+   "why": "The tubes are left at room temperature."
+  },
+  {
+   "id": "iodine-solution",
+   "name": "Iodine solution",
+   "needed": false,
+   "zone": "chem",
+   "why": "Not used."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "a",
+   "kind": "tube",
+   "label": "A: water and air",
+   "props": {
+    "level": 0.4,
+    "colour": "#EEF6FA",
+    "solid": "#8C8C8C"
+   }
+  },
+  {
+   "id": "b",
+   "kind": "tube",
+   "label": "B: boiled water, oil",
+   "props": {
+    "level": 0.5,
+    "colour": "#EEF6FA",
+    "solid": "#8C8C8C"
+   }
+  },
+  {
+   "id": "c",
+   "kind": "tube",
+   "label": "C: dry air",
+   "props": {
+    "level": 0,
+    "solid": "#8C8C8C"
+   }
+  },
+  {
+   "id": "d",
+   "kind": "tube",
+   "label": "D: salt water",
+   "props": {
+    "level": 0.4,
+    "colour": "#EEF6FA",
+    "solid": "#8C8C8C"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Set up the four tubes with a clean nail in each, and stopper them",
+   "do": "Set up tubes A to D",
+   "why": "Each tube removes or adds one factor.",
+   "see": "Four clean grey nails, each in its own conditions.",
+   "set": {},
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Leave out the oil layer in tube B",
+     "text": "Air not kept out",
+     "why": "Without oil, air dissolves back into the boiled water, so tube B is no longer air-free."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Leave the tubes for one week, then look at the nails",
+   "do": "Look after one week",
+   "why": "Rusting is slow.",
+   "see": "A: rusty. B: no rust. C: no rust. D: heavily rusted.",
+   "set": {
+    "a": {
+     "solid": "#A5522A"
+    },
+    "d": {
+     "solid": "#8A3A1A"
+    }
+   },
+   "predict": {
+    "q": "Which nail will rust most?",
+    "options": [
+     "D, in salt water",
+     "B, in boiled water",
+     "C, in dry air"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "What does iron need in order to rust?",
+   "options": [
+    "Water and oxygen",
+    "Water only",
+    "Oxygen only"
+   ],
+   "answer": 0,
+   "why": "Only tubes with both rusted."
+  },
+  {
+   "q": "Why did the nail in salt water rust most?",
+   "options": [
+    "Salt speeds up rusting",
+    "It had more air",
+    "It was hotter"
+   ],
+   "answer": 0,
+   "why": "This is why cars rust faster near the sea."
+  },
+  {
+   "q": "Why was the water in tube B boiled?",
+   "options": [
+    "To remove dissolved air",
+    "To kill germs",
+    "To warm the nail"
+   ],
+   "answer": 0,
+   "why": "Boiling drives out dissolved oxygen."
+  }
+ ]
+}

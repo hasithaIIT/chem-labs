@@ -1,0 +1,313 @@
+{
+ "id": "ol29",
+ "number": 29,
+ "grade": 11,
+ "area": "Chemistry",
+ "version": 1,
+ "title": "Exothermic and endothermic reactions",
+ "shortTitle": "Heat changes in reactions",
+ "aim": "Measure temperature changes when substances dissolve or react, and classify them.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Heat changes in reactions",
+    "paras": [
+     "Some reactions release heat, like burning fuels, and some take it in, like cold packs. Choosing the right one is important in industry and first aid."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "If the temperature rises, heat was given out: exothermic. If it falls, heat was taken in: endothermic. Polystyrene cups stop heat escaping or entering."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Dissolve ammonium chloride in water in a cup and read the lowest temperature.",
+     "Add a few sodium hydroxide pellets to water and read the highest temperature.",
+     "Mix dilute hydrochloric acid with sodium hydroxide solution.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "Three temperature changes and the type of each.",
+     "Your own record of what you saw at every step, and the readings you took.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 11 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2011.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bench"
+ ],
+ "lockText": "Not needed for Practical 29. Everything you need is in the stores and at your bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": true,
+   "why": "Gloves protect your hands from harmful chemicals."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "polystyrene-cups",
+   "name": "Polystyrene cups",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "thermometer",
+   "name": "Thermometer",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "measuring-cylinder",
+   "name": "Measuring cylinder",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "spatula",
+   "name": "Spatula",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "ammonium-chloride",
+   "name": "Ammonium chloride",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "sodium-hydroxide-pellets",
+   "name": "Sodium hydroxide pellets",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "dilute-hydrochloric-acid",
+   "name": "Dilute hydrochloric acid",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "sodium-hydroxide-solution",
+   "name": "Sodium hydroxide solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "water",
+   "name": "Water",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": false,
+   "zone": "app",
+   "why": "Heat would hide the changes you are measuring."
+  },
+  {
+   "id": "litmus-paper",
+   "name": "Litmus paper",
+   "needed": false,
+   "zone": "chem",
+   "why": "Not needed."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "c1",
+   "kind": "beaker",
+   "label": "Ammonium chloride + water",
+   "props": {
+    "level": 0.5,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "c2",
+   "kind": "beaker",
+   "label": "Sodium hydroxide + water",
+   "props": {
+    "level": 0.5,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "t",
+   "kind": "meter",
+   "label": "Thermometer",
+   "props": {
+    "text": "28 °C"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Dissolve ammonium chloride in water in a cup and read the lowest temperature",
+   "do": "Dissolve ammonium chloride",
+   "why": "Start temperature is 28 degrees Celsius.",
+   "see": "The temperature falls to 21 degrees Celsius.",
+   "set": {
+    "t": {
+     "text": "21 °C"
+    }
+   },
+   "predict": {
+    "q": "Will the temperature rise or fall?",
+    "options": [
+     "Fall",
+     "Rise",
+     "Stay the same"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": {
+    "prompt": "Lowest temperature, in degrees Celsius",
+    "value": 21,
+    "unit": "°C",
+    "tol": 0.5
+   }
+  },
+  {
+   "title": "Add a few sodium hydroxide pellets to water and read the highest temperature",
+   "do": "Dissolve sodium hydroxide",
+   "why": "Use a spatula; the pellets are corrosive.",
+   "see": "The temperature rises to 40 degrees Celsius.",
+   "set": {
+    "t": {
+     "text": "40 °C"
+    }
+   },
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Pick up the pellets with your fingers",
+     "text": "Corrosive pellets touched",
+     "why": "Sodium hydroxide burns skin. Use a spatula and gloves."
+    }
+   ],
+   "read": {
+    "prompt": "Highest temperature, in degrees Celsius",
+    "value": 40,
+    "unit": "°C",
+    "tol": 0.5
+   }
+  },
+  {
+   "title": "Mix dilute hydrochloric acid with sodium hydroxide solution",
+   "do": "Neutralise the acid",
+   "why": "Both start at 28 degrees Celsius.",
+   "see": "The temperature rises to 34 degrees Celsius.",
+   "set": {
+    "t": {
+     "text": "34 °C"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": {
+    "prompt": "Highest temperature, in degrees Celsius",
+    "value": 34,
+    "unit": "°C",
+    "tol": 0.5
+   }
+  }
+ ],
+ "questions": [
+  {
+   "q": "Dissolving ammonium chloride is...",
+   "options": [
+    "Endothermic",
+    "Exothermic"
+   ],
+   "answer": 0,
+   "why": "The temperature fell."
+  },
+  {
+   "q": "Neutralisation of an acid by an alkali is...",
+   "options": [
+    "Exothermic",
+    "Endothermic"
+   ],
+   "answer": 0,
+   "why": "The temperature rose."
+  },
+  {
+   "q": "Why use polystyrene cups?",
+   "options": [
+    "They stop heat escaping or entering",
+    "They are cheap",
+    "They react with acid"
+   ],
+   "answer": 0,
+   "why": "Polystyrene is a good insulator."
+  }
+ ]
+}

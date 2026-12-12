@@ -1,0 +1,283 @@
+{
+ "id": "ol16",
+ "number": 16,
+ "grade": 10,
+ "area": "Physics",
+ "version": 1,
+ "title": "Showing that acceleration is proportional to force",
+ "shortTitle": "Force and acceleration",
+ "aim": "Pull a trolley with one, two and three stretched rubber bands and show that acceleration is proportional to the force.",
+ "demo": false,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "phys",
+ "zoneName": "Physics and electricity bench",
+ "zoneWhere": "the physics and electricity bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Force and acceleration",
+    "paras": [
+     "Newton's second law, force = mass × acceleration, explains why heavy lorries need big engines and why seat belts matter."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "Each rubber band, stretched to the same length, pulls with the same force. You time the trolley over 1 metre from rest; acceleration = 2 × distance ÷ time².",
+     "If acceleration is proportional to force, two bands give twice the acceleration of one."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store.",
+     "Pull the trolley with one band kept at the same stretch, and time it over 1 metre.",
+     "Repeat with two bands side by side.",
+     "Repeat with three bands.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "Times for one, two and three bands, and the accelerations calculated from them.",
+     "Your own record of what you saw at every step, and the readings you took.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "phys"
+ ],
+ "lockText": "Not needed for Practical 16. Everything you need is in the stores and at the physics and electricity bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "trolley",
+   "name": "Trolley",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "three-identical-rubber-bands",
+   "name": "Three identical rubber bands",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "metre-rule",
+   "name": "Metre rule",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "stopwatch",
+   "name": "Stopwatch",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "smooth-runway",
+   "name": "Smooth runway",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "thermometer",
+   "name": "Thermometer",
+   "needed": false,
+   "zone": "app",
+   "why": "Temperature is not measured."
+  },
+  {
+   "id": "spring-balance",
+   "name": "Spring balance",
+   "needed": false,
+   "zone": "app",
+   "why": "Equal stretched bands give equal forces without measuring them."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "trolley",
+   "kind": "ramp",
+   "label": "Trolley on runway",
+   "props": {}
+  },
+  {
+   "id": "watch",
+   "kind": "meter",
+   "label": "Stopwatch",
+   "props": {
+    "text": "0.00 s"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Pull the trolley with one band kept at the same stretch, and time it over 1 metre",
+   "do": "Pull with one band and time it",
+   "why": "Keeping the same stretch keeps the force the same.",
+   "see": "The stopwatch shows 1.41 seconds. Acceleration = 2 × 1 ÷ 1.41² = 1.0 metres per second squared.",
+   "set": {
+    "watch": {
+     "text": "1.41 s"
+    },
+    "trolley": {
+     "pos": 1
+    }
+   },
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Let the band go slack as the trolley moves",
+     "text": "Force not kept constant",
+     "why": "A slack band pulls less. Walk along so the stretch stays the same."
+    }
+   ],
+   "read": {
+    "prompt": "Time with one band, in seconds",
+    "value": 1.41,
+    "unit": "s",
+    "tol": 0.005
+   }
+  },
+  {
+   "title": "Repeat with two bands side by side",
+   "do": "Pull with two bands",
+   "why": "Twice the force.",
+   "see": "The stopwatch shows 1.00 second. Acceleration = 2.0 metres per second squared.",
+   "set": {
+    "watch": {
+     "text": "1.00 s"
+    }
+   },
+   "predict": {
+    "q": "With twice the force, the acceleration will be...",
+    "options": [
+     "About twice as big",
+     "The same",
+     "Half as big"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": {
+    "prompt": "Time with two bands, in seconds",
+    "value": 1.0,
+    "unit": "s",
+    "tol": 0.005
+   }
+  },
+  {
+   "title": "Repeat with three bands",
+   "do": "Pull with three bands",
+   "why": "Three times the force.",
+   "see": "The stopwatch shows 0.82 seconds. Acceleration = 3.0 metres per second squared.",
+   "set": {
+    "watch": {
+     "text": "0.82 s"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": {
+    "prompt": "Time with three bands, in seconds",
+    "value": 0.82,
+    "unit": "s",
+    "tol": 0.005
+   }
+  }
+ ],
+ "questions": [
+  {
+   "q": "What happened to the acceleration when the force tripled?",
+   "options": [
+    "It tripled",
+    "It stayed the same",
+    "It halved"
+   ],
+   "answer": 0,
+   "why": "1.0, 2.0 and 3.0 metres per second squared."
+  },
+  {
+   "q": "What must stay the same in this experiment?",
+   "options": [
+    "The mass of the trolley",
+    "The number of bands",
+    "The time"
+   ],
+   "answer": 0,
+   "why": "Only the force is changed."
+  },
+  {
+   "q": "Which law does this show?",
+   "options": [
+    "Newton's second law",
+    "Newton's first law",
+    "Archimedes' principle"
+   ],
+   "answer": 0,
+   "why": "Force = mass × acceleration."
+  }
+ ]
+}

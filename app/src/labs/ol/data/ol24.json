@@ -1,0 +1,329 @@
+{
+ "id": "ol24",
+ "number": 24,
+ "grade": 11,
+ "area": "Biology",
+ "version": 1,
+ "title": "Testing a leaf for starch and showing that oxygen is given off",
+ "shortTitle": "Products of photosynthesis",
+ "aim": "Show that starch and oxygen are produced in photosynthesis.",
+ "demo": false,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Products of photosynthesis",
+    "paras": [
+     "Photosynthesis makes the food and oxygen that nearly all life depends on. This practical shows its two products."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "Plants store the glucose they make as starch. Iodine solution turns blue-black with starch, but first the green chlorophyll must be removed so the colour can be seen.",
+     "Alcohol is flammable, so it is heated in a water bath, never over a flame. Hydrilla gives off bubbles of oxygen in light."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Dip the leaf in boiling water for one minute.",
+     "Put the leaf in alcohol in a boiling tube, and stand the tube in the hot water with the flame turned off.",
+     "Rinse the leaf in water, spread it on the tile and add iodine solution.",
+     "Test the gas collected over the Hydrilla in light with a glowing splint.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "A leaf that turns blue-black with iodine.",
+     "Oxygen collected from a water plant.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 11 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2011.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bench"
+ ],
+ "lockText": "Not needed for Practical 24. Everything you need is in the stores and at your bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "beaker-of-boiling-water",
+   "name": "Beaker of boiling water",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "boiling-tube",
+   "name": "Boiling tube",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "forceps",
+   "name": "Forceps",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "white-tile",
+   "name": "White tile",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "glass-funnel",
+   "name": "Glass funnel",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "test-tube",
+   "name": "Test tube",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "wooden-splint",
+   "name": "Wooden splint",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "leaf-from-a-plant-kept-in-sunlight",
+   "name": "Leaf from a plant kept in sunlight",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "alcohol-ethanol",
+   "name": "Alcohol (ethanol)",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "iodine-solution",
+   "name": "Iodine solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "hydrilla-water-plant",
+   "name": "Hydrilla water plant",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "limewater",
+   "name": "Limewater",
+   "needed": false,
+   "zone": "chem",
+   "why": "Limewater tests for carbon dioxide, which is used up, not made."
+  },
+  {
+   "id": "microscope",
+   "name": "Microscope",
+   "needed": false,
+   "zone": "app",
+   "why": "The colour change is seen by eye."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "leaf",
+   "kind": "leaf",
+   "label": "Leaf",
+   "props": {
+    "colour": "#4E9A3E"
+   }
+  },
+  {
+   "id": "alc",
+   "kind": "tube",
+   "label": "Alcohol",
+   "props": {
+    "level": 0.5,
+    "colour": "#F6F6F2"
+   }
+  },
+  {
+   "id": "hyd",
+   "kind": "beaker",
+   "label": "Hydrilla under a funnel",
+   "props": {
+    "level": 0.7,
+    "colour": "#EEF6FA"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Dip the leaf in boiling water for one minute",
+   "do": "Boil the leaf in water",
+   "why": "This kills the cells and softens the leaf.",
+   "see": "The leaf goes limp and dark green.",
+   "set": {},
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Put the leaf in alcohol in a boiling tube, and stand the tube in the hot water with the flame turned off",
+   "do": "Warm the leaf in alcohol in the water bath",
+   "why": "Alcohol removes the chlorophyll.",
+   "see": "The alcohol turns green and the leaf becomes pale and brittle.",
+   "set": {
+    "alc": {
+     "colour": "#7FB46A"
+    },
+    "leaf": {
+     "colour": "#E5E2C8"
+    }
+   },
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Heat the tube of alcohol directly over the flame",
+     "text": "Alcohol heated over a flame",
+     "why": "Alcohol vapour catches fire easily. Always heat it in hot water with the flame off."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Rinse the leaf in water, spread it on the tile and add iodine solution",
+   "do": "Add iodine solution",
+   "why": "Iodine is the test for starch.",
+   "see": "The leaf turns blue-black.",
+   "set": {
+    "leaf": {
+     "colour": "#1F2340"
+    }
+   },
+   "predict": {
+    "q": "What colour will the leaf turn if starch is present?",
+    "options": [
+     "Blue-black",
+     "Red",
+     "Stay yellow-brown"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Test the gas collected over the Hydrilla in light with a glowing splint",
+   "do": "Test the gas with a glowing splint",
+   "why": "The bubbles collected over a day of light.",
+   "see": "The glowing splint relights. The gas is oxygen.",
+   "set": {
+    "hyd": {
+     "bubbles": true
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why is chlorophyll removed before adding iodine?",
+   "options": [
+    "So the colour change can be seen",
+    "To make starch",
+    "To kill the plant"
+   ],
+   "answer": 0,
+   "why": "Green would hide the blue-black colour."
+  },
+  {
+   "q": "Why is alcohol heated in a water bath?",
+   "options": [
+    "It is flammable",
+    "It boils above 100 degrees Celsius",
+    "To keep it cold"
+   ],
+   "answer": 0,
+   "why": "No flame near the alcohol."
+  },
+  {
+   "q": "What are the products of photosynthesis shown here?",
+   "options": [
+    "Starch and oxygen",
+    "Carbon dioxide and water",
+    "Glucose and nitrogen"
+   ],
+   "answer": 0,
+   "why": "Starch in the leaf and oxygen from Hydrilla."
+  }
+ ]
+}

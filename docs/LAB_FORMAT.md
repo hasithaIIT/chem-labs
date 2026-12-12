@@ -66,3 +66,11 @@ The Technology section has one room per subject: `app/src/rooms/et-workshop.json
 A Technology practical is a data pack and runtime in `app/src/labs/<id>`, like the chemistry labs, and is marked ready in `READY` in `app/src/catalogue/technology.ts`. It does not draw its own room: its map is the subject's room file, and `activeZones` says which areas it uses (the rest show `lockText`).
 
 The first one, `et03` (runtime `transistor-terminals-v1`), keeps its physics in `transistor.ts` with no drawing code, so it is unit tested in `transistor.test.ts`. Its data pack has `clothing` and `equipment` (each with `needed` and a `why` shown when a student picks something not needed), `mistakes` (text and why, keyed by the runtime), `steps` with conditions, and `questions` for the conclusions. The same rule applies as for chemistry: the student reads every value from the instrument and types it; nothing they would measure is shown in a table before they read it.
+
+## Ordinary Level practicals (activity-v1)
+
+Every Ordinary Level practical is a data pack in `app/src/labs/ol/data/olNN.json`, played by `app/src/labs/ol/runtime.ts`. Do not edit the JSON by hand: write the lab sheet in `app/tools/ol_labs_g10.py` or `ol_labs_g11.py` and run `python3 tools/ol_labs.py` from `app/`. That also rebuilds `src/catalogue/ordinary.ts` and the room `src/rooms/ol-lab.json`.
+
+A lab sheet gives: grade, area, title, aim, whether it is a teacher demonstration, the work area (`bench`, `bio`, `phys`, `fume`, `table`), whether goggles and gloves are needed, the apparatus and chemicals (and two not-needed items, each with a reason), the bench `vessels`, the `steps`, the quiz, and the words for the briefing. Each step has: what the student does, why, what they see, how the vessels change (`set`), and optionally a prediction (`P`), wrong choices that count as technique mistakes (`X`), and a reading the student types (`R`).
+
+Vessel kinds drawn by `app/src/labs/ol/draw.ts`: tube, beaker, flask, vflask, dish, lid, meter, bulb, leaf, device, slide, flower, pot, ramp, lever, screen, funnel, paper, cell. `app/src/labs/ol/labs.test.ts` checks every pack.

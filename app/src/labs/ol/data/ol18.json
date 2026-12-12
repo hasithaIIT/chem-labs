@@ -1,0 +1,256 @@
+{
+ "id": "ol18",
+ "number": 18,
+ "grade": 10,
+ "area": "Physics",
+ "version": 1,
+ "title": "Finding the resultant of two forces",
+ "shortTitle": "Resultant of forces",
+ "aim": "Find the resultant of two forces acting along the same line, in the same and in opposite directions.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "phys",
+ "zoneName": "Physics and electricity bench",
+ "zoneWhere": "the physics and electricity bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Resultant of forces",
+    "paras": [
+     "Most objects have several forces on them at once. The single force with the same effect, the resultant, decides how they move."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "Two balances pull a ring one way while a third balance holds it still. The third balance shows the force needed to balance the other two, which equals their resultant."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store.",
+     "Pull the ring with balances A (3 newtons) and B (2 newtons) in the same direction, and read balance C holding it still.",
+     "Now pull A and B in opposite directions, and read C holding the ring still.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "Forces in the same direction add; forces in opposite directions subtract.",
+     "Your own record of what you saw at every step, and the readings you took.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "phys"
+ ],
+ "lockText": "Not needed for Practical 18. Everything you need is in the stores and at the physics and electricity bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "three-spring-balances",
+   "name": "Three spring balances",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "small-ring",
+   "name": "Small ring",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "board-with-pins",
+   "name": "Board with pins",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "stopwatch",
+   "name": "Stopwatch",
+   "needed": false,
+   "zone": "app",
+   "why": "Nothing is timed."
+  },
+  {
+   "id": "metre-rule",
+   "name": "Metre rule",
+   "needed": false,
+   "zone": "app",
+   "why": "You read forces, not lengths."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "a",
+   "kind": "meter",
+   "label": "Balance A",
+   "props": {
+    "text": "0 N"
+   }
+  },
+  {
+   "id": "b",
+   "kind": "meter",
+   "label": "Balance B",
+   "props": {
+    "text": "0 N"
+   }
+  },
+  {
+   "id": "c",
+   "kind": "meter",
+   "label": "Balance C",
+   "props": {
+    "text": "0 N"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Pull the ring with balances A (3 newtons) and B (2 newtons) in the same direction, and read balance C holding it still",
+   "do": "Pull A and B the same way, then read C",
+   "why": "C balances the resultant of A and B.",
+   "see": "Balance C reads 5 newtons.",
+   "set": {
+    "a": {
+     "text": "3 N"
+    },
+    "b": {
+     "text": "2 N"
+    },
+    "c": {
+     "text": "5 N"
+    }
+   },
+   "predict": {
+    "q": "What will balance C read?",
+    "options": [
+     "5 newtons",
+     "1 newton",
+     "6 newtons"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": {
+    "prompt": "Reading on balance C, in newtons",
+    "value": 5,
+    "unit": "N",
+    "tol": 0.05
+   }
+  },
+  {
+   "title": "Now pull A and B in opposite directions, and read C holding the ring still",
+   "do": "Pull A and B in opposite directions, then read C",
+   "why": "The forces partly cancel.",
+   "see": "Balance C reads 1 newton, on the side of B.",
+   "set": {
+    "c": {
+     "text": "1 N"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": {
+    "prompt": "Reading on balance C, in newtons",
+    "value": 1,
+    "unit": "N",
+    "tol": 0.05
+   }
+  }
+ ],
+ "questions": [
+  {
+   "q": "3 newtons and 2 newtons acting in the same direction have a resultant of...",
+   "options": [
+    "5 newtons",
+    "1 newton",
+    "6 newtons"
+   ],
+   "answer": 0,
+   "why": "Forces in the same direction add."
+  },
+  {
+   "q": "3 newtons and 2 newtons in opposite directions have a resultant of...",
+   "options": [
+    "1 newton towards the 3 newton force",
+    "5 newtons",
+    "1 newton towards the 2 newton force"
+   ],
+   "answer": 0,
+   "why": "They subtract, and the resultant acts in the direction of the larger force."
+  },
+  {
+   "q": "If two equal forces act in opposite directions, the resultant is...",
+   "options": [
+    "Zero",
+    "Double",
+    "Half"
+   ],
+   "answer": 0,
+   "why": "They cancel, so the object stays still or moves steadily."
+  }
+ ]
+}

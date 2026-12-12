@@ -109,7 +109,7 @@ class ApiTest {
 
     @Test
     void technologyLabIdsAreAccepted() throws Exception {
-        for (String lab : new String[] { "et03", "bst12", "room-et" }) {
+        for (String lab : new String[] { "et03", "bst12", "room-et", "ol24", "room-ol" }) {
             mvc.perform(post("/api/feedback").header("X-Device-Id", "device-ffff-0006-" + lab).contentType(MediaType.APPLICATION_JSON)
                     .content("{\"kind\":\"content\",\"labId\":\"" + lab + "\",\"title\":\"Check this lab\",\"details\":\"The equipment list needs a vernier calliper\"}"))
                .andExpect(status().isCreated());
@@ -117,5 +117,22 @@ class ApiTest {
         mvc.perform(post("/api/feedback").header("X-Device-Id", "device-ffff-0007").contentType(MediaType.APPLICATION_JSON)
                 .content("{\"kind\":\"content\",\"labId\":\"room-zz\",\"title\":\"Check this lab\",\"details\":\"Unknown room should be refused\"}"))
            .andExpect(status().isBadRequest());
+    }
+
+    @Test
+    void nameSignInIsCountedForTheAdminOnly() throws Exception {
+        String token = "test-admin-token-0123456789abcdef";
+        long before = json.readTree(mvc.perform(get("/api/admin/users/stats").header("X-Admin-Token", token)).andReturn().getResponse().getContentAsString()).get("users").asLong();
+        mvc.perform(post("/api/me/sign-in").header("X-Device-Id", "device-gggg-0008").contentType(MediaType.APPLICATION_JSON).content("{\"name\":\"  Nimal   Perera \"}"))
+           .andExpect(status().isOk()).andExpect(jsonPath("$.name").value("Nimal Perera"));
+        mvc.perform(post("/api/me/sign-in").header("X-Device-Id", "device-gggg-0008").contentType(MediaType.APPLICATION_JSON).content("{\"name\":\"Nimal Perera\"}"))
+           .andExpect(status().isOk());
+        mvc.perform(post("/api/me/sign-in").header("X-Device-Id", "device-hhhh-0009").contentType(MediaType.APPLICATION_JSON).content("{\"name\":\"<script>\"}"))
+           .andExpect(status().isBadRequest());
+        mvc.perform(get("/api/admin/users/stats")).andExpect(status().isUnauthorized());
+        JsonNode stats = json.readTree(mvc.perform(get("/api/admin/users/stats").header("X-Admin-Token", token)).andExpect(status().isOk()).andReturn().getResponse().getContentAsString());
+        assertThat(stats.get("users").asLong()).isEqualTo(before + 1);
+        assertThat(stats.get("activeLast7Days").asLong()).isGreaterThanOrEqualTo(1);
+        assertThat(stats.get("recent").get(0).get("name").asText()).isEqualTo("Nimal Perera");
     }
 }

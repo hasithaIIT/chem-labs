@@ -1,0 +1,310 @@
+{
+ "id": "ol22",
+ "number": 22,
+ "grade": 10,
+ "area": "Physics",
+ "version": 1,
+ "title": "Relationship between voltage and current",
+ "shortTitle": "Voltage and current",
+ "aim": "Measure the current through a resistance wire for different voltages and find the relationship.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "phys",
+ "zoneName": "Physics and electricity bench",
+ "zoneWhere": "the physics and electricity bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Voltage and current",
+    "paras": [
+     "Ohm's law lets electricians choose the right wires, fuses and resistors for every circuit."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "The ammeter goes in series with the wire to measure current; the voltmeter goes in parallel across the wire to measure voltage.",
+     "If voltage ÷ current stays the same, current is proportional to voltage. That constant is the resistance."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store.",
+     "Connect the ammeter in series and the voltmeter across the wire.",
+     "Close the switch with one cell and read both meters.",
+     "Repeat with two cells.",
+     "Repeat with four cells.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "A table of voltage and current, and the resistance of the wire.",
+     "Your own record of what you saw at every step, and the readings you took.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "phys"
+ ],
+ "lockText": "Not needed for Practical 22. Everything you need is in the stores and at the physics and electricity bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "four-dry-cells",
+   "name": "Four dry cells",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "resistance-wire",
+   "name": "Resistance wire",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "ammeter",
+   "name": "Ammeter",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "voltmeter",
+   "name": "Voltmeter",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "switch",
+   "name": "Switch",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "connecting-wires",
+   "name": "Connecting wires",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": false,
+   "zone": "app",
+   "why": "Heating would change the resistance."
+  },
+  {
+   "id": "spring-balance",
+   "name": "Spring balance",
+   "needed": false,
+   "zone": "app",
+   "why": "No forces are measured."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "v",
+   "kind": "meter",
+   "label": "Voltmeter",
+   "props": {
+    "text": "0.0 V"
+   }
+  },
+  {
+   "id": "a",
+   "kind": "meter",
+   "label": "Ammeter",
+   "props": {
+    "text": "0.00 A"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Connect the ammeter in series and the voltmeter across the wire",
+   "do": "Connect the meters",
+   "why": "Each meter must be connected the right way.",
+   "see": "The circuit is ready, with the switch open.",
+   "set": {},
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Connect the ammeter across the wire, in parallel",
+     "text": "Ammeter in parallel",
+     "why": "An ammeter has almost no resistance. In parallel it carries a large current and can be damaged. It goes in series."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Close the switch with one cell and read both meters",
+   "do": "Use one cell and read the meters",
+   "why": "Start with the smallest voltage.",
+   "see": "The voltmeter reads 1.5 volts and the ammeter 0.30 amperes.",
+   "set": {
+    "v": {
+     "text": "1.5 V"
+    },
+    "a": {
+     "text": "0.30 A"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": {
+    "prompt": "Current with one cell, in amperes",
+    "value": 0.3,
+    "unit": "A",
+    "tol": 0.005
+   }
+  },
+  {
+   "title": "Repeat with two cells",
+   "do": "Use two cells",
+   "why": "Double the voltage.",
+   "see": "The voltmeter reads 3.0 volts and the ammeter 0.60 amperes.",
+   "set": {
+    "v": {
+     "text": "3.0 V"
+    },
+    "a": {
+     "text": "0.60 A"
+    }
+   },
+   "predict": {
+    "q": "With twice the voltage, the current will be...",
+    "options": [
+     "About twice as big",
+     "The same",
+     "Half"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": {
+    "prompt": "Current with two cells, in amperes",
+    "value": 0.6,
+    "unit": "A",
+    "tol": 0.005
+   }
+  },
+  {
+   "title": "Repeat with four cells",
+   "do": "Use four cells",
+   "why": "Four times the voltage.",
+   "see": "The voltmeter reads 6.0 volts and the ammeter 1.20 amperes.",
+   "set": {
+    "v": {
+     "text": "6.0 V"
+    },
+    "a": {
+     "text": "1.20 A"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": {
+    "prompt": "Current with four cells, in amperes",
+    "value": 1.2,
+    "unit": "A",
+    "tol": 0.005
+   }
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is the resistance of the wire?",
+   "options": [
+    "5 ohms",
+    "0.2 ohms",
+    "1.5 ohms"
+   ],
+   "answer": 0,
+   "why": "1.5 ÷ 0.30 = 5 ohms, and the same for every row."
+  },
+  {
+   "q": "How should an ammeter be connected?",
+   "options": [
+    "In series",
+    "In parallel",
+    "Either way"
+   ],
+   "answer": 0,
+   "why": "All the current must flow through it."
+  },
+  {
+   "q": "Current proportional to voltage at constant temperature is...",
+   "options": [
+    "Ohm's law",
+    "Newton's law",
+    "Archimedes' principle"
+   ],
+   "answer": 0,
+   "why": "V = I × R."
+  }
+ ]
+}

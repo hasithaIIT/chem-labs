@@ -1,0 +1,229 @@
+{
+ "id": "ol19",
+ "number": 19,
+ "grade": 10,
+ "area": "Physics",
+ "version": 1,
+ "title": "The turning effect of a force",
+ "shortTitle": "Turning effect of a force",
+ "aim": "Balance weights on a metre rule to show that the turning effect depends on force and distance from the pivot.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "phys",
+ "zoneName": "Physics and electricity bench",
+ "zoneWhere": "the physics and electricity bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Turning effect of a force",
+    "paras": [
+     "Spanners, door handles, see-saws and wheelbarrows all work by turning effects. A longer handle lets a small force do a big job."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "The turning effect, or moment, of a force is the force multiplied by its perpendicular distance from the pivot. A rule balances when the moments on each side are equal."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store.",
+     "Balance the rule at its centre, then hang 2 newtons 20 centimetres to the left of the pivot.",
+     "Hang 1 newton on the right and slide it until the rule balances.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "A balance position you find, and the moments calculation that predicts it.",
+     "Your own record of what you saw at every step, and the readings you took.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "phys"
+ ],
+ "lockText": "Not needed for Practical 19. Everything you need is in the stores and at the physics and electricity bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "metre-rule",
+   "name": "Metre rule",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "pivot-knife-edge",
+   "name": "Pivot (knife edge)",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "two-hangers-and-masses",
+   "name": "Two hangers and masses",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "stopwatch",
+   "name": "Stopwatch",
+   "needed": false,
+   "zone": "app",
+   "why": "Nothing is timed."
+  },
+  {
+   "id": "thermometer",
+   "name": "Thermometer",
+   "needed": false,
+   "zone": "app",
+   "why": "Not needed."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "rule",
+   "kind": "lever",
+   "label": "Metre rule on pivot",
+   "props": {
+    "tilt": 0
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Balance the rule at its centre, then hang 2 newtons 20 centimetres to the left of the pivot",
+   "do": "Hang 2 newtons at 20 centimetres left",
+   "why": "This gives a moment of 2 × 20 = 40 newton centimetres.",
+   "see": "The rule tips down on the left.",
+   "set": {
+    "rule": {
+     "tilt": -1
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Hang 1 newton on the right and slide it until the rule balances",
+   "do": "Slide 1 newton until it balances",
+   "why": "Equal moments on each side balance.",
+   "see": "The rule balances when the 1 newton weight is 40 centimetres to the right of the pivot.",
+   "set": {
+    "rule": {
+     "tilt": 0
+    }
+   },
+   "predict": {
+    "q": "Where will 1 newton balance 2 newtons at 20 centimetres?",
+    "options": [
+     "40 centimetres",
+     "20 centimetres",
+     "10 centimetres"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": {
+    "prompt": "Distance of the 1 newton weight from the pivot, in centimetres",
+    "value": 40,
+    "unit": "cm",
+    "tol": 0.5
+   }
+  }
+ ],
+ "questions": [
+  {
+   "q": "What is the moment of 2 newtons at 20 centimetres from the pivot?",
+   "options": [
+    "40 newton centimetres",
+    "10 newton centimetres",
+    "22 newton centimetres"
+   ],
+   "answer": 0,
+   "why": "Moment = force × distance."
+  },
+  {
+   "q": "Why is a door handle put far from the hinges?",
+   "options": [
+    "A larger distance gives a larger turning effect",
+    "It looks better",
+    "It reduces friction"
+   ],
+   "answer": 0,
+   "why": "The same push makes a bigger moment."
+  },
+  {
+   "q": "When does the rule balance?",
+   "options": [
+    "When the moments on both sides are equal",
+    "When the weights are equal",
+    "When the weights are at the ends"
+   ],
+   "answer": 0,
+   "why": "This is the principle of moments."
+  }
+ ]
+}

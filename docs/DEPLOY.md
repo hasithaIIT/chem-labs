@@ -71,3 +71,7 @@ No Mac: a GitHub Actions macOS runner with fastlane, or a hosted mobile CI such 
 - **Store listing:** screenshots from phones and tablets, a short and full description, and the app icon (generated in `app/assets`, regenerate with `npx @capacitor/assets generate --ios --android`).
 - **Review notes:** say every lab is free in this version and there is no login, so reviewers can test everything.
 - Bump the version for each release: tag name for Android, `MARKETING_VERSION` and build number in Xcode for iOS.
+
+## User counter
+
+Students sign in with a name only. The count of users appears on the admin page, `https://<your-site>/#admin`, after you enter `CHEMLAB_ADMIN_TOKEN`. It needs the backend to be deployed and the web app built with `API_BASE`; without them the app works offline and there is nothing to count. Make sure `CHEMLAB_ALLOWED_ORIGINS` includes the GitHub Pages address, or the browser will block the sign-in call.

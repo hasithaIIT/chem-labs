@@ -1,0 +1,239 @@
+{
+ "id": "ol34",
+ "number": 34,
+ "grade": 11,
+ "area": "Physics",
+ "version": 1,
+ "title": "Demonstrating mechanical wave motion",
+ "shortTitle": "Mechanical waves",
+ "aim": "Use a slinky spring and a water tray to show transverse and longitudinal waves.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "phys",
+ "zoneName": "Physics and electricity bench",
+ "zoneWhere": "the physics and electricity bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Mechanical waves",
+    "paras": [
+     "Sound, earthquakes and water waves are mechanical waves. They carry energy from place to place without carrying the material with them."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "In a transverse wave the particles move at right angles to the direction the wave travels. In a longitudinal wave they move back and forth along it, making compressions and rarefactions."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store.",
+     "Stretch the slinky along the bench and move one end quickly from side to side.",
+     "Now push and pull one end along the line of the slinky.",
+     "Float a cork on the water and make ripples.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "Examples of transverse and longitudinal waves, and evidence that waves carry energy, not matter.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 11 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2011.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "phys"
+ ],
+ "lockText": "Not needed for Practical 34. Everything you need is in the stores and at the physics and electricity bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "slinky-spring",
+   "name": "Slinky spring",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "ripple-tray-of-water",
+   "name": "Ripple tray of water",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "cork",
+   "name": "Cork",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "ammeter",
+   "name": "Ammeter",
+   "needed": false,
+   "zone": "app",
+   "why": "No circuits here."
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": false,
+   "zone": "app",
+   "why": "Nothing is heated."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "slinky",
+   "kind": "device",
+   "label": "Slinky spring",
+   "props": {
+    "text": "At rest"
+   }
+  },
+  {
+   "id": "cork",
+   "kind": "device",
+   "label": "Cork on water",
+   "props": {
+    "text": "Still"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Stretch the slinky along the bench and move one end quickly from side to side",
+   "do": "Move one end side to side",
+   "why": "The coils move across the direction of travel.",
+   "see": "A transverse wave of crests and troughs travels along the slinky.",
+   "set": {
+    "slinky": {
+     "text": "Transverse wave: crests and troughs"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Now push and pull one end along the line of the slinky",
+   "do": "Push and pull one end",
+   "why": "The coils move along the direction of travel.",
+   "see": "Compressions and rarefactions travel along: a longitudinal wave, like sound.",
+   "set": {
+    "slinky": {
+     "text": "Longitudinal wave: compressions and rarefactions"
+    }
+   },
+   "predict": {
+    "q": "Which kind of wave is this?",
+    "options": [
+     "Longitudinal",
+     "Transverse"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Float a cork on the water and make ripples",
+   "do": "Make ripples near the cork",
+   "why": "Watch whether the cork travels with the wave.",
+   "see": "The cork bobs up and down but stays in the same place.",
+   "set": {
+    "cork": {
+     "text": "Bobs up and down, does not travel"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Sound waves are...",
+   "options": [
+    "Longitudinal",
+    "Transverse"
+   ],
+   "answer": 0,
+   "why": "Air particles vibrate along the direction of travel."
+  },
+  {
+   "q": "What did the cork show?",
+   "options": [
+    "Waves carry energy, not the water itself",
+    "Water moves with the wave",
+    "Corks sink in waves"
+   ],
+   "answer": 0,
+   "why": "It moved up and down only."
+  },
+  {
+   "q": "In a transverse wave, particles move...",
+   "options": [
+    "At right angles to the direction of travel",
+    "Along the direction of travel",
+    "Not at all"
+   ],
+   "answer": 0,
+   "why": "Like the side-to-side slinky."
+  }
+ ]
+}

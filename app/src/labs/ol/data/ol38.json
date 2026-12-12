@@ -1,0 +1,260 @@
+{
+ "id": "ol38",
+ "number": 38,
+ "grade": 11,
+ "area": "Physics",
+ "version": 1,
+ "title": "Force on a current-carrying conductor in a magnetic field",
+ "shortTitle": "Motor effect",
+ "aim": "Show that a current-carrying conductor in a magnetic field feels a force, and find what decides its direction.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "phys",
+ "zoneName": "Physics and electricity bench",
+ "zoneWhere": "the physics and electricity bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Motor effect",
+    "paras": [
+     "This force, the motor effect, drives every electric motor: fans, pumps, drills and electric vehicles."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "A current in a magnetic field feels a force at right angles to both. Fleming's left-hand rule gives its direction: first finger for the field, second finger for the current, thumb for the motion."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store.",
+     "Place the rod across the rails between the poles of the magnet and close the switch briefly.",
+     "Swap the connections to the cells and close the switch again.",
+     "Turn the magnet over, swapping its poles, and close the switch.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "The direction of the force, and how reversing the current or the field reverses it.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 11 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2011.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "phys"
+ ],
+ "lockText": "Not needed for Practical 38. Everything you need is in the stores and at the physics and electricity bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "horseshoe-magnet",
+   "name": "Horseshoe magnet",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "two-copper-rails",
+   "name": "Two copper rails",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "light-copper-rod",
+   "name": "Light copper rod",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "dry-cells",
+   "name": "Dry cells",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "switch",
+   "name": "Switch",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "connecting-wires",
+   "name": "Connecting wires",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": false,
+   "zone": "app",
+   "why": "Nothing is heated."
+  },
+  {
+   "id": "thermometer",
+   "name": "Thermometer",
+   "needed": false,
+   "zone": "app",
+   "why": "Not needed."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "rod",
+   "kind": "device",
+   "label": "Copper rod on rails",
+   "props": {
+    "text": "Still"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Place the rod across the rails between the poles of the magnet and close the switch briefly",
+   "do": "Close the switch",
+   "why": "The rod carries current across the field.",
+   "see": "The rod rolls along the rails, out of the magnet.",
+   "set": {
+    "rod": {
+     "text": "Rolls outwards"
+    }
+   },
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Leave the switch closed for a long time",
+     "text": "Switch left on",
+     "why": "The rails and rod carry a large current and get hot, and the cells run down. Close it only briefly."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Swap the connections to the cells and close the switch again",
+   "do": "Reverse the current",
+   "why": "Only the current direction changes.",
+   "see": "The rod rolls the other way, into the magnet.",
+   "set": {
+    "rod": {
+     "text": "Rolls inwards"
+    }
+   },
+   "predict": {
+    "q": "Which way will the rod move now?",
+    "options": [
+     "The opposite way",
+     "The same way",
+     "It will not move"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Turn the magnet over, swapping its poles, and close the switch",
+   "do": "Reverse the field",
+   "why": "Only the field direction changes.",
+   "see": "The rod reverses direction again.",
+   "set": {
+    "rod": {
+     "text": "Rolls outwards again"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "What reverses the direction of the force?",
+   "options": [
+    "Reversing the current or the field",
+    "Using a longer rod",
+    "Closing the switch twice"
+   ],
+   "answer": 0,
+   "why": "Each reversal flipped the motion."
+  },
+  {
+   "q": "In Fleming's left-hand rule, the thumb shows...",
+   "options": [
+    "The motion",
+    "The field",
+    "The current"
+   ],
+   "answer": 0,
+   "why": "First finger field, second finger current, thumb motion."
+  },
+  {
+   "q": "Which device uses this effect?",
+   "options": [
+    "An electric motor",
+    "A light bulb",
+    "A thermometer"
+   ],
+   "answer": 0,
+   "why": "The motor effect turns the coil."
+  }
+ ]
+}

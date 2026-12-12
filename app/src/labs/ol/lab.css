@@ -1,0 +1,14 @@
+/* Ordinary Level activity runtime: the step card, notebook and questions sit under the bench, not in popups. */
+.stepcard{border-color:var(--teal);box-shadow:0 0 0 2px rgba(14,124,116,.12)}
+.stepcard h2{font-size:21px}
+.stepno{margin:0;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--teal)}
+.stepcard .ask{margin:0;padding:10px 12px;border-radius:10px;background:#EEF4F5}
+.stepcard .seen{margin:0;padding:10px 12px;border-radius:10px;background:var(--tealS)}
+.stepcard .field input{padding:10px 12px;font-size:16px;border-radius:10px;border:1px solid #9FB3BB}
+.nb{margin:0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.nb li{padding:10px 12px;border-radius:10px;background:#F4F8F9;font-size:15px;line-height:1.5}
+.nb .ok,.qq .ok{color:var(--teal);font-weight:700}
+.nb .no,.qq .no{color:#8A4B10;font-weight:700}
+.qq{padding:10px 0;border-bottom:1px solid var(--line)}
+.qq p{margin:0 0 8px}
+.qq .btn[disabled]{opacity:.75;cursor:default}

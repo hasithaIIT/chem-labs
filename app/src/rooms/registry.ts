@@ -6,6 +6,10 @@ export const ROOM_LOADERS: Record<string, () => Promise<{ data: RoomData; mount:
     const [data, rt] = await Promise.all([import('./et-workshop.json'), import('./explorer')]);
     return { data: data.default as unknown as RoomData, mount: rt.mount };
   },
+  ol: async () => {
+    const [data, rt] = await Promise.all([import('./ol-lab.json'), import('./explorer')]);
+    return { data: data.default as unknown as RoomData, mount: rt.mount };
+  },
   bst: async () => {
     const [data, rt] = await Promise.all([import('./bst-lab.json'), import('./explorer')]);
     return { data: data.default as unknown as RoomData, mount: rt.mount };

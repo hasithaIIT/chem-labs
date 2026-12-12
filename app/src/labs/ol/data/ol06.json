@@ -1,0 +1,257 @@
+{
+ "id": "ol06",
+ "number": 6,
+ "grade": 10,
+ "area": "Biology",
+ "version": 1,
+ "title": "Bead experiment on patterns of heredity",
+ "shortTitle": "Bead experiment on heredity",
+ "aim": "Use red and white beads to model how a pair of alleles is passed on, and find the ratio of offspring.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Bead experiment on heredity",
+    "paras": [
+     "Offspring inherit one allele for each characteristic from each parent. This model shows why some combinations are more common than others."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "Each beaker is a parent with one dominant allele, red (R), and one recessive allele, white (r), in equal numbers. Taking one bead from each beaker without looking is like one sex cell from each parent joining.",
+     "Over many draws the pairs RR, Rr and rr appear in the ratio 1 : 2 : 1."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Put 50 red and 50 white beads in each beaker and mix them.",
+     "Without looking, take one bead from each beaker and record the pair. Put them back. Repeat 100 times.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "A tally of 100 pairs and the ratio of the three combinations.",
+     "Why a recessive trait can appear in the offspring of two parents who do not show it.",
+     "Your own record of what you saw at every step, and the readings you took.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bench"
+ ],
+ "lockText": "Not needed for Practical 6. Everything you need is in the stores and at your bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "two-beakers",
+   "name": "Two beakers",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "tally-sheet",
+   "name": "Tally sheet",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "100-red-beads",
+   "name": "100 red beads",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "100-white-beads",
+   "name": "100 white beads",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "measuring-cylinder",
+   "name": "Measuring cylinder",
+   "needed": false,
+   "zone": "app",
+   "why": "You count beads; no volumes are measured."
+  },
+  {
+   "id": "microscope",
+   "name": "Microscope",
+   "needed": false,
+   "zone": "app",
+   "why": "The beads are a model, not real cells."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "m",
+   "kind": "beaker",
+   "label": "Beaker 1: parent",
+   "props": {
+    "beads": true
+   }
+  },
+  {
+   "id": "f",
+   "kind": "beaker",
+   "label": "Beaker 2: parent",
+   "props": {
+    "beads": true
+   }
+  },
+  {
+   "id": "tally",
+   "kind": "meter",
+   "label": "Tally",
+   "props": {
+    "text": ""
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Put 50 red and 50 white beads in each beaker and mix them",
+   "do": "Fill and mix both beakers",
+   "why": "Each parent is heterozygous, Rr.",
+   "see": "Each beaker holds an even mix of red and white beads.",
+   "set": {},
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Without looking, take one bead from each beaker and record the pair. Put them back. Repeat 100 times",
+   "do": "Draw 100 pairs and tally them",
+   "why": "Putting the beads back keeps the chances the same for each draw.",
+   "see": "Your tally reads: red and red 26, red and white 49, white and white 25.",
+   "set": {
+    "tally": {
+     "text": "RR 26 · Rr 49 · rr 25"
+    }
+   },
+   "predict": {
+    "q": "Which pair will turn up most often?",
+    "options": [
+     "One red and one white",
+     "Two red",
+     "Two white"
+    ],
+    "answer": 0
+   },
+   "wrong": [
+    {
+     "label": "Look into the beakers while choosing",
+     "text": "Biased draw",
+     "why": "Looking lets you pick on purpose. The draw must be by chance, like real fertilisation."
+    }
+   ],
+   "read": {
+    "prompt": "How many red and red pairs does your tally show?",
+    "value": 26,
+    "unit": "",
+    "tol": 0
+   }
+  }
+ ],
+ "questions": [
+  {
+   "q": "Your results are close to which ratio of RR : Rr : rr?",
+   "options": [
+    "1 : 2 : 1",
+    "3 : 1 : 0",
+    "1 : 1 : 1"
+   ],
+   "answer": 0,
+   "why": "26 : 49 : 25 is very close to 1 : 2 : 1."
+  },
+  {
+   "q": "If red is dominant, what fraction of offspring show the red trait?",
+   "options": [
+    "About three quarters",
+    "About half",
+    "About one quarter"
+   ],
+   "answer": 0,
+   "why": "RR and Rr both show red: about 75 out of 100."
+  },
+  {
+   "q": "Why must you put the beads back after each draw?",
+   "options": [
+    "To keep the chances the same",
+    "To save beads",
+    "To make red more likely"
+   ],
+   "answer": 0,
+   "why": "Each fertilisation is independent of the last."
+  }
+ ]
+}

@@ -2,6 +2,7 @@ import { createToolkit } from '../../toolkit/glassware.js';
 import { r2, r20, sci, mix, parseNum } from '../../engine/numbers';
 import { evalCond } from '../../engine/conditions';
 import { briefingCard, briefingStep } from '../../toolkit/briefing';
+import { enhanceSheets } from '../../toolkit/sheet';
 import '../../toolkit/lab.css';
 
 /**
@@ -376,6 +377,7 @@ const iv = setInterval(() => { let dirty = 0; if (++saveTick % 30 === 0) ctx.sav
   if (S.scene === 'bal' && S.bal.onPan && (S.bal.doors || !S.bal.stable)) dirty = 1; if (dirty) render(); }, 100);
 window.labState = () => JSON.parse(JSON.stringify(S));
 const start = (data0) => { if (data0 && data0.ppe) { S = Object.assign(fresh(), data0); S.timer = null; S.modal = null; S.review = 0; S.brief = 0; } render(); };
+cleanups.push(enhanceSheets($('ov')));
 start(ctx.saved);
 on(document.getElementById('exitLab'), 'click', () => { ctx.save(snapshot()); ctx.exit(); });
 return { unmount() { ctx.save(snapshot()); clearInterval(iv); clearTimeout(TOASTT); cleanups.forEach((f) => f()); root.innerHTML = ''; delete window.labState; } };

@@ -1,0 +1,448 @@
+{
+  "id": "ol",
+  "subject": "ol",
+  "title": "School science lab",
+  "start": "entry",
+  "intro": "A school science lab for Grade 10 and Grade 11 practicals, laid out the way schools keep their apparatus and chemicals. Tap an area to see what is kept there and which practicals use it.",
+  "zones": [
+    {
+      "id": "demo",
+      "name": "Teacher's demonstration bench",
+      "x": 20,
+      "y": 20,
+      "w": 250,
+      "h": 70,
+      "kind": "work",
+      "about": "The raised bench at the front where teachers show demonstrations to the whole class.",
+      "items": [
+        {
+          "name": "Demonstration stand",
+          "use": "Holds apparatus up where everyone can see it."
+        },
+        {
+          "name": "Safety screen",
+          "use": "Stands between a reaction and the class."
+        }
+      ],
+      "practicals": []
+    },
+    {
+      "id": "fume",
+      "name": "Fume cupboard",
+      "x": 280,
+      "y": 20,
+      "w": 100,
+      "h": 70,
+      "kind": "work",
+      "about": "An enclosed cupboard with a fan that carries harmful gases outside.",
+      "items": [
+        {
+          "name": "Extractor fan",
+          "use": "Draws fumes away from you."
+        },
+        {
+          "name": "Sliding glass front",
+          "use": "Keep it lowered while you work."
+        }
+      ],
+      "practicals": [
+        9,
+        31
+      ]
+    },
+    {
+      "id": "app",
+      "name": "Apparatus store",
+      "x": 20,
+      "y": 100,
+      "w": 110,
+      "h": 120,
+      "kind": "store",
+      "about": "Glassware and equipment, each kept in its own labelled place.",
+      "items": [
+        {
+          "name": "Test tubes, beakers and flasks",
+          "use": "For mixing, heating and collecting."
+        },
+        {
+          "name": "Bunsen burners, tripods and gauzes",
+          "use": "For heating."
+        },
+        {
+          "name": "Spring balances, stopwatches and metre rules",
+          "use": "For physics measurements."
+        }
+      ],
+      "practicals": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    },
+    {
+      "id": "bench",
+      "name": "My bench",
+      "x": 140,
+      "y": 100,
+      "w": 130,
+      "h": 200,
+      "kind": "work",
+      "about": "Your own working space, with a gas tap and a sink nearby.",
+      "items": [
+        {
+          "name": "Gas tap",
+          "use": "Turn it off whenever the burner is not in use."
+        },
+        {
+          "name": "Heat-proof mat",
+          "use": "Protects the bench from hot apparatus."
+        }
+      ],
+      "practicals": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        24,
+        25,
+        26,
+        28,
+        29,
+        33
+      ]
+    },
+    {
+      "id": "chem",
+      "name": "Chemical store",
+      "x": 280,
+      "y": 100,
+      "w": 100,
+      "h": 120,
+      "kind": "store",
+      "about": "Chemicals stored by type, never alphabetically, so that dangerous pairs are kept apart.",
+      "items": [
+        {
+          "name": "Labelled reagent bottles",
+          "use": "Every bottle shows its name and hazards."
+        },
+        {
+          "name": "Acid cabinet",
+          "use": "Acids are kept low down, apart from alkalis."
+        }
+      ],
+      "practicals": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        37
+      ]
+    },
+    {
+      "id": "bio",
+      "name": "Microscope and biology bench",
+      "x": 20,
+      "y": 230,
+      "w": 110,
+      "h": 110,
+      "kind": "work",
+      "about": "Bench for microscopes, slides and plant and animal specimens.",
+      "items": [
+        {
+          "name": "Light microscopes",
+          "use": "Carried with two hands: one on the arm, one under the base."
+        },
+        {
+          "name": "Slides and cover slips",
+          "use": "For preparing specimens."
+        }
+      ],
+      "practicals": [
+        3
+      ]
+    },
+    {
+      "id": "phys",
+      "name": "Physics and electricity bench",
+      "x": 280,
+      "y": 230,
+      "w": 100,
+      "h": 110,
+      "kind": "work",
+      "about": "Bench for circuits, forces, light and waves.",
+      "items": [
+        {
+          "name": "Dry cells and power supplies",
+          "use": "Low-voltage sources for circuits."
+        },
+        {
+          "name": "Ammeters and voltmeters",
+          "use": "Measure current and voltage."
+        },
+        {
+          "name": "Mirrors, lenses and screens",
+          "use": "For optics practicals."
+        }
+      ],
+      "practicals": [
+        7,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        30,
+        32,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    },
+    {
+      "id": "table",
+      "name": "Balance table",
+      "x": 140,
+      "y": 310,
+      "w": 130,
+      "h": 110,
+      "kind": "work",
+      "about": "A steady table away from draughts, for accurate weighing.",
+      "items": [
+        {
+          "name": "Electronic balance",
+          "use": "Weighs to a hundredth of a gram."
+        },
+        {
+          "name": "Volumetric flasks",
+          "use": "Make up solutions to an exact volume."
+        }
+      ],
+      "practicals": [
+        27
+      ]
+    },
+    {
+      "id": "sink",
+      "name": "Sinks and wash area",
+      "x": 20,
+      "y": 350,
+      "w": 110,
+      "h": 70,
+      "kind": "work",
+      "about": "For washing apparatus and your hands.",
+      "items": [
+        {
+          "name": "Sink with tap water",
+          "use": "Wash glassware and hands here."
+        },
+        {
+          "name": "Drying rack",
+          "use": "Glassware is left upside down to drain."
+        }
+      ],
+      "practicals": []
+    },
+    {
+      "id": "gas",
+      "name": "Heating area",
+      "x": 280,
+      "y": 350,
+      "w": 100,
+      "h": 70,
+      "kind": "work",
+      "about": "Water baths and hot plates for gentle heating.",
+      "items": [
+        {
+          "name": "Water bath",
+          "use": "Heats flammable liquids safely, with no flame."
+        },
+        {
+          "name": "Hot plate",
+          "use": "Gentle, even heating."
+        }
+      ],
+      "practicals": []
+    },
+    {
+      "id": "safety",
+      "name": "Safety station",
+      "x": 20,
+      "y": 430,
+      "w": 110,
+      "h": 50,
+      "kind": "safety",
+      "about": "Emergency equipment by the door.",
+      "items": [
+        {
+          "name": "Fire extinguisher and fire blanket",
+          "use": "For small fires."
+        },
+        {
+          "name": "Eye wash bottle",
+          "use": "Rinse chemicals out of the eyes."
+        },
+        {
+          "name": "First aid box",
+          "use": "Treat minor injuries and report every accident."
+        }
+      ],
+      "practicals": []
+    },
+    {
+      "id": "entry",
+      "name": "Entrance · Safety clothing",
+      "x": 140,
+      "y": 430,
+      "w": 130,
+      "h": 50,
+      "kind": "safety",
+      "about": "Put on the right safety clothing before you go to any work area.",
+      "items": [
+        {
+          "name": "Lab coats",
+          "use": "Worn for every practical."
+        },
+        {
+          "name": "Safety goggles",
+          "use": "For chemicals and heating."
+        },
+        {
+          "name": "Disposable gloves",
+          "use": "For harmful chemicals."
+        }
+      ],
+      "practicals": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    },
+    {
+      "id": "waste",
+      "name": "Waste",
+      "x": 280,
+      "y": 430,
+      "w": 100,
+      "h": 50,
+      "kind": "store",
+      "about": "Waste is sorted so it can be disposed of safely.",
+      "items": [
+        {
+          "name": "Glass waste bin",
+          "use": "Broken glass only."
+        },
+        {
+          "name": "Chemical waste bottles",
+          "use": "Never pour metal salts down the sink."
+        }
+      ],
+      "practicals": []
+    }
+  ]
+}

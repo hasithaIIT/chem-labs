@@ -21,7 +21,7 @@ export interface RoomZone {
 
 export interface RoomData {
   id: string;
-  subject: 'et' | 'bst';
+  subject: 'et' | 'bst' | 'ol';
   title: string;
   intro: string;
   /** Zone the student starts in. */

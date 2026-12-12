@@ -1,0 +1,276 @@
+{
+ "id": "ol21",
+ "number": 21,
+ "grade": 10,
+ "area": "Physics",
+ "version": 1,
+ "title": "Conditions for sinking and floating",
+ "shortTitle": "Sinking and floating",
+ "aim": "Test objects in water and salt water and explain why some float and some sink.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "phys",
+ "zoneName": "Physics and electricity bench",
+ "zoneWhere": "the physics and electricity bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Sinking and floating",
+    "paras": [
+     "Ships made of steel float, while a steel nail sinks. Understanding why lets engineers design boats, buoys and life jackets."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "An object floats when the upthrust can equal its weight before it is fully under water. This happens when its average density is less than that of the liquid.",
+     "Shaping material to hold more volume, like a boat, or making the liquid denser, like adding salt, helps things float."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Put the wooden block and the iron nail in water.",
+     "Drop a ball of modelling clay in, then reshape it into a boat and try again.",
+     "Put the egg in tap water, then stir in salt.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "A table of what floats and sinks, and why.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "phys"
+ ],
+ "lockText": "Not needed for Practical 21. Everything you need is in the stores and at the physics and electricity bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "large-beaker",
+   "name": "Large beaker",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "spoon",
+   "name": "Spoon",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "tap-water",
+   "name": "Tap water",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "salt",
+   "name": "Salt",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "egg",
+   "name": "Egg",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "wooden-block",
+   "name": "Wooden block",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "iron-nail",
+   "name": "Iron nail",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "modelling-clay",
+   "name": "Modelling clay",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": false,
+   "zone": "app",
+   "why": "Nothing is heated."
+  },
+  {
+   "id": "spring-balance",
+   "name": "Spring balance",
+   "needed": false,
+   "zone": "app",
+   "why": "You only need to see what floats."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "b",
+   "kind": "beaker",
+   "label": "Water",
+   "props": {
+    "level": 0.7,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "egg",
+   "kind": "device",
+   "label": "Egg",
+   "props": {
+    "text": ""
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Put the wooden block and the iron nail in water",
+   "do": "Test the block and the nail",
+   "why": "Compare densities with water.",
+   "see": "The wooden block floats. The nail sinks at once.",
+   "set": {},
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Drop a ball of modelling clay in, then reshape it into a boat and try again",
+   "do": "Test a ball, then a boat shape",
+   "why": "Same material, same mass, different shape.",
+   "see": "The ball sinks. The boat shape floats.",
+   "set": {},
+   "predict": {
+    "q": "Will the boat shape float?",
+    "options": [
+     "Yes",
+     "No, it is the same clay"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Put the egg in tap water, then stir in salt",
+   "do": "Test the egg, then add salt",
+   "why": "Salt makes the water denser.",
+   "see": "The egg sinks in tap water. As salt is stirred in, it rises and floats.",
+   "set": {
+    "egg": {
+     "text": "Floats in salt water"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why does the clay boat float when the ball sinks?",
+   "options": [
+    "It pushes aside more water, so the upthrust is larger",
+    "It weighs less",
+    "Clay changes when shaped"
+   ],
+   "answer": 0,
+   "why": "Its average density, including the air inside, is less than water."
+  },
+  {
+   "q": "Why did the egg float after salt was added?",
+   "options": [
+    "Salt water is denser than tap water",
+    "The egg got lighter",
+    "Salt pushed it up"
+   ],
+   "answer": 0,
+   "why": "Denser liquid gives more upthrust."
+  },
+  {
+   "q": "An object floats when...",
+   "options": [
+    "Its density is less than the liquid",
+    "It is small",
+    "It is made of wood"
+   ],
+   "answer": 0,
+   "why": "Density, not size, decides."
+  }
+ ]
+}

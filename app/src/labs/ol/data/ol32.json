@@ -1,0 +1,262 @@
+{
+ "id": "ol32",
+ "number": 32,
+ "grade": 11,
+ "area": "Chemistry",
+ "version": 1,
+ "title": "Electroplating copper on iron",
+ "shortTitle": "Copper plating",
+ "aim": "Coat an iron key with copper by electroplating.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "phys",
+ "zoneName": "Physics and electricity bench",
+ "zoneWhere": "the physics and electricity bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Copper plating",
+    "paras": [
+     "Electroplating protects metals from rusting and makes them look attractive, as with chrome taps and silver-plated jewellery."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "The object to be plated is the cathode, connected to the negative terminal. The anode is the plating metal, copper. Copper ions in the solution are deposited on the key, and the copper anode dissolves to replace them."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Clean the iron key with sandpaper.",
+     "Connect the key to the negative terminal and the copper plate to the positive, and switch on.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "A copper-plated key, and the correct way to connect a plating cell.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 11 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2011.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "phys"
+ ],
+ "lockText": "Not needed for Practical 32. Everything you need is in the stores and at the physics and electricity bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": true,
+   "why": "Gloves protect your hands from harmful chemicals."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "beaker",
+   "name": "Beaker",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "copper-plate",
+   "name": "Copper plate",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "iron-key",
+   "name": "Iron key",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "sandpaper",
+   "name": "Sandpaper",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "power-supply-low-voltage",
+   "name": "Power supply (low voltage)",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "connecting-wires-with-clips",
+   "name": "Connecting wires with clips",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "copper-ii-sulphate-solution",
+   "name": "Copper(II) sulphate solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "sodium-chloride-solution",
+   "name": "Sodium chloride solution",
+   "needed": false,
+   "zone": "chem",
+   "why": "The electrolyte must contain copper ions."
+  },
+  {
+   "id": "bulb",
+   "name": "Bulb",
+   "needed": false,
+   "zone": "app",
+   "why": "Not needed in this circuit."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "cell",
+   "kind": "cell",
+   "label": "Plating bath",
+   "props": {
+    "colour": "#3F8FD2"
+   }
+  },
+  {
+   "id": "key",
+   "kind": "device",
+   "label": "Iron key",
+   "props": {
+    "text": "Grey"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Clean the iron key with sandpaper",
+   "do": "Clean the key",
+   "why": "Grease or rust stops the copper sticking.",
+   "see": "The key is shiny grey.",
+   "set": {},
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Plate the key without cleaning it",
+     "text": "Key not cleaned",
+     "why": "The copper peels off a dirty or rusty surface."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Connect the key to the negative terminal and the copper plate to the positive, and switch on",
+   "do": "Connect and switch on",
+   "why": "The key must be the cathode.",
+   "see": "After ten minutes the key is coated with pink-brown copper. The blue colour of the solution stays the same.",
+   "set": {
+    "key": {
+     "text": "Copper-coated"
+    }
+   },
+   "predict": {
+    "q": "Which terminal should the key go to?",
+    "options": [
+     "Negative",
+     "Positive"
+    ],
+    "answer": 0
+   },
+   "wrong": [
+    {
+     "label": "Connect the key to the positive terminal",
+     "text": "Key connected as the anode",
+     "why": "The key would dissolve instead of being plated. It must be the cathode, on the negative terminal."
+    }
+   ],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why does the blue colour stay the same?",
+   "options": [
+    "The copper anode dissolves to replace the copper ions",
+    "No reaction happens",
+    "The key dissolves"
+   ],
+   "answer": 0,
+   "why": "Copper leaves the anode as fast as it plates the key."
+  },
+  {
+   "q": "The object being plated is the...",
+   "options": [
+    "Cathode",
+    "Anode",
+    "Electrolyte"
+   ],
+   "answer": 0,
+   "why": "Metal ions gain electrons at the cathode."
+  },
+  {
+   "q": "Why is iron often plated?",
+   "options": [
+    "To stop it rusting",
+    "To make it heavier",
+    "To make it magnetic"
+   ],
+   "answer": 0,
+   "why": "The coating keeps air and water off the iron."
+  }
+ ]
+}

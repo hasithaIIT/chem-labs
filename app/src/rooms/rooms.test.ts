@@ -1,10 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import et from './et-workshop.json';
 import bst from './bst-lab.json';
+import ol from './ol-lab.json';
+import { OL } from '../catalogue/ordinary';
 import { TECH } from '../catalogue/technology';
 import type { RoomData } from './types';
 
-const rooms = [et, bst] as unknown as RoomData[];
+const rooms = [et, bst, ol] as unknown as RoomData[];
+const numbersFor = (subject: string) => (subject === 'ol' ? OL.map((e) => e.number) : TECH.filter((e) => e.subject === subject).map((e) => e.number));
 /** Allowed all-capital words: none yet. Names are written in full, as the app's style rule asks. */
 const ABBREVIATION = /\b[A-Z]{2,}\b/;
 
@@ -25,13 +28,13 @@ describe.each(rooms)('room $id', (room) => {
     const ids = room.zones.map((z) => z.id);
     expect(new Set(ids).size).toBe(ids.length);
     expect(ids).toContain(room.start);
-    const numbers = TECH.filter((e) => e.subject === room.subject).map((e) => e.number);
+    const numbers = numbersFor(room.subject);
     for (const z of room.zones) for (const n of z.practicals) expect(numbers, `${z.id} lists practical ${n}`).toContain(n);
   });
 
   it('places every practical of the subject in at least one area', () => {
     const used = new Set(room.zones.flatMap((z) => z.practicals));
-    for (const e of TECH.filter((x) => x.subject === room.subject)) expect(used.has(e.number), `practical ${e.number} has no area`).toBe(true);
+    for (const n of numbersFor(room.subject)) expect(used.has(n), `practical ${n} has no area`).toBe(true);
   });
 
   it('writes names in full', () => {

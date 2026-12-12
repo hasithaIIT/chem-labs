@@ -1,0 +1,323 @@
+{
+ "id": "ol09",
+ "number": 9,
+ "grade": 10,
+ "area": "Chemistry",
+ "version": 1,
+ "title": "Combination and decomposition reactions",
+ "shortTitle": "Combination and decomposition",
+ "aim": "Burn magnesium, heat iron with sulphur, and heat potassium permanganate to see combination and decomposition reactions.",
+ "demo": false,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "fume",
+ "zoneName": "Fume cupboard",
+ "zoneWhere": "the fume cupboard",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Combination and decomposition",
+    "paras": [
+     "Chemical reactions make new substances. Sorting them into types, such as combination and decomposition, helps you predict products."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "In a combination reaction two substances join to make one: magnesium joins with oxygen, and iron joins with sulphur.",
+     "In a decomposition reaction one substance breaks down into simpler ones: potassium permanganate gives off oxygen when heated. This is done in the fume cupboard because heating sulphur can give off sulphur dioxide."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Hold the magnesium ribbon in tongs and light it in the flame.",
+     "Test the iron and sulphur mixture with a magnet.",
+     "Heat the iron and sulphur mixture strongly in the fume cupboard.",
+     "Heat potassium permanganate and hold a glowing splint at the mouth.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "Examples of combination and decomposition reactions, with the evidence for each.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "fume"
+ ],
+ "lockText": "Not needed for Practical 9. Everything you need is in the stores and at the fume cupboard.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": true,
+   "why": "Gloves protect your hands from harmful chemicals."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "tongs",
+   "name": "Tongs",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "two-test-tubes",
+   "name": "Two test tubes",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "magnet",
+   "name": "Magnet",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "wooden-splint",
+   "name": "Wooden splint",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "watch-glass",
+   "name": "Watch glass",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "magnesium-ribbon",
+   "name": "Magnesium ribbon",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "iron-powder",
+   "name": "Iron powder",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "sulphur-powder",
+   "name": "Sulphur powder",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "potassium-permanganate-crystals",
+   "name": "Potassium permanganate crystals",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "copper-ii-sulphate-solution",
+   "name": "Copper(II) sulphate solution",
+   "needed": false,
+   "zone": "chem",
+   "why": "Not used in these reactions."
+  },
+  {
+   "id": "microscope",
+   "name": "Microscope",
+   "needed": false,
+   "zone": "app",
+   "why": "Every change here is easy to see."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "mg",
+   "kind": "device",
+   "label": "Magnesium ribbon",
+   "props": {
+    "text": "Shiny grey ribbon"
+   }
+  },
+  {
+   "id": "fes",
+   "kind": "tube",
+   "label": "Iron and sulphur",
+   "props": {
+    "solid": "#B8B040"
+   }
+  },
+  {
+   "id": "kmn",
+   "kind": "tube",
+   "label": "Potassium permanganate",
+   "props": {
+    "solid": "#4A1A5C"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Hold the magnesium ribbon in tongs and light it in the flame",
+   "do": "Burn the magnesium ribbon",
+   "why": "Magnesium combines with oxygen from the air.",
+   "see": "It burns with a dazzling white flame and leaves a white powder, magnesium oxide.",
+   "set": {
+    "mg": {
+     "text": "White ash: magnesium oxide"
+    }
+   },
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Stare straight at the burning magnesium",
+     "text": "Looked directly at the flame",
+     "why": "The light is bright enough to hurt your eyes. Look past it, not straight at it."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Test the iron and sulphur mixture with a magnet",
+   "do": "Hold the magnet near the mixture",
+   "why": "In a mixture the iron keeps its own properties.",
+   "see": "Grey iron powder is pulled out of the yellow sulphur by the magnet.",
+   "set": {},
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Heat the iron and sulphur mixture strongly in the fume cupboard",
+   "do": "Heat the mixture",
+   "why": "Iron combines with sulphur to make iron sulphide.",
+   "see": "The mixture glows red, and the glow spreads even when you move the flame away. A black solid forms.",
+   "set": {
+    "fes": {
+     "solid": "#222222",
+     "flame": true
+    }
+   },
+   "predict": {
+    "q": "After heating, will the magnet still pull out iron?",
+    "options": [
+     "No, a new compound has formed",
+     "Yes, just as before"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Heat potassium permanganate and hold a glowing splint at the mouth",
+   "do": "Heat it and test with a glowing splint",
+   "why": "Potassium permanganate decomposes.",
+   "see": "The crystals crackle and the glowing splint relights. Oxygen is given off.",
+   "set": {
+    "kmn": {
+     "flame": true,
+     "solid": "#2A1A20"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Burning magnesium is an example of...",
+   "options": [
+    "A combination reaction",
+    "A decomposition reaction",
+    "A displacement reaction"
+   ],
+   "answer": 0,
+   "why": "Magnesium and oxygen combine to form magnesium oxide."
+  },
+  {
+   "q": "How do you know iron sulphide is a new substance?",
+   "options": [
+    "The magnet no longer pulls out iron",
+    "It is yellow",
+    "It dissolves in water"
+   ],
+   "answer": 0,
+   "why": "A compound has new properties, different from its elements."
+  },
+  {
+   "q": "Which gas relit the glowing splint?",
+   "options": [
+    "Oxygen",
+    "Hydrogen",
+    "Sulphur dioxide"
+   ],
+   "answer": 0,
+   "why": "Potassium permanganate decomposes to give oxygen."
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "id": "ol25",
+ "number": 25,
+ "grade": 11,
+ "area": "Biology",
+ "version": 1,
+ "title": "Showing that carbon dioxide, light and chlorophyll are needed for photosynthesis",
+ "shortTitle": "Needs of photosynthesis",
+ "aim": "Use destarched plants to show that carbon dioxide, light and chlorophyll are all needed for photosynthesis.",
+ "demo": false,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Needs of photosynthesis",
+    "paras": [
+     "Each experiment removes one need and shows the plant cannot make starch without it. This is how scientists test what a process depends on."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "The plant is first kept in the dark for two days so its leaves have no starch. Then one leaf has part covered (no light), one variegated leaf has parts without chlorophyll, and one leaf is sealed in a flask with potassium hydroxide, which absorbs carbon dioxide.",
+     "After a few hours of light, each leaf is tested for starch."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Keep the plant in the dark for 48 hours.",
+     "Clip black paper over part of one leaf, seal another leaf in the flask with potassium hydroxide, and put the plant in sunlight for six hours.",
+     "Test the variegated leaf, the covered leaf and the leaf from the flask for starch.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "Three starch-test results, each showing one thing photosynthesis needs.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 11 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2011.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bench"
+ ],
+ "lockText": "Not needed for Practical 25. Everything you need is in the stores and at your bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "black-paper-and-clips",
+   "name": "Black paper and clips",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "conical-flask-with-split-cork",
+   "name": "Conical flask with split cork",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "beaker-of-boiling-water",
+   "name": "Beaker of boiling water",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "boiling-tube",
+   "name": "Boiling tube",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "white-tile",
+   "name": "White tile",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "destarched-potted-plant",
+   "name": "Destarched potted plant",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "variegated-croton-leaf",
+   "name": "Variegated croton leaf",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "potassium-hydroxide-solution",
+   "name": "Potassium hydroxide solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "alcohol-ethanol",
+   "name": "Alcohol (ethanol)",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "iodine-solution",
+   "name": "Iodine solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "hydrochloric-acid",
+   "name": "Hydrochloric acid",
+   "needed": false,
+   "zone": "chem",
+   "why": "Not used."
+  },
+  {
+   "id": "microscope",
+   "name": "Microscope",
+   "needed": false,
+   "zone": "app",
+   "why": "The colour pattern is seen by eye."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "var",
+   "kind": "leaf",
+   "label": "Variegated leaf",
+   "props": {
+    "colour": "#4E9A3E",
+    "pattern": "variegated"
+   }
+  },
+  {
+   "id": "cov",
+   "kind": "leaf",
+   "label": "Partly covered leaf",
+   "props": {
+    "colour": "#4E9A3E",
+    "pattern": "covered"
+   }
+  },
+  {
+   "id": "koh",
+   "kind": "leaf",
+   "label": "Leaf in flask",
+   "props": {
+    "colour": "#4E9A3E"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Keep the plant in the dark for 48 hours",
+   "do": "Destarch the plant",
+   "why": "Any starch found later must have been made during the experiment.",
+   "see": "A test leaf now shows no blue-black with iodine.",
+   "set": {},
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Skip destarching and start straight away",
+     "text": "Plant not destarched",
+     "why": "Leaves would already contain starch from before, so the results would mean nothing."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Clip black paper over part of one leaf, seal another leaf in the flask with potassium hydroxide, and put the plant in sunlight for six hours",
+   "do": "Set up and leave in sunlight",
+   "why": "Each leaf lacks one thing.",
+   "see": "The plant has been in bright light all morning.",
+   "set": {},
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Test the variegated leaf, the covered leaf and the leaf from the flask for starch",
+   "do": "Test all three leaves with iodine",
+   "why": "Remove chlorophyll first, as in Practical 24.",
+   "see": "Variegated leaf: only the green parts turn blue-black. Covered leaf: the covered part stays yellow-brown. Leaf from the flask: no blue-black at all.",
+   "set": {
+    "var": {
+     "colour": "#1F2340",
+     "pattern": "variegated-tested"
+    },
+    "cov": {
+     "colour": "#1F2340",
+     "pattern": "covered-tested"
+    },
+    "koh": {
+     "colour": "#D8B45A"
+    }
+   },
+   "predict": {
+    "q": "Which part of the covered leaf will turn blue-black?",
+    "options": [
+     "The part that got light",
+     "The covered part",
+     "All of it"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "What did the variegated leaf show?",
+   "options": [
+    "Chlorophyll is needed",
+    "Light is needed",
+    "Carbon dioxide is needed"
+   ],
+   "answer": 0,
+   "why": "Only green parts made starch."
+  },
+  {
+   "q": "Why was potassium hydroxide put in the flask?",
+   "options": [
+    "To absorb carbon dioxide",
+    "To give oxygen",
+    "To kill the leaf"
+   ],
+   "answer": 0,
+   "why": "With no carbon dioxide, no starch was made."
+  },
+  {
+   "q": "Why destarch the plant first?",
+   "options": [
+    "So any starch found was made during the experiment",
+    "To make it grow",
+    "To remove chlorophyll"
+   ],
+   "answer": 0,
+   "why": "Otherwise old starch would confuse the results."
+  }
+ ]
+}

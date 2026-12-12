@@ -1,0 +1,317 @@
+{
+ "id": "ol31",
+ "number": 31,
+ "grade": 11,
+ "area": "Chemistry",
+ "version": 1,
+ "title": "Electrolysis of acidulated water, sodium chloride solution and copper sulphate solution",
+ "shortTitle": "Electrolysis",
+ "aim": "Electrolyse three solutions and identify the products at each electrode.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "fume",
+ "zoneName": "Fume cupboard",
+ "zoneWhere": "the fume cupboard",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Electrolysis",
+    "paras": [
+     "Electrolysis is used to extract reactive metals, purify copper, plate objects and make chlorine for water treatment."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "Positive ions move to the negative electrode (cathode) and negative ions to the positive electrode (anode), where they gain or lose electrons and form new substances.",
+     "Chlorine is poisonous, so the sodium chloride test is done in the fume cupboard."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Electrolyse acidulated water and collect the gases in upturned tubes.",
+     "Test the cathode gas with a burning splint and the anode gas with a glowing splint.",
+     "Electrolyse sodium chloride solution in the fume cupboard and hold damp blue litmus near the anode.",
+     "Electrolyse copper(II) sulphate solution.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "The products at each electrode for three electrolytes.",
+     "The 2 : 1 volume ratio of hydrogen to oxygen from water.",
+     "Your own record of what you saw at every step, and the readings you took.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 11 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2011.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "fume"
+ ],
+ "lockText": "Not needed for Practical 31. Everything you need is in the stores and at the fume cupboard.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": true,
+   "why": "Gloves protect your hands from harmful chemicals."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "electrolysis-cell-with-carbon-electrodes",
+   "name": "Electrolysis cell with carbon electrodes",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "two-test-tubes",
+   "name": "Two test tubes",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "power-supply-6-volts",
+   "name": "Power supply (6 volts)",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "wooden-splint",
+   "name": "Wooden splint",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "damp-blue-litmus-paper",
+   "name": "Damp blue litmus paper",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "acidulated-water",
+   "name": "Acidulated water",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "concentrated-sodium-chloride-solution",
+   "name": "Concentrated sodium chloride solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "copper-ii-sulphate-solution",
+   "name": "Copper(II) sulphate solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "limewater",
+   "name": "Limewater",
+   "needed": false,
+   "zone": "chem",
+   "why": "No carbon dioxide is produced."
+  },
+  {
+   "id": "thermometer",
+   "name": "Thermometer",
+   "needed": false,
+   "zone": "app",
+   "why": "Temperature is not measured."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "cell",
+   "kind": "cell",
+   "label": "Electrolysis cell",
+   "props": {
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "cat",
+   "kind": "tube",
+   "label": "Cathode gas",
+   "props": {
+    "level": 1,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "an",
+   "kind": "tube",
+   "label": "Anode gas",
+   "props": {
+    "level": 1,
+    "colour": "#EEF6FA"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Electrolyse acidulated water and collect the gases in upturned tubes",
+   "do": "Electrolyse acidulated water",
+   "why": "Water splits into hydrogen and oxygen.",
+   "see": "Gas collects twice as fast at the cathode. After a few minutes the cathode tube holds 20 cubic centimetres and the anode tube 10.",
+   "set": {
+    "cat": {
+     "level": 0
+    },
+    "an": {
+     "level": 0.5
+    },
+    "cell": {
+     "bubbles": true
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": {
+    "prompt": "Volume of gas at the cathode, in cubic centimetres",
+    "value": 20,
+    "unit": "cm³",
+    "tol": 0.5
+   }
+  },
+  {
+   "title": "Test the cathode gas with a burning splint and the anode gas with a glowing splint",
+   "do": "Test both gases",
+   "why": "Identify each gas.",
+   "see": "Cathode gas: squeaky pop, hydrogen. Anode gas: relights the glowing splint, oxygen.",
+   "set": {},
+   "predict": {
+    "q": "Which gas forms at the cathode?",
+    "options": [
+     "Hydrogen",
+     "Oxygen"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Electrolyse sodium chloride solution in the fume cupboard and hold damp blue litmus near the anode",
+   "do": "Electrolyse salt solution",
+   "why": "Chlorine bleaches damp litmus.",
+   "see": "A pale green gas at the anode turns the litmus red, then bleaches it white: chlorine. Hydrogen forms at the cathode.",
+   "set": {
+    "cell": {
+     "colour": "#EEF6E4"
+    }
+   },
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Do it on the open bench",
+     "text": "Chlorine released into the room",
+     "why": "Chlorine is poisonous. Use the fume cupboard."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Electrolyse copper(II) sulphate solution",
+   "do": "Electrolyse copper sulphate",
+   "why": "Copper ions go to the cathode.",
+   "see": "Pink-brown copper coats the cathode, bubbles of oxygen form at the anode, and the blue colour fades.",
+   "set": {
+    "cell": {
+     "colour": "#A9C9E4",
+     "solid": "#8A4B2A"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "What forms at the cathode in copper(II) sulphate solution?",
+   "options": [
+    "Copper",
+    "Oxygen",
+    "Hydrogen"
+   ],
+   "answer": 0,
+   "why": "Copper ions gain electrons there."
+  },
+  {
+   "q": "Why is the hydrogen volume twice the oxygen volume?",
+   "options": [
+    "Water has two hydrogen atoms for each oxygen atom",
+    "Hydrogen is lighter",
+    "The cathode is bigger"
+   ],
+   "answer": 0,
+   "why": "H₂O gives 2 volumes of hydrogen to 1 of oxygen."
+  },
+  {
+   "q": "How do you identify chlorine?",
+   "options": [
+    "It bleaches damp litmus paper",
+    "It relights a glowing splint",
+    "It pops with a flame"
+   ],
+   "answer": 0,
+   "why": "Chlorine turns litmus red, then white."
+  }
+ ]
+}

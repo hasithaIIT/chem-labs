@@ -1,0 +1,250 @@
+{
+ "id": "ol08",
+ "number": 8,
+ "grade": 10,
+ "area": "Chemistry",
+ "version": 1,
+ "title": "Comparing the melting points of sodium chloride and wax",
+ "shortTitle": "Melting points of salt and wax",
+ "aim": "Heat sodium chloride and candle wax side by side to compare the melting points of an ionic and a covalent substance.",
+ "demo": false,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Melting points of salt and wax",
+    "paras": [
+     "Ionic and covalent substances behave very differently when heated, because of how strongly their particles are held together."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "Sodium chloride is held together by strong ionic bonds in a giant lattice, so it melts only at about 801 degrees Celsius. Wax is made of covalent molecules held by weak forces between them, so it melts below 100 degrees Celsius."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Put a small pile of salt and a small pile of wax on opposite sides of the lid.",
+     "Heat the lid gently from below.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "A direct comparison of an ionic and a covalent substance.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bench"
+ ],
+ "lockText": "Not needed for Practical 8. Everything you need is in the stores and at your bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "metal-lid",
+   "name": "Metal lid",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "tripod-and-gauze",
+   "name": "Tripod and gauze",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "spatula",
+   "name": "Spatula",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "sodium-chloride-crystals",
+   "name": "Sodium chloride crystals",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "candle-wax-shavings",
+   "name": "Candle wax shavings",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "thermometer",
+   "name": "Thermometer",
+   "needed": false,
+   "zone": "app",
+   "why": "The salt melts far above what a school thermometer can read. You compare by observation."
+  },
+  {
+   "id": "water",
+   "name": "Water",
+   "needed": false,
+   "zone": "chem",
+   "why": "The solids are heated dry."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "lid",
+   "kind": "lid",
+   "label": "Metal lid",
+   "props": {}
+  }
+ ],
+ "steps": [
+  {
+   "title": "Put a small pile of salt and a small pile of wax on opposite sides of the lid",
+   "do": "Place both samples on the lid",
+   "why": "Heating them together is a fair comparison.",
+   "see": "White salt crystals and pale wax shavings sit side by side.",
+   "set": {
+    "lid": {
+     "stage": 1
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Heat the lid gently from below",
+   "do": "Heat the lid",
+   "why": "Both samples get the same heat.",
+   "see": "Within a minute the wax melts into a clear liquid. The salt crystals do not change at all.",
+   "set": {
+    "lid": {
+     "stage": 2,
+     "flame": true
+    }
+   },
+   "predict": {
+    "q": "Which will melt first?",
+    "options": [
+     "The wax",
+     "The salt",
+     "Both at once"
+    ],
+    "answer": 0
+   },
+   "wrong": [
+    {
+     "label": "Lean over the lid to look closely while heating",
+     "text": "Face over hot material",
+     "why": "Molten wax can spit and catch fire. Look from the side, with goggles on."
+    }
+   ],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why does sodium chloride not melt on the lid?",
+   "options": [
+    "Its ionic bonds are very strong",
+    "It is wet",
+    "The lid is too thin"
+   ],
+   "answer": 0,
+   "why": "Breaking a giant ionic lattice needs a very high temperature."
+  },
+  {
+   "q": "What type of substance is wax?",
+   "options": [
+    "Covalent",
+    "Ionic",
+    "A metal"
+   ],
+   "answer": 0,
+   "why": "Wax molecules are held by weak forces, so it melts easily."
+  },
+  {
+   "q": "About what temperature does sodium chloride melt at?",
+   "options": [
+    "801 degrees Celsius",
+    "100 degrees Celsius",
+    "60 degrees Celsius"
+   ],
+   "answer": 0,
+   "why": "Far hotter than the lid gets."
+  }
+ ]
+}

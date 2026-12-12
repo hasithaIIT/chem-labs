@@ -22,8 +22,8 @@ import org.springframework.web.bind.annotation.*;
 @RestController
 @RequestMapping("/api")
 public class ApiController {
-    /** Chemistry practicals p01 to p45; Technology practicals et01, bst01 and so on; Technology rooms room-et and room-bst. */
-    private static final String LAB_ID = "p(0[1-9]|[1-3][0-9]|4[0-5])|(et|bst)(0[1-9]|[1-9][0-9])|room-(et|bst)";
+    /** Chemistry practicals p01 to p45; Technology and Ordinary Level practicals et01, bst01, ol01 and so on; rooms room-et, room-bst and room-ol. */
+    private static final String LAB_ID = "p(0[1-9]|[1-3][0-9]|4[0-5])|(et|bst|ol)(0[1-9]|[1-9][0-9])|room-(et|bst|ol)";
 
     public record ResultIn(@NotBlank @Pattern(regexp = LAB_ID) String labId, @Pattern(regexp = "practice|exam") String mode,
                            @Min(0) @Max(100) int calcScore, @Min(1) @Max(100) int calcOutOf,
@@ -53,6 +53,15 @@ public class ApiController {
     @GetMapping("/config")
     public Map<String, Object> config() {
         return Map.of("subscriptionsEnabled", props.subscriptionsEnabled());
+    }
+
+    public record SignInIn(@NotBlank @Size(min = 2, max = 40) String name) {}
+
+    /** Name-only sign-in: records the name for this device and marks it as seen today. */
+    @PostMapping("/me/sign-in")
+    public Map<String, Object> signIn(@RequestHeader("X-Device-Id") String device, @Valid @RequestBody SignInIn in) {
+        var u = users.signIn(device, in.name());
+        return Map.of("name", u.getName());
     }
 
     @GetMapping("/me/entitlements")

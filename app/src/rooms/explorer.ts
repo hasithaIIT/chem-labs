@@ -1,6 +1,7 @@
 import './explorer.css';
 import type { RoomContext, RoomData, RoomRuntime, RoomZone } from './types';
 import { TECH, subjectById } from '../catalogue/technology';
+import { OL } from '../catalogue/ordinary';
 
 /**
  * Room explorer: walk around a subject's lab room on its floor map and see what each area holds.
@@ -25,14 +26,14 @@ function lines(name: string, w: number): string[] {
 }
 
 export function mount(root: HTMLElement, room: RoomData, ctx: RoomContext): RoomRuntime {
-  const subject = subjectById(room.subject)!;
-  const entry = (n: number) => TECH.find((e) => e.subject === room.subject && e.number === n);
+  const subject = room.subject === 'ol' ? { name: 'Ordinary Level Science', section: 'Ordinary Level section' } : { name: subjectById(room.subject)!.name, section: 'Technology section' };
+  const entry = (n: number): { id: string; title: string; status: string } | undefined => room.subject === 'ol' ? OL.find((e) => e.number === n) : TECH.find((e) => e.subject === room.subject && e.number === n);
   let at = room.start;
   const visited = new Set<string>([at]);
 
   root.classList.add('rx-root');
   root.innerHTML = `<header class="rx-top">
-    <div><button class="rx-chip rx-exit" type="button" data-exit="1">← ${esc(subject.name)} practicals</button><h1>${esc(room.title)}</h1><p>${esc(subject.name)} · Technology section</p></div>
+    <div><button class="rx-chip rx-exit" type="button" data-exit="1">← ${esc(subject.name)} practicals</button><h1>${esc(room.title)}</h1><p>${esc(subject.name)} · ${esc(subject.section)}</p></div>
     <div class="rx-meta"><span class="rx-chip">Areas visited <b id="rxCount">1</b> of ${room.zones.length}</span></div>
   </header>
   <div class="rx-wrap">

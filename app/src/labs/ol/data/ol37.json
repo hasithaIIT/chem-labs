@@ -1,0 +1,277 @@
+{
+ "id": "ol37",
+ "number": 37,
+ "grade": 11,
+ "area": "Physics",
+ "version": 1,
+ "title": "Expansion of solids, liquids and gases",
+ "shortTitle": "Thermal expansion",
+ "aim": "Show that solids, liquids and gases expand when heated.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "phys",
+ "zoneName": "Physics and electricity bench",
+ "zoneWhere": "the physics and electricity bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Thermal expansion",
+    "paras": [
+     "Gaps in railway lines and bridges, and loose overhead cables, are all there because materials expand when heated."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "Heating makes particles vibrate or move more, so they take up more space. Gases expand most, then liquids, then solids."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Check that the cold ball passes through the ring, then heat the ball and try again.",
+     "Stand the flask of coloured water in hot water and watch the level in the tube.",
+     "Warm the flask of air with your hands, with its tube under water.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "Evidence of expansion in all three states of matter.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 11 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2011.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "phys"
+ ],
+ "lockText": "Not needed for Practical 37. Everything you need is in the stores and at the physics and electricity bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "ball-and-ring-apparatus",
+   "name": "Ball and ring apparatus",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "flask-with-a-narrow-tube",
+   "name": "Flask with a narrow tube",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "beaker-of-hot-water",
+   "name": "Beaker of hot water",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "trough-of-water",
+   "name": "Trough of water",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "coloured-water",
+   "name": "Coloured water",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "ammeter",
+   "name": "Ammeter",
+   "needed": false,
+   "zone": "app",
+   "why": "No circuits here."
+  },
+  {
+   "id": "spring-balance",
+   "name": "Spring balance",
+   "needed": false,
+   "zone": "app",
+   "why": "No forces are measured."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "ball",
+   "kind": "device",
+   "label": "Ball and ring",
+   "props": {
+    "text": "Ball passes through"
+   }
+  },
+  {
+   "id": "flask",
+   "kind": "vflask",
+   "label": "Coloured water in flask",
+   "props": {
+    "level": 0.85,
+    "colour": "#E36A6A"
+   }
+  },
+  {
+   "id": "gas",
+   "kind": "flask",
+   "label": "Air in flask",
+   "props": {
+    "level": 0
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Check that the cold ball passes through the ring, then heat the ball and try again",
+   "do": "Heat the ball and try the ring",
+   "why": "Only the ball is heated.",
+   "see": "The hot ball no longer fits through the ring. After cooling it passes through again.",
+   "set": {
+    "ball": {
+     "text": "Hot ball stuck on the ring"
+    }
+   },
+   "predict": {
+    "q": "Will the hot ball fit through the ring?",
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "answer": 0
+   },
+   "wrong": [
+    {
+     "label": "Pick up the hot ball by hand to cool it",
+     "text": "Hot metal handled",
+     "why": "The ball stays hot long after it stops glowing. Hold it only by its handle."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Stand the flask of coloured water in hot water and watch the level in the tube",
+   "do": "Warm the flask of water",
+   "why": "Watch closely in the first second.",
+   "see": "The level dips slightly at first, then rises steadily up the tube.",
+   "set": {
+    "flask": {
+     "level": 0.97
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Warm the flask of air with your hands, with its tube under water",
+   "do": "Warm the air with your hands",
+   "why": "Gases expand a lot even when warmed slightly.",
+   "see": "Bubbles of air come out of the tube.",
+   "set": {
+    "gas": {
+     "bubbles": true
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why did the water level dip before rising?",
+   "options": [
+    "The glass expanded first",
+    "The water shrank",
+    "Air got in"
+   ],
+   "answer": 0,
+   "why": "The flask heats up before the water does."
+  },
+  {
+   "q": "Which expands most for the same rise in temperature?",
+   "options": [
+    "Gases",
+    "Liquids",
+    "Solids"
+   ],
+   "answer": 0,
+   "why": "Even hand warmth pushed air out."
+  },
+  {
+   "q": "Why are gaps left between railway lines?",
+   "options": [
+    "To allow for expansion in hot weather",
+    "To save metal",
+    "For drainage"
+   ],
+   "answer": 0,
+   "why": "Without gaps the rails would buckle."
+  }
+ ]
+}

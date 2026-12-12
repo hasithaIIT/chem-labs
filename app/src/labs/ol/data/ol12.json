@@ -1,0 +1,265 @@
+{
+ "id": "ol12",
+ "number": 12,
+ "grade": 10,
+ "area": "Chemistry",
+ "version": 1,
+ "title": "Displacement of copper by iron",
+ "shortTitle": "Iron in copper sulphate",
+ "aim": "Put iron in copper(II) sulphate solution and copper in iron(II) sulphate solution, and compare.",
+ "demo": false,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Iron in copper sulphate",
+    "paras": [
+     "This simple pair of tests shows which of two metals is more reactive, and is how the reactivity series is built up."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "If iron is more reactive than copper, it will push copper out of copper(II) sulphate: Fe + CuSO₄ → FeSO₄ + Cu. Copper should then do nothing in iron(II) sulphate."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Clean the iron nail with sandpaper.",
+     "Put the nail in copper(II) sulphate and the copper wire in iron(II) sulphate. Wait 15 minutes.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "Evidence that iron is more reactive than copper.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bench"
+ ],
+ "lockText": "Not needed for Practical 12. Everything you need is in the stores and at your bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": true,
+   "why": "Gloves protect your hands from harmful chemicals."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "two-test-tubes",
+   "name": "Two test tubes",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "test-tube-rack",
+   "name": "Test tube rack",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "sandpaper",
+   "name": "Sandpaper",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "iron-nail",
+   "name": "Iron nail",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "copper-wire",
+   "name": "Copper wire",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "copper-ii-sulphate-solution",
+   "name": "Copper(II) sulphate solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "iron-ii-sulphate-solution",
+   "name": "Iron(II) sulphate solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": false,
+   "zone": "app",
+   "why": "Both tubes are left at room temperature."
+  },
+  {
+   "id": "dilute-hydrochloric-acid",
+   "name": "Dilute hydrochloric acid",
+   "needed": false,
+   "zone": "chem",
+   "why": "Not needed here."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "a",
+   "kind": "tube",
+   "label": "Iron in copper sulphate",
+   "props": {
+    "level": 0.5,
+    "colour": "#3F8FD2"
+   }
+  },
+  {
+   "id": "b",
+   "kind": "tube",
+   "label": "Copper in iron sulphate",
+   "props": {
+    "level": 0.5,
+    "colour": "#DDEBD0"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Clean the iron nail with sandpaper",
+   "do": "Rub the nail with sandpaper",
+   "why": "Rust or grease would stop the reaction.",
+   "see": "The nail is shiny grey.",
+   "set": {},
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Use the rusty nail as it is",
+     "text": "Nail not cleaned",
+     "why": "A layer of rust stops the iron touching the solution, so the reaction may not start."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Put the nail in copper(II) sulphate and the copper wire in iron(II) sulphate. Wait 15 minutes",
+   "do": "Set up both tubes and wait",
+   "why": "The reactions are slow at room temperature.",
+   "see": "The nail is coated with brown copper and the blue solution has turned pale green. The copper wire and its solution have not changed.",
+   "set": {
+    "a": {
+     "colour": "#8FB7A0",
+     "solid": "#8A4B2A"
+    },
+    "b": {}
+   },
+   "predict": {
+    "q": "Which tube will show a change?",
+    "options": [
+     "Iron in copper sulphate",
+     "Copper in iron sulphate",
+     "Both"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Which metal is more reactive?",
+   "options": [
+    "Iron",
+    "Copper"
+   ],
+   "answer": 0,
+   "why": "Iron displaced copper, but copper could not displace iron."
+  },
+  {
+   "q": "Why did the blue colour fade?",
+   "options": [
+    "Copper ions were removed from the solution",
+    "Water evaporated",
+    "The nail dissolved completely"
+   ],
+   "answer": 0,
+   "why": "Blue comes from copper ions; they became copper metal."
+  },
+  {
+   "q": "What is the brown coating?",
+   "options": [
+    "Copper",
+    "Rust",
+    "Iron sulphate"
+   ],
+   "answer": 0,
+   "why": "Copper metal is brown-pink."
+  }
+ ]
+}

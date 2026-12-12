@@ -1,0 +1,299 @@
+{
+ "id": "ol03",
+ "number": 3,
+ "grade": 10,
+ "area": "Biology",
+ "version": 1,
+ "title": "Observing plant cells in an onion epidermal peel",
+ "shortTitle": "Onion cells under a microscope",
+ "aim": "Prepare a stained onion epidermal peel and observe plant cells under a microscope.",
+ "demo": false,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bio",
+ "zoneName": "Microscope and biology bench",
+ "zoneWhere": "the microscope and biology bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Onion cells under a microscope",
+    "paras": [
+     "All living things are made of cells. The onion epidermis is only one cell thick, so it is easy to see its cells clearly.",
+     "This practical teaches the skills of making a slide and using a microscope properly."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "A thin, flat layer lets light pass through each cell. Iodine solution stains the nucleus and cell wall so they stand out.",
+     "The cover slip is lowered at an angle so no air bubbles are trapped. You always focus by moving the lenses away from the slide."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Peel a thin layer of epidermis from the inside of an onion scale.",
+     "Lay it in a drop of water on the slide and add a drop of iodine solution.",
+     "Lower the cover slip at an angle from one side.",
+     "Focus on low power, moving the lens away from the slide.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "A labelled view of plant cells: cell wall, cytoplasm and nucleus.",
+     "The skill of preparing a slide and focusing a microscope safely.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bio"
+ ],
+ "lockText": "Not needed for Practical 3. Everything you need is in the stores and at the microscope and biology bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": true,
+   "why": "Gloves protect your hands from harmful chemicals."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "light-microscope",
+   "name": "Light microscope",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "glass-slide",
+   "name": "Glass slide",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "cover-slip",
+   "name": "Cover slip",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "forceps",
+   "name": "Forceps",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "dropper",
+   "name": "Dropper",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "onion",
+   "name": "Onion",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "iodine-solution",
+   "name": "Iodine solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": false,
+   "zone": "app",
+   "why": "Nothing is heated in this practical."
+  },
+  {
+   "id": "hydrochloric-acid",
+   "name": "Hydrochloric acid",
+   "needed": false,
+   "zone": "chem",
+   "why": "Not needed. The peel only needs water and a stain."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "slide",
+   "kind": "slide",
+   "label": "Slide",
+   "props": {}
+  },
+  {
+   "id": "scope",
+   "kind": "device",
+   "label": "Microscope",
+   "props": {
+    "text": "Not focused"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Peel a thin layer of epidermis from the inside of an onion scale",
+   "do": "Peel off the thin skin with forceps",
+   "why": "One layer of cells lets light through.",
+   "see": "You have a thin, almost transparent skin, like tissue paper.",
+   "set": {},
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Lay it in a drop of water on the slide and add a drop of iodine solution",
+   "do": "Add water and iodine solution",
+   "why": "The stain makes the nucleus and cell wall visible.",
+   "see": "The peel turns pale yellow-brown.",
+   "set": {
+    "slide": {
+     "colour": "#D9B54A"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Lower the cover slip at an angle from one side",
+   "do": "Lower the cover slip slowly at an angle",
+   "why": "Lowering it slowly pushes the air out.",
+   "see": "The cover slip settles with no air bubbles under it.",
+   "set": {
+    "slide": {
+     "cover": true
+    }
+   },
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Drop the cover slip flat onto the slide",
+     "text": "Air bubbles trapped",
+     "why": "Dropping it flat traps air bubbles, which look like dark rings and hide the cells."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Focus on low power, moving the lens away from the slide",
+   "do": "Focus on low power",
+   "why": "Moving the lens towards the slide while looking through the eyepiece can crack the slide.",
+   "see": "You see rows of brick-shaped cells. Each has a clear wall and a darker round nucleus. There are no green chloroplasts.",
+   "set": {
+    "scope": {
+     "text": "Brick-shaped cells, each with a nucleus"
+    }
+   },
+   "predict": {
+    "q": "Will these onion cells have chloroplasts?",
+    "options": [
+     "No, they are not green",
+     "Yes, many",
+     "Only around the nucleus"
+    ],
+    "answer": 0
+   },
+   "wrong": [
+    {
+     "label": "Wind the lens down while looking through the eyepiece",
+     "text": "Lens driven into the slide",
+     "why": "Lower the lens while looking from the side, then focus by moving it up. Otherwise the lens can crack the slide."
+    }
+   ],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Which structure did the iodine stain make most visible?",
+   "options": [
+    "The nucleus",
+    "The chloroplasts",
+    "The cell membrane only"
+   ],
+   "answer": 0,
+   "why": "Iodine stains the nucleus darker than the rest of the cell."
+  },
+  {
+   "q": "Why are there no chloroplasts in these cells?",
+   "options": [
+    "Onion scales grow without light",
+    "Iodine removed them",
+    "They are too small to see"
+   ],
+   "answer": 0,
+   "why": "Onion scale leaves grow underground, away from light, so they do not photosynthesise."
+  },
+  {
+   "q": "Why lower the cover slip at an angle?",
+   "options": [
+    "To avoid air bubbles",
+    "To stain the cells",
+    "To focus the light"
+   ],
+   "answer": 0,
+   "why": "Air bubbles hide the cells."
+  }
+ ]
+}

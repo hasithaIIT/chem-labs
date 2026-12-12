@@ -1,0 +1,347 @@
+{
+ "id": "ol11",
+ "number": 11,
+ "grade": 10,
+ "area": "Chemistry",
+ "version": 1,
+ "title": "Reactions of metals with air, water and dilute acid",
+ "shortTitle": "Reactivity of metals",
+ "aim": "Compare how sodium, magnesium, zinc, iron and copper react with air, water and dilute acid, and place them in order of reactivity.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Reactivity of metals",
+    "paras": [
+     "Knowing which metals react easily explains why some are found free in nature and others only in compounds, and how metals are extracted."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "A more reactive metal tarnishes faster in air, reacts more strongly with water, and gives hydrogen faster with dilute acid.",
+     "Sodium is so reactive it is kept under oil and handled only by the teacher, as a rice-grain-sized piece behind a safety screen. It is never added to acid or hot water."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Cut a small piece of sodium and watch the cut surface.",
+     "Drop a rice-grain-sized piece of sodium into the trough, behind the screen.",
+     "Add a piece of each of the other metals to dilute hydrochloric acid.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "The order of reactivity: sodium, magnesium, zinc, iron, copper.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bench"
+ ],
+ "lockText": "Not needed for Practical 11. Everything you need is in the stores and at your bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": true,
+   "why": "Gloves protect your hands from harmful chemicals."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "knife-and-tile",
+   "name": "Knife and tile",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "trough-with-safety-screen",
+   "name": "Trough with safety screen",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "test-tubes-and-rack",
+   "name": "Test tubes and rack",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "tongs",
+   "name": "Tongs",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "sodium-under-oil",
+   "name": "Sodium (under oil)",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "magnesium-ribbon",
+   "name": "Magnesium ribbon",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "zinc-granules",
+   "name": "Zinc granules",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "iron-filings",
+   "name": "Iron filings",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "copper-turnings",
+   "name": "Copper turnings",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "dilute-hydrochloric-acid",
+   "name": "Dilute hydrochloric acid",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "sodium-hydroxide-solution",
+   "name": "Sodium hydroxide solution",
+   "needed": false,
+   "zone": "chem",
+   "why": "Not needed; the metals react with water and acid."
+  },
+  {
+   "id": "microscope",
+   "name": "Microscope",
+   "needed": false,
+   "zone": "app",
+   "why": "The reactions are easy to see."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "na",
+   "kind": "device",
+   "label": "Sodium",
+   "props": {
+    "text": "Under oil"
+   }
+  },
+  {
+   "id": "trough",
+   "kind": "beaker",
+   "label": "Water trough",
+   "props": {
+    "level": 0.5,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "mg",
+   "kind": "tube",
+   "label": "Magnesium + acid",
+   "props": {
+    "level": 0.4,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "zn",
+   "kind": "tube",
+   "label": "Zinc + acid",
+   "props": {
+    "level": 0.4,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "fe",
+   "kind": "tube",
+   "label": "Iron + acid",
+   "props": {
+    "level": 0.4,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "cu",
+   "kind": "tube",
+   "label": "Copper + acid",
+   "props": {
+    "level": 0.4,
+    "colour": "#EEF6FA"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Cut a small piece of sodium and watch the cut surface",
+   "do": "Cut sodium and watch the surface",
+   "why": "Fresh metal shows how fast air attacks it.",
+   "see": "The cut surface is shiny silver for a moment, then quickly turns dull white.",
+   "set": {
+    "na": {
+     "text": "Shiny, then dull within seconds"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Drop a rice-grain-sized piece of sodium into the trough, behind the screen",
+   "do": "Add a tiny piece of sodium to water",
+   "why": "Sodium reacts violently with water.",
+   "see": "It floats, melts into a ball, whizzes around fizzing, and disappears.",
+   "set": {
+    "trough": {
+     "bubbles": true
+    }
+   },
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Use a large piece of sodium to see a bigger reaction",
+     "text": "Too much sodium",
+     "why": "A large piece can catch fire and explode. Only a rice-grain-sized piece is safe."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Add a piece of each of the other metals to dilute hydrochloric acid",
+   "do": "Add magnesium, zinc, iron and copper to acid",
+   "why": "The speed of fizzing shows reactivity.",
+   "see": "Magnesium fizzes fast, zinc steadily, iron slowly, and copper not at all.",
+   "set": {
+    "mg": {
+     "bubbles": true
+    },
+    "zn": {
+     "bubbles": true
+    },
+    "fe": {
+     "bubbles": true
+    }
+   },
+   "predict": {
+    "q": "Which metal will not react with dilute acid?",
+    "options": [
+     "Copper",
+     "Zinc",
+     "Magnesium"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Which is the order from most to least reactive?",
+   "options": [
+    "Sodium, magnesium, zinc, iron, copper",
+    "Copper, iron, zinc, magnesium, sodium",
+    "Magnesium, sodium, iron, zinc, copper"
+   ],
+   "answer": 0,
+   "why": "This matches how fast each reacted."
+  },
+  {
+   "q": "Why is sodium stored under oil?",
+   "options": [
+    "It reacts quickly with air and water",
+    "It melts easily",
+    "It is poisonous"
+   ],
+   "answer": 0,
+   "why": "Oil keeps air and moisture away."
+  },
+  {
+   "q": "Which gas forms when metals react with dilute acid?",
+   "options": [
+    "Hydrogen",
+    "Oxygen",
+    "Chlorine"
+   ],
+   "answer": 0,
+   "why": "The metal displaces hydrogen from the acid."
+  }
+ ]
+}

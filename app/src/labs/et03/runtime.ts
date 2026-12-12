@@ -2,6 +2,7 @@ import '../../toolkit/lab.css';
 import './lab.css';
 import { evalCond, type Cond } from '../../engine/conditions';
 import { briefingCard, briefingStep, type Briefing, type Reference } from '../../toolkit/briefing';
+import { enhanceSheets } from '../../toolkit/sheet';
 import type { LabContext, LabRuntime } from '../../engine/types';
 import room from '../../rooms/et-workshop.json';
 import type { RoomData } from '../../rooms/types';
@@ -376,12 +377,13 @@ export function mount(root: HTMLElement, data: TransistorLabData, ctx: LabContex
   root.addEventListener('click', onClick);
   root.addEventListener('change', onChange);
   root.addEventListener('keydown', onKey);
+  const unsheet = enhanceSheets($('ov'));
   const iv = window.setInterval(() => ctx.save(S), 4000);
   render();
 
   return {
     unmount() {
-      ctx.save(S); clearInterval(iv); clearTimeout(toastTimer);
+      ctx.save(S); clearInterval(iv); clearTimeout(toastTimer); unsheet();
       root.removeEventListener('click', onClick); root.removeEventListener('change', onChange); root.removeEventListener('keydown', onKey);
       root.innerHTML = ''; root.classList.remove('lab-root');
     },

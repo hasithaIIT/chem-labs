@@ -12,4 +12,9 @@ export const LAB_LOADERS: Record<string, Loader> = {
     const [data, rt] = await Promise.all([import('./et03/lab.json'), import('./et03/runtime')]);
     return { data: data.default, mount: rt.mount as any };
   },
+  // Every Ordinary Level practical: one data pack each, all played by the activity-v1 runtime.
+  ...Object.fromEntries(Object.entries(import.meta.glob<{ default: unknown }>('./ol/data/*.json')).map(([path, load]) => [
+    path.match(/(ol\d+)\.json$/)![1],
+    async () => { const [data, rt] = await Promise.all([load(), import('./ol/runtime')]); return { data: data.default, mount: rt.mount as any }; },
+  ])),
 };

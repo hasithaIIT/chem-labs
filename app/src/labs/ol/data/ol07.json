@@ -1,0 +1,332 @@
+{
+ "id": "ol07",
+ "number": 7,
+ "grade": 10,
+ "area": "Chemistry",
+ "version": 1,
+ "title": "Electrical conductivity of salt and sugar solutions",
+ "shortTitle": "Conductivity of salt and sugar solutions",
+ "aim": "Test whether sodium chloride and sugar solutions conduct electricity, and explain the difference.",
+ "demo": false,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "phys",
+ "zoneName": "Physics and electricity bench",
+ "zoneWhere": "the physics and electricity bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Conductivity of salt and sugar solutions",
+    "paras": [
+     "Some substances conduct electricity when dissolved and some do not. The difference tells you how their particles are bonded."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "A solution conducts only if it contains ions that can move. Sodium chloride is an ionic compound, so it splits into sodium and chloride ions in water. Sugar is covalent and dissolves as whole molecules, with no ions.",
+     "The bulb lights only if current flows through the solution."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Touch the two electrodes together to check the circuit.",
+     "Dip the electrodes into distilled water.",
+     "Rinse the electrodes and dip them into sugar solution.",
+     "Rinse the electrodes and dip them into sodium chloride solution.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "Which solutions conduct, shown by the bulb.",
+     "The link between ionic bonding and conductivity.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "phys"
+ ],
+ "lockText": "Not needed for Practical 7. Everything you need is in the stores and at the physics and electricity bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "two-dry-cells-and-holder",
+   "name": "Two dry cells and holder",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "bulb-and-holder",
+   "name": "Bulb and holder",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "connecting-wires",
+   "name": "Connecting wires",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "two-carbon-electrodes",
+   "name": "Two carbon electrodes",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "three-beakers",
+   "name": "Three beakers",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "distilled-water",
+   "name": "Distilled water",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "sodium-chloride-solution",
+   "name": "Sodium chloride solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "sugar-solution",
+   "name": "Sugar solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": false,
+   "zone": "app",
+   "why": "Nothing is heated."
+  },
+  {
+   "id": "universal-indicator",
+   "name": "Universal indicator",
+   "needed": false,
+   "zone": "chem",
+   "why": "You are testing conductivity, not acidity."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "bulb",
+   "kind": "bulb",
+   "label": "Bulb",
+   "props": {}
+  },
+  {
+   "id": "w",
+   "kind": "beaker",
+   "label": "Distilled water",
+   "props": {
+    "level": 0.6,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "s",
+   "kind": "beaker",
+   "label": "Sugar solution",
+   "props": {
+    "level": 0.6,
+    "colour": "#F2F0E4"
+   }
+  },
+  {
+   "id": "n",
+   "kind": "beaker",
+   "label": "Salt solution",
+   "props": {
+    "level": 0.6,
+    "colour": "#EEF6FA"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Touch the two electrodes together to check the circuit",
+   "do": "Check the circuit",
+   "why": "This proves the cells, wires and bulb work.",
+   "see": "The bulb lights brightly.",
+   "set": {
+    "bulb": {
+     "on": 1
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Dip the electrodes into distilled water",
+   "do": "Test distilled water",
+   "why": "Distilled water is the control.",
+   "see": "The bulb does not light.",
+   "set": {
+    "bulb": {
+     "on": 0
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Rinse the electrodes and dip them into sugar solution",
+   "do": "Rinse, then test sugar solution",
+   "why": "Rinsing stops one solution carrying into the next.",
+   "see": "The bulb does not light.",
+   "set": {
+    "bulb": {
+     "on": 0
+    }
+   },
+   "predict": {
+    "q": "Will the bulb light in sugar solution?",
+    "options": [
+     "No",
+     "Yes, brightly",
+     "Yes, dimly"
+    ],
+    "answer": 0
+   },
+   "wrong": [
+    {
+     "label": "Move straight to the next beaker without rinsing",
+     "text": "Electrodes not rinsed",
+     "why": "Solution left on the electrodes contaminates the next beaker and can give a false result."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Rinse the electrodes and dip them into sodium chloride solution",
+   "do": "Rinse, then test salt solution",
+   "why": "Sodium chloride is ionic.",
+   "see": "The bulb lights. Tiny bubbles form on the electrodes.",
+   "set": {
+    "bulb": {
+     "on": 1
+    },
+    "n": {
+     "bubbles": true
+    }
+   },
+   "predict": {
+    "q": "Will the bulb light in salt solution?",
+    "options": [
+     "Yes",
+     "No"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why does sodium chloride solution conduct?",
+   "options": [
+    "It contains ions that can move",
+    "Salt is a metal",
+    "It is warmer"
+   ],
+   "answer": 0,
+   "why": "Moving ions carry the current through the solution."
+  },
+  {
+   "q": "Why does sugar solution not conduct?",
+   "options": [
+    "Sugar dissolves as molecules, not ions",
+    "Sugar is too heavy",
+    "The electrodes were wet"
+   ],
+   "answer": 0,
+   "why": "Sugar is a covalent compound."
+  },
+  {
+   "q": "Why test distilled water first?",
+   "options": [
+    "As a control",
+    "To clean the bulb",
+    "To make salt solution"
+   ],
+   "answer": 0,
+   "why": "It shows water alone does not light the bulb."
+  }
+ ]
+}

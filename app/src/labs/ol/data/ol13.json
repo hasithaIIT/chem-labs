@@ -1,0 +1,318 @@
+{
+ "id": "ol13",
+ "number": 13,
+ "grade": 10,
+ "area": "Chemistry",
+ "version": 1,
+ "title": "Preparing and testing hydrogen gas",
+ "shortTitle": "Hydrogen gas",
+ "aim": "Prepare hydrogen from zinc and dilute acid, collect it over water, and test it.",
+ "demo": true,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Hydrogen gas",
+    "paras": [
+     "Hydrogen is the lightest gas and burns cleanly. Preparing it shows how gases are made and collected in the school laboratory."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "Zinc reacts with dilute hydrochloric acid: Zn + 2HCl → ZnCl₂ + H₂. Hydrogen is almost insoluble in water, so it is collected by displacing water from upturned tubes.",
+     "The first bubbles are air pushed out of the flask, so the first tube is thrown away. A mixture of hydrogen and air explodes if lit, so flames are kept away from the flask."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Put zinc granules in the flask and add dilute acid through the thistle funnel.",
+     "Collect gas in upturned tubes full of water.",
+     "Test the second tube with a burning splint.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "A sample of hydrogen and its test: a squeaky pop with a burning splint.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bench"
+ ],
+ "lockText": "Not needed for Practical 13. Everything you need is in the stores and at your bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": true,
+   "why": "Gloves protect your hands from harmful chemicals."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "flat-bottomed-flask",
+   "name": "Flat-bottomed flask",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "thistle-funnel",
+   "name": "Thistle funnel",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "delivery-tube",
+   "name": "Delivery tube",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "trough-of-water",
+   "name": "Trough of water",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "three-gas-jars-or-test-tubes",
+   "name": "Three gas jars or test tubes",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "wooden-splint",
+   "name": "Wooden splint",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "zinc-granules",
+   "name": "Zinc granules",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "dilute-hydrochloric-acid",
+   "name": "Dilute hydrochloric acid",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "limewater",
+   "name": "Limewater",
+   "needed": false,
+   "zone": "chem",
+   "why": "Limewater tests for carbon dioxide, not hydrogen."
+  },
+  {
+   "id": "thermometer",
+   "name": "Thermometer",
+   "needed": false,
+   "zone": "app",
+   "why": "Temperature is not measured."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "flask",
+   "kind": "flask",
+   "label": "Zinc + acid",
+   "props": {
+    "level": 0.3,
+    "colour": "#EEF6FA",
+    "solid": "#8C8C8C"
+   }
+  },
+  {
+   "id": "j1",
+   "kind": "tube",
+   "label": "Tube 1",
+   "props": {
+    "level": 1,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "j2",
+   "kind": "tube",
+   "label": "Tube 2",
+   "props": {
+    "level": 1,
+    "colour": "#EEF6FA"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Put zinc granules in the flask and add dilute acid through the thistle funnel",
+   "do": "Add the acid",
+   "why": "The end of the funnel must be under the acid, or gas escapes up it.",
+   "see": "The zinc fizzes steadily.",
+   "set": {
+    "flask": {
+     "bubbles": true,
+     "level": 0.5
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Collect gas in upturned tubes full of water",
+   "do": "Collect the gas over water",
+   "why": "Hydrogen pushes the water out.",
+   "see": "The water level in each tube falls as gas collects.",
+   "set": {
+    "j1": {
+     "level": 0
+    },
+    "j2": {
+     "level": 0
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Test the second tube with a burning splint",
+   "do": "Test tube 2 with a burning splint",
+   "why": "The first tube is mostly air from the flask.",
+   "see": "The gas burns with a squeaky pop.",
+   "set": {
+    "j2": {
+     "flame": true
+    }
+   },
+   "predict": {
+    "q": "What will happen when the splint reaches the gas?",
+    "options": [
+     "A squeaky pop",
+     "The splint glows brighter",
+     "Nothing"
+    ],
+    "answer": 0
+   },
+   "wrong": [
+    {
+     "label": "Test the first tube collected",
+     "text": "Tested the first tube",
+     "why": "The first tube is mostly air pushed out of the flask, so the test is not reliable."
+    },
+    {
+     "label": "Bring the burning splint near the flask itself",
+     "text": "Flame near the generator",
+     "why": "Hydrogen mixed with air in the flask can explode. Test only the collected tube, away from the flask."
+    }
+   ],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why is hydrogen collected over water?",
+   "options": [
+    "It is almost insoluble in water",
+    "It is heavier than air",
+    "Water makes it pure"
+   ],
+   "answer": 0,
+   "why": "An insoluble gas can push water out of a tube."
+  },
+  {
+   "q": "What is the test for hydrogen?",
+   "options": [
+    "A burning splint gives a squeaky pop",
+    "A glowing splint relights",
+    "Limewater turns milky"
+   ],
+   "answer": 0,
+   "why": "Hydrogen burns rapidly with a pop."
+  },
+  {
+   "q": "Why throw away the first tube?",
+   "options": [
+    "It is mostly air",
+    "It is too full",
+    "It is too hot"
+   ],
+   "answer": 0,
+   "why": "Air was in the flask before the reaction began."
+  }
+ ]
+}

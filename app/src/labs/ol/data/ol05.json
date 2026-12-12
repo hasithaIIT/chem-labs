@@ -1,0 +1,274 @@
+{
+ "id": "ol05",
+ "number": 5,
+ "grade": 10,
+ "area": "Biology",
+ "version": 1,
+ "title": "Identifying the parts of a flower",
+ "shortTitle": "Parts of a flower",
+ "aim": "Take a Hibiscus flower apart, name each part, and cut a longitudinal section.",
+ "demo": false,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Parts of a flower",
+    "paras": [
+     "Flowers are the reproductive organs of flowering plants. Knowing their parts explains how pollination and seeds happen."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "From the outside in: sepals protect the bud, petals attract insects, stamens make pollen, and the carpel holds the ovules that become seeds.",
+     "A longitudinal section, cut down the middle, shows the parts inside the ovary."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Remove the sepals and petals one by one.",
+     "Look at the stamens on the staminal column with a hand lens.",
+     "Find the stigma, style and ovary of the carpel.",
+     "Cut the ovary down the middle on the white tile.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "The names and jobs of the parts of a flower.",
+     "A drawing of a longitudinal section.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bench"
+ ],
+ "lockText": "Not needed for Practical 5. Everything you need is in the stores and at your bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": false,
+   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "scalpel",
+   "name": "Scalpel",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "white-tile",
+   "name": "White tile",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "hand-lens",
+   "name": "Hand lens",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "forceps",
+   "name": "Forceps",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "hibiscus-flower",
+   "name": "Hibiscus flower",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "microscope",
+   "name": "Microscope",
+   "needed": false,
+   "zone": "app",
+   "why": "A hand lens is enough to see the ovules."
+  },
+  {
+   "id": "iodine-solution",
+   "name": "Iodine solution",
+   "needed": false,
+   "zone": "chem",
+   "why": "No test chemicals are needed."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "flower",
+   "kind": "flower",
+   "label": "Hibiscus flower",
+   "props": {}
+  }
+ ],
+ "steps": [
+  {
+   "title": "Remove the sepals and petals one by one",
+   "do": "Remove sepals and petals",
+   "why": "The outer parts protect and attract; inside are the reproductive parts.",
+   "see": "Green sepals (with a ring of epicalyx below them) and five large red petals come off.",
+   "set": {
+    "flower": {
+     "stage": 1
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Look at the stamens on the staminal column with a hand lens",
+   "do": "Examine the stamens",
+   "why": "Stamens are the male parts.",
+   "see": "Many stamens are joined into a tube around the style. Their anthers shed yellow pollen.",
+   "set": {
+    "flower": {
+     "stage": 2
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Find the stigma, style and ovary of the carpel",
+   "do": "Find the carpel",
+   "why": "The carpel is the female part.",
+   "see": "The style runs up through the staminal column to five red stigmas at the top. The ovary is at the base.",
+   "set": {
+    "flower": {
+     "stage": 3
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Cut the ovary down the middle on the white tile",
+   "do": "Cut a longitudinal section",
+   "why": "The section shows the ovules inside.",
+   "see": "Inside the ovary are small white ovules in rows.",
+   "set": {
+    "flower": {
+     "stage": 4
+    }
+   },
+   "predict": {
+    "q": "What will you find inside the ovary?",
+    "options": [
+     "Ovules",
+     "Pollen",
+     "Nectar only"
+    ],
+    "answer": 0
+   },
+   "wrong": [
+    {
+     "label": "Hold the flower in your hand while you cut",
+     "text": "Unsafe cut",
+     "why": "Always cut on a tile, with the blade moving away from your fingers."
+    }
+   ],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Which part makes pollen?",
+   "options": [
+    "The anther",
+    "The stigma",
+    "The sepal"
+   ],
+   "answer": 0,
+   "why": "Anthers are at the tips of the stamens."
+  },
+  {
+   "q": "What do ovules become after fertilisation?",
+   "options": [
+    "Seeds",
+    "Petals",
+    "Pollen"
+   ],
+   "answer": 0,
+   "why": "Ovules develop into seeds, and the ovary into the fruit."
+  },
+  {
+   "q": "What is the job of brightly coloured petals?",
+   "options": [
+    "To attract insects",
+    "To make seeds",
+    "To store food"
+   ],
+   "answer": 0,
+   "why": "Insects carry pollen between flowers."
+  }
+ ]
+}

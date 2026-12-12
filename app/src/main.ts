@@ -3,6 +3,7 @@ import { CONFIG } from './config';
 import { CATALOGUE, CHEM_SOURCES, UNITS, type CatalogueEntry } from './catalogue/labs';
 import { sourcesList } from './toolkit/briefing';
 import { SUBJECTS, TECH, areasFor, subjectById, type SubjectId, type TechEntry } from './catalogue/technology';
+import { OL, OL_SOURCES, type OlEntry } from './catalogue/ordinary';
 import { LAB_LOADERS } from './labs/registry';
 import { ROOM_LOADERS } from './rooms/registry';
 import { canOpen, clearDemo, getEntitlements, subscribe, type Customer, type Entitlements } from './services/entitlements';
@@ -10,23 +11,29 @@ import { bestFor, clearState, loadState, recordResult, results, saveState } from
 import { flushOutbox, queued, sendFeedback, type FeedbackKind } from './services/feedback';
 import { online } from './services/api';
 import { loadSettings } from './services/settings';
+import { cleanName, getUser, signIn, sync, userStats, type User } from './services/user';
 import type { LabResult, LabRuntime } from './engine/types';
 
-const APP_VERSION = '0.1.5';
+const APP_VERSION = '0.2.0';
 const app = document.getElementById('app')!;
 const labHost = document.getElementById('labHost')!;
 let ent: Entitlements = { active: false, plan: null, expiresAt: null };
 let unit = 'All';
 let techSubject: SubjectId = 'et';
 let techArea = 'All';
+let olGrade: 10 | 11 = 10;
+let olArea = 'All';
 let running: LabRuntime | null = null;
+let user: User | null = null;
+/** Where to go once the student has entered their name. */
+let afterName = 'ol';
 
 const esc = (t: unknown) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
 function toast(msg: string) { const t = document.getElementById('shToast')!; t.textContent = msg; t.style.display = 'block'; setTimeout(() => { t.style.display = 'none'; }, 3500); }
 
 function header(active: string) {
   const link = (h: string, label: string) => `<a href="#${h}" ${active === h ? 'aria-current="page"' : ''}>${label}</a>`;
-  return `<header class="sh-top"><div><h1>${CONFIG.appName}</h1><p>Advanced Level practicals · Chemistry and Technology</p></div><nav class="sh-nav" aria-label="Main">${link('labs', 'Chemistry')}${link('tech', 'Technology')}${CONFIG.subscriptionsEnabled ? link('subscribe', ent.active ? 'My plan' : 'Subscribe') : ''}${link('improve', 'Suggest a change')}</nav></header>`;
+  return `<header class="sh-top"><div><h1>${CONFIG.appName}</h1><p>${user ? `Hi ${esc(user.name)} · <a class="sh-who" href="#name">Not you? Change name</a>` : 'Ordinary and Advanced Level practicals'}</p></div><nav class="sh-nav" aria-label="Main">${link('ol', 'Ordinary Level')}${link('labs', 'Chemistry')}${link('tech', 'Technology')}${CONFIG.subscriptionsEnabled ? link('subscribe', ent.active ? 'My plan' : 'Subscribe') : ''}${link('improve', 'Suggest a change')}</nav></header>`;
 }
 
 function tagsFor(e: CatalogueEntry, best: LabResult | undefined) {
@@ -52,6 +59,53 @@ async function catalogueScreen() {
     <div class="sh-filters" role="group" aria-label="Filter by unit">${['All', ...UNITS].map((u) => `<button type="button" data-unit="${esc(u)}" aria-pressed="${u === unit}">${esc(u)}</button>`).join('')}</div>
     <div class="sh-grid">${coming.length ? coming.map(card).join('') : '<p class="sh-note">Every practical in this unit is ready to play.</p>'}</div>
     <div class="sh-sources">${sourcesList(CHEM_SOURCES)}</div>
+  </main>`;
+}
+
+/** Every section is locked until the student enters a name. */
+function nameScreen(changing = false) {
+  app.innerHTML = `<header class="sh-top"><div><h1>${CONFIG.appName}</h1><p>Ordinary and Advanced Level practicals</p></div></header><main class="sh-main"><section class="sh-panel sh-name">
+    <h2>${changing ? 'Change your name' : 'Welcome to the virtual lab'}</h2>
+    <p>${changing ? 'Type the name you want to use.' : 'Type your name to start. We only keep your name, to greet you and to count how many students use the lab. No email or password is needed.'}</p>
+    <form id="nameForm" novalidate><div class="sh-field"><label for="nameIn">Your name</label><input id="nameIn" maxlength="40" autocomplete="given-name" value="${changing && user ? esc(user.name) : ''}" placeholder="For example: Nimali"></div>
+    <p class="sh-err" id="nameErr"></p><div class="sh-row"><button class="sh-btn go" type="submit">${changing ? 'Save' : 'Start'}</button>${changing ? '<a class="sh-btn" href="#labs">Cancel</a>' : ''}</div></form>
+  </section></main>`;
+  (document.getElementById('nameIn') as HTMLInputElement).focus();
+}
+
+/** For the owner: how many people use the app. Needs the backend and its admin token. */
+async function adminScreen(token = sessionStorage.getItem('chemlab.admin') ?? '') {
+  let body = '';
+  if (!online()) body = '<p class="sh-err">No backend is connected to this build, so there is nothing to count yet. The counter starts once the backend is deployed and the web app is built with its address.</p>';
+  else if (token) {
+    try {
+      const s = await userStats(token);
+      sessionStorage.setItem('chemlab.admin', token);
+      const d = (x: string | null) => (x ? new Date(x).toLocaleDateString() : '—');
+      body = `<div class="sh-stats"><div><b>${s.users}</b><span>students in total</span></div><div><b>${s.activeLast7Days}</b><span>used it in the last 7 days</span></div><div><b>${s.newLast7Days}</b><span>new in the last 7 days</span></div></div>
+        <h3>Latest ${s.recent.length}</h3><table class="sh-table"><thead><tr><th>Name</th><th>First seen</th><th>Last seen</th></tr></thead><tbody>${s.recent.map((r) => `<tr><td>${esc(r.name)}</td><td>${d(r.firstSeen)}</td><td>${d(r.lastSeen)}</td></tr>`).join('')}</tbody></table>`;
+    } catch { sessionStorage.removeItem('chemlab.admin'); body = '<p class="sh-err">That token was not accepted.</p>'; }
+  }
+  app.innerHTML = header('admin') + `<main class="sh-main"><section class="sh-panel"><h2>Users</h2>
+    ${online() && !body.includes('sh-stats') ? '<form id="adminForm" novalidate><div class="sh-field"><label for="adminIn">Admin token</label><input id="adminIn" type="password" autocomplete="off"></div><div class="sh-row" style="margin-top:10px"><button class="sh-btn go" type="submit">Show users</button></div></form>' : ''}
+    ${body}</section></main>`;
+}
+
+/** Ordinary Level section: Grade 10 and Grade 11 Science, every practical playable, in one school science lab. */
+async function olScreen(arg: string) {
+  if (arg === '10' || arg === '11') { const g = Number(arg) as 10 | 11; if (g !== olGrade) { olGrade = g; olArea = 'All'; } }
+  const done = await results();
+  const list = OL.filter((e) => e.grade === olGrade && (olArea === 'All' || e.area === olArea));
+  const card = (e: OlEntry) => `<button type="button" class="sh-card ready" data-ol="${e.id}"><span class="n">${e.number}</span><span class="t">${esc(e.title)}</span><span class="u">Practical ${e.number} · Grade ${e.grade} ${esc(e.area)}</span><span class="tags"><span class="tag play">Play</span>${e.demo ? '<span class="tag demo">Teacher demonstration</span>' : ''}${tagsFor(e as unknown as CatalogueEntry, bestFor(done, e.id)).replace('<span class="tag soon">Coming soon</span>', '')}</span></button>`;
+  app.innerHTML = header('ol') + `<main class="sh-main">
+    <div class="sh-tabs" role="tablist" aria-label="Grades">${([10, 11] as const).map((g) => `<a role="tab" href="#ol-${g}" aria-selected="${g === olGrade}">Grade ${g} Science <span class="sh-count">${OL.filter((e) => e.grade === g).length}</span></a>`).join('')}</div>
+    <section class="sh-room">
+      <div><h2>School science lab</h2><p class="sh-note">Every Ordinary Level Science practical from the current National Institute of Education syllabus, all playable. Practicals your teacher usually demonstrates are marked, and here you can do them yourself.</p></div>
+      <button type="button" class="sh-btn go" data-room="ol">Walk into the lab</button>
+    </section>
+    <div class="sh-filters" role="group" aria-label="Filter by area">${['All', 'Biology', 'Chemistry', 'Physics'].map((a) => `<button type="button" data-olarea="${a}" aria-pressed="${a === olArea}">${a}</button>`).join('')}</div>
+    <div class="sh-grid">${list.map(card).join('')}</div>
+    <div class="sh-sources"><p class="sh-note">The list follows the current Grade 10 and Grade 11 Science syllabi, which were revised for learning recovery. A new syllabus is being introduced, with the first Ordinary Level examination under it planned for 2029.</p>${sourcesList(OL_SOURCES)}</div>
   </main>`;
 }
 
@@ -84,7 +138,7 @@ async function openRoom(id: string): Promise<void> {
   app.innerHTML = '<main class="sh-main"><p class="sh-note">Opening the room…</p></main>';
   const { data, mount } = await loader();
   app.innerHTML = '';
-  running = mount(labHost, data, { exit: () => { location.hash = 'tech-' + data.subject; } });
+  running = mount(labHost, data, { exit: () => { location.hash = data.subject === 'ol' ? 'ol' : 'tech-' + data.subject; } });
 }
 
 /** "Chemistry practicals 3, 4 and 19, and Engineering Technology Practical 3" */
@@ -112,7 +166,7 @@ function subscribeScreen() {
 async function improveScreen(sent: '' | 'sent' | 'queued' = '') {
   const waiting = await queued();
   const short = (t: string) => esc(t.length > 60 ? t.slice(0, 57) + '…' : t);
-  const labOpts = `<optgroup label="Chemistry">${CATALOGUE.map((e) => `<option value="${e.id}">${e.number}. ${short(e.title)}</option>`).join('')}</optgroup>`
+  const labOpts = `<optgroup label="Ordinary Level Science"><option value="room-ol">School science lab</option>${OL.map((e) => `<option value="${e.id}">${e.number}. ${short(e.title)}</option>`).join('')}</optgroup><optgroup label="Chemistry">${CATALOGUE.map((e) => `<option value="${e.id}">${e.number}. ${short(e.title)}</option>`).join('')}</optgroup>`
     + SUBJECTS.map((s) => `<optgroup label="${esc(s.name)}"><option value="room-${s.room}">${esc(s.roomName)}</option>${TECH.filter((e) => e.subject === s.id).map((e) => `<option value="${e.id}">${e.number}. ${short(e.title)}</option>`).join('')}</optgroup>`).join('');
   app.innerHTML = header('improve') + `<main class="sh-main"><section class="sh-panel">
     <h2>Suggest a change</h2>
@@ -152,9 +206,10 @@ async function submitPay() {
 
 async function openLab(id: string): Promise<void> {
   const tech = TECH.find((x) => x.id === id);
-  const e = CATALOGUE.find((x) => x.id === id) ?? tech;
+  const ol = OL.find((x) => x.id === id);
+  const e = CATALOGUE.find((x) => x.id === id) ?? tech ?? ol;
   if (!e) return route('labs');
-  const home = tech ? 'tech-' + tech.subject : 'labs';
+  const home = tech ? 'tech-' + tech.subject : ol ? 'ol-' + ol.grade : 'labs';
   if (!canOpen(id, ent)) { location.hash = 'subscribe'; toast('This lab is for subscribers.'); return; }
   const loader = LAB_LOADERS[id];
   if (!loader || e.status !== 'ready') { toast(`Practical ${e.number} is coming soon.`); location.hash = home; return; }
@@ -174,9 +229,13 @@ function closeLab() { if (running) { running.unmount(); running = null; labHost.
 async function route(h: string = location.hash.slice(1) || 'labs'): Promise<void> {
   closeLab();
   window.scrollTo(0, 0);
+  if (h === 'admin') return adminScreen();
+  if (!user) { if (h !== 'name') afterName = h; return nameScreen(); }
+  if (h === 'name') return nameScreen(true);
   if (h.startsWith('lab-')) return openLab(h.slice(4));
   if (h.startsWith('room-')) return openRoom(h.slice(5));
   if (h === 'tech' || h.startsWith('tech-')) return techScreen(h.slice(5));
+  if (h === 'ol' || h.startsWith('ol-')) return olScreen(h.slice(3));
   if (h === 'subscribe') { if (!CONFIG.subscriptionsEnabled) { location.hash = 'labs'; return; } return subscribeScreen(); }
   if (h === 'improve') return improveScreen();
   return catalogueScreen();
@@ -190,6 +249,10 @@ app.addEventListener('click', async (ev) => {
   if (u) { unit = u.dataset.unit!; return catalogueScreen(); }
   const room = t.closest<HTMLElement>('[data-room]');
   if (room) { location.hash = 'room-' + room.dataset.room; return; }
+  const olc = t.closest<HTMLElement>('[data-ol]');
+  if (olc) { location.hash = 'lab-' + olc.dataset.ol; return; }
+  const ola = t.closest<HTMLElement>('[data-olarea]');
+  if (ola) { olArea = ola.dataset.olarea!; return void olScreen(String(olGrade)); }
   const area = t.closest<HTMLElement>('[data-area]');
   if (area) { techArea = area.dataset.area!; return void techScreen(techSubject); }
   const tech = t.closest<HTMLElement>('[data-tech]');
@@ -210,6 +273,18 @@ app.addEventListener('click', async (ev) => {
 
 app.addEventListener('submit', async (ev) => {
   if ((ev.target as HTMLElement).id === 'pay') { ev.preventDefault(); return submitPay(); }
+  if ((ev.target as HTMLElement).id === 'nameForm') {
+    ev.preventDefault();
+    const raw = (document.getElementById('nameIn') as HTMLInputElement).value;
+    if (!cleanName(raw)) { document.getElementById('nameErr')!.textContent = 'Type a name of 2 to 40 letters. Sinhala, Tamil and English are all fine.'; return; }
+    const first = !user;
+    user = await signIn(raw);
+    const go = first ? afterName : 'labs';
+    if (location.hash.slice(1) === go) void route(go); else location.hash = go;
+    toast(first ? `Welcome, ${user.name}!` : 'Name saved.');
+    return;
+  }
+  if ((ev.target as HTMLElement).id === 'adminForm') { ev.preventDefault(); return void adminScreen((document.getElementById('adminIn') as HTMLInputElement).value.trim()); }
   if ((ev.target as HTMLElement).id !== 'fb') return;
   ev.preventDefault();
   const v = (id: string) => (document.getElementById(id) as HTMLInputElement).value.trim();
@@ -223,6 +298,6 @@ app.addEventListener('submit', async (ev) => {
 app.addEventListener('input', (ev) => { if ((ev.target as HTMLElement).closest('#fb')) { const e = document.getElementById('fbErr'); if (e) e.textContent = ''; } });
 
 window.addEventListener('hashchange', () => { void route(); });
-(async () => { await loadSettings(); ent = await getEntitlements(); void flushOutbox(); await route(); })();
+(async () => { await loadSettings(); user = await getUser(); ent = await getEntitlements(); void flushOutbox(); void sync(); await route(); })();
 
 export { clearState };

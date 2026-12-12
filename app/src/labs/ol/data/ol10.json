@@ -1,0 +1,363 @@
+{
+ "id": "ol10",
+ "number": 10,
+ "grade": 10,
+ "area": "Chemistry",
+ "version": 1,
+ "title": "Displacement and double displacement reactions",
+ "shortTitle": "Displacement and double displacement",
+ "aim": "Carry out displacement and double displacement reactions and record what you see.",
+ "demo": false,
+ "runtime": "activity-v1",
+ "room": "ol",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
+ "briefing": {
+  "pages": [
+   {
+    "heading": "Why we do it",
+    "title": "Displacement and double displacement",
+    "paras": [
+     "Displacement reactions show which metals are more reactive. Double displacement reactions, where two compounds swap partners, are used to make insoluble salts."
+    ]
+   },
+   {
+    "heading": "How it works",
+    "title": "The science behind it",
+    "paras": [
+     "A more reactive metal pushes a less reactive one out of its compound: zinc displaces copper, and magnesium displaces hydrogen from acid.",
+     "In double displacement two solutions swap ions. When one new compound is insoluble it appears as a solid called a precipitate."
+    ]
+   },
+   {
+    "heading": "How you will do it",
+    "title": "The method, step by step",
+    "paras": [
+     "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
+    ],
+    "points": [
+     "Put on the right safety clothing at the entrance.",
+     "Collect what you need from the apparatus store and the chemical store.",
+     "Add zinc granules to copper(II) sulphate solution.",
+     "Add magnesium ribbon to dilute hydrochloric acid and test the gas with a burning splint.",
+     "Mix barium chloride solution with sodium sulphate solution.",
+     "Mix iron(II) sulphate solution with sodium hydroxide solution.",
+     "Answer the questions, then clear up."
+    ]
+   },
+   {
+    "heading": "What you will come out with",
+    "title": "Your results and your skills",
+    "paras": [
+     "By the end of the practical you will have:"
+    ],
+    "points": [
+     "Observations for four reactions and the type of each.",
+     "Barium compounds are poisonous: gloves on, and wash hands after.",
+     "Your own record of what you saw at every step.",
+     "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
+    ]
+   }
+  ]
+ },
+ "references": [
+  {
+   "title": "Science syllabus, Grade 10 (revised for learning recovery)",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf",
+   "note": "The practical activities and which are teacher demonstrations."
+  },
+  {
+   "title": "Science Teacher’s Guide, Grade 10",
+   "publisher": "National Institute of Education, Sri Lanka",
+   "url": "https://nie.lk/pdffiles/tg/e10tim110.pdf",
+   "note": "Materials and methods for each activity."
+  }
+ ],
+ "activeZones": [
+  "entry",
+  "app",
+  "chem",
+  "bench"
+ ],
+ "lockText": "Not needed for Practical 10. Everything you need is in the stores and at your bench.",
+ "clothing": [
+  {
+   "id": "coat",
+   "name": "Lab coat",
+   "needed": true,
+   "why": "A lab coat protects your clothes and skin."
+  },
+  {
+   "id": "goggles",
+   "name": "Safety goggles",
+   "needed": true,
+   "why": "Goggles protect your eyes from splashes and hot material."
+  },
+  {
+   "id": "gloves",
+   "name": "Disposable gloves",
+   "needed": true,
+   "why": "Gloves protect your hands from harmful chemicals."
+  },
+  {
+   "id": "ears",
+   "name": "Ear defenders",
+   "needed": false,
+   "why": "Only for noisy machines. The science lab is quiet."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "four-test-tubes",
+   "name": "Four test tubes",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "test-tube-rack",
+   "name": "Test tube rack",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "wooden-splint",
+   "name": "Wooden splint",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "zinc-granules",
+   "name": "Zinc granules",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "copper-ii-sulphate-solution",
+   "name": "Copper(II) sulphate solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "magnesium-ribbon",
+   "name": "Magnesium ribbon",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "dilute-hydrochloric-acid",
+   "name": "Dilute hydrochloric acid",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "barium-chloride-solution",
+   "name": "Barium chloride solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "sodium-sulphate-solution",
+   "name": "Sodium sulphate solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "iron-ii-sulphate-solution",
+   "name": "Iron(II) sulphate solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "sodium-hydroxide-solution",
+   "name": "Sodium hydroxide solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "litmus-paper",
+   "name": "Litmus paper",
+   "needed": false,
+   "zone": "chem",
+   "why": "You are watching for colour changes, gases and precipitates."
+  },
+  {
+   "id": "thermometer",
+   "name": "Thermometer",
+   "needed": false,
+   "zone": "app",
+   "why": "Temperature is not measured here."
+  }
+ ],
+ "vessels": [
+  {
+   "id": "t1",
+   "kind": "tube",
+   "label": "Zinc + copper sulphate",
+   "props": {
+    "level": 0.4,
+    "colour": "#3F8FD2"
+   }
+  },
+  {
+   "id": "t2",
+   "kind": "tube",
+   "label": "Magnesium + acid",
+   "props": {
+    "level": 0.4,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "t3",
+   "kind": "tube",
+   "label": "Barium chloride + sodium sulphate",
+   "props": {
+    "level": 0.4,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "t4",
+   "kind": "tube",
+   "label": "Iron(II) sulphate + sodium hydroxide",
+   "props": {
+    "level": 0.4,
+    "colour": "#DDEBD0"
+   }
+  }
+ ],
+ "steps": [
+  {
+   "title": "Add zinc granules to copper(II) sulphate solution",
+   "do": "Add zinc to copper sulphate",
+   "why": "Zinc is more reactive than copper.",
+   "see": "A brown coating of copper forms on the zinc and the blue colour slowly fades.",
+   "set": {
+    "t1": {
+     "colour": "#A9C9E4",
+     "solid": "#8A4B2A"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Add magnesium ribbon to dilute hydrochloric acid and test the gas with a burning splint",
+   "do": "Add magnesium to acid, then test the gas",
+   "why": "Magnesium displaces hydrogen.",
+   "see": "The ribbon fizzes and disappears. The gas burns with a squeaky pop: hydrogen.",
+   "set": {
+    "t2": {
+     "bubbles": true
+    }
+   },
+   "predict": {
+    "q": "Which gas will be given off?",
+    "options": [
+     "Hydrogen",
+     "Oxygen",
+     "Carbon dioxide"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Mix barium chloride solution with sodium sulphate solution",
+   "do": "Mix the two solutions",
+   "why": "They swap partners.",
+   "see": "A thick white precipitate of barium sulphate forms at once.",
+   "set": {
+    "t3": {
+     "solid": "#FFFFFF",
+     "colour": "#F4F4F4"
+    }
+   },
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Pour without gloves and wipe the splash on your sleeve",
+     "text": "Barium solution handled carelessly",
+     "why": "Barium chloride is poisonous. Wear gloves, wipe spills with a damp cloth, and wash your hands."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Mix iron(II) sulphate solution with sodium hydroxide solution",
+   "do": "Mix the two solutions",
+   "why": "Iron(II) hydroxide is insoluble.",
+   "see": "A dirty green precipitate of iron(II) hydroxide forms.",
+   "set": {
+    "t4": {
+     "solid": "#5E7A3A"
+    }
+   },
+   "predict": {
+    "q": "What colour precipitate do you expect?",
+    "options": [
+     "Green",
+     "Blue",
+     "White"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  }
+ ],
+ "questions": [
+  {
+   "q": "Why did copper appear on the zinc?",
+   "options": [
+    "Zinc is more reactive than copper",
+    "Copper is more reactive than zinc",
+    "The solution was heated"
+   ],
+   "answer": 0,
+   "why": "A more reactive metal displaces a less reactive one."
+  },
+  {
+   "q": "Mixing barium chloride and sodium sulphate is...",
+   "options": [
+    "Double displacement",
+    "Decomposition",
+    "Combination"
+   ],
+   "answer": 0,
+   "why": "The two compounds swap ions."
+  },
+  {
+   "q": "What is a precipitate?",
+   "options": [
+    "An insoluble solid formed in a solution",
+    "A gas",
+    "A coloured solution"
+   ],
+   "answer": 0,
+   "why": "It appears as a solid in the mixture."
+  }
+ ]
+}
