@@ -174,11 +174,11 @@ const boardPins = (x: number, g: number) => `<rect x="${x - 36}" y="${g - 52}" w
 const pivot = (x: number, g: number) => `<path d="M${x - 18} ${g} L${x} ${g - 34} L${x + 18} ${g} Z" fill="#9AA5AA" stroke="#56707C"/><path d="M${x} ${g - 34} L${x + 10} ${g - 38} L${x + 26} ${g - 4} L${x + 18} ${g} Z" fill="#7E8E96" stroke="#56707C"/>`;
 const stone = (x: number, g: number) => `<line x1="${x}" y1="${g - 56}" x2="${x}" y2="${g - 28}" stroke="#8A7D4A" stroke-width="1.2"/><path d="M${x - 14} ${g - 16} l4 -12 l12 -2 l9 8 l-2 12 l-12 6 l-9 -3 Z" fill="#8C8C8C" stroke="#5E5E5E"/>`;
 function eureka(x: number, g: number, level = 0) {
-  return (level ? `<rect x="${x - 15}" y="${g - 2 - 42 * level}" width="30" height="${42 * level}" fill="${CLEAR}"/>` : '') +
+  return (level ? `<rect x="${x - 15}" y="${g - 2 - 46 * level}" width="30" height="${46 * level}" fill="#CFE6F0"/>` : '') +
     `<path d="M${x - 16} ${g - 48} V${g - 2} H${x + 16} V${g - 48}" ${GL}/><path d="M${x + 16} ${g - 40} L${x + 34} ${g - 30}" stroke="#9FC0CC" stroke-width="4"/><path d="M${x + 16} ${g - 40} L${x + 34} ${g - 30}" stroke="#fff" stroke-opacity=".7" stroke-width="1.2"/>`;
 }
 const balance = (x: number, g: number, text = '0.00 g') => `<path d="M${x - 30} ${g} L${x - 26} ${g - 20} H${x + 26} L${x + 30} ${g} Z" fill="#E4E9EB" stroke="${DARK}" stroke-width="1.4"/><rect x="${x - 18}" y="${g - 24}" width="36" height="4" fill="${STEEL}"/><ellipse cx="${x}" cy="${g - 25}" rx="22" ry="3.5" fill="#D2DADD" stroke="#6E8796"/><rect x="${x - 18}" y="${g - 14}" width="28" height="9" rx="1.5" fill="#1E2B20"/>${T(x - 4, g - 7.5, text, 6.5, '#9FE08A')}<circle cx="${x + 18}" cy="${g - 9}" r="2.5" fill="#D64545"/>`;
-const tally = (x: number, g: number) => `<rect x="${x - 24}" y="${g - 54}" width="48" height="52" fill="#FFFFFF" stroke="#B7C3C8"/>` + [0, 1, 2].map((r) => `${T(x - 14, g - 40 + r * 14, ['RR', 'Rr', 'rr'][r], 6.5)}<path d="M${x - 4} ${g - 46 + r * 14} v8 M${x} ${g - 46 + r * 14} v8 M${x + 4} ${g - 46 + r * 14} v8 M${x + 8} ${g - 46 + r * 14} v8 M${x - 6} ${g - 39 + r * 14} l16 -6" stroke="#24363F" stroke-width="1"/>`).join('');
+const tally = (x: number, g: number) => `<rect x="${x - 24}" y="${g - 54}" width="48" height="52" fill="#FFFFFF" stroke="#B7C3C8"/>` + [0, 1, 2].map((r) => `${T(x - 14, g - 40 + r * 14, ['RR', 'RW', 'WW'][r], 6.5)}<path d="M${x - 4} ${g - 46 + r * 14} v8 M${x} ${g - 46 + r * 14} v8 M${x + 4} ${g - 46 + r * 14} v8 M${x + 8} ${g - 46 + r * 14} v8 M${x - 6} ${g - 39 + r * 14} l16 -6" stroke="#24363F" stroke-width="1"/>`).join('');
 
 /* ---------- light, waves, heat ---------- */
 const stand = (x: number, g: number, top: number) => `<rect x="${x - 14}" y="${g - 4}" width="28" height="4" rx="1" fill="${DARK}"/><rect x="${x - 1.5}" y="${top}" width="3" height="${g - 4 - top}" fill="${STEEL}"/>`;
@@ -218,7 +218,7 @@ const nail = (x: number, g: number, rot = -20) => `<g transform="rotate(${rot} $
 const nails = (x: number, g: number, n: number) => Array.from({ length: n }, (_, i) => nail(x, g + 8 - i * 9, -6)).join('');
 const barMagnet = (x: number, g: number) => `<rect x="${x - 36}" y="${g - 26}" width="36" height="14" fill="#D64545"/><rect x="${x}" y="${g - 26}" width="36" height="14" fill="#3A68C8"/>${T(x - 18, g - 16, 'N', 9, '#fff')}${T(x + 18, g - 16, 'S', 9, '#fff')}`;
 const horseshoe = (x: number, g: number) => `<path d="M${x - 20} ${g - 6} V${g - 34} A20 20 0 0 1 ${x + 20} ${g - 34} V${g - 6}" stroke="#D64545" stroke-width="12" fill="none"/><rect x="${x - 26}" y="${g - 12}" width="12" height="10" fill="${STEEL}"/><rect x="${x + 14}" y="${g - 12}" width="12" height="10" fill="${STEEL}"/>${T(x - 20, g - 14, 'N', 8, '#fff')}${T(x + 20, g - 14, 'S', 8, '#fff')}`;
-const rails = (x: number, g: number) => `<path d="M${x - 40} ${g - 4} L${x - 20} ${g - 44}" stroke="${COPPER}" stroke-width="4" stroke-linecap="round"/><path d="M${x + 4} ${g - 4} L${x + 24} ${g - 44}" stroke="${COPPER}" stroke-width="4" stroke-linecap="round"/>`;
+const rails = (x: number, g: number, col = COPPER) => `<path d="M${x - 40} ${g - 4} L${x - 20} ${g - 44}" stroke="${col}" stroke-width="4" stroke-linecap="round"/><path d="M${x + 4} ${g - 4} L${x + 24} ${g - 44}" stroke="${col}" stroke-width="4" stroke-linecap="round"/>`;
 const copperRod = (x: number, g: number) => `<rect x="${x - 40}" y="${g - 22}" width="80" height="5" rx="2.5" fill="${COPPER}" stroke="#8A4A1A" stroke-width=".7"/><line x1="${x - 38}" y1="${g - 21}" x2="${x + 38}" y2="${g - 21}" stroke="#E8A06A" stroke-width="1"/>`;
 
 /* ---------- chemicals and specimens ---------- */
@@ -278,6 +278,38 @@ const pottedPlant = (x: number, g: number) => `<path d="M${x - 16} ${g - 22} h32
 const croton = (x: number, g: number) => `<path d="M${x - 34} ${g - 24} q34 -26 68 0 q-34 26 -68 0 Z" fill="#F1E07A" stroke="#2F5F27" stroke-width="1.2"/><path d="M${x - 26} ${g - 24} q26 -16 52 0 q-26 16 -52 0 Z" fill="#3E8A34"/><line x1="${x - 34}" y1="${g - 24}" x2="${x + 34}" y2="${g - 24}" stroke="#E8C23A" stroke-width="1.4"/>`;
 const hydrilla = (x: number, g: number) => dish(x, g, '') + `<line x1="${x - 20}" y1="${g - 8}" x2="${x + 20}" y2="${g - 48}" stroke="#3E7A2E" stroke-width="2"/>` + Array.from({ length: 6 }, (_, i) => { const px = x - 16 + i * 6.6, py = g - 12 - i * 6.6; return `<path d="M${px - 6} ${py - 3} l12 6 M${px - 6} ${py + 3} l12 -6 M${px} ${py - 6} v12" stroke="#4E9A3E" stroke-width="1.8"/>`; }).join('');
 const leafBits = (x: number, g: number) => watchGlass(x, g) + Array.from({ length: 9 }, (_, i) => `<path d="M${x - 16 + (i % 5) * 8} ${g - 10 - (i > 4 ? 5 : 0)} l4 -3 l3 3 l-4 3 Z" fill="#8A6A2A" stroke="#5A4A1A" stroke-width=".5"/>`).join('');
+
+
+/* ---------- items added to follow the textbook activities ---------- */
+const crucible = (x: number, g: number) => `<path d="M${x - 18} ${g - 30} H${x + 18} L${x + 12} ${g} H${x - 12} Z" fill="#F1EDE4" stroke="#8C8577" stroke-width="1.4"/><ellipse cx="${x}" cy="${g - 30}" rx="18" ry="3.5" fill="#FAF7F0" stroke="#8C8577"/>`;
+const glassSheet = (x: number, g: number) => `<path d="M${x - 34} ${g - 6} L${x - 22} ${g - 26} H${x + 34} L${x + 22} ${g - 6} Z" fill="#DDEEF5" fill-opacity=".75" stroke="#6E8796" stroke-width="1.4"/><path d="M${x - 14} ${g - 22} l10 0" stroke="#fff" stroke-width="2"/>`;
+const whitePaper = (x: number, g: number) => `<path d="M${x - 34} ${g - 2} L${x - 24} ${g - 32} H${x + 34} L${x + 24} ${g - 2} Z" fill="#FFFFFF" stroke="#B7C3C8" stroke-width="1.2"/><path d="M${x - 30} ${g - 6} L${x - 21} ${g - 30} H${x + 31}" fill="none" stroke="#E4EAEC"/>`;
+const paintBrush = (x: number, g: number) => `<g transform="rotate(-20 ${x} ${g - 24})"><rect x="${x - 34}" y="${g - 27}" width="44" height="6" rx="3" fill="#C0392B"/><rect x="${x + 10}" y="${g - 28}" width="8" height="8" fill="${STEEL}"/><path d="M${x + 18} ${g - 28} q12 4 0 8 Z" fill="#6A4A2A"/></g>`;
+const pulley = (x: number, g: number) => `<rect x="${x - 3}" y="${g - 30}" width="6" height="30" fill="${STEEL}"/><circle cx="${x}" cy="${g - 34}" r="10" fill="#D2DADD" stroke="#56707C" stroke-width="2"/><circle cx="${x}" cy="${g - 34}" r="2.4" fill="#56707C"/>`;
+const metalCube = (x: number, g: number) => `<line x1="${x}" y1="${g - 56}" x2="${x}" y2="${g - 36}" stroke="#8A7D4A"/><path d="M${x - 14} ${g - 22} l6 -6 h22 l-6 6 Z" fill="#C9D2D6" stroke="#6E7A80"/><path d="M${x + 8} ${g - 22} l6 -6 v22 l-6 6 Z" fill="#9AA5AA" stroke="#6E7A80"/><rect x="${x - 14}" y="${g - 22}" width="22" height="22" fill="#B9C2C6" stroke="#6E7A80"/><line x1="${x - 14}" y1="${g - 11}" x2="${x + 8}" y2="${g - 11}" stroke="#D64545" stroke-width="1.2"/>`;
+const sandBottle = (x: number, g: number) => `<rect x="${x - 13}" y="${g - 42}" width="26" height="42" rx="6" ${GL}/><rect x="${x - 12}" y="${g - 16}" width="24" height="15" rx="4" fill="#D9C08A"/><rect x="${x - 6}" y="${g - 50}" width="12" height="9" rx="2" fill="#2E6BB8"/>`;
+const nichromeCoil = (x: number, g: number) => `<rect x="${x - 30}" y="${g - 8}" width="60" height="8" rx="2" fill="${WOOD}" stroke="${WOODD}"/>` + Array.from({ length: 9 }, (_, i) => `<ellipse cx="${x - 20 + i * 5}" cy="${g - 26}" rx="3" ry="12" fill="none" stroke="#8C969B" stroke-width="1.6"/>`).join('') + `<circle cx="${x - 26}" cy="${g - 12}" r="3" fill="${BRASS}"/><circle cx="${x + 26}" cy="${g - 12}" r="3" fill="${BRASS}"/>`;
+const rheostat = (x: number, g: number) => `<rect x="${x - 34}" y="${g - 8}" width="68" height="8" fill="#3A4C56"/><rect x="${x - 30}" y="${g - 30}" width="60" height="22" rx="10" fill="#E3D3A0" stroke="#8A7D4A"/>` + Array.from({ length: 12 }, (_, i) => `<line x1="${x - 26 + i * 4.7}" y1="${g - 30}" x2="${x - 26 + i * 4.7}" y2="${g - 8}" stroke="#8A7D4A" stroke-width=".9"/>`).join('') + `<rect x="${x - 34}" y="${g - 40}" width="68" height="4" fill="${STEEL}"/><rect x="${x + 2}" y="${g - 44}" width="10" height="14" rx="2" fill="#2B3E48"/>`;
+const polyStrips = (x: number, g: number) => `<rect x="${x - 30}" y="${g - 40}" width="26" height="36" fill="#151515" transform="rotate(-8 ${x - 17} ${g - 22})"/><rect x="${x + 2}" y="${g - 42}" width="26" height="38" fill="#EEF6FA" fill-opacity=".6" stroke="#8FA7B2" transform="rotate(6 ${x + 15} ${g - 23})"/>`;
+const twoBags = (x: number, g: number) => [-18, 18].map((d) => `<path d="M${x + d - 14} ${g - 46} H${x + d + 14} L${x + d + 16} ${g - 2} H${x + d - 16} Z" fill="#EEF6FA" fill-opacity=".55" stroke="#8FA7B2" stroke-width="1.3"/>`).join('');
+const mortar = (x: number, g: number) => `<path d="M${x - 26} ${g - 26} Q${x - 24} ${g} ${x} ${g} Q${x + 24} ${g} ${x + 26} ${g - 26} Z" fill="#F1EDE4" stroke="#8C8577" stroke-width="1.4"/><ellipse cx="${x}" cy="${g - 26}" rx="26" ry="5" fill="#E3DDD0" stroke="#8C8577"/><line x1="${x + 2}" y1="${g - 22}" x2="${x + 26}" y2="${g - 54}" stroke="#D8D1C2" stroke-width="7" stroke-linecap="round"/>`;
+const paperStrip = (x: number, g: number) => `<rect x="${x - 8}" y="${g - 54}" width="16" height="52" fill="#FFFFFF" stroke="#B7C3C8"/><line x1="${x - 8}" y1="${g - 14}" x2="${x + 8}" y2="${g - 14}" stroke="#56707C" stroke-dasharray="1.5 1.5"/>`;
+const hookTube = (x: number, g: number) => tube(x, g, { h: 50, w: 18 }) + `<rect x="${x - 10}" y="${g - 58}" width="20" height="9" rx="2" fill="#B5643A"/><path d="M${x} ${g - 49} v6 a3 3 0 1 0 3 3" stroke="#7E949D" stroke-width="1.4" fill="none"/>`;
+const capillary = (x: number, g: number) => `<line x1="${x - 30}" y1="${g - 10}" x2="${x + 30}" y2="${g - 40}" stroke="#9FC0CC" stroke-width="2.4" stroke-linecap="round"/><line x1="${x - 30}" y1="${g - 10}" x2="${x + 30}" y2="${g - 40}" stroke="#fff" stroke-opacity=".7" stroke-width=".8"/>`;
+const cupLid = (x: number, g: number) => `<path d="M${x - 16} ${g - 44} H${x + 16} L${x + 11} ${g} H${x - 11} Z" fill="#FAFAF6" stroke="#B7C3C8"/><rect x="${x - 18}" y="${g - 48}" width="36" height="5" rx="2" fill="#E9ECEA" stroke="#B7C3C8"/>`;
+const plasticCup = (x: number, g: number) => `<path d="M${x - 20} ${g - 36} H${x + 20} L${x + 15} ${g - 8} H${x - 15} Z" fill="#EEF6FA" fill-opacity=".6" stroke="#8FA7B2" stroke-width="1.3"/>` + [-7, 7].map((d) => `<rect x="${x + d - 2.5}" y="${g - 40}" width="5" height="40" fill="#2F3438"/>`).join('');
+const battery9 = (x: number, g: number) => `<rect x="${x - 14}" y="${g - 44}" width="28" height="44" rx="3" fill="#2B3E48"/><rect x="${x - 14}" y="${g - 26}" width="28" height="12" fill="#E9B23A"/>${T(x, g - 17, '9 V', 8, '#24363F')}<rect x="${x - 9}" y="${g - 50}" width="6" height="6" rx="1" fill="${STEEL}"/><path d="M${x + 4} ${g - 50} h6 v6 h-6 Z" fill="none" stroke="${STEEL}" stroke-width="1.6"/>`;
+const ironSpoon = (x: number, g: number) => `<line x1="${x - 34}" y1="${g - 10}" x2="${x + 4}" y2="${g - 24}" stroke="#8C969B" stroke-width="4" stroke-linecap="round"/><ellipse cx="${x + 18}" cy="${g - 28}" rx="14" ry="8" fill="#9AA3A8" stroke="#55606A" transform="rotate(-20 ${x + 18} ${g - 28})"/>`;
+const tubesStoppers = (x: number, g: number) => tubes(x, g, 2, { h: 50, w: 16 }) + [-8.5, 8.5].map((d) => `<path d="M${x + d - 6} ${g - 62} h12 l-1 8 h-10 Z" fill="#B5643A"/>`).join('');
+const ironWool = (x: number, g: number) => `<path d="M${x - 24} ${g - 4} q-6 -20 10 -26 q12 -12 26 -2 q16 6 10 24 q-8 8 -22 6 q-16 4 -24 -2 Z" fill="#8C8070" stroke="#5E5448"/>` + Array.from({ length: 8 }, (_, i) => `<path d="M${x - 18 + i * 5} ${g - 8} q4 -10 8 -2" stroke="#B5AA98" fill="none" stroke-width=".8"/>`).join('');
+const ribbons = (x: number, g: number) => [-20, 0, 20].map((d, i) => `<path d="M${x + d - 6} ${g - 50} q6 10 0 20 q-6 10 0 20" stroke="${['#D9453F', '#2E6BB8', '#E3C23A'][i]}" stroke-width="5" fill="none" stroke-linecap="round"/>`).join('');
+const glassTubeTT = (x: number, g: number) => tube(x, g, { h: 40, w: 14, level: .85, col: '#E36A6A' }) + `<rect x="${x - 8}" y="${g - 46}" width="16" height="7" rx="1.5" fill="#B5643A"/><rect x="${x - 1.2}" y="${g - 64}" width="2.4" height="30" fill="#EAF4F8" stroke="#6E8796" stroke-width=".6"/>`;
+const plasticBottle = (x: number, g: number) => `<path d="M${x - 14} ${g} V${g - 34} Q${x - 14} ${g - 42} ${x - 5} ${g - 46} V${g - 54} H${x + 5} V${g - 46} Q${x + 14} ${g - 42} ${x + 14} ${g - 34} V${g} Z" fill="#EEF6FA" fill-opacity=".6" stroke="#8FA7B2" stroke-width="1.4"/>`;
+const balloon = (x: number, g: number) => `<ellipse cx="${x}" cy="${g - 32}" rx="14" ry="18" fill="#D9453F"/><path d="M${x - 3} ${g - 14} h6 l-1 6 h-4 Z" fill="#B03030"/><path d="M${x - 6} ${g - 42} q4 -6 8 -4" stroke="#fff" stroke-width="2" fill="none" opacity=".6"/>`;
+const iceCubes = (x: number, g: number) => dish(x, g, [-14, 0, 14, -7, 7].map((d, i) => `<rect x="${x + d - 6}" y="${g - 16 - (i > 2 ? 10 : 0)}" width="12" height="11" rx="2" fill="#E8F4FA" stroke="#9FC6D6"/>`).join(''));
+const leaves = (x: number, g: number, col: string) => [-14, 12].map((d, i) => scaled(`<path d="M${x + d - 18} ${g - 24} q18 -18 36 0 q-18 18 -36 0 Z" fill="${col}" stroke="#2F5F27"/>`, x + d, g - 24, i ? .9 : 1.1)).join('');
+const liebig = (x: number, g: number) => scaled(BENCH_DIST(x, g), x, g, 1);
+function BENCH_DIST(x: number, g: number) { return distillation(x, g); }
 
 /** Every Ordinary Level item, by its id in the lab data. */
 export const ART: Record<string, Art> = {
@@ -408,7 +440,68 @@ export const ART: Record<string, Art> = {
   'ball-and-ring-apparatus': ballRing,
   'flask-with-a-narrow-tube': (x, g) => flaskNarrow(x, g),
   'horseshoe-magnet': horseshoe,
-  'two-copper-rails': rails,
+  'two-copper-rails': (x, g) => rails(x, g),
+  /* added to follow the textbook activities */
+  'crucible': crucible,
+  'glass-sheet': glassSheet,
+  'white-paper': whitePaper,
+  'anhydrous-cobalt-chloride-paper': (x, g) => litmus(x, g, ['#3D6FD8']),
+  'starch-solution': (x, g) => bottle(x, g, '#F2F2EA', 'Starch'),
+  'amylase-from-germinating-green-gram': (x, g) => bottle(x, g, '#EEF0D6', 'Amylase'),
+  'paint-brush': paintBrush,
+  'four-beakers': (x, g) => Array.from({ length: 4 }, (_, i) => beaker(x - 33 + i * 22, g, { w: 18, h: 28 })).join(''),
+  'aluminium-pieces': (x, g) => jar(x, g, '#C9D2D6', 'lumps', 'Al'),
+  'red-litmus-paper': (x, g) => litmus(x, g, ['#D9534F']),
+  'zinc-sulphate-solution': (x, g) => bottle(x, g, CLEAR, 'ZnSO₄'),
+  'conical-flask': (x, g) => conical(x, g),
+  'beehive-shelf': (x, g) => `<path d="M${x - 20} ${g} V${g - 22} Q${x} ${g - 34} ${x + 20} ${g - 22} V${g} Z" fill="#E8E2D2" stroke="#8C8577"/><rect x="${x - 4}" y="${g - 10}" width="8" height="10" fill="#B7AE98"/><circle cx="${x}" cy="${g - 28}" r="3" fill="#8C8577"/>`,
+  'five-test-tubes': (x, g) => tubes(x, g, 5, { w: 10 }),
+  'dilute-potassium-permanganate-solution': (x, g) => bottle(x, g, '#B04AA8', 'KMnO₄'),
+  'cleaned-iron-nails': (x, g) => nails(x, g - 8, 3),
+  'manganese-dioxide': (x, g) => jar(x, g, '#222222', 'powder', 'MnO₂'),
+  'two-pulleys': (x, g) => pulley(x - 18, g) + pulley(x + 18, g),
+  'three-newton-balances': (x, g) => [-20, 0, 20].map((d) => springBalance(x + d, g)).join(''),
+  'newton-balance': (x, g) => springBalance(x, g),
+  'metal-cube': metalCube,
+  'bottle-with-sand': sandBottle,
+  'nichrome-wire-coil': nichromeCoil,
+  'rheostat': rheostat,
+  'nichrome-wires-of-three-thicknesses': (x, g) => `<rect x="${x - 30}" y="${g - 50}" width="60" height="48" rx="3" fill="#F4F1EA" stroke="#B7C3C8"/>` + [1, 2.2, 3.6].map((w, i) => `<line x1="${x - 24}" y1="${g - 38 + i * 14}" x2="${x + 24}" y2="${g - 38 + i * 14}" stroke="#8C969B" stroke-width="${w}"/>`).join(''),
+  'thin-iron-wires': (x, g) => wireCoil(x, g, '#5E676C', 1),
+  'black-and-colourless-polythene-strips': polyStrips,
+  'two-clear-polythene-bags': twoBags,
+  'clayey-soil': (x, g) => jar(x, g, '#8A6A3A', 'powder', 'Clay soil', '#B08A50'),
+  'kerosene': (x, g) => bottle(x, g, '#F4E9C8', 'Kerosene'),
+  'dry-soil-and-salt-mixture': (x, g) => jar(x, g, '#8A6A3A', 'powder', 'Soil+salt', '#FFFFFF'),
+  'well-water': (x, g) => bottle(x, g, CLEAR, 'Well H₂O'),
+  'spinach-leaves': (x, g) => leaves(x, g, '#2F7A3A'),
+  'acetone': (x, g) => bottle(x, g, CLEAR, 'Acetone'),
+  'mortar-and-pestle': mortar,
+  'chromatography-paper-strip': paperStrip,
+  'boiling-tube-with-stopper-and-hook': hookTube,
+  'capillary-tube': capillary,
+  'small-beakers': (x, g) => beakers(x, g, 2),
+  'polystyrene-cup-with-lid': cupLid,
+  'citric-acid-solution': (x, g) => bottle(x, g, '#F6F2D6', 'Citric acid'),
+  'sodium-bicarbonate-solution': (x, g) => bottle(x, g, CLEAR, 'NaHCO₃'),
+  'sodium-hydroxide-solution-2-mol-dm': (x, g) => bottle(x, g, CLEAR, '2M NaOH'),
+  'hydrochloric-acid-2-mol-dm': (x, g) => bottle(x, g, CLEAR, '2M HCl'),
+  'two-torch-cells': (x, g) => cells(x, g, 2),
+  'coconut-oil': (x, g) => bottle(x, g, '#F4EBC2', 'Coconut oil'),
+  'acidified-water': (x, g) => bottle(x, g, CLEAR, 'H₂O + acid'),
+  'plastic-cup-with-two-carbon-rods': plasticCup,
+  '9-v-battery': battery9,
+  'iron-spoon': ironSpoon,
+  'boiling-tubes-and-stoppers': tubesStoppers,
+  'iron-wool': ironWool,
+  'pieces-of-ribbon': ribbons,
+  'test-tube-with-stopper-and-glass-tube': glassTubeTT,
+  'empty-plastic-bottle': plasticBottle,
+  'balloon': balloon,
+  'ice': iceCubes,
+  'two-brass-rods': (x, g) => rails(x, g, BRASS),
+  'liebig-condenser-and-distillation-flask': liebig,
+
   'light-copper-rod': copperRod,
   /* specimens */
   'dried-leaf-pieces': leafBits,
@@ -443,6 +536,7 @@ export const ART: Record<string, Art> = {
   'hydrochloric-acid': (x, g) => bottle(x, g, CLEAR, 'HCl'),
   'dilute-hydrochloric-acid': (x, g) => bottle(x, g, CLEAR, 'dil. HCl'),
   'distilled-water': washBottle,
+  'wash-bottle': washBottle,
   'sodium-chloride-solution': (x, g) => bottle(x, g, CLEAR, 'NaCl(aq)'),
   'concentrated-sodium-chloride-solution': (x, g) => bottle(x, g, CLEAR, 'conc. NaCl'),
   'sugar-solution': (x, g) => bottle(x, g, '#F2F0E4', 'Sugar'),
@@ -491,4 +585,4 @@ export const ART: Record<string, Art> = {
 };
 
 /** Bench-size drawings used by the activity runtime, built from the same pictures. */
-export const BENCH = { microscope, tuber, ribbon, sodiumOil, woodBlock, egg, key, slinky, cork, ballRing, rails, copperRod, thermometer, stopwatch, springBalance, balance, meterArt, tally, metreRule, eureka, trough, beaker, roundFlask, conical, thistle, glassPath, funnelArt, leafShape, flaskNarrow, rippleTray, distillation };
+export const BENCH = { tripodArt: tripod, microscope, tuber, ribbon, sodiumOil, woodBlock, egg, key, slinky, cork, ballRing, rails, copperRod, thermometer, stopwatch, springBalance, balance, meterArt, tally, metreRule, eureka, trough, beaker, roundFlask, conical, thistle, glassPath, funnelArt, leafShape, flaskNarrow, rippleTray, distillation };

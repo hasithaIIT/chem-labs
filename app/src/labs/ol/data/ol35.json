@@ -6,8 +6,8 @@
  "version": 1,
  "title": "Images formed by curved mirrors",
  "shortTitle": "Curved mirrors",
- "aim": "Find the nature of images formed by concave and convex mirrors, and the focal length of a concave mirror.",
- "demo": true,
+ "aim": "Find the focal length of a concave mirror and study the images formed by concave and convex mirrors.",
+ "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
  "zone": "phys",
@@ -19,28 +19,30 @@
     "heading": "Why we do it",
     "title": "Curved mirrors",
     "paras": [
-     "Concave mirrors are used in torches and make-up mirrors; convex mirrors are used on vehicles and at blind corners."
+     "Curved mirrors are used in vehicles, shops, torches and by dentists.",
+     "Your textbook finds the focal length of a concave mirror from a distant window, then uses a candle to study the images."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "A real image can be caught on a screen; a virtual image cannot. For a distant object, a concave mirror forms the image at its focal point, so the distance to the screen is the focal length."
+     "Rays from a distant object arrive parallel and a concave mirror brings them to a focus. The distance from mirror to image is then the focal length.",
+     "A real image can be caught on a screen. A virtual image is seen in the mirror but cannot be caught on a screen."
     ]
    },
    {
     "heading": "How you will do it",
     "title": "The method, step by step",
     "paras": [
-     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
      "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
     ],
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store.",
-     "Point the concave mirror at a distant window and move the screen until the image is sharp.",
-     "Move a candle closer than 15 centimetres to the concave mirror and look into it.",
+     "Turn the concave mirror towards a distant window and move the screen until the image is sharp.",
+     "Place a lighted candle about five focal lengths (75 centimetres) from the mirror and find the image on the screen.",
+     "Move the candle closer to the mirror step by step, finding the image each time.",
      "Look at the candle in the convex mirror.",
      "Answer the questions, then clear up."
     ]
@@ -52,7 +54,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "The focal length of a concave mirror, and the images formed by both kinds of mirror.",
+     "How to find the focal length of a concave mirror.",
+     "The nature of the images formed by concave and convex mirrors.",
      "Your own record of what you saw at every step, and the readings you took.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -60,6 +63,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 11, Part I (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=800",
+   "note": "Activities 5.1 to 5.3: images formed by curved mirrors, page 112–118. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 11 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -147,14 +156,14 @@
    "name": "Convex lens",
    "needed": false,
    "zone": "app",
-   "why": "Today is about mirrors; lenses are Practical 36."
+   "why": "This practical uses mirrors, not lenses."
   },
   {
    "id": "ammeter",
    "name": "Ammeter",
    "needed": false,
    "zone": "app",
-   "why": "No circuits here."
+   "why": "No electricity is involved."
   }
  ],
  "vessels": [
@@ -177,10 +186,10 @@
  ],
  "steps": [
   {
-   "title": "Point the concave mirror at a distant window and move the screen until the image is sharp",
-   "do": "Focus a distant window",
-   "why": "The image of a distant object forms at the focal point.",
-   "see": "A small, upside-down, sharp image of the window appears. The screen is 15.0 centimetres from the mirror.",
+   "title": "Turn the concave mirror towards a distant window and move the screen until the image is sharp",
+   "do": "Focus the window on the screen",
+   "why": "Distant rays are parallel.",
+   "see": "A small, upside-down image of the window forms on the screen 15.0 centimetres from the mirror.",
    "set": {
     "screen": {
      "text": "Real, inverted, diminished"
@@ -193,23 +202,37 @@
    "wrong": [],
    "read": {
     "prompt": "Focal length of the concave mirror, in centimetres",
-    "value": 15.0,
+    "value": 15,
     "unit": "cm",
-    "tol": 0.1
+    "tol": 0.5
    }
   },
   {
-   "title": "Move a candle closer than 15 centimetres to the concave mirror and look into it",
-   "do": "Bring the candle close",
-   "why": "Inside the focal point the image changes.",
-   "see": "You see a large, upright image in the mirror, but none can be caught on the screen.",
+   "title": "Place a lighted candle about five focal lengths (75 centimetres) from the mirror and find the image on the screen",
+   "do": "Candle far from the mirror",
+   "why": "A sharp image of the flame can be caught.",
+   "see": "A small, upside-down image of the flame forms on the screen.",
+   "set": {
+    "screen": {
+     "text": "Real, inverted, diminished"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Move the candle closer to the mirror step by step, finding the image each time",
+   "do": "Move the candle closer",
+   "why": "The image changes with the object distance.",
+   "see": "The image gets bigger and further away. When the candle is closer than the focal length, no image can be caught on the screen; a large upright image is seen in the mirror.",
    "set": {
     "screen": {
      "text": "No image: virtual, upright, magnified"
     }
    },
    "predict": {
-    "q": "Can this image be caught on a screen?",
+    "q": "When the candle is very close, can the image be caught on a screen?",
     "options": [
      "No",
      "Yes"
@@ -240,48 +263,51 @@
    "options": [
     "They give a wide field of view",
     "They magnify",
-    "They make real images"
+    "They form real images"
    ],
    "answer": 0,
-   "why": "The image is small, so more fits in."
+   "why": "Convex mirrors always give a small, upright image of a wide area."
   },
   {
    "q": "A real image...",
    "options": [
     "Can be caught on a screen",
     "Is always upright",
-    "Is always magnified"
+    "Is only seen in plane mirrors"
    ],
    "answer": 0,
-   "why": "Light really meets at a real image."
+   "why": "Real images are formed where rays actually meet."
   },
   {
    "q": "What was the focal length of your concave mirror?",
    "options": [
     "15.0 centimetres",
-    "30.0 centimetres",
-    "7.5 centimetres"
+    "75 centimetres",
+    "5.0 centimetres"
    ],
    "answer": 0,
-   "why": "The distance from mirror to sharp image of a distant object."
+   "why": "The image of the distant window formed 15.0 cm from the mirror."
   }
  ],
  "si": {
   "title": "වක්‍ර දර්පණ මගින් සෑදෙන ප්‍රතිබිම්බ",
   "shortTitle": "වක්‍ර දර්පණ",
-  "aim": "අවතල සහ උත්තල දර්පණ මගින් සෑදෙන ප්‍රතිබිම්බවල ස්වභාවය සහ අවතල දර්පණයක නාභි දුර සෙවීම.",
+  "aim": "අවතල දර්පණයක නාභීය දුර සොයා, අවතල සහ උත්තල දර්පණ මගින් සෑදෙන ප්‍රතිබිම්බ අධ්‍යයනය කිරීම.",
   "zoneWhere": "භෞතික විද්‍යා සහ විදුලි බංකුව",
   "zoneAt": "භෞතික විද්‍යා සහ විදුලි බංකුවේ",
   "lockText": "ප්‍රායෝගික 35 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ භෞතික විද්‍යා සහ විදුලි බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "අවතල දර්පණය දුරස්ථ ජනේලයකට යොමු කර ප්‍රතිබිම්බය පැහැදිලි වන තුරු තිරය චලනය කරන්න"
+    "title": "අවතල දර්පණය දුර ඇති ජනේලයක් දෙසට හරවා, ප්‍රතිබිම්බය පැහැදිලි වන තුරු තිරය චලනය කරන්න"
    },
    {
-    "title": "ඉටිපන්දමක් අවතල දර්පණයට සෙන්ටිමීටර 15 ට වඩා ළං කර එය තුළට බලන්න"
+    "title": "දැල්වූ ඉටිපන්දමක් දර්පණයේ සිට නාභීය දුර පහක් පමණ (සෙන්ටිමීටර 75) දුරින් තබා ප්‍රතිබිම්බය තිරය මත සොයන්න"
    },
    {
-    "title": "උත්තල දර්පණයේ ඉටිපන්දම බලන්න"
+    "title": "ඉටිපන්දම පියවරෙන් පියවර දර්පණයට ළං කරමින්, වරක් පාසා ප්‍රතිබිම්බය සොයන්න"
+   },
+   {
+    "title": "උත්තල දර්පණයේ ඉටිපන්දම දෙස බලන්න"
    }
   ],
   "clothing": {
@@ -308,29 +334,31 @@
      "heading": "අපි මෙය කරන්නේ ඇයි",
      "title": "වක්‍ර දර්පණ",
      "paras": [
-      "අවතල දර්පණ (concave mirrors) විදුලි පන්දම් සහ රූපලාවණ්‍ය දර්පණවල ද, උත්තල දර්පණ (convex mirrors) වාහනවල සහ අඳුරු හැරවුම්වල ද භාවිත වේ."
+      "වක්‍ර දර්පණ වාහන, සාප්පු, විදුලි පන්දම් සහ දන්ත වෛද්‍යවරුන් විසින් භාවිත කෙරේ.",
+      "ඔබේ පෙළපොත දුර ඇති ජනේලයකින් අවතල දර්පණයේ නාභීය දුර සොයා, ඉටිපන්දමක් භාවිතයෙන් ප්‍රතිබිම්බ අධ්‍යයනය කරයි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "තාත්වික ප්‍රතිබිම්බයක් (real image) තිරයක් මත ලබා ගත හැකිය; අතාත්වික ප්‍රතිබිම්බයක් (virtual image) ලබා ගත නොහැක. දුරස්ථ වස්තුවක් සඳහා අවතල දර්පණයක් ප්‍රතිබිම්බය එහි නාභියේ සාදන බැවින්, තිරයට ඇති දුර නාභි දුරයි (focal length)."
+      "දුර ඇති වස්තුවක කිරණ සමාන්තරව පැමිණ අවතල දර්පණයෙන් නාභියකට එකතු වේ. එවිට දර්පණයේ සිට ප්‍රතිබිම්බයට ඇති දුර නාභීය දුරයි.",
+      "තාත්වික ප්‍රතිබිම්බයක් (real image) තිරයක් මත ලබා ගත හැක. අතාත්වික ප්‍රතිබිම්බයක් (virtual image) දර්පණයේ පෙනුනද තිරයකට ගත නොහැක."
      ]
     },
     {
      "heading": "ඔබ මෙය කරන්නේ කෙසේද",
      "title": "ක්‍රමය, පියවරෙන් පියවර",
      "paras": [
-      "පාසලේදී සාමාන්‍යයෙන් මෙය ඔබේ ගුරුවරයා ආදර්ශනයක් (demonstration) ලෙස පෙන්වයි. මෙහිදී ඔබට සෑම පියවරක්ම තනිවම කළ හැකිය.",
       "ඔබ වැඩ කරන අතරතුර සෑම පියවරක්ම බංකුව අසල ලැයිස්තුගත කර ඇත. බොහෝ පියවරවලට පෙර, සිදුවන්නේ කුමක්දැයි අනාවැකි කීමට (predict) ඔබෙන් අසනු ඇත."
      ],
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "අවතල දර්පණය දුරස්ථ ජනේලයකට යොමු කර ප්‍රතිබිම්බය පැහැදිලි වන තුරු තිරය චලනය කරන්න.",
-      "ඉටිපන්දමක් අවතල දර්පණයට සෙන්ටිමීටර 15 ට වඩා ළං කර එය තුළට බලන්න.",
-      "උත්තල දර්පණයේ ඉටිපන්දම බලන්න.",
+      "අවතල දර්පණය දුර ඇති ජනේලයක් දෙසට හරවා, ප්‍රතිබිම්බය පැහැදිලි වන තුරු තිරය චලනය කරන්න.",
+      "දැල්වූ ඉටිපන්දමක් දර්පණයේ සිට නාභීය දුර පහක් පමණ (සෙන්ටිමීටර 75) දුරින් තබා ප්‍රතිබිම්බය තිරය මත සොයන්න.",
+      "ඉටිපන්දම පියවරෙන් පියවර දර්පණයට ළං කරමින්, වරක් පාසා ප්‍රතිබිම්බය සොයන්න.",
+      "උත්තල දර්පණයේ ඉටිපන්දම දෙස බලන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -341,7 +369,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "අවතල දර්පණයක නාභි දුර සහ දර්පණ වර්ග දෙකෙන්ම සෑදෙන ප්‍රතිබිම්බ.",
+      "අවතල දර්පණයක නාභීය දුර සොයන ආකාරය.",
+      "අවතල සහ උත්තල දර්පණ මගින් සෑදෙන ප්‍රතිබිම්බවල ස්වභාවය.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක් සහ ඔබ ගත් පාඨාංක (readings).",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

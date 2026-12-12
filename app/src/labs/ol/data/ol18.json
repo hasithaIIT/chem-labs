@@ -5,9 +5,9 @@
  "area": "Physics",
  "version": 1,
  "title": "Finding the resultant of two forces",
- "shortTitle": "Resultant of forces",
- "aim": "Find the resultant of two forces acting along the same line, in the same and in opposite directions.",
- "demo": true,
+ "shortTitle": "Resultant of two forces",
+ "aim": "Use a trolley, two pulleys and three Newton balances to find the resultant of two forces acting along the same line.",
+ "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
  "zone": "phys",
@@ -17,30 +17,31 @@
   "pages": [
    {
     "heading": "Why we do it",
-    "title": "Resultant of forces",
+    "title": "Resultant of two forces",
     "paras": [
-     "Most objects have several forces on them at once. The single force with the same effect, the resultant, decides how they move."
+     "When two forces act on a body along the same line, their combined effect is a single force called the resultant.",
+     "The textbook finds it with a trolley held by balance A and pulled by balances B and C."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "Two balances pull a ring one way while a third balance holds it still. The third balance shows the force needed to balance the other two, which equals their resultant."
+     "Balance A holds the trolley still, so it reads the force needed to balance the resultant of B and C.",
+     "Forces in the same direction add up. Forces in opposite directions subtract, and the resultant acts towards the bigger force."
     ]
    },
    {
     "heading": "How you will do it",
     "title": "The method, step by step",
     "paras": [
-     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
      "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
     ],
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store.",
-     "Pull the ring with balances A (3 newtons) and B (2 newtons) in the same direction, and read balance C holding it still.",
-     "Now pull A and B in opposite directions, and read C holding the ring still.",
+     "Fix the trolley to the wall through balance A, then pull the ring with balances B (3 newtons) and C (2 newtons) in the same direction over the pulleys.",
+     "Now pull B (3 newtons) and C (2 newtons) in opposite directions.",
      "Answer the questions, then clear up."
     ]
    },
@@ -51,7 +52,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "Forces in the same direction add; forces in opposite directions subtract.",
+     "How to find the resultant of two collinear forces.",
+     "That a body is in equilibrium when the resultant force on it is zero.",
      "Your own record of what you saw at every step, and the readings you took.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -59,6 +61,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 10, Part I (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=844",
+   "note": "Activities 1 and 2: resultant of two collinear forces, page 158–161. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 10 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -106,8 +114,15 @@
  ],
  "equipment": [
   {
-   "id": "three-spring-balances",
-   "name": "Three spring balances",
+   "id": "trolley",
+   "name": "Trolley",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "two-pulleys",
+   "name": "Two pulleys",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -120,8 +135,15 @@
    "why": ""
   },
   {
-   "id": "board-with-pins",
-   "name": "Board with pins",
+   "id": "three-newton-balances",
+   "name": "Three Newton balances",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "metre-rule",
+   "name": "Metre rule",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -131,21 +153,14 @@
    "name": "Stopwatch",
    "needed": false,
    "zone": "app",
-   "why": "Nothing is timed."
-  },
-  {
-   "id": "metre-rule",
-   "name": "Metre rule",
-   "needed": false,
-   "zone": "app",
-   "why": "You read forces, not lengths."
+   "why": "Nothing is timed. The trolley is kept at rest."
   }
  ],
  "vessels": [
   {
    "id": "a",
    "kind": "springbal",
-   "label": "Balance A",
+   "label": "Balance A (to the wall)",
    "props": {
     "text": "0 N"
    }
@@ -169,61 +184,61 @@
  ],
  "steps": [
   {
-   "title": "Pull the ring with balances A (3 newtons) and B (2 newtons) in the same direction, and read balance C holding it still",
-   "do": "Pull A and B the same way, then read C",
-   "why": "C balances the resultant of A and B.",
-   "see": "Balance C reads 5 newtons.",
+   "title": "Fix the trolley to the wall through balance A, then pull the ring with balances B (3 newtons) and C (2 newtons) in the same direction over the pulleys",
+   "do": "Pull B and C the same way",
+   "why": "A shows the force that balances B and C together.",
+   "see": "Balance A reads 5 newtons.",
    "set": {
-    "a": {
+    "b": {
      "text": "3 N"
     },
-    "b": {
+    "c": {
      "text": "2 N"
     },
-    "c": {
+    "a": {
      "text": "5 N"
     }
    },
    "predict": {
-    "q": "What will balance C read?",
+    "q": "What will balance A read?",
     "options": [
      "5 newtons",
      "1 newton",
-     "6 newtons"
+     "3 newtons"
     ],
     "answer": 0
    },
    "wrong": [],
    "read": {
-    "prompt": "Reading on balance C, in newtons",
+    "prompt": "Reading on balance A, in newtons",
     "value": 5,
     "unit": "N",
-    "tol": 0.05
+    "tol": 0
    }
   },
   {
-   "title": "Now pull A and B in opposite directions, and read C holding the ring still",
-   "do": "Pull A and B in opposite directions, then read C",
-   "why": "The forces partly cancel.",
-   "see": "Balance C reads 1 newton, on the side of B.",
+   "title": "Now pull B (3 newtons) and C (2 newtons) in opposite directions",
+   "do": "Pull B and C opposite ways",
+   "why": "Opposite forces partly cancel.",
+   "see": "Balance A reads 1 newton, holding the trolley against the bigger force.",
    "set": {
-    "c": {
+    "a": {
      "text": "1 N"
     }
    },
    "predict": null,
    "wrong": [],
    "read": {
-    "prompt": "Reading on balance C, in newtons",
+    "prompt": "Reading on balance A, in newtons",
     "value": 1,
     "unit": "N",
-    "tol": 0.05
+    "tol": 0
    }
   }
  ],
  "questions": [
   {
-   "q": "3 newtons and 2 newtons acting in the same direction have a resultant of...",
+   "q": "3 newtons and 2 newtons in the same direction have a resultant of...",
    "options": [
     "5 newtons",
     "1 newton",
@@ -237,35 +252,35 @@
    "options": [
     "1 newton towards the 3 newton force",
     "5 newtons",
-    "1 newton towards the 2 newton force"
+    "Zero"
    ],
    "answer": 0,
-   "why": "They subtract, and the resultant acts in the direction of the larger force."
+   "why": "Opposite forces subtract; the resultant is towards the bigger one."
   },
   {
-   "q": "If two equal forces act in opposite directions, the resultant is...",
+   "q": "Two equal forces act on a body in opposite directions along the same line. The body is...",
    "options": [
-    "Zero",
-    "Double",
-    "Half"
+    "In equilibrium",
+    "Accelerating",
+    "Moving in a circle"
    ],
    "answer": 0,
-   "why": "They cancel, so the object stays still or moves steadily."
+   "why": "The resultant is zero, so the body stays at rest."
   }
  ],
  "si": {
   "title": "බල දෙකක සම්ප්‍රයුක්තය සෙවීම",
-  "shortTitle": "බලවල සම්ප්‍රයුක්තය",
-  "aim": "එකම රේඛාවක එකම දිශාවට සහ ප්‍රතිවිරුද්ධ දිශාවලට ක්‍රියා කරන බල දෙකක සම්ප්‍රයුක්තය සෙවීම.",
+  "shortTitle": "බල දෙකක සම්ප්‍රයුක්තය",
+  "aim": "ට්‍රොලියක්, කප්පි දෙකක් සහ නිව්ටන් තුලා තුනක් භාවිතයෙන් එකම රේඛාවේ ක්‍රියා කරන බල දෙකක සම්ප්‍රයුක්තය (resultant) සෙවීම.",
   "zoneWhere": "භෞතික විද්‍යා සහ විදුලි බංකුව",
   "zoneAt": "භෞතික විද්‍යා සහ විදුලි බංකුවේ",
   "lockText": "ප්‍රායෝගික 18 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ භෞතික විද්‍යා සහ විදුලි බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "A (නිව්ටන් 3) සහ B (නිව්ටන් 2) තරාදිවලින් වළල්ල එකම දිශාවට අදින්න, එය නිසලව තබා ගන්නා C තරාදිය කියවන්න"
+    "title": "ට්‍රොලිය A තුලාව හරහා බිත්තියට සවි කර, B (නිව්ටන් 3) සහ C (නිව්ටන් 2) තුලාවලින් කප්පි හරහා එකම දිශාවට මුද්ද අදින්න"
    },
    {
-    "title": "දැන් A සහ B ප්‍රතිවිරුද්ධ දිශාවලට ඇද, වළල්ල නිසලව තබා ගන්නා C කියවන්න"
+    "title": "දැන් B (නිව්ටන් 3) සහ C (නිව්ටන් 2) ප්‍රතිවිරුද්ධ දිශාවලට අදින්න"
    }
   ],
   "clothing": {
@@ -290,30 +305,31 @@
    "pages": [
     {
      "heading": "අපි මෙය කරන්නේ ඇයි",
-     "title": "බලවල සම්ප්‍රයුක්තය",
+     "title": "බල දෙකක සම්ප්‍රයුක්තය",
      "paras": [
-      "බොහෝ වස්තූන් මත එකවර බල කිහිපයක් ක්‍රියා කරයි. එම බලපෑමම ඇති තනි බලය, එනම් සම්ප්‍රයුක්තය (resultant), ඒවා චලනය වන ආකාරය තීරණය කරයි."
+      "වස්තුවක් මත එකම රේඛාවේ බල දෙකක් ක්‍රියා කරන විට, ඒවායේ එකතු වූ බලපෑම සම්ප්‍රයුක්ත බලය නම් තනි බලයකි.",
+      "පෙළපොත එය A තුලාවෙන් අල්ලා B සහ C තුලාවලින් අදින ට්‍රොලියකින් සොයයි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "දුනු තරාදි දෙකක් වළල්ලක් එක් දිශාවකට අදින අතර තුන්වන තරාදියක් එය නිසලව තබා ගනී. අනෙක් දෙක සමතුලිත කිරීමට අවශ්‍ය බලය තුන්වන තරාදිය පෙන්වයි, එය ඒවායේ සම්ප්‍රයුක්තයට සමාන වේ."
+      "A තුලාව ට්‍රොලිය නිශ්චලව තබයි; එබැවින් B සහ C හි සම්ප්‍රයුක්තය තුලනය කිරීමට අවශ්‍ය බලය එය පෙන්වයි.",
+      "එකම දිශාවේ බල එකතු වේ. ප්‍රතිවිරුද්ධ දිශාවල බල අඩු වී, සම්ප්‍රයුක්තය විශාල බලයේ දිශාවට ක්‍රියා කරයි."
      ]
     },
     {
      "heading": "ඔබ මෙය කරන්නේ කෙසේද",
      "title": "ක්‍රමය, පියවරෙන් පියවර",
      "paras": [
-      "පාසලේදී සාමාන්‍යයෙන් මෙය ඔබේ ගුරුවරයා ආදර්ශනයක් (demonstration) ලෙස පෙන්වයි. මෙහිදී ඔබට සෑම පියවරක්ම තනිවම කළ හැකිය.",
       "ඔබ වැඩ කරන අතරතුර සෑම පියවරක්ම බංකුව අසල ලැයිස්තුගත කර ඇත. බොහෝ පියවරවලට පෙර, සිදුවන්නේ කුමක්දැයි අනාවැකි කීමට (predict) ඔබෙන් අසනු ඇත."
      ],
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "A (නිව්ටන් 3) සහ B (නිව්ටන් 2) තරාදිවලින් වළල්ල එකම දිශාවට අදින්න, එය නිසලව තබා ගන්නා C තරාදිය කියවන්න.",
-      "දැන් A සහ B ප්‍රතිවිරුද්ධ දිශාවලට ඇද, වළල්ල නිසලව තබා ගන්නා C කියවන්න.",
+      "ට්‍රොලිය A තුලාව හරහා බිත්තියට සවි කර, B (නිව්ටන් 3) සහ C (නිව්ටන් 2) තුලාවලින් කප්පි හරහා එකම දිශාවට මුද්ද අදින්න.",
+      "දැන් B (නිව්ටන් 3) සහ C (නිව්ටන් 2) ප්‍රතිවිරුද්ධ දිශාවලට අදින්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -324,7 +340,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "එකම දිශාවට ඇති බල එකතු වේ; ප්‍රතිවිරුද්ධ දිශාවලට ඇති බල අඩු වේ.",
+      "එක රේඛීය බල දෙකක සම්ප්‍රයුක්තය සොයන ආකාරය.",
+      "වස්තුවක් මත සම්ප්‍රයුක්ත බලය ශුන්‍ය වූ විට එය සමතුලිතතාවයේ පවතින බව.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක් සහ ඔබ ගත් පාඨාංක (readings).",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

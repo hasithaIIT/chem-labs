@@ -5,29 +5,30 @@
  "area": "Biology",
  "version": 1,
  "title": "Showing that carbon dioxide, light and chlorophyll are needed for photosynthesis",
- "shortTitle": "Needs of photosynthesis",
- "aim": "Use destarched plants to show that carbon dioxide, light and chlorophyll are all needed for photosynthesis.",
+ "shortTitle": "Light, carbon dioxide and chlorophyll",
+ "aim": "Starch-test leaves from a destarched plant to show that light, carbon dioxide and chlorophyll are needed for photosynthesis.",
  "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
- "zone": "bench",
- "zoneName": "My bench",
- "zoneWhere": "your bench",
+ "zone": "bio",
+ "zoneName": "Microscope and biology bench",
+ "zoneWhere": "the microscope and biology bench",
  "briefing": {
   "pages": [
    {
     "heading": "Why we do it",
-    "title": "Needs of photosynthesis",
+    "title": "Light, carbon dioxide and chlorophyll",
     "paras": [
-     "Each experiment removes one need and shows the plant cannot make starch without it. This is how scientists test what a process depends on."
+     "Green plants make starch by photosynthesis. These activities test which conditions are needed.",
+     "Each test leaf is compared with a control leaf that differs in only one way."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "The plant is first kept in the dark for two days so its leaves have no starch. Then one leaf has part covered (no light), one variegated leaf has parts without chlorophyll, and one leaf is sealed in a flask with potassium hydroxide, which absorbs carbon dioxide.",
-     "After a few hours of light, each leaf is tested for starch."
+     "The plant is kept in the dark for 48 hours first, so the leaves have no starch. Any starch found later was made during the experiment.",
+     "After the starch test, dark purple or blue shows starch; no colour change (the brown of iodine) shows none. Potassium hydroxide absorbs carbon dioxide."
     ]
    },
    {
@@ -39,9 +40,10 @@
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Keep the plant in the dark for 48 hours.",
-     "Clip black paper over part of one leaf, seal another leaf in the flask with potassium hydroxide, and put the plant in sunlight for six hours.",
-     "Test the variegated leaf, the covered leaf and the leaf from the flask for starch.",
+     "Keep the potted plant in the dark for 48 hours.",
+     "Cover part of leaf A with black polythene and part of leaf B with colourless polythene.",
+     "Put leaf D into a bag with potassium hydroxide and leaf C into a bag with water, and seal them.",
+     "Keep the plant in sunlight for 3 to 5 hours, then do the starch test on leaves A, B, C, D and a variegated leaf.",
      "Answer the questions, then clear up."
     ]
    },
@@ -52,7 +54,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "Three starch-test results, each showing one thing photosynthesis needs.",
+     "Evidence that light, carbon dioxide and chlorophyll are needed for photosynthesis.",
+     "Why every test needs a control.",
      "Your own record of what you saw at every step.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -60,6 +63,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 11, Part I (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=800",
+   "note": "Activities 2.3 to 2.5: light, carbon dioxide and chlorophyll, page 24–26. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 11 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -71,9 +80,9 @@
   "entry",
   "app",
   "chem",
-  "bench"
+  "bio"
  ],
- "lockText": "Not needed for Practical 25. Everything you need is in the stores and at your bench.",
+ "lockText": "Not needed for Practical 25. Everything you need is in the stores and at the microscope and biology bench.",
  "clothing": [
   {
    "id": "coat",
@@ -90,8 +99,8 @@
   {
    "id": "gloves",
    "name": "Disposable gloves",
-   "needed": false,
-   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+   "needed": true,
+   "why": "Gloves protect your hands from harmful chemicals."
   },
   {
    "id": "ears",
@@ -102,15 +111,15 @@
  ],
  "equipment": [
   {
-   "id": "black-paper-and-clips",
-   "name": "Black paper and clips",
+   "id": "black-and-colourless-polythene-strips",
+   "name": "Black and colourless polythene strips",
    "needed": true,
    "zone": "app",
    "why": ""
   },
   {
-   "id": "conical-flask-with-split-cork",
-   "name": "Conical flask with split cork",
+   "id": "two-clear-polythene-bags",
+   "name": "Two clear polythene bags",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -158,6 +167,13 @@
    "why": ""
   },
   {
+   "id": "water",
+   "name": "Water",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
    "id": "alcohol-ethanol",
    "name": "Alcohol (ethanol)",
    "needed": true,
@@ -172,21 +188,54 @@
    "why": ""
   },
   {
-   "id": "hydrochloric-acid",
-   "name": "Hydrochloric acid",
-   "needed": false,
-   "zone": "chem",
-   "why": "Not used."
-  },
-  {
    "id": "microscope",
    "name": "Microscope",
    "needed": false,
    "zone": "app",
-   "why": "The colour pattern is seen by eye."
+   "why": "The starch test is seen with the naked eye."
+  },
+  {
+   "id": "hydrochloric-acid",
+   "name": "Hydrochloric acid",
+   "needed": false,
+   "zone": "chem",
+   "why": "Not part of the starch test."
   }
  ],
  "vessels": [
+  {
+   "id": "la",
+   "kind": "leaf",
+   "label": "A: black polythene",
+   "props": {
+    "colour": "#4E9A3E"
+   }
+  },
+  {
+   "id": "lb",
+   "kind": "leaf",
+   "label": "B: clear polythene",
+   "props": {
+    "colour": "#4E9A3E"
+   }
+  },
+  {
+   "id": "lc",
+   "kind": "leafbag",
+   "label": "C: bag with water",
+   "props": {
+    "colour": "#4E9A3E"
+   }
+  },
+  {
+   "id": "ld",
+   "kind": "leafbag",
+   "label": "D: bag with KOH",
+   "props": {
+    "colour": "#4E9A3E",
+    "koh": true
+   }
+  },
   {
    "id": "var",
    "kind": "leaf",
@@ -195,76 +244,76 @@
     "colour": "#4E9A3E",
     "pattern": "variegated"
    }
-  },
-  {
-   "id": "cov",
-   "kind": "leaf",
-   "label": "Partly covered leaf",
-   "props": {
-    "colour": "#4E9A3E",
-    "pattern": "covered"
-   }
-  },
-  {
-   "id": "koh",
-   "kind": "leafflask",
-   "label": "Leaf in flask",
-   "props": {
-    "colour": "#4E9A3E"
-   }
   }
  ],
  "steps": [
   {
-   "title": "Keep the plant in the dark for 48 hours",
+   "title": "Keep the potted plant in the dark for 48 hours",
    "do": "Destarch the plant",
-   "why": "Any starch found later must have been made during the experiment.",
-   "see": "A test leaf now shows no blue-black with iodine.",
-   "set": {},
-   "predict": null,
-   "wrong": [
-    {
-     "label": "Skip destarching and start straight away",
-     "text": "Plant not destarched",
-     "why": "Leaves would already contain starch from before, so the results would mean nothing."
-    }
-   ],
-   "read": null
-  },
-  {
-   "title": "Clip black paper over part of one leaf, seal another leaf in the flask with potassium hydroxide, and put the plant in sunlight for six hours",
-   "do": "Set up and leave in sunlight",
-   "why": "Each leaf lacks one thing.",
-   "see": "The plant has been in bright light all morning.",
+   "why": "Removes the starch already stored in the leaves.",
+   "see": "The leaves now contain no starch.",
    "set": {},
    "predict": null,
    "wrong": [],
    "read": null
   },
   {
-   "title": "Test the variegated leaf, the covered leaf and the leaf from the flask for starch",
-   "do": "Test all three leaves with iodine",
-   "why": "Remove chlorophyll first, as in Practical 24.",
-   "see": "Variegated leaf: only the green parts turn blue-black. Covered leaf: the covered part stays yellow-brown. Leaf from the flask: no blue-black at all.",
+   "title": "Cover part of leaf A with black polythene and part of leaf B with colourless polythene",
+   "do": "Cover leaves A and B",
+   "why": "Leaf B is the control: covered, but still in light.",
+   "see": "Both leaves are partly covered.",
    "set": {
-    "var": {
-     "colour": "#1F2340",
-     "pattern": "variegated-tested"
+    "la": {
+     "pattern": "covered"
     },
-    "cov": {
+    "lb": {
+     "pattern": "clear"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Put leaf D into a bag with potassium hydroxide and leaf C into a bag with water, and seal them",
+   "do": "Bag leaves C and D",
+   "why": "Leaf C is the control for leaf D.",
+   "see": "Both bags are airtight around the leaves.",
+   "set": {},
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Keep the plant in sunlight for 3 to 5 hours, then do the starch test on leaves A, B, C, D and a variegated leaf",
+   "do": "Light, then test every leaf",
+   "why": "The starch test shows where photosynthesis happened.",
+   "see": "A: the covered part shows no colour change. B: the covered part turns dark purple or blue. D: no colour change. C: dark purple or blue. Variegated leaf: only the green parts turn dark purple or blue.",
+   "set": {
+    "la": {
      "colour": "#1F2340",
      "pattern": "covered-tested"
     },
-    "koh": {
+    "lb": {
+     "colour": "#1F2340"
+    },
+    "lc": {
+     "colour": "#1F2340"
+    },
+    "ld": {
      "colour": "#D8B45A"
+    },
+    "var": {
+     "colour": "#1F2340",
+     "pattern": "variegated-tested"
     }
    },
    "predict": {
-    "q": "Which part of the covered leaf will turn blue-black?",
+    "q": "What will the covered part of leaf A show?",
     "options": [
-     "The part that got light",
-     "The covered part",
-     "All of it"
+     "No colour change",
+     "Dark purple or blue",
+     "Bright green"
     ],
     "answer": 0
    },
@@ -274,52 +323,55 @@
  ],
  "questions": [
   {
-   "q": "What did the variegated leaf show?",
+   "q": "What did leaf A show?",
    "options": [
-    "Chlorophyll is needed",
-    "Light is needed",
-    "Carbon dioxide is needed"
+    "Light is needed for photosynthesis",
+    "Carbon dioxide is needed",
+    "Water is needed"
    ],
    "answer": 0,
-   "why": "Only green parts made starch."
+   "why": "The part kept from light made no starch."
   },
   {
-   "q": "Why was potassium hydroxide put in the flask?",
+   "q": "Why was potassium hydroxide put in the bag with leaf D?",
    "options": [
     "To absorb carbon dioxide",
-    "To give oxygen",
+    "To give the leaf water",
     "To kill the leaf"
    ],
    "answer": 0,
-   "why": "With no carbon dioxide, no starch was made."
+   "why": "Without carbon dioxide, leaf D made no starch."
   },
   {
-   "q": "Why destarch the plant first?",
+   "q": "Why was the plant kept in the dark for 48 hours first?",
    "options": [
     "So any starch found was made during the experiment",
     "To make it grow",
-    "To remove chlorophyll"
+    "To kill germs"
    ],
    "answer": 0,
-   "why": "Otherwise old starch would confuse the results."
+   "why": "Destarching removes the starch already in the leaves."
   }
  ],
  "si": {
-  "title": "ප්‍රභාසංශ්ලේෂණයට කාබන් ඩයොක්සයිඩ්, ආලෝකය සහ හරිතප්‍රදය අවශ්‍ය බව පෙන්වීම",
-  "shortTitle": "ප්‍රභාසංශ්ලේෂණයේ අවශ්‍යතා",
-  "aim": "පිෂ්ට රහිත කළ ශාක භාවිතයෙන් ප්‍රභාසංශ්ලේෂණයට කාබන් ඩයොක්සයිඩ්, ආලෝකය සහ හරිතප්‍රදය අවශ්‍ය බව පෙන්වීම.",
-  "zoneWhere": "ඔබේ බංකුව",
-  "zoneAt": "ඔබේ බංකුවේ",
-  "lockText": "ප්‍රායෝගික 25 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ ඔබේ බංකුවේ ඇත.",
+  "title": "ප්‍රභාසංස්ලේෂණයට කාබන් ඩයොක්සයිඩ්, ආලෝකය සහ හරිතප්‍රද අවශ්‍ය බව පෙන්වීම",
+  "shortTitle": "ආලෝකය, කාබන් ඩයොක්සයිඩ් සහ හරිතප්‍රද",
+  "aim": "පිෂ්ටය ඉවත් කළ ශාකයක කොළ පිෂ්ට පරීක්ෂාවට ලක් කර ප්‍රභාසංස්ලේෂණයට ආලෝකය, කාබන් ඩයොක්සයිඩ් සහ හරිතප්‍රද (chlorophyll) අවශ්‍ය බව පෙන්වීම.",
+  "zoneWhere": "අන්වීක්ෂ සහ ජීව විද්‍යා බංකුව",
+  "zoneAt": "අන්වීක්ෂ සහ ජීව විද්‍යා බංකුවේ",
+  "lockText": "ප්‍රායෝගික 25 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ අන්වීක්ෂ සහ ජීව විද්‍යා බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "ශාකය පැය 48 ක් අඳුරේ තබන්න"
+    "title": "පෝච්චියේ ශාකය පැය 48ක් අඳුරේ තබන්න"
    },
    {
-    "title": "එක් පත්‍රයක කොටසක් කළු කඩදාසියෙන් වසා, තවත් පත්‍රයක් පොටෑසියම් හයිඩ්‍රොක්සයිඩ් සහිත ප්ලාස්කුවේ මුද්‍රා කර, ශාකය පැය හයක් හිරු එළියේ තබන්න"
+    "title": "A කොළයේ කොටසක් කළු පොලිතීන් වලින් ද B කොළයේ කොටසක් අවර්ණ පොලිතීන් වලින් ද ආවරණය කරන්න"
    },
    {
-    "title": "විචිත්‍ර වර්ණ පත්‍රය, වසා තිබූ පත්‍රය සහ ප්ලාස්කුවේ පත්‍රය පිෂ්ටය සඳහා පරීක්ෂා කරන්න"
+    "title": "D කොළය පොටෑසියම් හයිඩ්‍රොක්සයිඩ් සහිත බෑගයකට ද C කොළය ජලය සහිත බෑගයකට ද දමා වසන්න"
+   },
+   {
+    "title": "ශාකය පැය 3-5ක් හිරු එළියේ තබා, A, B, C, D සහ විචිත්‍ර වර්ණ කොළයක් පිෂ්ට පරීක්ෂාවට ලක් කරන්න"
    }
   ],
   "clothing": {
@@ -333,7 +385,7 @@
    },
    "gloves": {
     "name": "එක්වර භාවිත අත්වැසුම් (disposable gloves)",
-    "why": "මෙම ප්‍රායෝගිකයේ හානිකර රසායනික හෝ තාපය භාවිත නොවන බැවින් ඒවා අවශ්‍ය නැත."
+    "why": "හානිකර රසායනිකවලින් අත්වැසුම් ඔබේ අත් ආරක්ෂා කරයි."
    },
    "ears": {
     "name": "කන් ආරක්ෂක (ear defenders)",
@@ -344,17 +396,18 @@
    "pages": [
     {
      "heading": "අපි මෙය කරන්නේ ඇයි",
-     "title": "ප්‍රභාසංශ්ලේෂණයේ අවශ්‍යතා",
+     "title": "ආලෝකය, කාබන් ඩයොක්සයිඩ් සහ හරිතප්‍රද",
      "paras": [
-      "සෑම පරීක්ෂණයක්ම එක් අවශ්‍යතාවක් ඉවත් කර, එය නොමැතිව ශාකයට පිෂ්ටය සෑදිය නොහැකි බව පෙන්වයි. ක්‍රියාවලියක් රඳා පවතින්නේ කුමක් මතද යන්න විද්‍යාඥයන් පරීක්ෂා කරන්නේ මේ ආකාරයටයි."
+      "හරිත ශාක ප්‍රභාසංස්ලේෂණයෙන් පිෂ්ටය සාදයි. මෙම ක්‍රියාකාරකම් අවශ්‍ය තත්ත්ව පරීක්ෂා කරයි.",
+      "සෑම පරීක්ෂණ කොළයක්ම එක් ආකාරයකින් පමණක් වෙනස් වන පාලන (control) කොළයක් සමඟ සංසන්දනය කෙරේ."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "පත්‍රවල පිෂ්ටය නොමැති වන පරිදි ශාකය පළමුව දින දෙකක් අඳුරේ තබනු ලැබේ (destarched). ඉන්පසු එක් පත්‍රයක කොටසක් වසා (ආලෝකය නැත), විචිත්‍ර වර්ණ පත්‍රයක (variegated leaf) හරිතප්‍රදය නැති කොටස් ඇත, සහ කාබන් ඩයොක්සයිඩ් අවශෝෂණය කරන පොටෑසියම් හයිඩ්‍රොක්සයිඩ් සහිත ප්ලාස්කුවක එක් පත්‍රයක් මුද්‍රා කර ඇත.",
-      "පැය කිහිපයක ආලෝකයෙන් පසු, සෑම පත්‍රයක්ම පිෂ්ටය සඳහා පරීක්ෂා කෙරේ."
+      "පළමුව ශාකය පැය 48ක් අඳුරේ තබයි; එවිට කොළවල පිෂ්ටය නැත. පසුව සොයාගන්නා ඕනෑම පිෂ්ටයක් පරීක්ෂණය අතරතුර සෑදූ එකකි.",
+      "පිෂ්ට පරීක්ෂාවෙන් පසු තද දම් හෝ නිල් පාට පිෂ්ටය පෙන්වයි; පාට වෙනසක් නොමැති වීම (අයඩින්වල දුඹුරු) පිෂ්ටය නැති බව පෙන්වයි. පොටෑසියම් හයිඩ්‍රොක්සයිඩ් කාබන් ඩයොක්සයිඩ් අවශෝෂණය කරයි."
      ]
     },
     {
@@ -366,9 +419,10 @@
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "ශාකය පැය 48 ක් අඳුරේ තබන්න.",
-      "එක් පත්‍රයක කොටසක් කළු කඩදාසියෙන් වසා, තවත් පත්‍රයක් පොටෑසියම් හයිඩ්‍රොක්සයිඩ් සහිත ප්ලාස්කුවේ මුද්‍රා කර, ශාකය පැය හයක් හිරු එළියේ තබන්න.",
-      "විචිත්‍ර වර්ණ පත්‍රය, වසා තිබූ පත්‍රය සහ ප්ලාස්කුවේ පත්‍රය පිෂ්ටය සඳහා පරීක්ෂා කරන්න.",
+      "පෝච්චියේ ශාකය පැය 48ක් අඳුරේ තබන්න.",
+      "A කොළයේ කොටසක් කළු පොලිතීන් වලින් ද B කොළයේ කොටසක් අවර්ණ පොලිතීන් වලින් ද ආවරණය කරන්න.",
+      "D කොළය පොටෑසියම් හයිඩ්‍රොක්සයිඩ් සහිත බෑගයකට ද C කොළය ජලය සහිත බෑගයකට ද දමා වසන්න.",
+      "ශාකය පැය 3-5ක් හිරු එළියේ තබා, A, B, C, D සහ විචිත්‍ර වර්ණ කොළයක් පිෂ්ට පරීක්ෂාවට ලක් කරන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -379,7 +433,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "පිෂ්ට පරීක්ෂණ ප්‍රතිඵල තුනක්, එක් එක් ප්‍රතිඵලයෙන් ප්‍රභාසංශ්ලේෂණයට අවශ්‍ය එක් දෙයක් පෙන්වයි.",
+      "ප්‍රභාසංස්ලේෂණයට ආලෝකය, කාබන් ඩයොක්සයිඩ් සහ හරිතප්‍රද අවශ්‍ය බවට සාක්ෂි.",
+      "සෑම පරීක්ෂණයකටම පාලනයක් අවශ්‍ය වන්නේ ඇයි.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක්.",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

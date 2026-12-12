@@ -6,28 +6,29 @@
  "version": 1,
  "title": "Preparing and testing hydrogen gas",
  "shortTitle": "Hydrogen gas",
- "aim": "Prepare hydrogen from zinc and dilute acid, collect it over water, and test it.",
+ "aim": "Prepare hydrogen from zinc and dilute hydrochloric acid, collect it over water and test it with a lighted splint.",
  "demo": true,
  "runtime": "activity-v1",
  "room": "ol",
- "zone": "bench",
- "zoneName": "My bench",
- "zoneWhere": "your bench",
+ "zone": "fume",
+ "zoneName": "Fume cupboard",
+ "zoneWhere": "the fume cupboard",
  "briefing": {
   "pages": [
    {
     "heading": "Why we do it",
     "title": "Hydrogen gas",
     "paras": [
-     "Hydrogen is the lightest gas and burns cleanly. Preparing it shows how gases are made and collected in the school laboratory."
+     "Hydrogen is the lightest gas. It is made in the laboratory from a metal and a dilute acid.",
+     "This practical follows Figure 16.2 in your textbook: a conical flask, thistle funnel, delivery tube, trough and beehive shelf."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "Zinc reacts with dilute hydrochloric acid: Zn + 2HCl → ZnCl₂ + H₂. Hydrogen is almost insoluble in water, so it is collected by displacing water from upturned tubes.",
-     "The first bubbles are air pushed out of the flask, so the first tube is thrown away. A mixture of hydrogen and air explodes if lit, so flames are kept away from the flask."
+     "Zinc reacts with dilute hydrochloric acid: Zn + 2HCl → ZnCl₂ + H₂.",
+     "Hydrogen is only slightly soluble in water, so it is collected by pushing water out of upturned test tubes (downward displacement of water). It burns with a squeaky pop."
     ]
    },
    {
@@ -40,9 +41,9 @@
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Put zinc granules in the flask and add dilute acid through the thistle funnel.",
-     "Collect gas in upturned tubes full of water.",
-     "Test the second tube with a burning splint.",
+     "Put zinc granules in the conical flask and add dilute hydrochloric acid through the thistle funnel.",
+     "Collect the gas in test tubes full of water, upturned on the beehive shelf.",
+     "Close the mouth of a filled tube, take it out of the water and bring a lighted splint to it.",
      "Answer the questions, then clear up."
     ]
    },
@@ -53,7 +54,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "A sample of hydrogen and its test: a squeaky pop with a burning splint.",
+     "How to set up apparatus to prepare and collect a gas.",
+     "The test for hydrogen.",
      "Your own record of what you saw at every step.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -61,6 +63,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 10, Part II (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=844",
+   "note": "Figure 16.2 and Activity 16.8: preparing and testing hydrogen, page 103–104. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 10 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -78,9 +86,9 @@
   "entry",
   "app",
   "chem",
-  "bench"
+  "fume"
  ],
- "lockText": "Not needed for Practical 13. Everything you need is in the stores and at your bench.",
+ "lockText": "Not needed for Practical 13. Everything you need is in the stores and at the fume cupboard.",
  "clothing": [
   {
    "id": "coat",
@@ -109,8 +117,8 @@
  ],
  "equipment": [
   {
-   "id": "flat-bottomed-flask",
-   "name": "Flat-bottomed flask",
+   "id": "conical-flask",
+   "name": "Conical flask",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -137,8 +145,15 @@
    "why": ""
   },
   {
-   "id": "three-gas-jars-or-test-tubes",
-   "name": "Three gas jars or test tubes",
+   "id": "beehive-shelf",
+   "name": "Beehive shelf",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "five-test-tubes",
+   "name": "Five test tubes",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -183,7 +198,7 @@
    "name": "Thermometer",
    "needed": false,
    "zone": "app",
-   "why": "Temperature is not measured."
+   "why": "No temperature is measured."
   }
  ],
  "vessels": [
@@ -203,7 +218,7 @@
    "label": "Tube 1",
    "props": {
     "level": 1,
-    "colour": "#EEF6FA",
+    "colour": "#CFE6F0",
     "inverted": true
    }
   },
@@ -213,16 +228,16 @@
    "label": "Tube 2",
    "props": {
     "level": 1,
-    "colour": "#EEF6FA",
+    "colour": "#CFE6F0",
     "inverted": true
    }
   }
  ],
  "steps": [
   {
-   "title": "Put zinc granules in the flask and add dilute acid through the thistle funnel",
-   "do": "Add the acid",
-   "why": "The end of the funnel must be under the acid, or gas escapes up it.",
+   "title": "Put zinc granules in the conical flask and add dilute hydrochloric acid through the thistle funnel",
+   "do": "Add the acid through the thistle funnel",
+   "why": "The end of the thistle funnel must be under the acid, or gas would escape through it.",
    "see": "The zinc fizzes steadily.",
    "set": {
     "flask": {
@@ -231,13 +246,19 @@
     }
    },
    "predict": null,
-   "wrong": [],
+   "wrong": [
+    {
+     "label": "Leave the end of the thistle funnel above the acid",
+     "text": "Thistle funnel not under the acid",
+     "why": "Gas escapes up the thistle funnel instead of going to the delivery tube."
+    }
+   ],
    "read": null
   },
   {
-   "title": "Collect gas in upturned tubes full of water",
+   "title": "Collect the gas in test tubes full of water, upturned on the beehive shelf",
    "do": "Collect the gas over water",
-   "why": "Hydrogen pushes the water out.",
+   "why": "Hydrogen pushes the water out of the tubes.",
    "see": "The water level in each tube falls as gas collects.",
    "set": {
     "j1": {
@@ -252,87 +273,76 @@
    "read": null
   },
   {
-   "title": "Test the second tube with a burning splint",
-   "do": "Test tube 2 with a burning splint",
-   "why": "The first tube is mostly air from the flask.",
-   "see": "The gas burns with a squeaky pop.",
+   "title": "Close the mouth of a filled tube, take it out of the water and bring a lighted splint to it",
+   "do": "Test with a lighted splint",
+   "why": "The first tubes hold air from the flask, so test a later one.",
+   "see": "The gas burns with a squeaky pop. It is hydrogen.",
    "set": {
     "j2": {
      "splint": "pop"
     }
    },
    "predict": {
-    "q": "What will happen when the splint reaches the gas?",
+    "q": "What will happen when the lighted splint reaches the gas?",
     "options": [
      "A squeaky pop",
-     "The splint glows brighter",
-     "Nothing"
+     "The splint goes out quietly",
+     "It relights a glowing splint"
     ],
     "answer": 0
    },
-   "wrong": [
-    {
-     "label": "Test the first tube collected",
-     "text": "Tested the first tube",
-     "why": "The first tube is mostly air pushed out of the flask, so the test is not reliable."
-    },
-    {
-     "label": "Bring the burning splint near the flask itself",
-     "text": "Flame near the generator",
-     "why": "Hydrogen mixed with air in the flask can explode. Test only the collected tube, away from the flask."
-    }
-   ],
+   "wrong": [],
    "read": null
   }
  ],
  "questions": [
   {
-   "q": "Why is hydrogen collected over water?",
+   "q": "Why can hydrogen be collected over water?",
    "options": [
-    "It is almost insoluble in water",
-    "It is heavier than air",
-    "Water makes it pure"
+    "It is only slightly soluble in water",
+    "It is heavier than water",
+    "It reacts with water"
    ],
    "answer": 0,
-   "why": "An insoluble gas can push water out of a tube."
+   "why": "Very little hydrogen dissolves, so it pushes the water out."
   },
   {
    "q": "What is the test for hydrogen?",
    "options": [
-    "A burning splint gives a squeaky pop",
-    "A glowing splint relights",
-    "Limewater turns milky"
+    "A lighted splint gives a squeaky pop",
+    "Limewater turns milky",
+    "A glowing splint relights"
    ],
    "answer": 0,
-   "why": "Hydrogen burns rapidly with a pop."
+   "why": "Hydrogen burns with a squeaky pop."
   },
   {
-   "q": "Why throw away the first tube?",
+   "q": "Why must the end of the thistle funnel be under the acid?",
    "options": [
-    "It is mostly air",
-    "It is too full",
-    "It is too hot"
+    "So gas cannot escape through it",
+    "To add acid faster",
+    "To keep it cool"
    ],
    "answer": 0,
-   "why": "Air was in the flask before the reaction began."
+   "why": "Otherwise hydrogen would leave through the funnel."
   }
  ],
  "si": {
-  "title": "හයිඩ්‍රජන් වායුව සාදා පරීක්ෂා කිරීම",
+  "title": "හයිඩ්‍රජන් වායුව සකස් කිරීම සහ පරීක්ෂා කිරීම",
   "shortTitle": "හයිඩ්‍රජන් වායුව",
-  "aim": "සින්ක් සහ තනුක අම්ලයෙන් හයිඩ්‍රජන් සාදා, ජලය මත එකතු කර, පරීක්ෂා කිරීම.",
-  "zoneWhere": "ඔබේ බංකුව",
-  "zoneAt": "ඔබේ බංකුවේ",
-  "lockText": "ප්‍රායෝගික 13 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ ඔබේ බංකුවේ ඇත.",
+  "aim": "සින්ක් සහ තනුක හයිඩ්‍රොක්ලෝරික් අම්ලයෙන් හයිඩ්‍රජන් සාදා, ජලය මත එකතු කර, දැල්වෙන කූරකින් පරීක්ෂා කිරීම.",
+  "zoneWhere": "දුම් කුටිය (fume cupboard)",
+  "zoneAt": "දුම් කුටියේ",
+  "lockText": "ප්‍රායෝගික 13 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ දුම් කුටියේ ඇත.",
   "steps": [
    {
-    "title": "ප්ලාස්කුවට සින්ක් කැට දමා තිසල් පුනීලය හරහා තනුක අම්ලය එක් කරන්න"
+    "title": "කේතු ප්ලාස්කුවට සින්ක් කැට දමා තිසල් පුනීලය හරහා තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය එක් කරන්න"
    },
    {
-    "title": "ජලයෙන් පිරුණු යටිකුරු නළවල වායුව එකතු කරන්න"
+    "title": "බීහයිව් තට්ටුව මත උඩු යටිකුරු කළ, ජලයෙන් පිරුණු පරීක්ෂා නළවල වායුව එකතු කරන්න"
    },
    {
-    "title": "දෙවන නළය දැල්වෙන කූරකින් පරීක්ෂා කරන්න"
+    "title": "පිරුණු නළයක කට වසා, ජලයෙන් පිටතට ගෙන, දැල්වෙන කූරක් ළඟට ගෙන එන්න"
    }
   ],
   "clothing": {
@@ -359,15 +369,16 @@
      "heading": "අපි මෙය කරන්නේ ඇයි",
      "title": "හයිඩ්‍රජන් වායුව",
      "paras": [
-      "හයිඩ්‍රජන් සැහැල්ලුම වායුව වන අතර පිරිසිදුව දහනය වේ. එය සෑදීමෙන් පාසල් විද්‍යාගාරයේ වායු සාදා එකතු කරන ආකාරය පෙන්වයි."
+      "හයිඩ්‍රජන් සැහැල්ලුම වායුවයි. රසායනාගාරයේදී එය ලෝහයක් සහ තනුක අම්ලයකින් සාදනු ලැබේ.",
+      "මෙම ප්‍රායෝගිකය ඔබේ පෙළපොතේ රූපය 16.2 අනුගමනය කරයි: කේතු ප්ලාස්කුව, තිසල් පුනීලය, නිර්ගම නළය, ද්‍රෝණිය සහ බීහයිව් තට්ටුව."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "සින්ක් තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය සමග ප්‍රතික්‍රියා කරයි: Zn + 2HCl → ZnCl₂ + H₂. හයිඩ්‍රජන් ජලයේ බොහෝ දුරට අද්‍රාව්‍ය බැවින් යටිකුරු කළ නළවලින් ජලය විස්ථාපනය කරමින් (collected over water) එකතු කරනු ලැබේ.",
-      "පළමු බුබුළු ප්ලාස්කුවෙන් පිට වන වාතය බැවින් පළමු නළය ඉවත දමනු ලැබේ. හයිඩ්‍රජන් සහ වාතය මිශ්‍රණයක් දැල්වූ විට පුපුරන බැවින් ගිනිදැල් ප්ලාස්කුවෙන් ඈතින් තබනු ලැබේ."
+      "සින්ක් තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය සමඟ ප්‍රතික්‍රියා කරයි: Zn + 2HCl → ZnCl₂ + H₂.",
+      "හයිඩ්‍රජන් ජලයේ ස්වල්පයක් පමණක් දියවන බැවින් උඩු යටිකුරු කළ නළවලින් ජලය පිට කර එකතු කරයි (ජලයේ පහළට විස්ථාපනය). එය \"පොප්\" හඬක් සහිතව දැවේ."
      ]
     },
     {
@@ -380,9 +391,9 @@
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "ප්ලාස්කුවට සින්ක් කැට දමා තිසල් පුනීලය හරහා තනුක අම්ලය එක් කරන්න.",
-      "ජලයෙන් පිරුණු යටිකුරු නළවල වායුව එකතු කරන්න.",
-      "දෙවන නළය දැල්වෙන කූරකින් පරීක්ෂා කරන්න.",
+      "කේතු ප්ලාස්කුවට සින්ක් කැට දමා තිසල් පුනීලය හරහා තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය එක් කරන්න.",
+      "බීහයිව් තට්ටුව මත උඩු යටිකුරු කළ, ජලයෙන් පිරුණු පරීක්ෂා නළවල වායුව එකතු කරන්න.",
+      "පිරුණු නළයක කට වසා, ජලයෙන් පිටතට ගෙන, දැල්වෙන කූරක් ළඟට ගෙන එන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -393,7 +404,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "හයිඩ්‍රජන් සාම්පලයක් සහ එහි පරීක්ෂණය: දැල්වෙන කූරක් සමග \"පොප්\" හඬක්.",
+      "වායුවක් සකස් කර එකතු කිරීමට උපකරණ සවි කරන ආකාරය.",
+      "හයිඩ්‍රජන් සඳහා පරීක්ෂාව.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක්.",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

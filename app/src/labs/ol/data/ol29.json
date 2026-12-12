@@ -6,8 +6,8 @@
  "version": 1,
  "title": "Exothermic and endothermic reactions",
  "shortTitle": "Heat changes in reactions",
- "aim": "Measure temperature changes when substances dissolve or react, and classify them.",
- "demo": true,
+ "aim": "Measure the temperature changes when substances dissolve and react, and find which changes give out or take in heat.",
+ "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
  "zone": "bench",
@@ -19,29 +19,31 @@
     "heading": "Why we do it",
     "title": "Heat changes in reactions",
     "paras": [
-     "Some reactions release heat, like burning fuels, and some take it in, like cold packs. Choosing the right one is important in industry and first aid."
+     "Most chemical changes give out or take in heat. This matters for hand warmers, cold packs, cooking and industry.",
+     "Your textbook measures four of these heat changes with a thermometer."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "If the temperature rises, heat was given out: exothermic. If it falls, heat was taken in: endothermic. Polystyrene cups stop heat escaping or entering."
+     "If the temperature rises, heat is given out: the change is exothermic. If it falls, heat is taken in: the change is endothermic.",
+     "For the neutralisation, a polystyrene cup keeps the heat in so the highest temperature can be measured accurately."
     ]
    },
    {
     "heading": "How you will do it",
     "title": "The method, step by step",
     "paras": [
-     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
      "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
     ],
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Dissolve ammonium chloride in water in a cup and read the lowest temperature.",
-     "Add a few sodium hydroxide pellets to water and read the highest temperature.",
-     "Mix dilute hydrochloric acid with sodium hydroxide solution.",
+     "Dissolve a little solid sodium hydroxide in half a beaker of water, then a little ammonium chloride in another.",
+     "Add a 2 cm piece of magnesium ribbon to 10 cm³ of dilute hydrochloric acid and read the temperature at the end.",
+     "Mix 10 cm³ of citric acid solution with 10 cm³ of sodium bicarbonate solution.",
+     "Mix 50 cm³ of 2 mol dm⁻³ sodium hydroxide with 50 cm³ of 2 mol dm⁻³ hydrochloric acid in the polystyrene cup, stir, and read the highest temperature.",
      "Answer the questions, then clear up."
     ]
    },
@@ -52,7 +54,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "Three temperature changes and the type of each.",
+     "How to tell exothermic and endothermic changes apart.",
+     "Why a polystyrene cup is used.",
      "Your own record of what you saw at every step, and the readings you took.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -60,6 +63,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 11, Part I (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=800",
+   "note": "Activities 8.1 to 8.4: heat changes in chemical reactions, page 202–205. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 11 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -102,8 +111,8 @@
  ],
  "equipment": [
   {
-   "id": "polystyrene-cups",
-   "name": "Polystyrene cups",
+   "id": "small-beakers",
+   "name": "Small beakers",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -116,6 +125,20 @@
    "why": ""
   },
   {
+   "id": "glass-rod",
+   "name": "Glass rod",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "polystyrene-cup-with-lid",
+   "name": "Polystyrene cup with lid",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
    "id": "measuring-cylinder",
    "name": "Measuring cylinder",
    "needed": true,
@@ -123,10 +146,10 @@
    "why": ""
   },
   {
-   "id": "spatula",
-   "name": "Spatula",
+   "id": "sodium-hydroxide-pellets",
+   "name": "Sodium hydroxide pellets",
    "needed": true,
-   "zone": "app",
+   "zone": "chem",
    "why": ""
   },
   {
@@ -137,8 +160,8 @@
    "why": ""
   },
   {
-   "id": "sodium-hydroxide-pellets",
-   "name": "Sodium hydroxide pellets",
+   "id": "magnesium-ribbon",
+   "name": "Magnesium ribbon",
    "needed": true,
    "zone": "chem",
    "why": ""
@@ -151,8 +174,29 @@
    "why": ""
   },
   {
-   "id": "sodium-hydroxide-solution",
-   "name": "Sodium hydroxide solution",
+   "id": "citric-acid-solution",
+   "name": "Citric acid solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "sodium-bicarbonate-solution",
+   "name": "Sodium bicarbonate solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "sodium-hydroxide-solution-2-mol-dm",
+   "name": "Sodium hydroxide solution, 2 mol/dm³",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "hydrochloric-acid-2-mol-dm",
+   "name": "Hydrochloric acid, 2 mol/dm³",
    "needed": true,
    "zone": "chem",
    "why": ""
@@ -169,33 +213,59 @@
    "name": "Bunsen burner",
    "needed": false,
    "zone": "app",
-   "why": "Heat would hide the changes you are measuring."
+   "why": "You are measuring the heat the reactions themselves give out or take in."
   },
   {
    "id": "litmus-paper",
    "name": "Litmus paper",
    "needed": false,
    "zone": "chem",
-   "why": "Not needed."
+   "why": "You are measuring temperature, not acidity."
   }
  ],
  "vessels": [
   {
-   "id": "c1",
+   "id": "naoh",
    "kind": "beaker",
-   "label": "Ammonium chloride + water",
+   "label": "NaOH in water",
    "props": {
     "level": 0.5,
     "colour": "#EEF6FA"
    }
   },
   {
-   "id": "c2",
+   "id": "nh4",
    "kind": "beaker",
-   "label": "Sodium hydroxide + water",
+   "label": "NH₄Cl in water",
    "props": {
     "level": 0.5,
     "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "mg",
+   "kind": "beaker",
+   "label": "Mg + HCl",
+   "props": {
+    "level": 0.3,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "cit",
+   "kind": "beaker",
+   "label": "Citric acid + NaHCO₃",
+   "props": {
+    "level": 0.4,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "cup",
+   "kind": "cup",
+   "label": "Polystyrene cup",
+   "props": {
+    "level": 0
    }
   },
   {
@@ -203,78 +273,96 @@
    "kind": "thermometer",
    "label": "Thermometer",
    "props": {
-    "text": "28 °C"
+    "text": "28.0 °C"
    }
   }
  ],
  "steps": [
   {
-   "title": "Dissolve ammonium chloride in water in a cup and read the lowest temperature",
-   "do": "Dissolve ammonium chloride",
-   "why": "Start temperature is 28 degrees Celsius.",
-   "see": "The temperature falls to 21 degrees Celsius.",
+   "title": "Dissolve a little solid sodium hydroxide in half a beaker of water, then a little ammonium chloride in another",
+   "do": "Dissolve NaOH, then NH₄Cl",
+   "why": "Compare the temperatures before and after.",
+   "see": "With sodium hydroxide the temperature rises from 28.0 to 36.0 °C. With ammonium chloride it falls from 28.0 to 22.0 °C.",
    "set": {
     "t": {
-     "text": "21 °C"
+     "text": "22.0 °C"
+    },
+    "naoh": {
+     "solid": null
     }
    },
    "predict": {
-    "q": "Will the temperature rise or fall?",
+    "q": "What will happen to the temperature when ammonium chloride dissolves?",
     "options": [
-     "Fall",
-     "Rise",
-     "Stay the same"
+     "It falls",
+     "It rises",
+     "It stays the same"
     ],
     "answer": 0
    },
    "wrong": [],
-   "read": {
-    "prompt": "Lowest temperature, in degrees Celsius",
-    "value": 21,
-    "unit": "°C",
-    "tol": 0.5
-   }
+   "read": null
   },
   {
-   "title": "Add a few sodium hydroxide pellets to water and read the highest temperature",
-   "do": "Dissolve sodium hydroxide",
-   "why": "Use a spatula; the pellets are corrosive.",
-   "see": "The temperature rises to 40 degrees Celsius.",
+   "title": "Add a 2 cm piece of magnesium ribbon to 10 cm³ of dilute hydrochloric acid and read the temperature at the end",
+   "do": "Magnesium and acid",
+   "why": "Read the temperature before and after.",
+   "see": "The magnesium fizzes away and the temperature rises from 28.0 to 34.0 °C.",
    "set": {
+    "mg": {
+     "bubbles": true
+    },
     "t": {
-     "text": "40 °C"
+     "text": "34.0 °C"
     }
    },
    "predict": null,
-   "wrong": [
-    {
-     "label": "Pick up the pellets with your fingers",
-     "text": "Corrosive pellets touched",
-     "why": "Sodium hydroxide burns skin. Use a spatula and gloves."
-    }
-   ],
-   "read": {
-    "prompt": "Highest temperature, in degrees Celsius",
-    "value": 40,
-    "unit": "°C",
-    "tol": 0.5
-   }
+   "wrong": [],
+   "read": null
   },
   {
-   "title": "Mix dilute hydrochloric acid with sodium hydroxide solution",
-   "do": "Neutralise the acid",
-   "why": "Both start at 28 degrees Celsius.",
-   "see": "The temperature rises to 34 degrees Celsius.",
+   "title": "Mix 10 cm³ of citric acid solution with 10 cm³ of sodium bicarbonate solution",
+   "do": "Citric acid and sodium bicarbonate",
+   "why": "Read the temperature before and after.",
+   "see": "The mixture fizzes and the temperature falls from 28.0 to 25.0 °C.",
    "set": {
+    "cit": {
+     "bubbles": true,
+     "level": 0.6
+    },
     "t": {
-     "text": "34 °C"
+     "text": "25.0 °C"
+    }
+   },
+   "predict": {
+    "q": "Is this reaction exothermic or endothermic?",
+    "options": [
+     "Endothermic",
+     "Exothermic"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Mix 50 cm³ of 2 mol dm⁻³ sodium hydroxide with 50 cm³ of 2 mol dm⁻³ hydrochloric acid in the polystyrene cup, stir, and read the highest temperature",
+   "do": "Neutralise in the cup",
+   "why": "Both solutions start at 28.0 °C; wash the thermometer between them.",
+   "see": "The highest temperature is 41.5 °C, a rise of 13.5 °C.",
+   "set": {
+    "cup": {
+     "level": 0.8
+    },
+    "t": {
+     "text": "41.5 °C"
     }
    },
    "predict": null,
    "wrong": [],
    "read": {
     "prompt": "Highest temperature, in degrees Celsius",
-    "value": 34,
+    "value": 41.5,
     "unit": "°C",
     "tol": 0.5
    }
@@ -282,50 +370,53 @@
  ],
  "questions": [
   {
-   "q": "Dissolving ammonium chloride is...",
+   "q": "Dissolving ammonium chloride in water is...",
    "options": [
     "Endothermic",
     "Exothermic"
    ],
    "answer": 0,
-   "why": "The temperature fell."
+   "why": "The temperature fell, so heat was taken in."
   },
   {
-   "q": "Neutralisation of an acid by an alkali is...",
+   "q": "The reaction of magnesium with hydrochloric acid is...",
    "options": [
     "Exothermic",
     "Endothermic"
    ],
    "answer": 0,
-   "why": "The temperature rose."
+   "why": "The temperature rose, so heat was given out."
   },
   {
-   "q": "Why use polystyrene cups?",
+   "q": "Why use a polystyrene cup for the neutralisation?",
    "options": [
-    "They stop heat escaping or entering",
-    "They are cheap",
-    "They react with acid"
+    "It keeps heat from escaping",
+    "It reacts with the acid",
+    "It is cheaper than glass"
    ],
    "answer": 0,
-   "why": "Polystyrene is a good insulator."
+   "why": "Polystyrene is a poor conductor of heat."
   }
  ],
  "si": {
   "title": "තාපදායක සහ තාපාවශෝෂක ප්‍රතික්‍රියා",
   "shortTitle": "ප්‍රතික්‍රියාවල තාප වෙනස්වීම්",
-  "aim": "ද්‍රව්‍ය දිය වන විට හෝ ප්‍රතික්‍රියා කරන විට උෂ්ණත්ව වෙනස්වීම් මැන ඒවා වර්ගීකරණය කිරීම.",
+  "aim": "ද්‍රව්‍ය දිය වන විට සහ ප්‍රතික්‍රියා කරන විට උෂ්ණත්ව වෙනස මැන, තාපය පිට කරන හා අවශෝෂණය කරන වෙනස්වීම් හඳුනා ගැනීම.",
   "zoneWhere": "ඔබේ බංකුව",
   "zoneAt": "ඔබේ බංකුවේ",
   "lockText": "ප්‍රායෝගික 29 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ ඔබේ බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "කෝප්පයක ජලයේ ඇමෝනියම් ක්ලෝරයිඩ් දිය කර අවම උෂ්ණත්වය කියවන්න"
+    "title": "බීකරයක අඩක් ජලයේ ඝන සෝඩියම් හයිඩ්‍රොක්සයිඩ් ස්වල්පයක් ද, තවත් බීකරයක ඇමෝනියම් ක්ලෝරයිඩ් ස්වල්පයක් ද දිය කරන්න"
    },
    {
-    "title": "සෝඩියම් හයිඩ්‍රොක්සයිඩ් කැට කිහිපයක් ජලයට එක් කර උපරිම උෂ්ණත්වය කියවන්න"
+    "title": "තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය cm³ 10කට cm 2ක මැග්නීසියම් පටියක් එක් කර අවසානයේ උෂ්ණත්වය කියවන්න"
    },
    {
-    "title": "තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය සෝඩියම් හයිඩ්‍රොක්සයිඩ් ද්‍රාවණය සමග මිශ්‍ර කරන්න"
+    "title": "සිට්‍රික් අම්ල ද්‍රාවණය cm³ 10ක් සෝඩියම් බයිකාබනේට් ද්‍රාවණය cm³ 10ක් සමඟ මිශ්‍ර කරන්න"
+   },
+   {
+    "title": "පොලිස්ටයිරීන් කෝප්පයේ 2 mol dm⁻³ සෝඩියම් හයිඩ්‍රොක්සයිඩ් cm³ 50ක් 2 mol dm⁻³ හයිඩ්‍රොක්ලෝරික් අම්ලය cm³ 50ක් සමඟ මිශ්‍ර කර, කලවම් කර, ඉහළම උෂ්ණත්වය කියවන්න"
    }
   ],
   "clothing": {
@@ -352,29 +443,31 @@
      "heading": "අපි මෙය කරන්නේ ඇයි",
      "title": "ප්‍රතික්‍රියාවල තාප වෙනස්වීම්",
      "paras": [
-      "ඉන්ධන දහනය මෙන් සමහර ප්‍රතික්‍රියා තාපය මුදා හරින අතර, සීතල ඇසුරුම් මෙන් සමහරක් තාපය අවශෝෂණය කරයි. නිවැරදි එක තෝරා ගැනීම කර්මාන්තයේ සහ ප්‍රථමාධාරයේ වැදගත් වේ."
+      "බොහෝ රසායනික වෙනස්වීම් තාපය පිට කරයි හෝ අවශෝෂණය කරයි. අත් උණුකරන, සීතල පැක්, ඉවුම් පිහුම් සහ කර්මාන්තවලට මෙය වැදගත්ය.",
+      "ඔබේ පෙළපොත උෂ්ණත්වමානයකින් මෙවැනි තාප වෙනස්වීම් හතරක් මනියි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "උෂ්ණත්වය ඉහළ ගියහොත් තාපය පිට විය: තාපදායක (exothermic). එය පහළ ගියහොත් තාපය අවශෝෂණය විය: තාපාවශෝෂක (endothermic). පොලිස්ටයිරීන් කෝප්ප තාපය පිට වීම හෝ ඇතුළු වීම වළක්වයි."
+      "උෂ්ණත්වය ඉහළ ගියහොත් තාපය පිට වේ: වෙනස්වීම තාපදායක (exothermic) ය. පහළ ගියහොත් තාපය අවශෝෂණය වේ: තාපාවශෝෂක (endothermic) ය.",
+      "උදාසීනකරණය සඳහා පොලිස්ටයිරීන් කෝප්පයක් තාපය රඳවා තබන බැවින් ඉහළම උෂ්ණත්වය නිවැරදිව මැනිය හැක."
      ]
     },
     {
      "heading": "ඔබ මෙය කරන්නේ කෙසේද",
      "title": "ක්‍රමය, පියවරෙන් පියවර",
      "paras": [
-      "පාසලේදී සාමාන්‍යයෙන් මෙය ඔබේ ගුරුවරයා ආදර්ශනයක් (demonstration) ලෙස පෙන්වයි. මෙහිදී ඔබට සෑම පියවරක්ම තනිවම කළ හැකිය.",
       "ඔබ වැඩ කරන අතරතුර සෑම පියවරක්ම බංකුව අසල ලැයිස්තුගත කර ඇත. බොහෝ පියවරවලට පෙර, සිදුවන්නේ කුමක්දැයි අනාවැකි කීමට (predict) ඔබෙන් අසනු ඇත."
      ],
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "කෝප්පයක ජලයේ ඇමෝනියම් ක්ලෝරයිඩ් දිය කර අවම උෂ්ණත්වය කියවන්න.",
-      "සෝඩියම් හයිඩ්‍රොක්සයිඩ් කැට කිහිපයක් ජලයට එක් කර උපරිම උෂ්ණත්වය කියවන්න.",
-      "තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය සෝඩියම් හයිඩ්‍රොක්සයිඩ් ද්‍රාවණය සමග මිශ්‍ර කරන්න.",
+      "බීකරයක අඩක් ජලයේ ඝන සෝඩියම් හයිඩ්‍රොක්සයිඩ් ස්වල්පයක් ද, තවත් බීකරයක ඇමෝනියම් ක්ලෝරයිඩ් ස්වල්පයක් ද දිය කරන්න.",
+      "තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය cm³ 10කට cm 2ක මැග්නීසියම් පටියක් එක් කර අවසානයේ උෂ්ණත්වය කියවන්න.",
+      "සිට්‍රික් අම්ල ද්‍රාවණය cm³ 10ක් සෝඩියම් බයිකාබනේට් ද්‍රාවණය cm³ 10ක් සමඟ මිශ්‍ර කරන්න.",
+      "පොලිස්ටයිරීන් කෝප්පයේ 2 mol dm⁻³ සෝඩියම් හයිඩ්‍රොක්සයිඩ් cm³ 50ක් 2 mol dm⁻³ හයිඩ්‍රොක්ලෝරික් අම්ලය cm³ 50ක් සමඟ මිශ්‍ර කර, කලවම් කර, ඉහළම උෂ්ණත්වය කියවන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -385,7 +478,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "උෂ්ණත්ව වෙනස්වීම් තුනක් සහ එක් එක් වර්ගය.",
+      "තාපදායක සහ තාපාවශෝෂක වෙනස්වීම් වෙන් කර හඳුනා ගන්නා ආකාරය.",
+      "පොලිස්ටයිරීන් කෝප්පයක් භාවිත කරන්නේ ඇයි.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක් සහ ඔබ ගත් පාඨාංක (readings).",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

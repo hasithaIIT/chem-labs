@@ -62,6 +62,9 @@ describe.each(labs.map((l) => [l.id, l] as const))('%s', (_id, lab) => {
     for (const e of lab.equipment.filter((x) => !x.needed)) expect(e.why.length).toBeGreaterThan(5);
     expect(lab.briefing.pages.map((p) => p.heading)).toEqual(['Why we do it', 'How it works', 'How you will do it', 'What you will come out with']);
     expect(lab.references.length).toBeGreaterThan(0);
+    // The first source is always the textbook activity the practical follows, with its page.
+    expect(lab.references[0].title).toMatch(/^Science, Grade 1[01], Part I{1,2} \(textbook\)$/);
+    expect(lab.references[0].note).toMatch(/page \d/);
     for (const r of lab.references) expect(r.url).toMatch(/^https:\/\//);
   });
   it('writes names in full', () => {

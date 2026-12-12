@@ -5,29 +5,30 @@
  "area": "Chemistry",
  "version": 1,
  "title": "Reactions of metals with air, water and dilute acid",
- "shortTitle": "Reactivity of metals",
- "aim": "Compare how sodium, magnesium, zinc, iron and copper react with air, water and dilute acid, and place them in order of reactivity.",
+ "shortTitle": "Metals with air, water and acid",
+ "aim": "Compare how sodium, magnesium, aluminium, zinc, iron and copper react with air, water and dilute hydrochloric acid.",
  "demo": true,
  "runtime": "activity-v1",
  "room": "ol",
- "zone": "bench",
- "zoneName": "My bench",
- "zoneWhere": "your bench",
+ "zone": "fume",
+ "zoneName": "Fume cupboard",
+ "zoneWhere": "the fume cupboard",
  "briefing": {
   "pages": [
    {
     "heading": "Why we do it",
-    "title": "Reactivity of metals",
+    "title": "Metals with air, water and acid",
     "paras": [
-     "Knowing which metals react easily explains why some are found free in nature and others only in compounds, and how metals are extracted."
+     "Metals react with oxygen, water and acids at very different speeds.",
+     "Putting these observations in order builds the activity series, which you will use throughout chemistry."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "A more reactive metal tarnishes faster in air, reacts more strongly with water, and gives hydrogen faster with dilute acid.",
-     "Sodium is so reactive it is kept under oil and handled only by the teacher, as a rice-grain-sized piece behind a safety screen. It is never added to acid or hot water."
+     "Sodium reacts fast with air and violently with water, giving sodium hydroxide (an alkali) and hydrogen. Magnesium reacts only slowly with water unless it is hot.",
+     "With dilute hydrochloric acid, metals above hydrogen in the activity series give hydrogen gas. Copper is below hydrogen, so it does not react."
     ]
    },
    {
@@ -40,9 +41,10 @@
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Cut a small piece of sodium and watch the cut surface.",
-     "Drop a rice-grain-sized piece of sodium into the trough, behind the screen.",
-     "Add a piece of each of the other metals to dilute hydrochloric acid.",
+     "Cut a small piece of sodium and watch the cut surface. Look at a cleaned magnesium ribbon left in air too.",
+     "Behind the screen, drop a piece of sodium the size of a green gram seed into the trough of water with red litmus paper.",
+     "Put a cleaned magnesium ribbon into cold water, then heat the water.",
+     "Add cleaned pieces of magnesium, aluminium, zinc, iron and copper to separate tubes of dilute hydrochloric acid.",
      "Answer the questions, then clear up."
     ]
    },
@@ -53,7 +55,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "The order of reactivity: sodium, magnesium, zinc, iron, copper.",
+     "The order of reactivity of common metals.",
+     "Why sodium is kept under kerosene or paraffin oil.",
      "Your own record of what you saw at every step.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -61,6 +64,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 10, Part II (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=844",
+   "note": "Activities 16.3 to 16.6: metals with air, water and dilute acid, page 95–97. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 10 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -78,9 +87,9 @@
   "entry",
   "app",
   "chem",
-  "bench"
+  "fume"
  ],
- "lockText": "Not needed for Practical 11. Everything you need is in the stores and at your bench.",
+ "lockText": "Not needed for Practical 11. Everything you need is in the stores and at the fume cupboard.",
  "clothing": [
   {
    "id": "coat",
@@ -123,6 +132,20 @@
    "why": ""
   },
   {
+   "id": "beaker",
+   "name": "Beaker",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
    "id": "test-tubes-and-rack",
    "name": "Test tubes and rack",
    "needed": true,
@@ -146,6 +169,13 @@
   {
    "id": "magnesium-ribbon",
    "name": "Magnesium ribbon",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "aluminium-pieces",
+   "name": "Aluminium pieces",
    "needed": true,
    "zone": "chem",
    "why": ""
@@ -179,18 +209,25 @@
    "why": ""
   },
   {
-   "id": "sodium-hydroxide-solution",
-   "name": "Sodium hydroxide solution",
-   "needed": false,
+   "id": "red-litmus-paper",
+   "name": "Red litmus paper",
+   "needed": true,
    "zone": "chem",
-   "why": "Not needed; the metals react with water and acid."
+   "why": ""
   },
   {
    "id": "microscope",
    "name": "Microscope",
    "needed": false,
    "zone": "app",
-   "why": "The reactions are easy to see."
+   "why": "Every change here is easy to see by eye."
+  },
+  {
+   "id": "sodium-hydroxide-solution",
+   "name": "Sodium hydroxide solution",
+   "needed": false,
+   "zone": "chem",
+   "why": "You will see sodium hydroxide made in the trough. You do not need a bottle of it."
   }
  ],
  "vessels": [
@@ -205,16 +242,36 @@
   {
    "id": "trough",
    "kind": "trough",
-   "label": "Water trough",
+   "label": "Water with red litmus",
    "props": {
     "level": 0.5,
-    "colour": "#EEF6FA"
+    "colour": "#EEF6FA",
+    "litmus": "red"
+   }
+  },
+  {
+   "id": "mgw",
+   "kind": "beaker",
+   "label": "Magnesium in water",
+   "props": {
+    "level": 0.6,
+    "colour": "#EEF6FA",
+    "solid": "#C9D2D6"
    }
   },
   {
    "id": "mg",
    "kind": "tube",
-   "label": "Magnesium + acid",
+   "label": "Mg + acid",
+   "props": {
+    "level": 0.4,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "al",
+   "kind": "tube",
+   "label": "Al + acid",
    "props": {
     "level": 0.4,
     "colour": "#EEF6FA"
@@ -223,7 +280,7 @@
   {
    "id": "zn",
    "kind": "tube",
-   "label": "Zinc + acid",
+   "label": "Zn + acid",
    "props": {
     "level": 0.4,
     "colour": "#EEF6FA"
@@ -232,7 +289,7 @@
   {
    "id": "fe",
    "kind": "tube",
-   "label": "Iron + acid",
+   "label": "Fe + acid",
    "props": {
     "level": 0.4,
     "colour": "#EEF6FA"
@@ -241,7 +298,7 @@
   {
    "id": "cu",
    "kind": "tube",
-   "label": "Copper + acid",
+   "label": "Cu + acid",
    "props": {
     "level": 0.4,
     "colour": "#EEF6FA"
@@ -250,13 +307,13 @@
  ],
  "steps": [
   {
-   "title": "Cut a small piece of sodium and watch the cut surface",
-   "do": "Cut sodium and watch the surface",
-   "why": "Fresh metal shows how fast air attacks it.",
-   "see": "The cut surface is shiny silver for a moment, then quickly turns dull white.",
+   "title": "Cut a small piece of sodium and watch the cut surface. Look at a cleaned magnesium ribbon left in air too",
+   "do": "Expose sodium and magnesium to air",
+   "why": "Reactive metals react with the oxygen and water vapour in air.",
+   "see": "The shiny cut surface of the sodium quickly loses its lustre. The magnesium ribbon shows no noticeable change.",
    "set": {
     "na": {
-     "text": "Shiny, then dull within seconds"
+     "text": "Shiny surface quickly goes dull"
     }
    },
    "predict": null,
@@ -264,39 +321,80 @@
    "read": null
   },
   {
-   "title": "Drop a rice-grain-sized piece of sodium into the trough, behind the screen",
-   "do": "Add a tiny piece of sodium to water",
-   "why": "Sodium reacts violently with water.",
-   "see": "It floats, melts into a ball, whizzes around fizzing, and disappears.",
+   "title": "Behind the screen, drop a piece of sodium the size of a green gram seed into the trough of water with red litmus paper",
+   "do": "Add sodium to the water",
+   "why": "Only a tiny piece is safe; the reaction is violent.",
+   "see": "The sodium darts over the water with a hissing sound. The red litmus paper turns blue: an alkali has formed.",
    "set": {
     "trough": {
-     "bubbles": true
+     "bubbles": true,
+     "litmus": "blue"
     }
    },
-   "predict": null,
+   "predict": {
+    "q": "What colour will the red litmus paper turn?",
+    "options": [
+     "Blue",
+     "Stays red",
+     "White"
+    ],
+    "answer": 0
+   },
    "wrong": [
     {
-     "label": "Use a large piece of sodium to see a bigger reaction",
+     "label": "Use a large lump of sodium",
      "text": "Too much sodium",
-     "why": "A large piece can catch fire and explode. Only a rice-grain-sized piece is safe."
+     "why": "A large piece can catch fire and spit hot alkali. Use a piece the size of a green gram seed, behind a screen."
     }
    ],
    "read": null
   },
   {
-   "title": "Add a piece of each of the other metals to dilute hydrochloric acid",
-   "do": "Add magnesium, zinc, iron and copper to acid",
-   "why": "The speed of fizzing shows reactivity.",
-   "see": "Magnesium fizzes fast, zinc steadily, iron slowly, and copper not at all.",
+   "title": "Put a cleaned magnesium ribbon into cold water, then heat the water",
+   "do": "Magnesium in cold, then hot water",
+   "why": "This compares magnesium with sodium.",
+   "see": "Nothing is seen in cold water. In hot water, gas bubbles form on the ribbon.",
+   "set": {
+    "mgw": {
+     "bubbles": true,
+     "flame": true
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Add cleaned pieces of magnesium, aluminium, zinc, iron and copper to separate tubes of dilute hydrochloric acid",
+   "do": "Add each metal to acid",
+   "why": "Comparing the fizzing compares the reactivity.",
+   "see": "Magnesium, aluminium and zinc fizz fast. Iron fizzes slowly. Copper gives no bubbles.",
    "set": {
     "mg": {
-     "bubbles": true
+     "bubbles": true,
+     "fizz": 3,
+     "solid": "#C9D2D6"
+    },
+    "al": {
+     "bubbles": true,
+     "fizz": 2,
+     "solid": "#D5D9DC"
     },
     "zn": {
-     "bubbles": true
+     "bubbles": true,
+     "fizz": 2,
+     "solid": "#9AA0A4"
     },
     "fe": {
-     "bubbles": true
+     "bubbles": true,
+     "fizz": 1,
+     "solid": "#55595C"
+    },
+    "cu": {
+     "solid": "#C8743A"
+    },
+    "mgw": {
+     "flame": false
     }
    },
    "predict": {
@@ -314,52 +412,55 @@
  ],
  "questions": [
   {
-   "q": "Which is the order from most to least reactive?",
-   "options": [
-    "Sodium, magnesium, zinc, iron, copper",
-    "Copper, iron, zinc, magnesium, sodium",
-    "Magnesium, sodium, iron, zinc, copper"
-   ],
-   "answer": 0,
-   "why": "This matches how fast each reacted."
-  },
-  {
-   "q": "Why is sodium stored under oil?",
+   "q": "Why is sodium stored in kerosene or liquid paraffin?",
    "options": [
     "It reacts quickly with air and water",
-    "It melts easily",
-    "It is poisonous"
+    "To keep it warm",
+    "So it does not melt"
    ],
    "answer": 0,
-   "why": "Oil keeps air and moisture away."
+   "why": "Sodium reacts fast with the oxygen and water in air."
   },
   {
-   "q": "Which gas forms when metals react with dilute acid?",
+   "q": "Red litmus turned blue in the trough. This shows...",
    "options": [
-    "Hydrogen",
-    "Oxygen",
-    "Chlorine"
+    "An alkali formed",
+    "An acid formed",
+    "Nothing reacted"
    ],
    "answer": 0,
-   "why": "The metal displaces hydrogen from the acid."
+   "why": "Sodium reacts with water to give sodium hydroxide, an alkali, and hydrogen."
+  },
+  {
+   "q": "Which order is most reactive to least reactive?",
+   "options": [
+    "Na, Mg, Zn, Fe, Cu",
+    "Cu, Fe, Zn, Mg, Na",
+    "Mg, Na, Cu, Zn, Fe"
+   ],
+   "answer": 0,
+   "why": "This is the order in the activity series."
   }
  ],
  "si": {
-  "title": "ලෝහ වාතය, ජලය සහ තනුක අම්ලය සමග ප්‍රතික්‍රියා",
-  "shortTitle": "ලෝහවල සක්‍රියතාව",
-  "aim": "සෝඩියම්, මැග්නීසියම්, සින්ක්, යකඩ සහ කොපර් වාතය, ජලය සහ තනුක අම්ලය සමග ප්‍රතික්‍රියා කරන ආකාරය සංසන්දනය කර සක්‍රියතා අනුපිළිවෙළට තැබීම.",
-  "zoneWhere": "ඔබේ බංකුව",
-  "zoneAt": "ඔබේ බංකුවේ",
-  "lockText": "ප්‍රායෝගික 11 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ ඔබේ බංකුවේ ඇත.",
+  "title": "වාතය, ජලය සහ තනුක අම්ල සමඟ ලෝහවල ප්‍රතික්‍රියා",
+  "shortTitle": "ලෝහ, වාතය, ජලය සහ අම්ල",
+  "aim": "සෝඩියම්, මැග්නීසියම්, ඇලුමිනියම්, සින්ක්, යකඩ සහ තඹ වාතය, ජලය සහ තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය සමඟ ප්‍රතික්‍රියා කරන අයුරු සංසන්දනය කිරීම.",
+  "zoneWhere": "දුම් කුටිය (fume cupboard)",
+  "zoneAt": "දුම් කුටියේ",
+  "lockText": "ප්‍රායෝගික 11 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ දුම් කුටියේ ඇත.",
   "steps": [
    {
-    "title": "සෝඩියම් කුඩා කැබැල්ලක් කපා කැපූ මතුපිට බලන්න"
+    "title": "කුඩා සෝඩියම් කැබැල්ලක් කපා කැපූ මතුපිට නිරීක්ෂණය කරන්න. පිරිසිදු කළ මැග්නීසියම් පටියක් ද වාතයේ තබා බලන්න"
    },
    {
-    "title": "ආරක්ෂක තිරය පිටුපස සහල් ඇටයක ප්‍රමාණයේ සෝඩියම් කැබැල්ලක් ජල ද්‍රෝණියට දමන්න"
+    "title": "ආවරණය පිටුපසින්, මුං ඇටයක ප්‍රමාණයේ සෝඩියම් කැබැල්ලක් රතු ලිට්මස් කඩදාසිය සහිත ජල ද්‍රෝණියට දමන්න"
    },
    {
-    "title": "අනෙක් එක් එක් ලෝහයේ කැබැල්ලක් තනුක හයිඩ්‍රොක්ලෝරික් අම්ලයට එක් කරන්න"
+    "title": "පිරිසිදු කළ මැග්නීසියම් පටියක් සීතල ජලයට දමා, ඉන්පසු ජලය රත් කරන්න"
+   },
+   {
+    "title": "මැග්නීසියම්, ඇලුමිනියම්, සින්ක්, යකඩ සහ තඹ කැබලි වෙන් වෙන් තනුක හයිඩ්‍රොක්ලෝරික් අම්ල නළවලට දමන්න"
    }
   ],
   "clothing": {
@@ -384,17 +485,18 @@
    "pages": [
     {
      "heading": "අපි මෙය කරන්නේ ඇයි",
-     "title": "ලෝහවල සක්‍රියතාව",
+     "title": "ලෝහ, වාතය, ජලය සහ අම්ල",
      "paras": [
-      "ඉක්මනින් ප්‍රතික්‍රියා කරන ලෝහ මොනවාදැයි දැන ගැනීමෙන් සමහර ලෝහ ස්වභාවයේ නිදහසේ හමු වන්නේත් අනෙක් ඒවා සංයෝග ලෙස පමණක් හමු වන්නේත් ඇයිද, ලෝහ නිස්සාරණය කරන්නේ කෙසේද යන්න පැහැදිලි වේ."
+      "ලෝහ ඔක්සිජන්, ජලය සහ අම්ල සමඟ ඉතා වෙනස් වේගවලින් ප්‍රතික්‍රියා කරයි.",
+      "මෙම නිරීක්ෂණ පිළිවෙළට තැබීමෙන් සක්‍රියතා ශ්‍රේණිය (activity series) ගොඩනැගේ."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "වඩා ක්‍රියාශීලී ලෝහයක් වාතයේදී ඉක්මනින් අඳුරු වේ, ජලය සමග ප්‍රබලව ප්‍රතික්‍රියා කරයි, තනුක අම්ලය සමග වේගයෙන් හයිඩ්‍රජන් පිට කරයි.",
-      "සෝඩියම් ඉතා ක්‍රියාශීලී බැවින් එය තෙල් යට තබා, ගුරුවරයා විසින් පමණක්, ආරක්ෂක තිරයක් පිටුපස සහල් ඇටයක ප්‍රමාණයේ කැබැල්ලක් ලෙස හසුරුවයි. එය කිසි විටෙක අම්ලයට හෝ උණු ජලයට එක් නොකරයි."
+      "සෝඩියම් වාතය සමඟ වේගයෙන් ද ජලය සමඟ ප්‍රචණ්ඩ ලෙස ද ප්‍රතික්‍රියා කර සෝඩියම් හයිඩ්‍රොක්සයිඩ් (භස්මයක්) සහ හයිඩ්‍රජන් දෙයි. මැග්නීසියම් ජලය සමඟ ප්‍රතික්‍රියා කරන්නේ ජලය උණු වූ විට පමණි.",
+      "තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය සමඟ, සක්‍රියතා ශ්‍රේණියේ හයිඩ්‍රජන්ට ඉහළින් ඇති ලෝහ හයිඩ්‍රජන් වායුව දෙයි. තඹ හයිඩ්‍රජන්ට පහළින් ඇති බැවින් ප්‍රතික්‍රියා නොකරයි."
      ]
     },
     {
@@ -407,9 +509,10 @@
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "සෝඩියම් කුඩා කැබැල්ලක් කපා කැපූ මතුපිට බලන්න.",
-      "ආරක්ෂක තිරය පිටුපස සහල් ඇටයක ප්‍රමාණයේ සෝඩියම් කැබැල්ලක් ජල ද්‍රෝණියට දමන්න.",
-      "අනෙක් එක් එක් ලෝහයේ කැබැල්ලක් තනුක හයිඩ්‍රොක්ලෝරික් අම්ලයට එක් කරන්න.",
+      "කුඩා සෝඩියම් කැබැල්ලක් කපා කැපූ මතුපිට නිරීක්ෂණය කරන්න. පිරිසිදු කළ මැග්නීසියම් පටියක් ද වාතයේ තබා බලන්න.",
+      "ආවරණය පිටුපසින්, මුං ඇටයක ප්‍රමාණයේ සෝඩියම් කැබැල්ලක් රතු ලිට්මස් කඩදාසිය සහිත ජල ද්‍රෝණියට දමන්න.",
+      "පිරිසිදු කළ මැග්නීසියම් පටියක් සීතල ජලයට දමා, ඉන්පසු ජලය රත් කරන්න.",
+      "මැග්නීසියම්, ඇලුමිනියම්, සින්ක්, යකඩ සහ තඹ කැබලි වෙන් වෙන් තනුක හයිඩ්‍රොක්ලෝරික් අම්ල නළවලට දමන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -420,7 +523,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "සක්‍රියතා අනුපිළිවෙළ (reactivity series): සෝඩියම්, මැග්නීසියම්, සින්ක්, යකඩ, කොපර්.",
+      "පොදු ලෝහවල සක්‍රියතා පිළිවෙළ.",
+      "සෝඩියම් භූමිතෙල් හෝ පැරෆින් තෙල් යට ගබඩා කරන්නේ ඇයි.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක්.",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

@@ -5,42 +5,43 @@
  "area": "Chemistry",
  "version": 1,
  "title": "Electroplating copper on iron",
- "shortTitle": "Copper plating",
- "aim": "Coat an iron key with copper by electroplating.",
- "demo": true,
+ "shortTitle": "Electroplating",
+ "aim": "Coat an iron spoon with copper using a copper plate, copper sulphate solution and a 9 V battery.",
+ "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
- "zone": "phys",
- "zoneName": "Physics and electricity bench",
- "zoneWhere": "the physics and electricity bench",
+ "zone": "bench",
+ "zoneName": "My bench",
+ "zoneWhere": "your bench",
  "briefing": {
   "pages": [
    {
     "heading": "Why we do it",
-    "title": "Copper plating",
+    "title": "Electroplating",
     "paras": [
-     "Electroplating protects metals from rusting and makes them look attractive, as with chrome taps and silver-plated jewellery."
+     "Electroplating covers an object with a thin layer of metal to protect it from rusting or make it look attractive.",
+     "Your textbook plates an iron spoon with copper."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "The object to be plated is the cathode, connected to the negative terminal. The anode is the plating metal, copper. Copper ions in the solution are deposited on the key, and the copper anode dissolves to replace them."
+     "The object to be plated is the cathode, the plating metal is the anode, and the electrolyte is a salt of the plating metal.",
+     "Copper ions are deposited on the spoon. At the anode, copper dissolves, so the solution keeps its blue colour."
     ]
    },
    {
     "heading": "How you will do it",
     "title": "The method, step by step",
     "paras": [
-     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
      "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
     ],
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Clean the iron key with sandpaper.",
-     "Connect the key to the negative terminal and the copper plate to the positive, and switch on.",
+     "Clean the iron spoon with sandpaper.",
+     "Connect the spoon to the negative terminal and the copper plate to the positive terminal of the 9 V battery, and dip both in the copper sulphate solution.",
      "Answer the questions, then clear up."
     ]
    },
@@ -51,7 +52,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "A copper-plated key, and the correct way to connect a plating cell.",
+     "How to set up an electroplating cell.",
+     "Why the colour of the electrolyte stays the same.",
      "Your own record of what you saw at every step.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -59,6 +61,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 11, Part II (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=800",
+   "note": "Activity 12.2.5: electroplating an iron spoon with copper, page 99. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 11 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -70,9 +78,9 @@
   "entry",
   "app",
   "chem",
-  "phys"
+  "bench"
  ],
- "lockText": "Not needed for Practical 32. Everything you need is in the stores and at the physics and electricity bench.",
+ "lockText": "Not needed for Practical 32. Everything you need is in the stores and at your bench.",
  "clothing": [
   {
    "id": "coat",
@@ -115,8 +123,8 @@
    "why": ""
   },
   {
-   "id": "iron-key",
-   "name": "Iron key",
+   "id": "iron-spoon",
+   "name": "Iron spoon",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -129,8 +137,8 @@
    "why": ""
   },
   {
-   "id": "power-supply-low-voltage",
-   "name": "Power supply (low voltage)",
+   "id": "9-v-battery",
+   "name": "9 V battery",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -150,18 +158,18 @@
    "why": ""
   },
   {
-   "id": "sodium-chloride-solution",
-   "name": "Sodium chloride solution",
-   "needed": false,
-   "zone": "chem",
-   "why": "The electrolyte must contain copper ions."
-  },
-  {
    "id": "bulb",
    "name": "Bulb",
    "needed": false,
    "zone": "app",
-   "why": "Not needed in this circuit."
+   "why": "No bulb is needed in this circuit."
+  },
+  {
+   "id": "sodium-chloride-solution",
+   "name": "Sodium chloride solution",
+   "needed": false,
+   "zone": "chem",
+   "why": "The electrolyte must contain the plating metal, copper."
   }
  ],
  "vessels": [
@@ -174,9 +182,9 @@
    }
   },
   {
-   "id": "key",
-   "kind": "key",
-   "label": "Iron key",
+   "id": "spoon",
+   "kind": "spoon",
+   "label": "Iron spoon",
    "props": {
     "text": "Grey"
    }
@@ -184,33 +192,27 @@
  ],
  "steps": [
   {
-   "title": "Clean the iron key with sandpaper",
-   "do": "Clean the key",
-   "why": "Grease or rust stops the copper sticking.",
-   "see": "The key is shiny grey.",
+   "title": "Clean the iron spoon with sandpaper",
+   "do": "Clean the spoon",
+   "why": "Copper sticks only to a clean surface.",
+   "see": "The spoon is shiny grey.",
    "set": {},
    "predict": null,
-   "wrong": [
-    {
-     "label": "Plate the key without cleaning it",
-     "text": "Key not cleaned",
-     "why": "The copper peels off a dirty or rusty surface."
-    }
-   ],
+   "wrong": [],
    "read": null
   },
   {
-   "title": "Connect the key to the negative terminal and the copper plate to the positive, and switch on",
+   "title": "Connect the spoon to the negative terminal and the copper plate to the positive terminal of the 9 V battery, and dip both in the copper sulphate solution",
    "do": "Connect and switch on",
-   "why": "The key must be the cathode.",
-   "see": "After ten minutes the key is coated with pink-brown copper. The blue colour of the solution stays the same.",
+   "why": "The spoon must be the cathode.",
+   "see": "After some time the spoon is coated with pink-brown copper. The blue colour of the solution stays the same.",
    "set": {
-    "key": {
+    "spoon": {
      "text": "Copper-coated"
     }
    },
    "predict": {
-    "q": "Which terminal should the key go to?",
+    "q": "Which terminal should the spoon go to?",
     "options": [
      "Negative",
      "Positive"
@@ -219,9 +221,9 @@
    },
    "wrong": [
     {
-     "label": "Connect the key to the positive terminal",
-     "text": "Key connected as the anode",
-     "why": "The key would dissolve instead of being plated. It must be the cathode, on the negative terminal."
+     "label": "Connect the spoon to the positive terminal",
+     "text": "Spoon connected as the anode",
+     "why": "The spoon would dissolve instead of being plated. The object to be plated is the cathode."
     }
    ],
    "read": null
@@ -232,46 +234,45 @@
    "q": "Why does the blue colour stay the same?",
    "options": [
     "The copper anode dissolves to replace the copper ions",
-    "No reaction happens",
-    "The key dissolves"
+    "No current flows",
+    "The spoon gives out copper"
    ],
    "answer": 0,
-   "why": "Copper leaves the anode as fast as it plates the key."
+   "why": "Copper ions removed at the cathode are replaced at the anode."
   },
   {
    "q": "The object being plated is the...",
    "options": [
     "Cathode",
-    "Anode",
-    "Electrolyte"
+    "Anode"
    ],
    "answer": 0,
    "why": "Metal ions gain electrons at the cathode."
   },
   {
-   "q": "Why is iron often plated?",
+   "q": "Why is iron often electroplated?",
    "options": [
     "To stop it rusting",
     "To make it heavier",
     "To make it magnetic"
    ],
    "answer": 0,
-   "why": "The coating keeps air and water off the iron."
+   "why": "The coating keeps air and water away from the iron."
   }
  ],
  "si": {
   "title": "යකඩ මත තඹ විද්‍යුත් ලෝහාලේපනය",
-  "shortTitle": "තඹ ආලේපනය",
-  "aim": "විද්‍යුත් ලෝහාලේපනය මගින් යකඩ යතුරක් තඹවලින් ආලේප කිරීම.",
-  "zoneWhere": "භෞතික විද්‍යා සහ විදුලි බංකුව",
-  "zoneAt": "භෞතික විද්‍යා සහ විදුලි බංකුවේ",
-  "lockText": "ප්‍රායෝගික 32 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ භෞතික විද්‍යා සහ විදුලි බංකුවේ ඇත.",
+  "shortTitle": "විද්‍යුත් ලෝහාලේපනය",
+  "aim": "තඹ තහඩුවක්, කොපර් සල්ෆේට් ද්‍රාවණය සහ 9 V බැටරියක් භාවිතයෙන් යකඩ හැන්දක් තඹවලින් ආලේප කිරීම.",
+  "zoneWhere": "ඔබේ බංකුව",
+  "zoneAt": "ඔබේ බංකුවේ",
+  "lockText": "ප්‍රායෝගික 32 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ ඔබේ බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "යකඩ යතුර වැලි කඩදාසියෙන් පිරිසිදු කරන්න"
+    "title": "යකඩ හැන්ද වැලි කඩදාසියෙන් පිරිසිදු කරන්න"
    },
    {
-    "title": "යතුර සෘණ අග්‍රයට ද තඹ තහඩුව ධන අග්‍රයට ද සම්බන්ධ කර ස්විචය සක්‍රිය කරන්න"
+    "title": "හැන්ද 9 V බැටරියේ සෘණ අග්‍රයට ද තඹ තහඩුව ධන අග්‍රයට ද සම්බන්ධ කර, දෙකම කොපර් සල්ෆේට් ද්‍රාවණයේ ගිල්වන්න"
    }
   ],
   "clothing": {
@@ -296,30 +297,31 @@
    "pages": [
     {
      "heading": "අපි මෙය කරන්නේ ඇයි",
-     "title": "තඹ ආලේපනය",
+     "title": "විද්‍යුත් ලෝහාලේපනය",
      "paras": [
-      "ක්‍රෝම් ටැප් සහ රිදී ආලේපිත ආභරණ මෙන්, විද්‍යුත් ලෝහාලේපනය (electroplating) ලෝහ මල බැඳීමෙන් ආරක්ෂා කර ඒවා ආකර්ෂණීය කරයි."
+      "විද්‍යුත් ලෝහාලේපනය (electroplating) වස්තුවක් මලකඩ කෑමෙන් ආරක්ෂා කිරීමට හෝ ආකර්ෂණීය කිරීමට තුනී ලෝහ ස්තරයකින් ආවරණය කරයි.",
+      "ඔබේ පෙළපොත යකඩ හැන්දක් තඹවලින් ආලේප කරයි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "ආලේප කළ යුතු වස්තුව සෘණ අග්‍රයට සම්බන්ධ කැතෝඩයයි. ඇනෝඩය ආලේපන ලෝහය වන තඹ වේ. ද්‍රාවණයේ ඇති තඹ අයන යතුර මත තැන්පත් වන අතර, ඒවා ප්‍රතිස්ථාපනය කිරීමට තඹ ඇනෝඩය දිය වේ."
+      "ආලේප කළ යුතු වස්තුව කැතෝඩය ද, ආලේපන ලෝහය ඇනෝඩය ද, විද්‍යුත් විච්ඡේද්‍යය ආලේපන ලෝහයේ ලවණයක් ද වේ.",
+      "තඹ අයන හැන්ද මත තැන්පත් වේ. ඇනෝඩයේදී තඹ දිය වන බැවින් ද්‍රාවණය එහි නිල් පාට රඳවා ගනී."
      ]
     },
     {
      "heading": "ඔබ මෙය කරන්නේ කෙසේද",
      "title": "ක්‍රමය, පියවරෙන් පියවර",
      "paras": [
-      "පාසලේදී සාමාන්‍යයෙන් මෙය ඔබේ ගුරුවරයා ආදර්ශනයක් (demonstration) ලෙස පෙන්වයි. මෙහිදී ඔබට සෑම පියවරක්ම තනිවම කළ හැකිය.",
       "ඔබ වැඩ කරන අතරතුර සෑම පියවරක්ම බංකුව අසල ලැයිස්තුගත කර ඇත. බොහෝ පියවරවලට පෙර, සිදුවන්නේ කුමක්දැයි අනාවැකි කීමට (predict) ඔබෙන් අසනු ඇත."
      ],
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "යකඩ යතුර වැලි කඩදාසියෙන් පිරිසිදු කරන්න.",
-      "යතුර සෘණ අග්‍රයට ද තඹ තහඩුව ධන අග්‍රයට ද සම්බන්ධ කර ස්විචය සක්‍රිය කරන්න.",
+      "යකඩ හැන්ද වැලි කඩදාසියෙන් පිරිසිදු කරන්න.",
+      "හැන්ද 9 V බැටරියේ සෘණ අග්‍රයට ද තඹ තහඩුව ධන අග්‍රයට ද සම්බන්ධ කර, දෙකම කොපර් සල්ෆේට් ද්‍රාවණයේ ගිල්වන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -330,7 +332,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "තඹ ආලේපිත යතුරක් සහ ආලේපන කෝෂයක් සම්බන්ධ කරන නිවැරදි ක්‍රමය.",
+      "විද්‍යුත් ලෝහාලේපන කෝෂයක් සකසන ආකාරය.",
+      "විද්‍යුත් විච්ඡේද්‍යයේ පාට නොවෙනස්ව පවතින්නේ ඇයි.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක්.",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

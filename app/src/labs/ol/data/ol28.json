@@ -19,14 +19,16 @@
     "heading": "Why we do it",
     "title": "Separating mixtures",
     "paras": [
-     "Separating mixtures gives us drinking water, salt from the sea, and lets scientists check what a substance contains."
+     "Mixtures are separated in salterns, water treatment and food testing. Each method uses a different property of the components.",
+     "These are the separation activities in your textbook."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "Filtration separates an insoluble solid from a liquid. Evaporation recovers a dissolved solid. Distillation recovers a pure liquid from a solution. Paper chromatography separates dyes that travel at different speeds."
+     "Filtration holds back insoluble particles. Evaporation leaves a dissolved solid behind. Distillation boils off a volatile liquid and condenses it in a Liebig condenser.",
+     "In chromatography a solvent carries the components of a mixture up the paper at different speeds, so they separate."
     ]
    },
    {
@@ -38,10 +40,10 @@
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Stir the sand and salt mixture with water and filter it.",
-     "Heat the filtrate in the evaporating dish until crystals start to form, then stop heating.",
-     "Distil the ink, with the thermometer bulb level with the side arm.",
-     "Spot ink on a pencil line above the solvent level and let the solvent rise.",
+     "Stir the soil and salt mixture into 50 cm³ of water and filter it.",
+     "Evaporate about 10 cm³ of the filtrate in the evaporating dish.",
+     "Distil well water using the Liebig condenser, with cold water flowing through the condenser.",
+     "Spot spinach extract on a paper strip, hang it in the boiling tube with its lower end in acetone, and let the solvent rise.",
      "Answer the questions, then clear up."
     ]
    },
@@ -52,7 +54,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "Sand, salt crystals, pure water and a separated ink pattern.",
+     "Which separation method suits which mixture.",
+     "How chromatography shows that a colour can be a mixture.",
      "Your own record of what you saw at every step.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -60,6 +63,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 11, Part I (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=800",
+   "note": "Activities 3.3.1 to 3.3.4: filtration, crystallisation, distillation, chromatography, page 55–64. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 11 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -90,8 +99,8 @@
   {
    "id": "gloves",
    "name": "Disposable gloves",
-   "needed": false,
-   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+   "needed": true,
+   "why": "Gloves protect your hands from harmful chemicals."
   },
   {
    "id": "ears",
@@ -123,8 +132,8 @@
    "why": ""
   },
   {
-   "id": "distillation-flask-and-condenser",
-   "name": "Distillation flask and condenser",
+   "id": "liebig-condenser-and-distillation-flask",
+   "name": "Liebig condenser and distillation flask",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -137,22 +146,36 @@
    "why": ""
   },
   {
-   "id": "chromatography-paper-and-jar",
-   "name": "Chromatography paper and jar",
+   "id": "mortar-and-pestle",
+   "name": "Mortar and pestle",
    "needed": true,
    "zone": "app",
    "why": ""
   },
   {
-   "id": "pencil",
-   "name": "Pencil",
+   "id": "chromatography-paper-strip",
+   "name": "Chromatography paper strip",
    "needed": true,
    "zone": "app",
    "why": ""
   },
   {
-   "id": "sand-and-salt-mixture",
-   "name": "Sand and salt mixture",
+   "id": "capillary-tube",
+   "name": "Capillary tube",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "boiling-tube-with-stopper-and-hook",
+   "name": "Boiling tube with stopper and hook",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "dry-soil-and-salt-mixture",
+   "name": "Dry soil and salt mixture",
    "needed": true,
    "zone": "chem",
    "why": ""
@@ -165,8 +188,22 @@
    "why": ""
   },
   {
-   "id": "ink",
-   "name": "Ink",
+   "id": "well-water",
+   "name": "Well water",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "spinach-leaves",
+   "name": "Spinach leaves",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "acetone",
+   "name": "Acetone",
    "needed": true,
    "zone": "chem",
    "why": ""
@@ -176,14 +213,14 @@
    "name": "Magnet",
    "needed": false,
    "zone": "app",
-   "why": "There is no iron in these mixtures."
+   "why": "None of these mixtures contains iron."
   },
   {
    "id": "litmus-paper",
    "name": "Litmus paper",
    "needed": false,
    "zone": "chem",
-   "why": "Not needed."
+   "why": "You are separating, not testing acidity."
   }
  ],
  "vessels": [
@@ -208,25 +245,27 @@
    "label": "Distillation",
    "props": {
     "level": 0.5,
-    "colour": "#3A3A7A"
+    "colour": "#E3EEF2"
    }
   },
   {
    "id": "chrom",
    "kind": "paper",
    "label": "Chromatogram",
-   "props": {}
+   "props": {
+    "spot": "#2F7A3A"
+   }
   }
  ],
  "steps": [
   {
-   "title": "Stir the sand and salt mixture with water and filter it",
-   "do": "Dissolve and filter",
-   "why": "Salt dissolves; sand does not.",
-   "see": "Sand stays on the filter paper as the residue. A clear salty filtrate runs through.",
+   "title": "Stir the soil and salt mixture into 50 cm³ of water and filter it",
+   "do": "Stir and filter",
+   "why": "Soil does not dissolve; salt does.",
+   "see": "Soil stays on the filter paper as the residue. A clear salty filtrate runs through.",
    "set": {
     "filt": {
-     "solid": "#D9C08A"
+     "solid": "#8A6A3A"
     },
     "dish": {
      "level": 0.4
@@ -237,10 +276,10 @@
    "read": null
   },
   {
-   "title": "Heat the filtrate in the evaporating dish until crystals start to form, then stop heating",
+   "title": "Evaporate about 10 cm³ of the filtrate in the evaporating dish",
    "do": "Evaporate the filtrate",
-   "why": "Stopping early prevents spitting.",
-   "see": "White salt crystals form as the last water evaporates on its own.",
+   "why": "Water leaves as vapour; salt stays behind.",
+   "see": "White salt is left in the dish.",
    "set": {
     "dish": {
      "level": 0.05,
@@ -248,31 +287,25 @@
     }
    },
    "predict": null,
-   "wrong": [
-    {
-     "label": "Keep heating until it is bone dry",
-     "text": "Heated to dryness",
-     "why": "The salt spits hot crystals out of the dish. Stop heating when crystals first appear."
-    }
-   ],
+   "wrong": [],
    "read": null
   },
   {
-   "title": "Distil the ink, with the thermometer bulb level with the side arm",
-   "do": "Distil the ink",
-   "why": "The thermometer measures the vapour going to the condenser.",
-   "see": "Colourless water drips from the condenser. The dye stays in the flask.",
+   "title": "Distil well water using the Liebig condenser, with cold water flowing through the condenser",
+   "do": "Distil the well water",
+   "why": "Water boils off; dissolved salts do not.",
+   "see": "Pure water drips from the condenser. The salts stay behind in the flask.",
    "set": {
     "dist": {
      "flame": true
     }
    },
    "predict": {
-    "q": "What colour will the distillate be?",
+    "q": "What will collect from the condenser?",
     "options": [
-     "Colourless",
-     "The same colour as the ink",
-     "Black"
+     "Pure water",
+     "Salty water",
+     "Nothing"
     ],
     "answer": 0
    },
@@ -280,21 +313,29 @@
    "read": null
   },
   {
-   "title": "Spot ink on a pencil line above the solvent level and let the solvent rise",
-   "do": "Run a paper chromatogram",
-   "why": "Pencil does not dissolve; ink would.",
-   "see": "The ink separates into blue, red and yellow spots at different heights.",
+   "title": "Spot spinach extract on a paper strip, hang it in the boiling tube with its lower end in acetone, and let the solvent rise",
+   "do": "Run the chromatogram",
+   "why": "The spot must start above the solvent.",
+   "see": "The green extract separates into bands of different colours.",
    "set": {
     "chrom": {
-     "spots": true
+     "bands": true
     }
    },
-   "predict": null,
+   "predict": {
+    "q": "What will happen to the green spot?",
+    "options": [
+     "It separates into several colours",
+     "It stays one green spot",
+     "It disappears"
+    ],
+    "answer": 0
+   },
    "wrong": [
     {
-     "label": "Draw the start line in ink pen, below the solvent",
-     "text": "Start line wrong",
-     "why": "An ink line would run too, and spots below the solvent would wash off into it."
+     "label": "Put the spot below the level of the solvent",
+     "text": "Spot under the solvent",
+     "why": "The pigments would dissolve into the solvent instead of moving up the paper."
     }
    ],
    "read": null
@@ -302,55 +343,55 @@
  ],
  "questions": [
   {
-   "q": "Which method separates sand from salt water?",
+   "q": "Which method separates soil from salt water?",
    "options": [
     "Filtration",
     "Distillation",
     "Chromatography"
    ],
    "answer": 0,
-   "why": "Sand is insoluble and stays on the filter paper."
+   "why": "Insoluble soil is held back by the filter paper."
   },
   {
-   "q": "Why draw the start line in pencil?",
+   "q": "What did chromatography show about chlorophyll extract?",
    "options": [
-    "Pencil does not dissolve in the solvent",
-    "It is easier to see",
-    "It is cheaper"
-   ],
-   "answer": 0,
-   "why": "Graphite does not move up the paper."
-  },
-  {
-   "q": "What did chromatography show about the ink?",
-   "options": [
-    "It is a mixture of dyes",
+    "It contains several components",
     "It is a pure substance",
-    "It contains water only"
+    "It contains salt"
    ],
    "answer": 0,
-   "why": "It split into several spots."
+   "why": "It separated into bands of different colours."
+  },
+  {
+   "q": "Why does cold water flow through the Liebig condenser?",
+   "options": [
+    "To condense the vapour",
+    "To heat the flask",
+    "To dissolve the salts"
+   ],
+   "answer": 0,
+   "why": "Cooling turns the vapour back into liquid."
   }
  ],
  "si": {
   "title": "මිශ්‍රණවල සංඝටක වෙන් කිරීම",
   "shortTitle": "මිශ්‍රණ වෙන් කිරීම",
-  "aim": "පෙරීම, වාෂ්පීකරණය, ආසවනය සහ කඩදාසි වර්ණලේඛ ශිල්පය මගින් මිශ්‍රණ වෙන් කිරීම.",
+  "aim": "පෙරීම, වාෂ්පීකරණය, ආසවනය සහ කඩදාසි වර්ණලේඛනය (chromatography) මගින් මිශ්‍රණ වෙන් කිරීම.",
   "zoneWhere": "ඔබේ බංකුව",
   "zoneAt": "ඔබේ බංකුවේ",
   "lockText": "ප්‍රායෝගික 28 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ ඔබේ බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "වැලි සහ ලුණු මිශ්‍රණය ජලය සමග කලතා පෙරන්න"
+    "title": "පස සහ ලුණු මිශ්‍රණය ජලය cm³ 50කට කලවම් කර පෙරන්න"
    },
    {
-    "title": "පෙරනය වාෂ්පීකරණ දීසියේ ස්ඵටික සෑදීමට පටන් ගන්නා තුරු රත් කර, රත් කිරීම නවත්වන්න"
+    "title": "පෙරනයෙන් cm³ 10ක් පමණ වාෂ්පීකරණ දීසියේ වාෂ්ප කරන්න"
    },
    {
-    "title": "උෂ්ණත්වමාන බල්බය පැති බාහුවට සමතලව තබා තීන්ත ආසවනය කරන්න"
+    "title": "කන්ඩෙන්සරය හරහා සීතල ජලය ගලා යමින්, ලීබිග් කන්ඩෙන්සරය භාවිතයෙන් ළිං ජලය ආසවනය කරන්න"
    },
    {
-    "title": "ද්‍රාවක මට්ටමට ඉහළින් පැන්සල් රේඛාවක තීන්ත තිතක් තබා ද්‍රාවකය ඉහළට නැගීමට ඉඩ දෙන්න"
+    "title": "නිවිති කොළ සාරය කඩදාසි තීරුවක ලප කර, පහළ කෙළවර ඇසිටෝන්වල ගිලෙන සේ නළයේ එල්ලා, ද්‍රාවකය ඉහළ යාමට ඉඩ දෙන්න"
    }
   ],
   "clothing": {
@@ -364,7 +405,7 @@
    },
    "gloves": {
     "name": "එක්වර භාවිත අත්වැසුම් (disposable gloves)",
-    "why": "මෙම ප්‍රායෝගිකයේ හානිකර රසායනික හෝ තාපය භාවිත නොවන බැවින් ඒවා අවශ්‍ය නැත."
+    "why": "හානිකර රසායනිකවලින් අත්වැසුම් ඔබේ අත් ආරක්ෂා කරයි."
    },
    "ears": {
     "name": "කන් ආරක්ෂක (ear defenders)",
@@ -377,14 +418,16 @@
      "heading": "අපි මෙය කරන්නේ ඇයි",
      "title": "මිශ්‍රණ වෙන් කිරීම",
      "paras": [
-      "මිශ්‍රණ වෙන් කිරීමෙන් අපට පානීය ජලය, මුහුදෙන් ලුණු ලැබෙන අතර, ද්‍රව්‍යයක අඩංගු දේ පරීක්ෂා කිරීමට විද්‍යාඥයන්ට ඉඩ සලසයි."
+      "ලුණු ලේවායවල, ජල පිරිපහදුවේ සහ ආහාර පරීක්ෂාවේ මිශ්‍රණ වෙන් කෙරේ. සෑම ක්‍රමයක්ම සංඝටකවල වෙනස් ගුණයක් භාවිත කරයි.",
+      "මේවා ඔබේ පෙළපොතේ වෙන් කිරීමේ ක්‍රියාකාරකම් ය."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "පෙරීම (filtration) අද්‍රාව්‍ය ඝන ද්‍රව්‍යයක් ද්‍රවයකින් වෙන් කරයි. වාෂ්පීකරණය (evaporation) දිය වූ ඝන ද්‍රව්‍යයක් ලබා ගනී. ආසවනය (distillation) ද්‍රාවණයකින් පිරිසිදු ද්‍රවයක් ලබා ගනී. කඩදාසි වර්ණලේඛ ශිල්පය (paper chromatography) විවිධ වේගවලින් ගමන් කරන සායම් වෙන් කරයි."
+      "පෙරීම අද්‍රාව්‍ය අංශු රඳවා ගනී. වාෂ්පීකරණය දිය වූ ඝන ද්‍රව්‍ය ඉතිරි කරයි. ආසවනය වාෂ්පශීලී ද්‍රවය නටවා ලීබිග් කන්ඩෙන්සරයේ ඝනීභවනය කරයි.",
+      "වර්ණලේඛනයේදී ද්‍රාවකයක් මිශ්‍රණයේ සංඝටක කඩදාසිය දිගේ විවිධ වේගවලින් ඉහළට ගෙන යන බැවින් ඒවා වෙන් වේ."
      ]
     },
     {
@@ -396,10 +439,10 @@
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "වැලි සහ ලුණු මිශ්‍රණය ජලය සමග කලතා පෙරන්න.",
-      "පෙරනය වාෂ්පීකරණ දීසියේ ස්ඵටික සෑදීමට පටන් ගන්නා තුරු රත් කර, රත් කිරීම නවත්වන්න.",
-      "උෂ්ණත්වමාන බල්බය පැති බාහුවට සමතලව තබා තීන්ත ආසවනය කරන්න.",
-      "ද්‍රාවක මට්ටමට ඉහළින් පැන්සල් රේඛාවක තීන්ත තිතක් තබා ද්‍රාවකය ඉහළට නැගීමට ඉඩ දෙන්න.",
+      "පස සහ ලුණු මිශ්‍රණය ජලය cm³ 50කට කලවම් කර පෙරන්න.",
+      "පෙරනයෙන් cm³ 10ක් පමණ වාෂ්පීකරණ දීසියේ වාෂ්ප කරන්න.",
+      "කන්ඩෙන්සරය හරහා සීතල ජලය ගලා යමින්, ලීබිග් කන්ඩෙන්සරය භාවිතයෙන් ළිං ජලය ආසවනය කරන්න.",
+      "නිවිති කොළ සාරය කඩදාසි තීරුවක ලප කර, පහළ කෙළවර ඇසිටෝන්වල ගිලෙන සේ නළයේ එල්ලා, ද්‍රාවකය ඉහළ යාමට ඉඩ දෙන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -410,7 +453,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "වැලි, ලුණු ස්ඵටික, පිරිසිදු ජලය සහ වෙන් වූ තීන්ත රටාවක්.",
+      "එක් එක් මිශ්‍රණයට ගැළපෙන වෙන් කිරීමේ ක්‍රමය.",
+      "වර්ණයක් මිශ්‍රණයක් විය හැකි බව වර්ණලේඛනය පෙන්වන ආකාරය.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක්.",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

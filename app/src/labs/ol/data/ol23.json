@@ -6,8 +6,8 @@
  "version": 1,
  "title": "Factors affecting the resistance of a conductor",
  "shortTitle": "Resistance of a conductor",
- "aim": "Show how the length, thickness and material of a wire affect its resistance.",
- "demo": true,
+ "aim": "Compare the current through wires of different thickness, material and length to find what affects resistance.",
+ "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
  "zone": "phys",
@@ -19,31 +19,30 @@
     "heading": "Why we do it",
     "title": "Resistance of a conductor",
     "paras": [
-     "Wires for heaters, fuses and power cables are chosen by their resistance. This practical shows what decides it."
+     "Wires used in circuits and heaters are chosen for their resistance.",
+     "Your textbook connects different wires in turn to the same cells and compares the currents."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "With the same voltage, a larger current means a smaller resistance. You change one thing at a time: length, thickness, then material.",
-     "Switch off between readings so the wire does not heat up, because heat raises resistance."
+     "With the same cells, a smaller current means a larger resistance.",
+     "Resistance falls when the cross-section is larger, rises when the wire is longer, and depends on the material."
     ]
    },
    {
     "heading": "How you will do it",
     "title": "The method, step by step",
     "paras": [
-     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
      "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
     ],
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Connect 50 centimetres of thin nichrome wire and read the current.",
-     "Move the clip to use 100 centimetres of the same wire.",
-     "Use 50 centimetres of the thick nichrome wire.",
-     "Use 50 centimetres of thin copper wire, for a moment only.",
+     "Connect each 1 metre nichrome wire in turn: thickest, medium, thinnest.",
+     "Connect the thinnest nichrome wire, then a copper wire and an iron wire of the same length and thickness.",
+     "Connect two iron wires of the same thickness but different lengths.",
      "Answer the questions, then clear up."
     ]
    },
@@ -54,7 +53,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "Longer wire: more resistance. Thicker wire: less resistance. Material matters.",
+     "The three factors that affect the resistance of a conductor.",
+     "How to make a fair comparison by changing one factor at a time.",
      "Your own record of what you saw at every step, and the readings you took.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -62,6 +62,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 10, Part II (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=844",
+   "note": "Activity 19.4: factors affecting the resistance of a conductor, page 153–154. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 10 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -138,22 +144,15 @@
    "why": ""
   },
   {
-   "id": "metre-rule",
-   "name": "Metre rule",
+   "id": "connecting-wires",
+   "name": "Connecting wires",
    "needed": true,
    "zone": "app",
    "why": ""
   },
   {
-   "id": "thin-nichrome-wire",
-   "name": "Thin nichrome wire",
-   "needed": true,
-   "zone": "chem",
-   "why": ""
-  },
-  {
-   "id": "thick-nichrome-wire",
-   "name": "Thick nichrome wire",
+   "id": "nichrome-wires-of-three-thicknesses",
+   "name": "Nichrome wires of three thicknesses",
    "needed": true,
    "zone": "chem",
    "why": ""
@@ -166,18 +165,25 @@
    "why": ""
   },
   {
+   "id": "thin-iron-wires",
+   "name": "Thin iron wires",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
    "id": "thermometer",
    "name": "Thermometer",
    "needed": false,
    "zone": "app",
-   "why": "Not needed; keep the wires cool by switching off between readings."
+   "why": "No temperature is measured."
   },
   {
    "id": "bunsen-burner",
    "name": "Bunsen burner",
    "needed": false,
    "zone": "app",
-   "why": "Heating would change the resistance."
+   "why": "Nothing is heated."
   }
  ],
  "vessels": [
@@ -192,59 +198,40 @@
  ],
  "steps": [
   {
-   "title": "Connect 50 centimetres of thin nichrome wire and read the current",
-   "do": "Test 50 centimetres of thin nichrome",
-   "why": "This is the starting point.",
-   "see": "The ammeter reads 0.60 amperes.",
-   "set": {
-    "a": {
-     "text": "0.60 A"
-    }
-   },
-   "predict": null,
-   "wrong": [],
-   "read": {
-    "prompt": "Current with 50 centimetres, in amperes",
-    "value": 0.6,
-    "unit": "A",
-    "tol": 0.005
-   }
-  },
-  {
-   "title": "Move the clip to use 100 centimetres of the same wire",
-   "do": "Test 100 centimetres",
-   "why": "Only the length changes.",
-   "see": "The ammeter reads 0.30 amperes.",
+   "title": "Connect each 1 metre nichrome wire in turn: thickest, medium, thinnest",
+   "do": "Compare nichrome thicknesses",
+   "why": "Only the cross-section changes.",
+   "see": "The current is 0.90 amperes with the thickest wire, 0.60 with the medium one and 0.30 with the thinnest.",
    "set": {
     "a": {
      "text": "0.30 A"
     }
    },
    "predict": {
-    "q": "Doubling the length will make the current...",
+    "q": "Which wire will give the biggest current?",
     "options": [
-     "About half",
-     "About double",
-     "The same"
+     "The thickest",
+     "The thinnest",
+     "All the same"
     ],
     "answer": 0
    },
    "wrong": [],
    "read": {
-    "prompt": "Current with 100 centimetres, in amperes",
+    "prompt": "Current with the thinnest nichrome wire, in amperes",
     "value": 0.3,
     "unit": "A",
-    "tol": 0.005
+    "tol": 0.01
    }
   },
   {
-   "title": "Use 50 centimetres of the thick nichrome wire",
-   "do": "Test the thick wire",
-   "why": "Only the thickness changes.",
-   "see": "The ammeter reads 1.20 amperes.",
+   "title": "Connect the thinnest nichrome wire, then a copper wire and an iron wire of the same length and thickness",
+   "do": "Compare materials",
+   "why": "Only the material changes.",
+   "see": "The copper wire gives a very large current, so you switch off at once. The iron wire gives more current than nichrome but much less than copper.",
    "set": {
     "a": {
-     "text": "1.20 A"
+     "text": "Off scale"
     }
    },
    "predict": null,
@@ -252,23 +239,25 @@
    "read": null
   },
   {
-   "title": "Use 50 centimetres of thin copper wire, for a moment only",
-   "do": "Test the copper wire briefly",
-   "why": "Only the material changes.",
-   "see": "The ammeter shows a very large current, off the scale, so you switch off at once.",
+   "title": "Connect two iron wires of the same thickness but different lengths",
+   "do": "Compare lengths",
+   "why": "Only the length changes.",
+   "see": "The longer iron wire gives the smaller current.",
    "set": {
     "a": {
-     "text": "Off scale"
+     "text": "0.80 A"
     }
    },
-   "predict": null,
-   "wrong": [
-    {
-     "label": "Leave the switch closed with the copper wire",
-     "text": "Short circuit left on",
-     "why": "Copper has very little resistance, so a large current flows. It drains the cells and heats the wire."
-    }
-   ],
+   "predict": {
+    "q": "Which iron wire will give the smaller current?",
+    "options": [
+     "The longer one",
+     "The shorter one",
+     "Both the same"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
    "read": null
   }
  ],
@@ -281,7 +270,7 @@
     "Nothing"
    ],
    "answer": 0,
-   "why": "The current halved when the length doubled."
+   "why": "The longer iron wire gave the smaller current."
   },
   {
    "q": "What does a thicker wire do to resistance?",
@@ -291,38 +280,35 @@
     "Nothing"
    ],
    "answer": 0,
-   "why": "The current doubled with the thicker wire."
+   "why": "The thickest nichrome wire gave the biggest current."
   },
   {
-   "q": "Why is nichrome used in heaters instead of copper?",
+   "q": "Copper and iron wires of the same size gave different currents because...",
    "options": [
-    "It has much higher resistance",
-    "It is cheaper",
-    "It is a better conductor"
+    "They are different materials",
+    "They are different lengths",
+    "They are different thicknesses"
    ],
    "answer": 0,
-   "why": "High resistance turns electrical energy into heat."
+   "why": "Resistance depends on the material (its resistivity)."
   }
  ],
  "si": {
   "title": "සන්නායකයක ප්‍රතිරෝධයට බලපාන සාධක",
   "shortTitle": "සන්නායකයක ප්‍රතිරෝධය",
-  "aim": "කම්බියක දිග, ඝනකම සහ ද්‍රව්‍යය එහි ප්‍රතිරෝධයට බලපාන ආකාරය පෙන්වීම.",
+  "aim": "ඝනකම, ද්‍රව්‍යය සහ දිග වෙනස් කම්බි හරහා ධාරාව සංසන්දනය කර ප්‍රතිරෝධයට බලපාන්නේ කුමක්දැයි සෙවීම.",
   "zoneWhere": "භෞතික විද්‍යා සහ විදුලි බංකුව",
   "zoneAt": "භෞතික විද්‍යා සහ විදුලි බංකුවේ",
   "lockText": "ප්‍රායෝගික 23 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ භෞතික විද්‍යා සහ විදුලි බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "තුනී නයික්‍රෝම් කම්බියෙන් සෙන්ටිමීටර 50 ක් සම්බන්ධ කර ධාරාව කියවන්න"
+    "title": "මීටර 1 නයික්‍රෝම් කම්බි වරින් වර සම්බන්ධ කරන්න: ඝනම, මධ්‍යම, තුනීම"
    },
    {
-    "title": "එම කම්බියෙන්ම සෙන්ටිමීටර 100 ක් භාවිතයට ක්ලිපය ගෙන යන්න"
+    "title": "තුනීම නයික්‍රෝම් කම්බිය, ඉන්පසු එකම දිග හා ඝනකමින් යුත් තඹ සහ යකඩ කම්බි සම්බන්ධ කරන්න"
    },
    {
-    "title": "ඝන නයික්‍රෝම් කම්බියෙන් සෙන්ටිමීටර 50 ක් භාවිත කරන්න"
-   },
-   {
-    "title": "තුනී තඹ කම්බියෙන් සෙන්ටිමීටර 50 ක් මොහොතකට පමණක් භාවිත කරන්න"
+    "title": "එකම ඝනකමින් යුත් නමුත් දිග වෙනස් යකඩ කම්බි දෙකක් සම්බන්ධ කරන්න"
    }
   ],
   "clothing": {
@@ -349,31 +335,30 @@
      "heading": "අපි මෙය කරන්නේ ඇයි",
      "title": "සන්නායකයක ප්‍රතිරෝධය",
      "paras": [
-      "තාපක, ෆියුස් සහ විදුලි රැහැන් සඳහා කම්බි තෝරා ගන්නේ ඒවායේ ප්‍රතිරෝධය අනුවයි. එය තීරණය කරන්නේ කුමක්දැයි මෙම ප්‍රායෝගිකයෙන් පෙන්වයි."
+      "පරිපථවල සහ තාපකවල භාවිත කම්බි තෝරා ගන්නේ ඒවායේ ප්‍රතිරෝධය අනුවය.",
+      "ඔබේ පෙළපොත එකම කෝෂවලට විවිධ කම්බි වරින් වර සම්බන්ධ කර ධාරා සංසන්දනය කරයි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "එකම වෝල්ටීයතාවකදී වැඩි ධාරාවක් යනු අඩු ප්‍රතිරෝධයකි. ඔබ වරකට එක් දෙයක් වෙනස් කරයි: දිග, ඝනකම, පසුව ද්‍රව්‍යය.",
-      "තාපය ප්‍රතිරෝධය වැඩි කරන බැවින්, කම්බිය රත් නොවන පරිදි පාඨාංක අතර ස්විචය අක්‍රිය කරන්න."
+      "එකම කෝෂ සමඟ, අඩු ධාරාවක් යනු වැඩි ප්‍රතිරෝධයකි.",
+      "හරස්කඩ වර්ගඵලය වැඩි වූ විට ප්‍රතිරෝධය අඩු වේ, කම්බිය දිගු වූ විට වැඩි වේ, සහ එය ද්‍රව්‍යය මත රඳා පවතී."
      ]
     },
     {
      "heading": "ඔබ මෙය කරන්නේ කෙසේද",
      "title": "ක්‍රමය, පියවරෙන් පියවර",
      "paras": [
-      "පාසලේදී සාමාන්‍යයෙන් මෙය ඔබේ ගුරුවරයා ආදර්ශනයක් (demonstration) ලෙස පෙන්වයි. මෙහිදී ඔබට සෑම පියවරක්ම තනිවම කළ හැකිය.",
       "ඔබ වැඩ කරන අතරතුර සෑම පියවරක්ම බංකුව අසල ලැයිස්තුගත කර ඇත. බොහෝ පියවරවලට පෙර, සිදුවන්නේ කුමක්දැයි අනාවැකි කීමට (predict) ඔබෙන් අසනු ඇත."
      ],
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "තුනී නයික්‍රෝම් කම්බියෙන් සෙන්ටිමීටර 50 ක් සම්බන්ධ කර ධාරාව කියවන්න.",
-      "එම කම්බියෙන්ම සෙන්ටිමීටර 100 ක් භාවිතයට ක්ලිපය ගෙන යන්න.",
-      "ඝන නයික්‍රෝම් කම්බියෙන් සෙන්ටිමීටර 50 ක් භාවිත කරන්න.",
-      "තුනී තඹ කම්බියෙන් සෙන්ටිමීටර 50 ක් මොහොතකට පමණක් භාවිත කරන්න.",
+      "මීටර 1 නයික්‍රෝම් කම්බි වරින් වර සම්බන්ධ කරන්න: ඝනම, මධ්‍යම, තුනීම.",
+      "තුනීම නයික්‍රෝම් කම්බිය, ඉන්පසු එකම දිග හා ඝනකමින් යුත් තඹ සහ යකඩ කම්බි සම්බන්ධ කරන්න.",
+      "එකම ඝනකමින් යුත් නමුත් දිග වෙනස් යකඩ කම්බි දෙකක් සම්බන්ධ කරන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -384,7 +369,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "දිගු කම්බියක්: වැඩි ප්‍රතිරෝධයක්. ඝන කම්බියක්: අඩු ප්‍රතිරෝධයක්. ද්‍රව්‍යය වැදගත්.",
+      "සන්නායකයක ප්‍රතිරෝධයට බලපාන සාධක තුන.",
+      "වරකට එක් සාධකයක් වෙනස් කර සාධාරණ සංසන්දනයක් කරන ආකාරය.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක් සහ ඔබ ගත් පාඨාංක (readings).",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

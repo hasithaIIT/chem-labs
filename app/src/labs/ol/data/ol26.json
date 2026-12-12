@@ -6,8 +6,8 @@
  "version": 1,
  "title": "Preparing mixtures and factors affecting solubility",
  "shortTitle": "Mixtures and solubility",
- "aim": "Make different kinds of mixture and find what affects how much solid dissolves.",
- "demo": true,
+ "aim": "Make homogeneous and heterogeneous mixtures, and show how the nature of the solute and of the solvent affects solubility.",
+ "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
  "zone": "bench",
@@ -19,30 +19,31 @@
     "heading": "Why we do it",
     "title": "Mixtures and solubility",
     "paras": [
-     "Mixtures are everywhere: sea water, air, milk and medicines. Knowing how solids dissolve helps in cooking, farming and industry."
+     "Most things around us are mixtures. Knowing how substances mix and dissolve helps in cooking, medicine and industry.",
+     "Your textbook compares mixtures of clay and of salt in water, then tests what affects how much solid dissolves."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "A solution is an even mixture where the solid disappears into the liquid. A suspension has solid particles that settle out.",
-     "More solid dissolves in hot water than in cold, and stirring makes it dissolve faster."
+     "In a homogeneous mixture (a solution) the composition is the same everywhere. In a heterogeneous mixture, such as clay in water, it differs from place to place.",
+     "Different solutes dissolve in different amounts in the same solvent, and the same solute dissolves differently in different solvents."
     ]
    },
    {
     "heading": "How you will do it",
     "title": "The method, step by step",
     "paras": [
-     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
      "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
     ],
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Stir copper(II) sulphate crystals into water.",
-     "Stir chalk powder into water and leave it to stand.",
-     "Add sugar to cold water until no more dissolves, then warm the beaker and add more.",
+     "Stir clayey soil into water and leave it to stand.",
+     "Stir common salt into water until it dissolves.",
+     "Add 50 g of salt to one beaker of 50 ml water and 50 g of sugar to another, a little at a time, until no more dissolves.",
+     "Add 5 g of sugar to 50 ml of water and to 50 ml of kerosene and stir.",
      "Answer the questions, then clear up."
     ]
    },
@@ -53,8 +54,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "Examples of a solution and a suspension.",
-     "Temperature increases how much sugar dissolves.",
+     "The difference between homogeneous and heterogeneous mixtures.",
+     "That the nature of the solute and of the solvent affect solubility.",
      "Your own record of what you saw at every step.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -62,6 +63,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 11, Part I (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=800",
+   "note": "Activities 3.1.3, 3.1.4, 3.1.8 and 3.1.9: mixtures and solubility, page 32–39. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 11 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -118,29 +125,29 @@
    "why": ""
   },
   {
-   "id": "bunsen-burner-tripod-and-gauze",
-   "name": "Bunsen burner, tripod and gauze",
+   "id": "electronic-balance",
+   "name": "Electronic balance",
    "needed": true,
    "zone": "app",
    "why": ""
   },
   {
-   "id": "spatula",
-   "name": "Spatula",
+   "id": "measuring-cylinder",
+   "name": "Measuring cylinder",
    "needed": true,
    "zone": "app",
    "why": ""
   },
   {
-   "id": "copper-ii-sulphate-crystals",
-   "name": "Copper(II) sulphate crystals",
+   "id": "clayey-soil",
+   "name": "Clayey soil",
    "needed": true,
    "zone": "chem",
    "why": ""
   },
   {
-   "id": "chalk-powder",
-   "name": "Chalk powder",
+   "id": "salt",
+   "name": "Salt",
    "needed": true,
    "zone": "chem",
    "why": ""
@@ -160,58 +167,84 @@
    "why": ""
   },
   {
-   "id": "litmus-paper",
-   "name": "Litmus paper",
-   "needed": false,
+   "id": "kerosene",
+   "name": "Kerosene",
+   "needed": true,
    "zone": "chem",
-   "why": "Acidity is not tested."
+   "why": ""
   },
   {
    "id": "ammeter",
    "name": "Ammeter",
    "needed": false,
    "zone": "app",
-   "why": "No circuits here."
+   "why": "No electricity is involved."
+  },
+  {
+   "id": "litmus-paper",
+   "name": "Litmus paper",
+   "needed": false,
+   "zone": "chem",
+   "why": "You are not testing acidity."
   }
  ],
  "vessels": [
   {
-   "id": "cs",
+   "id": "clay",
    "kind": "beaker",
-   "label": "Copper sulphate in water",
+   "label": "Clay in water",
    "props": {
     "level": 0.6,
     "colour": "#EEF6FA"
    }
   },
   {
-   "id": "ch",
+   "id": "salt",
    "kind": "beaker",
-   "label": "Chalk in water",
+   "label": "Salt in water",
    "props": {
     "level": 0.6,
     "colour": "#EEF6FA"
    }
   },
   {
-   "id": "su",
+   "id": "s50",
    "kind": "beaker",
-   "label": "Sugar in water",
+   "label": "Salt, 50 ml water",
    "props": {
     "level": 0.5,
     "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "u50",
+   "kind": "beaker",
+   "label": "Sugar, 50 ml water",
+   "props": {
+    "level": 0.5,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "ker",
+   "kind": "beaker",
+   "label": "Sugar in kerosene",
+   "props": {
+    "level": 0.5,
+    "colour": "#F4E9C8"
    }
   }
  ],
  "steps": [
   {
-   "title": "Stir copper(II) sulphate crystals into water",
-   "do": "Dissolve copper sulphate",
-   "why": "Watch whether the solid disappears.",
-   "see": "The crystals disappear, giving a clear blue solution that does not settle.",
+   "title": "Stir clayey soil into water and leave it to stand",
+   "do": "Mix clay into water",
+   "why": "This makes a heterogeneous mixture.",
+   "see": "The water is muddy, more cloudy at the bottom than the top, and clay slowly settles: a heterogeneous mixture.",
    "set": {
-    "cs": {
-     "colour": "#3F8FD2"
+    "clay": {
+     "colour": "#C9AE84",
+     "solid": "#8A6A3A"
     }
    },
    "predict": null,
@@ -219,22 +252,31 @@
    "read": null
   },
   {
-   "title": "Stir chalk powder into water and leave it to stand",
-   "do": "Mix chalk with water and wait",
-   "why": "Chalk does not dissolve.",
-   "see": "The water goes cloudy white, then the chalk slowly settles to the bottom: a suspension.",
+   "title": "Stir common salt into water until it dissolves",
+   "do": "Dissolve salt in water",
+   "why": "This makes a homogeneous mixture.",
+   "see": "The salt disappears and the liquid is clear and the same throughout: a homogeneous mixture (a solution).",
+   "set": {},
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Add 50 g of salt to one beaker of 50 ml water and 50 g of sugar to another, a little at a time, until no more dissolves",
+   "do": "Salt and sugar in equal water",
+   "why": "Only the solute is different.",
+   "see": "All the sugar dissolves, but about 32 g of the salt is left undissolved.",
    "set": {
-    "ch": {
-     "colour": "#F0F0F0",
+    "s50": {
      "solid": "#FFFFFF"
     }
    },
    "predict": {
-    "q": "What will happen to the chalk after standing?",
+    "q": "Will the same mass of salt and sugar dissolve?",
     "options": [
-     "It settles to the bottom",
-     "It disappears",
-     "It turns blue"
+     "No, much more sugar dissolves",
+     "Yes, the same",
+     "No, more salt dissolves"
     ],
     "answer": 0
    },
@@ -242,75 +284,79 @@
    "read": null
   },
   {
-   "title": "Add sugar to cold water until no more dissolves, then warm the beaker and add more",
-   "do": "Saturate cold water, then warm it",
-   "why": "Only the temperature changes.",
-   "see": "In cold water, extra sugar stays at the bottom. When warmed, it dissolves and much more sugar can be added.",
+   "title": "Add 5 g of sugar to 50 ml of water and to 50 ml of kerosene and stir",
+   "do": "Sugar in water and kerosene",
+   "why": "Only the solvent is different.",
+   "see": "The sugar dissolves completely in water but stays almost undissolved in kerosene.",
    "set": {
-    "su": {
-     "solid": null,
-     "flame": true
+    "ker": {
+     "solid": "#FFFFFF"
     }
    },
-   "predict": null,
-   "wrong": [
-    {
-     "label": "Heat the beaker until it boils dry",
-     "text": "Overheated",
-     "why": "Sugar burns and the hot syrup can cause serious burns. Warm gently."
-    }
-   ],
+   "predict": {
+    "q": "In which liquid will the sugar dissolve?",
+    "options": [
+     "Water",
+     "Kerosene",
+     "Both equally"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
    "read": null
   }
  ],
  "questions": [
   {
-   "q": "Copper(II) sulphate in water is a...",
+   "q": "Clay in water is a...",
    "options": [
-    "Solution",
-    "Suspension",
+    "Heterogeneous mixture",
+    "Homogeneous mixture",
     "Pure substance"
    ],
    "answer": 0,
-   "why": "It is clear and does not settle."
+   "why": "Its composition is different from place to place."
   },
   {
-   "q": "Chalk in water is a...",
+   "q": "Salt dissolved in water is a...",
    "options": [
-    "Suspension",
-    "Solution",
+    "Homogeneous mixture (a solution)",
+    "Heterogeneous mixture",
     "Compound"
    ],
    "answer": 0,
-   "why": "The particles settle out."
+   "why": "It is the same throughout."
   },
   {
-   "q": "What did warming the water do?",
+   "q": "Sugar dissolves in water but not in kerosene. This shows that solubility depends on...",
    "options": [
-    "More sugar dissolved",
-    "Less sugar dissolved",
-    "Nothing"
+    "The nature of the solvent",
+    "The colour of the solute",
+    "The size of the beaker"
    ],
    "answer": 0,
-   "why": "Solubility of most solids rises with temperature."
+   "why": "Only the solvent was changed."
   }
  ],
  "si": {
   "title": "මිශ්‍රණ සකස් කිරීම සහ ද්‍රාව්‍යතාවට බලපාන සාධක",
   "shortTitle": "මිශ්‍රණ සහ ද්‍රාව්‍යතාව",
-  "aim": "විවිධ මිශ්‍රණ වර්ග සාදා, ඝන ද්‍රව්‍ය කොපමණ දිය වේද යන්නට බලපාන දේ සොයා ගැනීම.",
+  "aim": "සමජාතීය සහ විෂමජාතීය මිශ්‍රණ සාදා, ද්‍රාව්‍යයේ සහ ද්‍රාවකයේ ස්වභාවය ද්‍රාව්‍යතාවට (solubility) බලපාන අයුරු පෙන්වීම.",
   "zoneWhere": "ඔබේ බංකුව",
   "zoneAt": "ඔබේ බංකුවේ",
   "lockText": "ප්‍රායෝගික 26 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ ඔබේ බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "කොපර්(II) සල්ෆේට් ස්ඵටික ජලයේ කලතන්න"
+    "title": "මැටි සහිත පස ජලයට එක් කර කලවම් කර තබන්න"
    },
    {
-    "title": "හුණු කුඩු ජලයේ කලතා තබන්න"
+    "title": "ලුණු දිය වන තුරු ජලයට කලවම් කරන්න"
    },
    {
-    "title": "තවත් දිය නොවන තුරු සීතල ජලයට සීනි එක් කර, පසුව බීකරය උණුසුම් කර තවත් එක් කරන්න"
+    "title": "ජලය ml 50 ඇති බීකරයකට ලුණු g 50ක් ද තවත් බීකරයකට සීනි g 50ක් ද, තවත් දිය නොවන තුරු ටිකෙන් ටික එක් කරන්න"
+   },
+   {
+    "title": "ජලය ml 50කට සහ භූමිතෙල් ml 50කට සීනි g 5 බැගින් එක් කර කලවම් කරන්න"
    }
   ],
   "clothing": {
@@ -337,30 +383,31 @@
      "heading": "අපි මෙය කරන්නේ ඇයි",
      "title": "මිශ්‍රණ සහ ද්‍රාව්‍යතාව",
      "paras": [
-      "මිශ්‍රණ සෑම තැනම ඇත: මුහුදු ජලය, වාතය, කිරි සහ ඖෂධ. ඝන ද්‍රව්‍ය දිය වන ආකාරය දැන ගැනීම ආහාර පිසීමට, කෘෂිකර්මයට සහ කර්මාන්තයට උපකාරී වේ."
+      "අප අවට ඇති බොහෝ දේ මිශ්‍රණ ය. ද්‍රව්‍ය මිශ්‍ර වන සහ දිය වන ආකාරය ඉවුම් පිහුම්, ඖෂධ සහ කර්මාන්තවලට වැදගත්ය.",
+      "ඔබේ පෙළපොත ජලයේ මැටි සහ ලුණු මිශ්‍රණ සංසන්දනය කර, ඝන ද්‍රව්‍ය කොපමණ දිය වේදැයි බලපාන දේ පරීක්ෂා කරයි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "ද්‍රාවණයක් (solution) යනු ඝන ද්‍රව්‍යය ද්‍රවය තුළ අතුරුදහන් වන සමජාතීය මිශ්‍රණයකි. අවලම්බනයක (suspension) පතුලට තැන්පත් වන ඝන අංශු ඇත.",
-      "සීතල ජලයට වඩා උණු ජලයේ වැඩි ඝන ද්‍රව්‍ය ප්‍රමාණයක් දිය වන අතර, කැලතීමෙන් එය වේගයෙන් දිය වේ."
+      "සමජාතීය මිශ්‍රණයක (ද්‍රාවණයක) සංයුතිය සෑම තැනම සමානය. ජලයේ මැටි වැනි විෂමජාතීය මිශ්‍රණයක එය තැනින් තැනට වෙනස් වේ.",
+      "එකම ද්‍රාවකයේ විවිධ ද්‍රාව්‍ය විවිධ ප්‍රමාණවලින් දිය වන අතර, එකම ද්‍රාව්‍යය විවිධ ද්‍රාවකවල වෙනස් ලෙස දිය වේ."
      ]
     },
     {
      "heading": "ඔබ මෙය කරන්නේ කෙසේද",
      "title": "ක්‍රමය, පියවරෙන් පියවර",
      "paras": [
-      "පාසලේදී සාමාන්‍යයෙන් මෙය ඔබේ ගුරුවරයා ආදර්ශනයක් (demonstration) ලෙස පෙන්වයි. මෙහිදී ඔබට සෑම පියවරක්ම තනිවම කළ හැකිය.",
       "ඔබ වැඩ කරන අතරතුර සෑම පියවරක්ම බංකුව අසල ලැයිස්තුගත කර ඇත. බොහෝ පියවරවලට පෙර, සිදුවන්නේ කුමක්දැයි අනාවැකි කීමට (predict) ඔබෙන් අසනු ඇත."
      ],
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "කොපර්(II) සල්ෆේට් ස්ඵටික ජලයේ කලතන්න.",
-      "හුණු කුඩු ජලයේ කලතා තබන්න.",
-      "තවත් දිය නොවන තුරු සීතල ජලයට සීනි එක් කර, පසුව බීකරය උණුසුම් කර තවත් එක් කරන්න.",
+      "මැටි සහිත පස ජලයට එක් කර කලවම් කර තබන්න.",
+      "ලුණු දිය වන තුරු ජලයට කලවම් කරන්න.",
+      "ජලය ml 50 ඇති බීකරයකට ලුණු g 50ක් ද තවත් බීකරයකට සීනි g 50ක් ද, තවත් දිය නොවන තුරු ටිකෙන් ටික එක් කරන්න.",
+      "ජලය ml 50කට සහ භූමිතෙල් ml 50කට සීනි g 5 බැගින් එක් කර කලවම් කරන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -371,8 +418,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "ද්‍රාවණයක සහ අවලම්බනයක උදාහරණ.",
-      "උෂ්ණත්වය දිය වන සීනි ප්‍රමාණය වැඩි කරයි.",
+      "සමජාතීය සහ විෂමජාතීය මිශ්‍රණ අතර වෙනස.",
+      "ද්‍රාව්‍යයේ සහ ද්‍රාවකයේ ස්වභාවය ද්‍රාව්‍යතාවට බලපාන බව.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක්.",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

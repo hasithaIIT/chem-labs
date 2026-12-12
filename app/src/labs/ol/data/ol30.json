@@ -6,8 +6,8 @@
  "version": 1,
  "title": "Electrolytes and non-electrolytes",
  "shortTitle": "Electrolytes",
- "aim": "Test solutions and liquids for electrical conductivity and sort them into electrolytes and non-electrolytes.",
- "demo": true,
+ "aim": "Use carbon electrodes, two cells and an ammeter to find which liquids conduct electricity.",
+ "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
  "zone": "phys",
@@ -19,29 +19,31 @@
     "heading": "Why we do it",
     "title": "Electrolytes",
     "paras": [
-     "Electrolytes are used in batteries, electroplating and the purification of metals. Our body fluids are electrolytes too."
+     "Liquids that conduct electricity are called electrolytes. They are used in batteries, electroplating and the extraction of metals.",
+     "This is Activity 12.2.1 in your textbook: an ammeter shows whether current flows."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "An electrolyte conducts electricity when molten or dissolved because it contains moving ions, and it is decomposed as it conducts. A non-electrolyte has no ions."
+     "Aqueous solutions of ionic compounds, acids and bases contain ions that can move, so they conduct.",
+     "Organic liquids such as kerosene, oils and ethanol, and pure water, have almost no ions, so they are non-electrolytes."
     ]
    },
    {
     "heading": "How you will do it",
     "title": "The method, step by step",
     "paras": [
-     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
      "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
     ],
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Test dilute sulphuric acid.",
-     "Rinse, then test copper(II) sulphate solution.",
-     "Rinse, then test sugar solution and ethanol.",
+     "Touch the two carbon electrodes together to check the circuit.",
+     "Dip the electrodes into coconut oil, then (after cleaning) into kerosene.",
+     "Test distilled water, then ethanol.",
+     "Test acidified water, then salt solution.",
      "Answer the questions, then clear up."
     ]
    },
@@ -52,7 +54,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "A list of electrolytes and non-electrolytes, with evidence.",
+     "How to tell an electrolyte from a non-electrolyte.",
+     "Why electrolytes conduct electricity.",
      "Your own record of what you saw at every step.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -60,6 +63,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 11, Part II (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=800",
+   "note": "Activity 12.2.1: liquids that conduct electricity, page 86–87. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 11 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -102,22 +111,15 @@
  ],
  "equipment": [
   {
-   "id": "dry-cells",
-   "name": "Dry cells",
+   "id": "two-torch-cells",
+   "name": "Two torch cells",
    "needed": true,
    "zone": "app",
    "why": ""
   },
   {
-   "id": "bulb",
-   "name": "Bulb",
-   "needed": true,
-   "zone": "app",
-   "why": ""
-  },
-  {
-   "id": "connecting-wires",
-   "name": "Connecting wires",
+   "id": "ammeter",
+   "name": "Ammeter",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -130,6 +132,13 @@
    "why": ""
   },
   {
+   "id": "connecting-wires",
+   "name": "Connecting wires",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
    "id": "beakers",
    "name": "Beakers",
    "needed": true,
@@ -137,29 +146,15 @@
    "why": ""
   },
   {
-   "id": "dilute-sulphuric-acid",
-   "name": "Dilute sulphuric acid",
+   "id": "coconut-oil",
+   "name": "Coconut oil",
    "needed": true,
    "zone": "chem",
    "why": ""
   },
   {
-   "id": "copper-ii-sulphate-solution",
-   "name": "Copper(II) sulphate solution",
-   "needed": true,
-   "zone": "chem",
-   "why": ""
-  },
-  {
-   "id": "sugar-solution",
-   "name": "Sugar solution",
-   "needed": true,
-   "zone": "chem",
-   "why": ""
-  },
-  {
-   "id": "ethanol",
-   "name": "Ethanol",
+   "id": "kerosene",
+   "name": "Kerosene",
    "needed": true,
    "zone": "chem",
    "why": ""
@@ -172,52 +167,75 @@
    "why": ""
   },
   {
+   "id": "acidified-water",
+   "name": "Acidified water",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "sodium-chloride-solution",
+   "name": "Sodium chloride solution",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "ethanol",
+   "name": "Ethanol",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
    "id": "thermometer",
    "name": "Thermometer",
    "needed": false,
    "zone": "app",
-   "why": "Temperature is not measured."
+   "why": "No temperature is measured."
   },
   {
    "id": "iodine-solution",
    "name": "Iodine solution",
    "needed": false,
    "zone": "chem",
-   "why": "Not used."
+   "why": "Iodine is a test for starch."
   }
  ],
  "vessels": [
   {
-   "id": "bulb",
-   "kind": "bulb",
-   "label": "Bulb",
-   "props": {}
+   "id": "a",
+   "kind": "ammeter",
+   "label": "Ammeter",
+   "props": {
+    "text": "0.00 A"
+   }
   },
   {
-   "id": "acid",
+   "id": "oil",
    "kind": "beaker",
-   "label": "Dilute sulphuric acid",
+   "label": "Coconut oil",
+   "props": {
+    "level": 0.5,
+    "colour": "#F4EBC2"
+   }
+  },
+  {
+   "id": "ker",
+   "kind": "beaker",
+   "label": "Kerosene",
+   "props": {
+    "level": 0.5,
+    "colour": "#F4E9C8"
+   }
+  },
+  {
+   "id": "dw",
+   "kind": "beaker",
+   "label": "Distilled water",
    "props": {
     "level": 0.5,
     "colour": "#EEF6FA"
-   }
-  },
-  {
-   "id": "cus",
-   "kind": "beaker",
-   "label": "Copper sulphate",
-   "props": {
-    "level": 0.5,
-    "colour": "#3F8FD2"
-   }
-  },
-  {
-   "id": "sug",
-   "kind": "beaker",
-   "label": "Sugar solution",
-   "props": {
-    "level": 0.5,
-    "colour": "#F2F0E4"
    }
   },
   {
@@ -228,20 +246,35 @@
     "level": 0.5,
     "colour": "#F6F6F2"
    }
+  },
+  {
+   "id": "acid",
+   "kind": "beaker",
+   "label": "Acidified water",
+   "props": {
+    "level": 0.5,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "salt",
+   "kind": "beaker",
+   "label": "Salt solution",
+   "props": {
+    "level": 0.5,
+    "colour": "#EEF6FA"
+   }
   }
  ],
  "steps": [
   {
-   "title": "Test dilute sulphuric acid",
-   "do": "Test the acid",
-   "why": "Rinse the electrodes between every test.",
-   "see": "The bulb lights and bubbles form at both electrodes.",
+   "title": "Touch the two carbon electrodes together to check the circuit",
+   "do": "Check the circuit",
+   "why": "The ammeter must show a current before you test the liquids.",
+   "see": "The ammeter shows a current.",
    "set": {
-    "bulb": {
-     "on": 1
-    },
-    "acid": {
-     "bubbles": true
+    "a": {
+     "text": "0.40 A"
     }
    },
    "predict": null,
@@ -249,43 +282,61 @@
    "read": null
   },
   {
-   "title": "Rinse, then test copper(II) sulphate solution",
-   "do": "Rinse, then test copper sulphate",
-   "why": "Copper sulphate is ionic.",
-   "see": "The bulb lights. A pink-brown coating forms on one electrode.",
+   "title": "Dip the electrodes into coconut oil, then (after cleaning) into kerosene",
+   "do": "Test the oils",
+   "why": "Clean the electrodes between liquids.",
+   "see": "The ammeter shows no current for either.",
    "set": {
-    "bulb": {
-     "on": 1
-    },
-    "cus": {
-     "solid": "#8A4B2A"
+    "a": {
+     "text": "0.00 A"
     }
    },
    "predict": null,
-   "wrong": [
-    {
-     "label": "Skip rinsing to save time",
-     "text": "Electrodes not rinsed",
-     "why": "Leftover solution contaminates the next beaker and can make a non-electrolyte look like it conducts."
-    }
-   ],
+   "wrong": [],
    "read": null
   },
   {
-   "title": "Rinse, then test sugar solution and ethanol",
-   "do": "Rinse, then test sugar solution and ethanol",
-   "why": "Both are covalent.",
-   "see": "The bulb does not light in either.",
+   "title": "Test distilled water, then ethanol",
+   "do": "Test water and ethanol",
+   "why": "These are covalent liquids.",
+   "see": "The ammeter shows no current for either.",
    "set": {
-    "bulb": {
-     "on": 0
+    "a": {
+     "text": "0.00 A"
     }
    },
    "predict": {
-    "q": "Will ethanol conduct?",
+    "q": "Will distilled water conduct?",
     "options": [
      "No",
      "Yes"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Test acidified water, then salt solution",
+   "do": "Test acidified water and salt solution",
+   "why": "These contain ions.",
+   "see": "The ammeter shows a current for both, and gas bubbles form at the electrodes.",
+   "set": {
+    "a": {
+     "text": "0.15 A"
+    },
+    "acid": {
+     "bubbles": true
+    },
+    "salt": {
+     "bubbles": true
+    }
+   },
+   "predict": {
+    "q": "Will salt solution conduct?",
+    "options": [
+     "Yes",
+     "No"
     ],
     "answer": 0
    },
@@ -297,50 +348,53 @@
   {
    "q": "Which of these is an electrolyte?",
    "options": [
-    "Copper(II) sulphate solution",
-    "Ethanol",
-    "Sugar solution"
+    "Salt solution",
+    "Kerosene",
+    "Ethanol"
    ],
    "answer": 0,
-   "why": "It conducted and was decomposed."
+   "why": "It contains moving ions."
   },
   {
-   "q": "Why do electrolytes conduct?",
+   "q": "Why does pure (distilled) water not conduct?",
    "options": [
-    "They contain moving ions",
-    "They contain free electrons",
-    "They are hot"
+    "It has almost no ions",
+    "It is too cold",
+    "It is a metal"
    ],
    "answer": 0,
-   "why": "Ions carry charge through the liquid."
+   "why": "Water is covalent and hardly ionises."
   },
   {
-   "q": "What shows that an electrolyte is decomposed?",
+   "q": "Why must the electrodes be cleaned between liquids?",
    "options": [
-    "Gas or metal forms at the electrodes",
-    "The bulb gets hot",
-    "The beaker cracks"
+    "So one liquid does not contaminate the next",
+    "To make them shine",
+    "To change their charge"
    ],
    "answer": 0,
-   "why": "New substances appear at the electrodes."
+   "why": "A trace of salt solution could make another liquid conduct."
   }
  ],
  "si": {
   "title": "විද්‍යුත් විච්ඡේද්‍ය සහ විද්‍යුත් අවිච්ඡේද්‍ය",
   "shortTitle": "විද්‍යුත් විච්ඡේද්‍ය",
-  "aim": "ද්‍රාවණ සහ ද්‍රව විද්‍යුත් සන්නායකතාව සඳහා පරීක්ෂා කර විද්‍යුත් විච්ඡේද්‍ය සහ අවිච්ඡේද්‍ය ලෙස වෙන් කිරීම.",
+  "aim": "කාබන් ඉලෙක්ට්‍රෝඩ, කෝෂ දෙකක් සහ ඇමීටරයක් භාවිතයෙන් විද්‍යුතය සන්නයනය කරන ද්‍රව සොයා ගැනීම.",
   "zoneWhere": "භෞතික විද්‍යා සහ විදුලි බංකුව",
   "zoneAt": "භෞතික විද්‍යා සහ විදුලි බංකුවේ",
   "lockText": "ප්‍රායෝගික 30 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ භෞතික විද්‍යා සහ විදුලි බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "තනුක සල්ෆියුරික් අම්ලය පරීක්ෂා කරන්න"
+    "title": "පරිපථය පරීක්ෂා කිරීමට කාබන් ඉලෙක්ට්‍රෝඩ දෙක එකට ස්පර්ශ කරන්න"
    },
    {
-    "title": "සෝදා, පසුව කොපර්(II) සල්ෆේට් ද්‍රාවණය පරීක්ෂා කරන්න"
+    "title": "ඉලෙක්ට්‍රෝඩ පොල් තෙල්වල ද, (පිරිසිදු කළ පසු) භූමිතෙල්වල ද ගිල්වන්න"
    },
    {
-    "title": "සෝදා, පසුව සීනි ද්‍රාවණය සහ එතනෝල් පරීක්ෂා කරන්න"
+    "title": "ආසවිත ජලය ද, ඉන්පසු එතනෝල් ද පරීක්ෂා කරන්න"
+   },
+   {
+    "title": "ආම්ලික ජලය ද, ඉන්පසු ලුණු ද්‍රාවණය ද පරීක්ෂා කරන්න"
    }
   ],
   "clothing": {
@@ -367,29 +421,31 @@
      "heading": "අපි මෙය කරන්නේ ඇයි",
      "title": "විද්‍යුත් විච්ඡේද්‍ය",
      "paras": [
-      "විද්‍යුත් විච්ඡේද්‍ය (electrolytes) බැටරි, විද්‍යුත් ලෝහාලේපනය සහ ලෝහ පිරිසිදු කිරීමේදී භාවිත වේ. අපේ ශරීර තරල ද විද්‍යුත් විච්ඡේද්‍ය වේ."
+      "විද්‍යුතය සන්නයනය කරන ද්‍රව විද්‍යුත් විච්ඡේද්‍ය (electrolytes) ලෙස හැඳින්වේ. බැටරි, විද්‍යුත් ලෝහාලේපනය සහ ලෝහ නිස්සාරණයේදී ඒවා භාවිත වේ.",
+      "මෙය ඔබේ පෙළපොතේ ක්‍රියාකාරකම 12.2.1 යි: ධාරාව ගලන්නේ දැයි ඇමීටරයක් පෙන්වයි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "විද්‍යුත් විච්ඡේද්‍යයක් චලනය වන අයන අඩංගු බැවින් ද්‍රවිත හෝ දිය කළ විට විදුලිය සන්නයනය කරන අතර, සන්නයනය කරන විට වියෝජනය වේ. විද්‍යුත් අවිච්ඡේද්‍යයක (non-electrolyte) අයන නැත."
+      "අයනික සංයෝග, අම්ල සහ භස්මවල ජලීය ද්‍රාවණවල චලනය විය හැකි අයන ඇති බැවින් ඒවා සන්නයනය කරයි.",
+      "භූමිතෙල්, තෙල් සහ එතනෝල් වැනි කාබනික ද්‍රව සහ පිරිසිදු ජලයේ අයන නැති තරම් බැවින් ඒවා විද්‍යුත් අවිච්ඡේද්‍ය වේ."
      ]
     },
     {
      "heading": "ඔබ මෙය කරන්නේ කෙසේද",
      "title": "ක්‍රමය, පියවරෙන් පියවර",
      "paras": [
-      "පාසලේදී සාමාන්‍යයෙන් මෙය ඔබේ ගුරුවරයා ආදර්ශනයක් (demonstration) ලෙස පෙන්වයි. මෙහිදී ඔබට සෑම පියවරක්ම තනිවම කළ හැකිය.",
       "ඔබ වැඩ කරන අතරතුර සෑම පියවරක්ම බංකුව අසල ලැයිස්තුගත කර ඇත. බොහෝ පියවරවලට පෙර, සිදුවන්නේ කුමක්දැයි අනාවැකි කීමට (predict) ඔබෙන් අසනු ඇත."
      ],
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "තනුක සල්ෆියුරික් අම්ලය පරීක්ෂා කරන්න.",
-      "සෝදා, පසුව කොපර්(II) සල්ෆේට් ද්‍රාවණය පරීක්ෂා කරන්න.",
-      "සෝදා, පසුව සීනි ද්‍රාවණය සහ එතනෝල් පරීක්ෂා කරන්න.",
+      "පරිපථය පරීක්ෂා කිරීමට කාබන් ඉලෙක්ට්‍රෝඩ දෙක එකට ස්පර්ශ කරන්න.",
+      "ඉලෙක්ට්‍රෝඩ පොල් තෙල්වල ද, (පිරිසිදු කළ පසු) භූමිතෙල්වල ද ගිල්වන්න.",
+      "ආසවිත ජලය ද, ඉන්පසු එතනෝල් ද පරීක්ෂා කරන්න.",
+      "ආම්ලික ජලය ද, ඉන්පසු ලුණු ද්‍රාවණය ද පරීක්ෂා කරන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -400,7 +456,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "සාක්ෂි සහිතව විද්‍යුත් විච්ඡේද්‍ය සහ අවිච්ඡේද්‍ය ලැයිස්තුවක්.",
+      "විද්‍යුත් විච්ඡේද්‍යයක් අවිච්ඡේද්‍යයකින් වෙන් කර හඳුනා ගන්නා ආකාරය.",
+      "විද්‍යුත් විච්ඡේද්‍ය විද්‍යුතය සන්නයනය කරන්නේ ඇයි.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක්.",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

@@ -5,9 +5,9 @@
  "area": "Chemistry",
  "version": 1,
  "title": "Preparing a solution of a given concentration",
- "shortTitle": "Solution of given concentration",
- "aim": "Calculate, weigh and make up 250 cubic centimetres of 0.1 mole per cubic decimetre sodium chloride solution.",
- "demo": true,
+ "shortTitle": "A solution of known concentration",
+ "aim": "Prepare 250 cubic centimetres of 1 mole per cubic decimetre sodium chloride solution in a volumetric flask.",
+ "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
  "zone": "table",
@@ -17,33 +17,33 @@
   "pages": [
    {
     "heading": "Why we do it",
-    "title": "Solution of given concentration",
+    "title": "A solution of known concentration",
     "paras": [
-     "Medicines, fertilisers and lab reagents must be made up to an exact concentration. This is the standard way to do it."
+     "Many tasks need a solution of an exact concentration, such as saline in hospitals or solutions for analysis.",
+     "This is part (a) of Activity 3.2.2 in your textbook."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "Moles needed = concentration × volume = 0.1 × 0.250 = 0.025 mole. Mass = moles × molar mass = 0.025 × 58.5 = 1.46 grams.",
-     "The solid is dissolved in a little water, poured into the flask with all the rinsings, and made up to the mark with the bottom of the meniscus level with your eye."
+     "Moles needed = concentration × volume in cubic decimetres = 1 × 0.250 = 0.25 mol. Mass = moles × molar mass = 0.25 × 58.5 = 14.6 g.",
+     "The salt is dissolved, washed completely into the flask, and the volume made up exactly to the mark."
     ]
    },
    {
     "heading": "How you will do it",
     "title": "The method, step by step",
     "paras": [
-     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
      "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
     ],
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
      "Calculate the mass of sodium chloride needed.",
-     "Weigh 1.46 grams on a watch glass and dissolve it in a little distilled water in the beaker.",
-     "Pour into the flask through the funnel, rinsing the beaker, rod and funnel into it.",
-     "Make up to the mark with distilled water, adding the last drops with a dropper at eye level, then stopper and invert.",
+     "Weigh 14.63 g accurately on a watch glass and dissolve it in a little distilled water in the beaker.",
+     "Pour into the flask through the funnel, washing the watch glass, beaker, rod and funnel into it.",
+     "Add distilled water to the mark, the last drops with a dropper at eye level, then stopper and invert to mix.",
      "Answer the questions, then clear up."
     ]
    },
@@ -54,8 +54,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "A solution of known concentration, made accurately.",
-     "The calculation from concentration to mass.",
+     "How to calculate the mass of solute needed.",
+     "The correct technique for using a volumetric flask.",
      "Your own record of what you saw at every step, and the readings you took.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -63,6 +63,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 11, Part I (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=800",
+   "note": "Activity 3.2.2: preparing a solution of a given concentration, page 47–49. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 11 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -154,6 +160,13 @@
    "why": ""
   },
   {
+   "id": "wash-bottle",
+   "name": "Wash bottle",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
    "id": "sodium-chloride",
    "name": "Sodium chloride",
    "needed": true,
@@ -172,7 +185,7 @@
    "name": "Measuring cylinder",
    "needed": false,
    "zone": "app",
-   "why": "Not accurate enough. A volumetric flask measures exactly 250 cubic centimetres."
+   "why": "A measuring cylinder is not accurate enough; the volumetric flask measures the final volume."
   },
   {
    "id": "bunsen-burner",
@@ -197,34 +210,34 @@
    "label": "Volumetric flask",
    "props": {
     "level": 0,
-    "colour": "#EEF6FA"
+    "colour": "#D6E9F2"
    }
   }
  ],
  "steps": [
   {
    "title": "Calculate the mass of sodium chloride needed",
-   "do": "Work out the mass",
-   "why": "Molar mass of sodium chloride is 58.5 grams per mole.",
-   "see": "0.1 × 0.250 × 58.5 = 1.46 grams.",
+   "do": "Calculate the mass",
+   "why": "You need 0.25 mol of NaCl (molar mass 58.5 g/mol).",
+   "see": "1 × 0.250 × 58.5 = 14.6 grams.",
    "set": {},
    "predict": null,
    "wrong": [],
    "read": {
     "prompt": "Mass of sodium chloride needed, in grams",
-    "value": 1.46,
+    "value": 14.6,
     "unit": "g",
-    "tol": 0.01
+    "tol": 0.1
    }
   },
   {
-   "title": "Weigh 1.46 grams on a watch glass and dissolve it in a little distilled water in the beaker",
+   "title": "Weigh 14.63 g accurately on a watch glass and dissolve it in a little distilled water in the beaker",
    "do": "Weigh and dissolve",
-   "why": "Dissolve first; it is hard to dissolve in the narrow flask.",
-   "see": "The balance reads 1.46 grams, and the salt dissolves completely.",
+   "why": "Accurate weighing sets the concentration.",
+   "see": "The balance reads 14.63 g, and the salt dissolves completely.",
    "set": {
     "bal": {
-     "text": "1.46 g"
+     "text": "14.63 g"
     }
    },
    "predict": null,
@@ -232,10 +245,10 @@
    "read": null
   },
   {
-   "title": "Pour into the flask through the funnel, rinsing the beaker, rod and funnel into it",
-   "do": "Transfer with all the rinsings",
-   "why": "Every grain must reach the flask.",
-   "see": "All the solution and rinsings are in the flask.",
+   "title": "Pour into the flask through the funnel, washing the watch glass, beaker, rod and funnel into it",
+   "do": "Transfer and rinse",
+   "why": "Every grain of salt must reach the flask.",
+   "see": "All the solution and washings are in the flask.",
    "set": {
     "vf": {
      "level": 0.6
@@ -244,18 +257,18 @@
    "predict": null,
    "wrong": [
     {
-     "label": "Pour it in once without rinsing",
-     "text": "Solution left behind",
-     "why": "Some salt stays in the beaker and on the rod, so the concentration is too low."
+     "label": "Pour without rinsing the beaker and funnel",
+     "text": "Salt left behind",
+     "why": "Salt left on the apparatus makes the solution weaker than it should be."
     }
    ],
    "read": null
   },
   {
-   "title": "Make up to the mark with distilled water, adding the last drops with a dropper at eye level, then stopper and invert",
-   "do": "Make up to the mark and mix",
+   "title": "Add distilled water to the mark, the last drops with a dropper at eye level, then stopper and invert to mix",
+   "do": "Make up to the mark",
    "why": "The bottom of the meniscus must sit on the mark.",
-   "see": "The flask holds exactly 250 cubic centimetres of 0.1 mole per cubic decimetre sodium chloride solution.",
+   "see": "The flask holds exactly 250 cubic centimetres of 1 mole per cubic decimetre sodium chloride solution.",
    "set": {
     "vf": {
      "level": 1
@@ -268,40 +281,40 @@
  ],
  "questions": [
   {
-   "q": "How many moles are in 250 cubic centimetres of 0.1 mole per cubic decimetre solution?",
+   "q": "How many moles are in 250 cm³ of 1 mol dm⁻³ solution?",
    "options": [
-    "0.025 mole",
     "0.25 mole",
-    "25 moles"
+    "1 mole",
+    "250 moles"
    ],
    "answer": 0,
-   "why": "0.1 × 0.250 = 0.025."
+   "why": "1 × 0.250 = 0.25 mol."
   },
   {
    "q": "Why use a volumetric flask instead of a beaker?",
    "options": [
     "It measures the volume exactly",
     "It holds more",
-    "It dissolves faster"
+    "It heats faster"
    ],
    "answer": 0,
-   "why": "Beakers have only rough markings."
+   "why": "A volumetric flask is made to hold an exact volume at the mark."
   },
   {
    "q": "Where should your eye be when filling to the mark?",
    "options": [
     "Level with the mark",
-    "Above it",
-    "Below it"
+    "Above the mark",
+    "Below the mark"
    ],
    "answer": 0,
-   "why": "Otherwise parallax gives the wrong volume."
+   "why": "Reading at eye level avoids parallax error."
   }
  ],
  "si": {
   "title": "දී ඇති සාන්ද්‍රණයක ද්‍රාවණයක් සකස් කිරීම",
-  "shortTitle": "දී ඇති සාන්ද්‍රණයක ද්‍රාවණය",
-  "aim": "ඝන ඩෙසිමීටරයකට මවුල 0.1 සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණයක් ඝන සෙන්ටිමීටර 250 ක් ගණනය කර, කිර, සාදා ගැනීම.",
+  "shortTitle": "දන්නා සාන්ද්‍රණයක ද්‍රාවණයක්",
+  "aim": "පරිමාමිතික ප්ලාස්කුවක ඝන ඩෙසිමීටරයට මවුල 1 සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණ ඝන සෙන්ටිමීටර 250ක් සකස් කිරීම.",
   "zoneWhere": "තුලා මේසය",
   "zoneAt": "තුලා මේසයේ",
   "lockText": "ප්‍රායෝගික 27 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ තුලා මේසයේ ඇත.",
@@ -310,13 +323,13 @@
     "title": "අවශ්‍ය සෝඩියම් ක්ලෝරයිඩ් ස්කන්ධය ගණනය කරන්න"
    },
    {
-    "title": "ඔරලෝසු වීදුරුවක ග්‍රෑම් 1.46 ක් කිරා බීකරයේ ආසවනය කළ ජලය ස්වල්පයක දිය කරන්න"
+    "title": "ඔරලෝසු වීදුරුවක් මත g 14.63 නිවැරදිව කිරා, බීකරයේ ආසවිත ජලය ස්වල්පයක දිය කරන්න"
    },
    {
-    "title": "පුනීලය හරහා ප්ලාස්කුවට වත් කර, බීකරය, කූර සහ පුනීලය එයට සෝදා හරින්න"
+    "title": "පුනීලය හරහා ප්ලාස්කුවට වත් කර, ඔරලෝසු වීදුරුව, බීකරය, කූර සහ පුනීලය එයට සෝදන්න"
    },
    {
-    "title": "ආසවනය කළ ජලයෙන් ලකුණ දක්වා පුරවා, අවසාන බිඳු ඇස් මට්ටමේ සිට බිංදු දමනයකින් එක් කර, මුද්‍රා කර පෙරළන්න"
+    "title": "ලකුණ දක්වා ආසවිත ජලය එක් කරන්න (අවසාන බිංදු ඇස් මට්ටමේ බිංදු නළයකින්), ඉන්පසු මූඩිය දමා පෙරළා මිශ්‍ර කරන්න"
    }
   ],
   "clothing": {
@@ -341,33 +354,33 @@
    "pages": [
     {
      "heading": "අපි මෙය කරන්නේ ඇයි",
-     "title": "දී ඇති සාන්ද්‍රණයක ද්‍රාවණය",
+     "title": "දන්නා සාන්ද්‍රණයක ද්‍රාවණයක්",
      "paras": [
-      "ඖෂධ, පොහොර සහ විද්‍යාගාර ප්‍රතිකාරක නියමිත සාන්ද්‍රණයකට (concentration) සෑදිය යුතුය. එය කරන සම්මත ක්‍රමය මෙයයි."
+      "රෝහල්වල සේලයින් වැනි, නිවැරදි සාන්ද්‍රණයක ද්‍රාවණ බොහෝ කාර්යවලට අවශ්‍යය.",
+      "මෙය ඔබේ පෙළපොතේ ක්‍රියාකාරකම 3.2.2 හි (a) කොටසයි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "අවශ්‍ය මවුල = සාන්ද්‍රණය × පරිමාව = 0.1 × 0.250 = මවුල 0.025. ස්කන්ධය = මවුල × මවුලික ස්කන්ධය = 0.025 × 58.5 = ග්‍රෑම් 1.46.",
-      "ඝන ද්‍රව්‍යය ජලය ස්වල්පයක දිය කර, සියලු සේදුම් සමග පරිමාමිතික ප්ලාස්කුවට (volumetric flask) වත් කර, නවචන්ද්‍රිකාවේ (meniscus) පතුල ඔබේ ඇසට සමතලව තිබෙන සේ ලකුණ දක්වා පුරවනු ලැබේ."
+      "අවශ්‍ය මවුල = සාන්ද්‍රණය × ඝන ඩෙසිමීටරවලින් පරිමාව = 1 × 0.250 = මවුල 0.25. ස්කන්ධය = මවුල × මවුලික ස්කන්ධය = 0.25 × 58.5 = g 14.6.",
+      "ලුණු දිය කර, සම්පූර්ණයෙන්ම ප්ලාස්කුවට සෝදා, පරිමාව ලකුණට නිවැරදිව සකසයි."
      ]
     },
     {
      "heading": "ඔබ මෙය කරන්නේ කෙසේද",
      "title": "ක්‍රමය, පියවරෙන් පියවර",
      "paras": [
-      "පාසලේදී සාමාන්‍යයෙන් මෙය ඔබේ ගුරුවරයා ආදර්ශනයක් (demonstration) ලෙස පෙන්වයි. මෙහිදී ඔබට සෑම පියවරක්ම තනිවම කළ හැකිය.",
       "ඔබ වැඩ කරන අතරතුර සෑම පියවරක්ම බංකුව අසල ලැයිස්තුගත කර ඇත. බොහෝ පියවරවලට පෙර, සිදුවන්නේ කුමක්දැයි අනාවැකි කීමට (predict) ඔබෙන් අසනු ඇත."
      ],
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
       "අවශ්‍ය සෝඩියම් ක්ලෝරයිඩ් ස්කන්ධය ගණනය කරන්න.",
-      "ඔරලෝසු වීදුරුවක ග්‍රෑම් 1.46 ක් කිරා බීකරයේ ආසවනය කළ ජලය ස්වල්පයක දිය කරන්න.",
-      "පුනීලය හරහා ප්ලාස්කුවට වත් කර, බීකරය, කූර සහ පුනීලය එයට සෝදා හරින්න.",
-      "ආසවනය කළ ජලයෙන් ලකුණ දක්වා පුරවා, අවසාන බිඳු ඇස් මට්ටමේ සිට බිංදු දමනයකින් එක් කර, මුද්‍රා කර පෙරළන්න.",
+      "ඔරලෝසු වීදුරුවක් මත g 14.63 නිවැරදිව කිරා, බීකරයේ ආසවිත ජලය ස්වල්පයක දිය කරන්න.",
+      "පුනීලය හරහා ප්ලාස්කුවට වත් කර, ඔරලෝසු වීදුරුව, බීකරය, කූර සහ පුනීලය එයට සෝදන්න.",
+      "ලකුණ දක්වා ආසවිත ජලය එක් කරන්න (අවසාන බිංදු ඇස් මට්ටමේ බිංදු නළයකින්), ඉන්පසු මූඩිය දමා පෙරළා මිශ්‍ර කරන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -378,8 +391,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "නිවැරදිව සාදන ලද, දන්නා සාන්ද්‍රණයක ද්‍රාවණයක්.",
-      "සාන්ද්‍රණයේ සිට ස්කන්ධය දක්වා ගණනය.",
+      "අවශ්‍ය ද්‍රාව්‍ය ස්කන්ධය ගණනය කරන ආකාරය.",
+      "පරිමාමිතික ප්ලාස්කුවක් භාවිත කිරීමේ නිවැරදි ක්‍රමය.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක් සහ ඔබ ගත් පාඨාංක (readings).",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

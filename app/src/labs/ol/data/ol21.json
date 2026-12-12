@@ -5,9 +5,9 @@
  "area": "Physics",
  "version": 1,
  "title": "Conditions for sinking and floating",
- "shortTitle": "Sinking and floating",
- "aim": "Test objects in water and salt water and explain why some float and some sink.",
- "demo": true,
+ "shortTitle": "Floating and sinking",
+ "aim": "Compare the weight and apparent weight in water of an object that floats partly submerged, one that floats fully submerged, and one that sinks.",
+ "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
  "zone": "phys",
@@ -17,32 +17,32 @@
   "pages": [
    {
     "heading": "Why we do it",
-    "title": "Sinking and floating",
+    "title": "Floating and sinking",
     "paras": [
-     "Ships made of steel float, while a steel nail sinks. Understanding why lets engineers design boats, buoys and life jackets."
+     "Some objects float with part of them above the water, some float just under the surface, and some sink.",
+     "Your textbook compares the upthrust on each kind of object with its weight."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "An object floats when the upthrust can equal its weight before it is fully under water. This happens when its average density is less than that of the liquid.",
-     "Shaping material to hold more volume, like a boat, or making the liquid denser, like adding salt, helps things float."
+     "An object that floats has an apparent weight of zero in water: the upthrust equals its weight.",
+     "An object sinks when its weight is bigger than the greatest upthrust the water can give it."
     ]
    },
    {
     "heading": "How you will do it",
     "title": "The method, step by step",
     "paras": [
-     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
      "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
     ],
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Put the wooden block and the iron nail in water.",
-     "Drop a ball of modelling clay in, then reshape it into a boat and try again.",
-     "Put the egg in tap water, then stir in salt.",
+     "Weigh A, B and C in air with the spring balance.",
+     "Put A and B in the water and read the balance.",
+     "Lower C into the water on the balance.",
      "Answer the questions, then clear up."
     ]
    },
@@ -53,14 +53,21 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "A table of what floats and sinks, and why.",
-     "Your own record of what you saw at every step.",
+     "The condition for an object to float.",
+     "How to find the upthrust from weight and apparent weight.",
+     "Your own record of what you saw at every step, and the readings you took.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
    }
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 10, Part II (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=844",
+   "note": "Activity 15.5: floating and sinking, page 80–81. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 10 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -109,6 +116,13 @@
  ],
  "equipment": [
   {
+   "id": "spring-balance",
+   "name": "Spring balance",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
    "id": "large-beaker",
    "name": "Large beaker",
    "needed": true,
@@ -116,29 +130,8 @@
    "why": ""
   },
   {
-   "id": "spoon",
-   "name": "Spoon",
-   "needed": true,
-   "zone": "app",
-   "why": ""
-  },
-  {
-   "id": "tap-water",
-   "name": "Tap water",
-   "needed": true,
-   "zone": "chem",
-   "why": ""
-  },
-  {
-   "id": "salt",
-   "name": "Salt",
-   "needed": true,
-   "zone": "chem",
-   "why": ""
-  },
-  {
-   "id": "egg",
-   "name": "Egg",
+   "id": "water",
+   "name": "Water",
    "needed": true,
    "zone": "chem",
    "why": ""
@@ -151,15 +144,15 @@
    "why": ""
   },
   {
-   "id": "iron-nail",
-   "name": "Iron nail",
+   "id": "bottle-with-sand",
+   "name": "Bottle with sand",
    "needed": true,
    "zone": "chem",
    "why": ""
   },
   {
-   "id": "modelling-clay",
-   "name": "Modelling clay",
+   "id": "stone-on-a-thread",
+   "name": "Stone on a thread",
    "needed": true,
    "zone": "chem",
    "why": ""
@@ -172,54 +165,92 @@
    "why": "Nothing is heated."
   },
   {
-   "id": "spring-balance",
-   "name": "Spring balance",
+   "id": "salt",
+   "name": "Salt",
    "needed": false,
-   "zone": "app",
-   "why": "You only need to see what floats."
+   "zone": "chem",
+   "why": "This activity uses plain water."
   }
  ],
  "vessels": [
   {
-   "id": "b",
-   "kind": "beaker",
-   "label": "Water",
+   "id": "sb",
+   "kind": "springbal",
+   "label": "Spring balance",
    "props": {
-    "level": 0.7,
-    "colour": "#EEF6FA"
+    "text": "0.0 N"
    }
   },
   {
-   "id": "egg",
-   "kind": "egg",
-   "label": "Egg",
+   "id": "a",
+   "kind": "float",
+   "label": "A: wooden block",
    "props": {
-    "text": ""
+    "depth": 0,
+    "colour": "#C99A5B"
+   }
+  },
+  {
+   "id": "b",
+   "kind": "float",
+   "label": "B: bottle with sand",
+   "props": {
+    "depth": 0,
+    "colour": "#2E6BB8"
+   }
+  },
+  {
+   "id": "c",
+   "kind": "float",
+   "label": "C: stone",
+   "props": {
+    "depth": 0,
+    "colour": "#8C8C8C"
    }
   }
  ],
  "steps": [
   {
-   "title": "Put the wooden block and the iron nail in water",
-   "do": "Test the block and the nail",
-   "why": "Compare densities with water.",
-   "see": "The wooden block floats. The nail sinks at once.",
-   "set": {},
+   "title": "Weigh A, B and C in air with the spring balance",
+   "do": "Weigh the three objects",
+   "why": "Weights in air are needed to find each upthrust.",
+   "see": "A weighs 1.1 newtons, B weighs 1.8 newtons and C weighs 2.4 newtons.",
+   "set": {
+    "sb": {
+     "text": "2.4 N"
+    }
+   },
    "predict": null,
    "wrong": [],
-   "read": null
+   "read": {
+    "prompt": "Weight of C in air, in newtons",
+    "value": 2.4,
+    "unit": "N",
+    "tol": 0.05
+   }
   },
   {
-   "title": "Drop a ball of modelling clay in, then reshape it into a boat and try again",
-   "do": "Test a ball, then a boat shape",
-   "why": "Same material, same mass, different shape.",
-   "see": "The ball sinks. The boat shape floats.",
-   "set": {},
+   "title": "Put A and B in the water and read the balance",
+   "do": "Put A and B in water",
+   "why": "Their apparent weight shows how much the water holds up.",
+   "see": "A floats partly submerged and B floats fully submerged. The balance reads 0 for both.",
+   "set": {
+    "sb": {
+     "text": "0.0 N"
+    },
+    "a": {
+     "depth": 0.5
+    },
+    "b": {
+     "depth": 1
+    }
+   },
    "predict": {
-    "q": "Will the boat shape float?",
+    "q": "What will the balance read for a floating object?",
     "options": [
-     "Yes",
-     "No, it is the same clay"
+     "Zero",
+     "Its full weight",
+     "Twice its weight"
     ],
     "answer": 0
    },
@@ -227,68 +258,76 @@
    "read": null
   },
   {
-   "title": "Put the egg in tap water, then stir in salt",
-   "do": "Test the egg, then add salt",
-   "why": "Salt makes the water denser.",
-   "see": "The egg sinks in tap water. As salt is stirred in, it rises and floats.",
+   "title": "Lower C into the water on the balance",
+   "do": "Lower C into the water",
+   "why": "C is the one that sinks.",
+   "see": "C sinks. The balance reads 0.5 newtons, so the upthrust on C is 2.4 − 0.5 = 1.9 newtons.",
    "set": {
-    "egg": {
-     "text": "Floats in salt water"
+    "sb": {
+     "text": "0.5 N"
+    },
+    "c": {
+     "depth": 2
     }
    },
    "predict": null,
    "wrong": [],
-   "read": null
+   "read": {
+    "prompt": "Upthrust on C, in newtons",
+    "value": 1.9,
+    "unit": "N",
+    "tol": 0.05
+   }
   }
  ],
  "questions": [
   {
-   "q": "Why does the clay boat float when the ball sinks?",
+   "q": "When an object floats, its upthrust is...",
    "options": [
-    "It pushes aside more water, so the upthrust is larger",
-    "It weighs less",
-    "Clay changes when shaped"
+    "Equal to its weight",
+    "Bigger than its weight",
+    "Zero"
    ],
    "answer": 0,
-   "why": "Its average density, including the air inside, is less than water."
+   "why": "Apparent weight is zero, so upthrust equals weight."
   },
   {
-   "q": "Why did the egg float after salt was added?",
+   "q": "Why does C sink?",
    "options": [
-    "Salt water is denser than tap water",
-    "The egg got lighter",
-    "Salt pushed it up"
+    "Its weight is bigger than the upthrust",
+    "It is too small",
+    "The water is too deep"
    ],
    "answer": 0,
-   "why": "Denser liquid gives more upthrust."
+   "why": "2.4 N is more than the 1.9 N upthrust."
   },
   {
-   "q": "An object floats when...",
+   "q": "What is the upthrust on B?",
    "options": [
-    "Its density is less than the liquid",
-    "It is small",
-    "It is made of wood"
+    "1.8 newtons",
+    "Zero",
+    "0.5 newtons"
    ],
    "answer": 0,
-   "why": "Density, not size, decides."
+   "why": "B floats, so the upthrust equals its weight, 1.8 N."
   }
  ],
  "si": {
   "title": "ගිලීම සහ පාවීම සඳහා තත්ත්ව",
   "shortTitle": "ගිලීම සහ පාවීම",
-  "aim": "ජලයේ සහ ලුණු ජලයේ වස්තූන් පරීක්ෂා කර, සමහරක් පාවෙන්නේත් සමහරක් ගිලෙන්නේත් ඇයිදැයි පැහැදිලි කිරීම.",
+  "aim": "අර්ධ වශයෙන් ගිලී පාවෙන, සම්පූර්ණයෙන් ගිලී පාවෙන සහ ගිලෙන වස්තු තුනක බර සහ ජලයේ දෘශ්‍ය බර සංසන්දනය කිරීම.",
   "zoneWhere": "භෞතික විද්‍යා සහ විදුලි බංකුව",
   "zoneAt": "භෞතික විද්‍යා සහ විදුලි බංකුවේ",
   "lockText": "ප්‍රායෝගික 21 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ භෞතික විද්‍යා සහ විදුලි බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "ලී කුට්ටිය සහ යකඩ ඇණය ජලයට දමන්න"
+    "title": "A, B සහ C දුනු තරාදියෙන් වාතයේදී කිරන්න"
    },
    {
-    "title": "මැටි බෝලයක් දමා, පසුව එය බෝට්ටුවක හැඩයට සකසා නැවත උත්සාහ කරන්න"
+    "title": "A සහ B ජලයට දමා තරාදිය කියවන්න"
    },
    {
-    "title": "බිත්තරය කරාම ජලයට දමා, පසුව ලුණු මිශ්‍ර කරන්න"
+    "title": "C තරාදියේ එල්ලා ජලයට පහත් කරන්න"
    }
   ],
   "clothing": {
@@ -315,30 +354,30 @@
      "heading": "අපි මෙය කරන්නේ ඇයි",
      "title": "ගිලීම සහ පාවීම",
      "paras": [
-      "වානේවලින් සාදන නැව් පාවෙන අතර වානේ ඇණයක් ගිලේ. මෙයට හේතුව දැන ගැනීමෙන් ඉංජිනේරුවන්ට බෝට්ටු, බෝයා සහ ජීවිතාරක්ෂක කබා නිර්මාණය කළ හැකිය."
+      "සමහර වස්තු කොටසක් ජලයෙන් ඉහළින් තබා පාවෙයි, සමහර ඒවා මතුපිටට යටින් පාවෙයි, සමහර ඒවා ගිලෙයි.",
+      "ඔබේ පෙළපොත එක් එක් වර්ගයේ වස්තුව මත උඩුකුරු තෙරපුම එහි බරට සංසන්දනය කරයි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "වස්තුවක් පාවෙන්නේ එය සම්පූර්ණයෙන් ජලය යට වීමට පෙර උඩුකුරු තෙරපුමට එහි බරට සමාන විය හැකි විටයි. එහි සාමාන්‍ය ඝනත්වය (density) ද්‍රවයේ ඝනත්වයට වඩා අඩු වූ විට මෙය සිදු වේ.",
-      "බෝට්ටුවක් මෙන් වැඩි පරිමාවක් දරන ලෙස ද්‍රව්‍ය හැඩගැස්වීම, හෝ ලුණු එක් කිරීම මෙන් ද්‍රවය ඝන කිරීම පාවීමට උපකාරී වේ."
+      "පාවෙන වස්තුවක ජලයේ දෘශ්‍ය බර (apparent weight) ශුන්‍ය වේ: උඩුකුරු තෙරපුම එහි බරට සමානය.",
+      "ජලයට දිය හැකි උපරිම උඩුකුරු තෙරපුමට වඩා වස්තුවේ බර වැඩි නම් එය ගිලෙයි."
      ]
     },
     {
      "heading": "ඔබ මෙය කරන්නේ කෙසේද",
      "title": "ක්‍රමය, පියවරෙන් පියවර",
      "paras": [
-      "පාසලේදී සාමාන්‍යයෙන් මෙය ඔබේ ගුරුවරයා ආදර්ශනයක් (demonstration) ලෙස පෙන්වයි. මෙහිදී ඔබට සෑම පියවරක්ම තනිවම කළ හැකිය.",
       "ඔබ වැඩ කරන අතරතුර සෑම පියවරක්ම බංකුව අසල ලැයිස්තුගත කර ඇත. බොහෝ පියවරවලට පෙර, සිදුවන්නේ කුමක්දැයි අනාවැකි කීමට (predict) ඔබෙන් අසනු ඇත."
      ],
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "ලී කුට්ටිය සහ යකඩ ඇණය ජලයට දමන්න.",
-      "මැටි බෝලයක් දමා, පසුව එය බෝට්ටුවක හැඩයට සකසා නැවත උත්සාහ කරන්න.",
-      "බිත්තරය කරාම ජලයට දමා, පසුව ලුණු මිශ්‍ර කරන්න.",
+      "A, B සහ C දුනු තරාදියෙන් වාතයේදී කිරන්න.",
+      "A සහ B ජලයට දමා තරාදිය කියවන්න.",
+      "C තරාදියේ එල්ලා ජලයට පහත් කරන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -349,8 +388,9 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "පාවෙන සහ ගිලෙන දේ පිළිබඳ වගුවක් සහ ඊට හේතු.",
-      "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක්.",
+      "වස්තුවක් පාවීමට අවශ්‍ය තත්ත්වය.",
+      "බර සහ දෘශ්‍ය බරෙන් උඩුකුරු තෙරපුම සොයන ආකාරය.",
+      "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක් සහ ඔබ ගත් පාඨාංක (readings).",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]
     }

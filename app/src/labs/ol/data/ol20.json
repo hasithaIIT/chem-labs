@@ -4,10 +4,10 @@
  "grade": 10,
  "area": "Physics",
  "version": 1,
- "title": "Upthrust and Archimedes' principle",
- "shortTitle": "Archimedes' principle",
- "aim": "Measure the upthrust on a stone in water and compare it with the weight of water it pushes aside.",
- "demo": true,
+ "title": "Upthrust and Archimedes’ principle",
+ "shortTitle": "Archimedes’ principle",
+ "aim": "Measure the upthrust on a metal cube in water and compare it with the weight of water it displaces.",
+ "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
  "zone": "phys",
@@ -17,32 +17,32 @@
   "pages": [
    {
     "heading": "Why we do it",
-    "title": "Archimedes' principle",
+    "title": "Archimedes’ principle",
     "paras": [
-     "Archimedes' principle explains why ships float, how submarines dive, and how a hydrometer measures density."
+     "Anything in a liquid is pushed up by the liquid. This upward force is the upthrust.",
+     "Archimedes found how big the upthrust is. Your textbook measures it with a metal cube lowered into water step by step."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "A stone weighs less in water because the water pushes up on it. This push is the upthrust.",
-     "Archimedes' principle: the upthrust equals the weight of the liquid pushed aside. A eureka can lets you collect that liquid."
+     "The spring balance reading drops in water because the upthrust acts upwards. Upthrust = weight in air − reading in water.",
+     "The water pushed out of the eureka can is caught in the beaker. Its weight equals the upthrust: this is Archimedes’ principle."
     ]
    },
    {
     "heading": "How you will do it",
     "title": "The method, step by step",
     "paras": [
-     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
      "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
     ],
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Weigh the stone in air.",
-     "Lower the stone fully into the full eureka can and read the balance.",
-     "Weigh the water collected in the beaker.",
+     "Hang the metal cube on the spring balance and weigh it in air. Weigh the empty beaker too.",
+     "Lower the cube until it is half under water in the full eureka can.",
+     "Lower the cube until it is fully under water.",
      "Answer the questions, then clear up."
     ]
    },
@@ -53,7 +53,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "Your measured upthrust and the weight of water pushed aside: they are equal.",
+     "How to measure upthrust.",
+     "Archimedes’ principle: upthrust equals the weight of fluid displaced.",
      "Your own record of what you saw at every step, and the readings you took.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -61,6 +62,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 10, Part II (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=844",
+   "note": "Activities 15.3 and 15.4: upthrust and Archimedes’ principle, page 77–79. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 10 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -116,8 +123,8 @@
    "why": ""
   },
   {
-   "id": "stone-on-a-thread",
-   "name": "Stone on a thread",
+   "id": "metal-cube",
+   "name": "Metal cube",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -144,13 +151,6 @@
    "why": ""
   },
   {
-   "id": "salt-water",
-   "name": "Salt water",
-   "needed": true,
-   "zone": "chem",
-   "why": ""
-  },
-  {
    "id": "bunsen-burner",
    "name": "Bunsen burner",
    "needed": false,
@@ -169,7 +169,7 @@
   {
    "id": "sb",
    "kind": "springbal",
-   "label": "Spring balance",
+   "label": "Balance with the cube",
    "props": {
     "text": "0.0 N"
    }
@@ -177,57 +177,59 @@
   {
    "id": "can",
    "kind": "eureka",
-   "label": "Eureka can",
+   "label": "Eureka can (full to the spout)",
    "props": {
-    "level": 0.7,
+    "level": 0.83,
     "colour": "#EEF6FA"
    }
   },
   {
-   "id": "catch",
-   "kind": "beaker",
-   "label": "Water pushed out",
+   "id": "bw",
+   "kind": "springbal",
+   "label": "Beaker and water",
    "props": {
-    "level": 0,
-    "colour": "#EEF6FA"
+    "text": "0.0 N"
    }
   }
  ],
  "steps": [
   {
-   "title": "Weigh the stone in air",
-   "do": "Weigh the stone in air",
-   "why": "This is its true weight.",
-   "see": "The balance reads 2.5 newtons.",
+   "title": "Hang the metal cube on the spring balance and weigh it in air. Weigh the empty beaker too",
+   "do": "Weigh the cube and the beaker",
+   "why": "These are the starting values.",
+   "see": "The cube weighs 1.2 newtons. The empty beaker weighs 1.3 newtons.",
    "set": {
     "sb": {
-     "text": "2.5 N"
+     "text": "1.2 N"
+    },
+    "bw": {
+     "text": "1.3 N"
     }
    },
    "predict": null,
    "wrong": [],
    "read": {
-    "prompt": "Weight in air, in newtons",
-    "value": 2.5,
+    "prompt": "Weight of the cube in air, in newtons",
+    "value": 1.2,
     "unit": "N",
     "tol": 0.05
    }
   },
   {
-   "title": "Lower the stone fully into the full eureka can and read the balance",
-   "do": "Lower it into the water",
-   "why": "The water pushes up on the stone.",
-   "see": "The balance reads 1.5 newtons, and water runs out of the spout into the beaker.",
+   "title": "Lower the cube until it is half under water in the full eureka can",
+   "do": "Half submerge the cube",
+   "why": "Water pushed out runs into the beaker.",
+   "see": "The balance reads 0.9 newtons, and the beaker with water now weighs 1.6 newtons.",
    "set": {
     "sb": {
-     "text": "1.5 N"
+     "text": "0.9 N"
     },
-    "catch": {
-     "level": 0.4
+    "bw": {
+     "text": "1.6 N"
     }
    },
    "predict": {
-    "q": "In water the balance will read...",
+    "q": "In water the balance reading will be...",
     "options": [
      "Less than in air",
      "More than in air",
@@ -235,35 +237,27 @@
     ],
     "answer": 0
    },
-   "wrong": [
-    {
-     "label": "Let the stone touch the bottom of the can",
-     "text": "Stone resting on the bottom",
-     "why": "The bottom then supports part of the weight, so the reading is too small."
-    }
-   ],
-   "read": {
-    "prompt": "Reading in water, in newtons",
-    "value": 1.5,
-    "unit": "N",
-    "tol": 0.05
-   }
+   "wrong": [],
+   "read": null
   },
   {
-   "title": "Weigh the water collected in the beaker",
-   "do": "Weigh the water pushed out",
-   "why": "Compare it with the upthrust.",
-   "see": "The water pushed out weighs 1.0 newton.",
+   "title": "Lower the cube until it is fully under water",
+   "do": "Fully submerge the cube",
+   "why": "More water is displaced.",
+   "see": "The balance reads 0.6 newtons, and the beaker with water weighs 1.9 newtons. Lowering it deeper changes nothing.",
    "set": {
     "sb": {
-     "text": "1.0 N"
+     "text": "0.6 N"
+    },
+    "bw": {
+     "text": "1.9 N"
     }
    },
    "predict": null,
    "wrong": [],
    "read": {
-    "prompt": "Weight of water pushed out, in newtons",
-    "value": 1.0,
+    "prompt": "Upthrust on the fully submerged cube, in newtons",
+    "value": 0.6,
     "unit": "N",
     "tol": 0.05
    }
@@ -271,52 +265,52 @@
  ],
  "questions": [
   {
-   "q": "What was the upthrust on the stone?",
+   "q": "What is the upthrust on the fully submerged cube?",
    "options": [
-    "1.0 newton",
-    "2.5 newtons",
-    "1.5 newtons"
+    "0.6 newtons",
+    "1.2 newtons",
+    "1.9 newtons"
    ],
    "answer": 0,
-   "why": "2.5 − 1.5 = 1.0 newton."
+   "why": "1.2 − 0.6 = 0.6 N."
   },
   {
-   "q": "What does Archimedes' principle say?",
+   "q": "What is the weight of the water displaced?",
    "options": [
-    "Upthrust equals the weight of liquid pushed aside",
+    "0.6 newtons",
+    "1.9 newtons",
+    "1.3 newtons"
+   ],
+   "answer": 0,
+   "why": "1.9 − 1.3 = 0.6 N, the same as the upthrust."
+  },
+  {
+   "q": "What does Archimedes’ principle say?",
+   "options": [
+    "Upthrust equals the weight of fluid displaced",
     "Upthrust equals the weight of the object",
-    "Heavy objects always sink"
+    "Upthrust is always zero"
    ],
    "answer": 0,
-   "why": "Your two values were equal."
-  },
-  {
-   "q": "In salt water, the upthrust would be...",
-   "options": [
-    "A little larger",
-    "A little smaller",
-    "The same"
-   ],
-   "answer": 0,
-   "why": "Salt water is denser, so the same volume weighs more."
+   "why": "This is the textbook statement of the principle."
   }
  ],
  "si": {
   "title": "උඩුකුරු තෙරපුම සහ ආකිමිඩීස් මූලධර්මය",
   "shortTitle": "ආකිමිඩීස් මූලධර්මය",
-  "aim": "ජලයේ ඇති ගලක් මත උඩුකුරු තෙරපුම මැන, එය විස්ථාපනය කරන ජලයේ බර සමග සංසන්දනය කිරීම.",
+  "aim": "ජලයේ ගිලෙන ලෝහ ඝනකයක් මත උඩුකුරු තෙරපුම මැන, එය විස්ථාපනය කරන ජලයේ බරට සංසන්දනය කිරීම.",
   "zoneWhere": "භෞතික විද්‍යා සහ විදුලි බංකුව",
   "zoneAt": "භෞතික විද්‍යා සහ විදුලි බංකුවේ",
   "lockText": "ප්‍රායෝගික 20 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ භෞතික විද්‍යා සහ විදුලි බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "වාතයේදී ගල කිරන්න"
+    "title": "ලෝහ ඝනකය දුනු තරාදියේ එල්ලා වාතයේදී කිරන්න. හිස් බීකරය ද කිරන්න"
    },
    {
-    "title": "පිරුණු යුරේකා බඳුනට ගල සම්පූර්ණයෙන් පහත් කර තරාදිය කියවන්න"
+    "title": "ඝනකයෙන් අඩක් පිරුණු යුරේකා භාජනයේ ජලයට යට වන තුරු පහත් කරන්න"
    },
    {
-    "title": "බීකරයේ එකතු වූ ජලය කිරන්න"
+    "title": "ඝනකය සම්පූර්ණයෙන්ම ජලයට යට වන තුරු පහත් කරන්න"
    }
   ],
   "clothing": {
@@ -343,30 +337,30 @@
      "heading": "අපි මෙය කරන්නේ ඇයි",
      "title": "ආකිමිඩීස් මූලධර්මය",
      "paras": [
-      "නැව් පාවෙන්නේ ඇයි, සබ්මැරීන කිමිදෙන්නේ කෙසේද, ද්‍රව ඝනත්වමානයක් (hydrometer) ඝනත්වය මනින්නේ කෙසේද යන්න ආකිමිඩීස් මූලධර්මයෙන් (Archimedes' principle) පැහැදිලි වේ."
+      "ද්‍රවයක ඇති ඕනෑම දෙයක් ද්‍රවය මගින් ඉහළට තල්ලු කෙරේ. මෙම ඉහළ බලය උඩුකුරු තෙරපුම (upthrust) යි.",
+      "ඔබේ පෙළපොත එය ජලයට පියවරෙන් පියවර බහාලන ලෝහ ඝනකයකින් මනියි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "ජලය ගල මත ඉහළට තෙරපන බැවින් ජලයේදී ගල අඩුවෙන් බර වේ. මෙම තෙරපුම උඩුකුරු තෙරපුමයි (upthrust).",
-      "ආකිමිඩීස් මූලධර්මය: උඩුකුරු තෙරපුම විස්ථාපනය වන ද්‍රවයේ බරට සමාන වේ. යුරේකා බඳුනක් (eureka can) එම ද්‍රවය එකතු කිරීමට ඉඩ දෙයි."
+      "ජලයේදී දුනු තරාදි පාඨාංකය අඩු වන්නේ උඩුකුරු තෙරපුම ඉහළට ක්‍රියා කරන බැවිනි. උඩුකුරු තෙරපුම = වාතයේ බර − ජලයේ පාඨාංකය.",
+      "යුරේකා භාජනයෙන් පිටවන ජලය බීකරයට එකතු වේ. එහි බර උඩුකුරු තෙරපුමට සමානය: මෙය ආකිමිඩීස් මූලධර්මයයි."
      ]
     },
     {
      "heading": "ඔබ මෙය කරන්නේ කෙසේද",
      "title": "ක්‍රමය, පියවරෙන් පියවර",
      "paras": [
-      "පාසලේදී සාමාන්‍යයෙන් මෙය ඔබේ ගුරුවරයා ආදර්ශනයක් (demonstration) ලෙස පෙන්වයි. මෙහිදී ඔබට සෑම පියවරක්ම තනිවම කළ හැකිය.",
       "ඔබ වැඩ කරන අතරතුර සෑම පියවරක්ම බංකුව අසල ලැයිස්තුගත කර ඇත. බොහෝ පියවරවලට පෙර, සිදුවන්නේ කුමක්දැයි අනාවැකි කීමට (predict) ඔබෙන් අසනු ඇත."
      ],
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "වාතයේදී ගල කිරන්න.",
-      "පිරුණු යුරේකා බඳුනට ගල සම්පූර්ණයෙන් පහත් කර තරාදිය කියවන්න.",
-      "බීකරයේ එකතු වූ ජලය කිරන්න.",
+      "ලෝහ ඝනකය දුනු තරාදියේ එල්ලා වාතයේදී කිරන්න. හිස් බීකරය ද කිරන්න.",
+      "ඝනකයෙන් අඩක් පිරුණු යුරේකා භාජනයේ ජලයට යට වන තුරු පහත් කරන්න.",
+      "ඝනකය සම්පූර්ණයෙන්ම ජලයට යට වන තුරු පහත් කරන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -377,7 +371,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "ඔබ මැනූ උඩුකුරු තෙරපුම සහ විස්ථාපනය වූ ජලයේ බර: ඒවා සමානයි.",
+      "උඩුකුරු තෙරපුම මනින ආකාරය.",
+      "ආකිමිඩීස් මූලධර්මය: උඩුකුරු තෙරපුම විස්ථාපිත තරලයේ බරට සමාන බව.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක් සහ ඔබ ගත් පාඨාංක (readings).",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

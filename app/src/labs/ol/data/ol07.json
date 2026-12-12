@@ -5,8 +5,8 @@
  "area": "Chemistry",
  "version": 1,
  "title": "Electrical conductivity of salt and sugar solutions",
- "shortTitle": "Conductivity of salt and sugar solutions",
- "aim": "Test whether sodium chloride and sugar solutions conduct electricity, and explain the difference.",
+ "shortTitle": "Conductivity of ionic and covalent compounds",
+ "aim": "Find out which solutions conduct electricity: common salt, copper sulphate, sugar and distilled water.",
  "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
@@ -17,17 +17,18 @@
   "pages": [
    {
     "heading": "Why we do it",
-    "title": "Conductivity of salt and sugar solutions",
+    "title": "Conductivity of ionic and covalent compounds",
     "paras": [
-     "Some substances conduct electricity when dissolved and some do not. The difference tells you how their particles are bonded."
+     "Some compounds are held together by ionic bonds and some by covalent bonds. A simple circuit shows the difference.",
+     "This is the activity in your textbook, with four beakers labelled A to D."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "A solution conducts only if it contains ions that can move. Sodium chloride is an ionic compound, so it splits into sodium and chloride ions in water. Sugar is covalent and dissolves as whole molecules, with no ions.",
-     "The bulb lights only if current flows through the solution."
+     "Ionic compounds such as common salt and copper sulphate form ions in water. Moving ions carry the current, so the bulb lights.",
+     "Covalent compounds such as sugar, and pure water, have almost no ions, so no current flows."
     ]
    },
    {
@@ -39,10 +40,10 @@
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Touch the two electrodes together to check the circuit.",
-     "Dip the electrodes into distilled water.",
-     "Rinse the electrodes and dip them into sugar solution.",
-     "Rinse the electrodes and dip them into sodium chloride solution.",
+     "Touch the two carbon rods together to check the circuit.",
+     "Dip the rods into A, the salt solution.",
+     "Wash the rods and dip them into B, the copper sulphate solution.",
+     "Wash the rods and test C, the sugar solution, then D, the distilled water.",
      "Answer the questions, then clear up."
     ]
    },
@@ -53,8 +54,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "Which solutions conduct, shown by the bulb.",
-     "The link between ionic bonding and conductivity.",
+     "Which solutions conduct electricity, and why.",
+     "How to test a solution safely with carbon electrodes.",
      "Your own record of what you saw at every step.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -62,6 +63,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 10, Part I (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=844",
+   "note": "Activity 3: electrical conductivity of ionic and covalent compounds, page 183–184. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 10 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -138,22 +145,22 @@
    "why": ""
   },
   {
-   "id": "three-beakers",
-   "name": "Three beakers",
+   "id": "four-beakers",
+   "name": "Four beakers",
    "needed": true,
    "zone": "app",
    "why": ""
   },
   {
-   "id": "distilled-water",
-   "name": "Distilled water",
+   "id": "sodium-chloride-solution",
+   "name": "Sodium chloride solution",
    "needed": true,
    "zone": "chem",
    "why": ""
   },
   {
-   "id": "sodium-chloride-solution",
-   "name": "Sodium chloride solution",
+   "id": "copper-ii-sulphate-solution",
+   "name": "Copper(II) sulphate solution",
    "needed": true,
    "zone": "chem",
    "why": ""
@@ -166,11 +173,18 @@
    "why": ""
   },
   {
+   "id": "distilled-water",
+   "name": "Distilled water",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
    "id": "bunsen-burner",
    "name": "Bunsen burner",
    "needed": false,
    "zone": "app",
-   "why": "Nothing is heated."
+   "why": "Nothing is heated in this practical."
   },
   {
    "id": "universal-indicator",
@@ -188,27 +202,36 @@
    "props": {}
   },
   {
-   "id": "w",
+   "id": "a",
    "kind": "beaker",
-   "label": "Distilled water",
+   "label": "A: salt solution",
    "props": {
     "level": 0.6,
     "colour": "#EEF6FA"
    }
   },
   {
-   "id": "s",
+   "id": "b",
    "kind": "beaker",
-   "label": "Sugar solution",
+   "label": "B: copper sulphate",
    "props": {
     "level": 0.6,
-    "colour": "#F2F0E4"
+    "colour": "#3F8FD2"
    }
   },
   {
-   "id": "n",
+   "id": "c",
    "kind": "beaker",
-   "label": "Salt solution",
+   "label": "C: sugar solution",
+   "props": {
+    "level": 0.6,
+    "colour": "#EEF6FA"
+   }
+  },
+  {
+   "id": "d",
+   "kind": "beaker",
+   "label": "D: distilled water",
    "props": {
     "level": 0.6,
     "colour": "#EEF6FA"
@@ -217,10 +240,10 @@
  ],
  "steps": [
   {
-   "title": "Touch the two electrodes together to check the circuit",
+   "title": "Touch the two carbon rods together to check the circuit",
    "do": "Check the circuit",
-   "why": "This proves the cells, wires and bulb work.",
-   "see": "The bulb lights brightly.",
+   "why": "The bulb must work before you can trust a \"no\".",
+   "see": "The bulb lights.",
    "set": {
     "bulb": {
      "on": 1
@@ -231,57 +254,15 @@
    "read": null
   },
   {
-   "title": "Dip the electrodes into distilled water",
-   "do": "Test distilled water",
-   "why": "Distilled water is the control.",
-   "see": "The bulb does not light.",
-   "set": {
-    "bulb": {
-     "on": 0
-    }
-   },
-   "predict": null,
-   "wrong": [],
-   "read": null
-  },
-  {
-   "title": "Rinse the electrodes and dip them into sugar solution",
-   "do": "Rinse, then test sugar solution",
-   "why": "Rinsing stops one solution carrying into the next.",
-   "see": "The bulb does not light.",
-   "set": {
-    "bulb": {
-     "on": 0
-    }
-   },
-   "predict": {
-    "q": "Will the bulb light in sugar solution?",
-    "options": [
-     "No",
-     "Yes, brightly",
-     "Yes, dimly"
-    ],
-    "answer": 0
-   },
-   "wrong": [
-    {
-     "label": "Move straight to the next beaker without rinsing",
-     "text": "Electrodes not rinsed",
-     "why": "Solution left on the electrodes contaminates the next beaker and can give a false result."
-    }
-   ],
-   "read": null
-  },
-  {
-   "title": "Rinse the electrodes and dip them into sodium chloride solution",
-   "do": "Rinse, then test salt solution",
-   "why": "Sodium chloride is ionic.",
-   "see": "The bulb lights. Tiny bubbles form on the electrodes.",
+   "title": "Dip the rods into A, the salt solution",
+   "do": "Test beaker A",
+   "why": "Common salt is an ionic compound.",
+   "see": "The bulb lights.",
    "set": {
     "bulb": {
      "on": 1
     },
-    "n": {
+    "a": {
      "bubbles": true
     }
    },
@@ -295,59 +276,109 @@
    },
    "wrong": [],
    "read": null
+  },
+  {
+   "title": "Wash the rods and dip them into B, the copper sulphate solution",
+   "do": "Test beaker B",
+   "why": "Copper sulphate is also an ionic compound. Washing stops one solution mixing with the next.",
+   "see": "The bulb lights.",
+   "set": {
+    "bulb": {
+     "on": 1
+    },
+    "a": {
+     "bubbles": false
+    },
+    "b": {
+     "bubbles": true
+    }
+   },
+   "predict": null,
+   "wrong": [
+    {
+     "label": "Move the rods straight from A to B without washing",
+     "text": "Rods not washed",
+     "why": "Salt left on the rods could make another solution conduct. Wash the rods each time."
+    }
+   ],
+   "read": null
+  },
+  {
+   "title": "Wash the rods and test C, the sugar solution, then D, the distilled water",
+   "do": "Test beakers C and D",
+   "why": "Sugar and water are covalent compounds.",
+   "see": "The bulb does not light in either.",
+   "set": {
+    "bulb": {
+     "on": 0
+    },
+    "b": {
+     "bubbles": false
+    }
+   },
+   "predict": {
+    "q": "Will the bulb light in sugar solution?",
+    "options": [
+     "No",
+     "Yes"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
   }
  ],
  "questions": [
   {
-   "q": "Why does sodium chloride solution conduct?",
+   "q": "Why does salt solution conduct electricity?",
    "options": [
     "It contains ions that can move",
     "Salt is a metal",
-    "It is warmer"
+    "It is warm"
    ],
    "answer": 0,
-   "why": "Moving ions carry the current through the solution."
+   "why": "Ionic compounds release ions in water, and moving ions carry the current."
   },
   {
    "q": "Why does sugar solution not conduct?",
    "options": [
-    "Sugar dissolves as molecules, not ions",
-    "Sugar is too heavy",
-    "The electrodes were wet"
+    "Sugar is covalent and forms no ions",
+    "Sugar is too sweet",
+    "The rods were dirty"
    ],
    "answer": 0,
-   "why": "Sugar is a covalent compound."
+   "why": "Covalent compounds dissolve as molecules, not ions."
   },
   {
-   "q": "Why test distilled water first?",
+   "q": "Which of these conducts electricity?",
    "options": [
-    "As a control",
-    "To clean the bulb",
-    "To make salt solution"
+    "Copper sulphate solution",
+    "Sugar solution",
+    "Distilled water"
    ],
    "answer": 0,
-   "why": "It shows water alone does not light the bulb."
+   "why": "Copper sulphate is ionic, so its solution conducts."
   }
  ],
  "si": {
   "title": "ලුණු සහ සීනි ද්‍රාවණවල විද්‍යුත් සන්නායකතාව",
-  "shortTitle": "ලුණු සහ සීනි ද්‍රාවණවල සන්නායකතාව",
-  "aim": "සෝඩියම් ක්ලෝරයිඩ් සහ සීනි ද්‍රාවණ විදුලිය සන්නයනය කරයිදැයි පරීක්ෂා කර, වෙනස පැහැදිලි කිරීම.",
+  "shortTitle": "අයනික හා සහසංයුජ සංයෝගවල සන්නායකතාව",
+  "aim": "ලුණු, කොපර් සල්ෆේට්, සීනි සහ ආසවිත ජලය යන ද්‍රාවණවලින් විද්‍යුතය සන්නයනය කරන්නේ කුමක්දැයි සොයා බැලීම.",
   "zoneWhere": "භෞතික විද්‍යා සහ විදුලි බංකුව",
   "zoneAt": "භෞතික විද්‍යා සහ විදුලි බංකුවේ",
   "lockText": "ප්‍රායෝගික 7 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ භෞතික විද්‍යා සහ විදුලි බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "පරිපථය පරීක්ෂා කිරීමට ඉලෙක්ට්‍රෝඩ දෙක එකට ස්පර්ශ කරන්න"
+    "title": "පරිපථය පරීක්ෂා කිරීමට කාබන් කූරු දෙක එකට ස්පර්ශ කරන්න"
    },
    {
-    "title": "ඉලෙක්ට්‍රෝඩ ආසවනය කළ ජලයේ ගිල්වන්න"
+    "title": "කූරු A, ලුණු ද්‍රාවණයේ ගිල්වන්න"
    },
    {
-    "title": "ඉලෙක්ට්‍රෝඩ සෝදා සීනි ද්‍රාවණයේ ගිල්වන්න"
+    "title": "කූරු සෝදා B, කොපර් සල්ෆේට් ද්‍රාවණයේ ගිල්වන්න"
    },
    {
-    "title": "ඉලෙක්ට්‍රෝඩ සෝදා සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණයේ ගිල්වන්න"
+    "title": "කූරු සෝදා C, සීනි ද්‍රාවණය ද, ඉන්පසු D, ආසවිත ජලය ද පරීක්ෂා කරන්න"
    }
   ],
   "clothing": {
@@ -372,17 +403,18 @@
    "pages": [
     {
      "heading": "අපි මෙය කරන්නේ ඇයි",
-     "title": "ලුණු සහ සීනි ද්‍රාවණවල සන්නායකතාව",
+     "title": "අයනික හා සහසංයුජ සංයෝගවල සන්නායකතාව",
      "paras": [
-      "සමහර ද්‍රව්‍ය දිය කළ විට විදුලිය සන්නයනය කරන අතර සමහර ඒවා නොකරයි. ඒවායේ අංශු බන්ධනය වී ඇති ආකාරය මෙම වෙනසෙන් පෙනේ."
+      "සමහර සංයෝග අයනික බන්ධන (ionic bonds) මගින් ද, සමහර ඒවා සහසංයුජ බන්ධන (covalent bonds) මගින් ද බැඳී ඇත. සරල පරිපථයකින් වෙනස පෙනේ.",
+      "මෙය ඔබේ පෙළපොතේ ක්‍රියාකාරකමයි: A සිට D දක්වා ලේබල් කළ බීකර හතරක්."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "ද්‍රාවණයක් විදුලිය සන්නයනය කරන්නේ චලනය විය හැකි අයන (ions) එහි ඇත්නම් පමණි. සෝඩියම් ක්ලෝරයිඩ් අයනික සංයෝගයක් (ionic compound) බැවින් ජලයේදී සෝඩියම් සහ ක්ලෝරයිඩ් අයන බවට වෙන් වේ. සීනි සහසංයුජ (covalent) වන අතර අයන නොමැතිව සම්පූර්ණ අණු ලෙස දිය වේ.",
-      "බල්බය දැල්වෙන්නේ ද්‍රාවණය හරහා ධාරාව ගලන්නේ නම් පමණි."
+      "ලුණු සහ කොපර් සල්ෆේට් වැනි අයනික සංයෝග ජලයේදී අයන සාදයි. චලනය වන අයන ධාරාව රැගෙන යන නිසා බල්බය දැල්වේ.",
+      "සීනි වැනි සහසංයුජ සංයෝගවල සහ පිරිසිදු ජලයේ අයන නොමැති තරම් බැවින් ධාරාවක් ගලා නොයයි."
      ]
     },
     {
@@ -394,10 +426,10 @@
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "පරිපථය පරීක්ෂා කිරීමට ඉලෙක්ට්‍රෝඩ දෙක එකට ස්පර්ශ කරන්න.",
-      "ඉලෙක්ට්‍රෝඩ ආසවනය කළ ජලයේ ගිල්වන්න.",
-      "ඉලෙක්ට්‍රෝඩ සෝදා සීනි ද්‍රාවණයේ ගිල්වන්න.",
-      "ඉලෙක්ට්‍රෝඩ සෝදා සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණයේ ගිල්වන්න.",
+      "පරිපථය පරීක්ෂා කිරීමට කාබන් කූරු දෙක එකට ස්පර්ශ කරන්න.",
+      "කූරු A, ලුණු ද්‍රාවණයේ ගිල්වන්න.",
+      "කූරු සෝදා B, කොපර් සල්ෆේට් ද්‍රාවණයේ ගිල්වන්න.",
+      "කූරු සෝදා C, සීනි ද්‍රාවණය ද, ඉන්පසු D, ආසවිත ජලය ද පරීක්ෂා කරන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -408,8 +440,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "බල්බයෙන් පෙන්වන පරිදි සන්නයනය කරන ද්‍රාවණ.",
-      "අයනික බන්ධනය සහ සන්නායකතාව අතර සම්බන්ධය.",
+      "විද්‍යුතය සන්නයනය කරන ද්‍රාවණ සහ ඊට හේතුව.",
+      "කාබන් ඉලෙක්ට්‍රෝඩ මගින් ද්‍රාවණයක් ආරක්ෂිතව පරීක්ෂා කරන ආකාරය.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක්.",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

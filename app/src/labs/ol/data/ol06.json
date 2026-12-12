@@ -5,9 +5,9 @@
  "area": "Biology",
  "version": 1,
  "title": "Bead experiment on patterns of heredity",
- "shortTitle": "Bead experiment on heredity",
- "aim": "Use red and white beads to model how a pair of alleles is passed on, and find the ratio of offspring.",
- "demo": true,
+ "shortTitle": "The bead experiment",
+ "aim": "Draw beads from two vessels to see the probability pattern behind Mendel’s 1 : 2 : 1 ratio.",
+ "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
  "zone": "bench",
@@ -17,31 +17,32 @@
   "pages": [
    {
     "heading": "Why we do it",
-    "title": "Bead experiment on heredity",
+    "title": "The bead experiment",
     "paras": [
-     "Offspring inherit one allele for each characteristic from each parent. This model shows why some combinations are more common than others."
+     "Each parent passes one of its two factors for a characteristic to each offspring, by chance.",
+     "Drawing beads models this chance, and shows why Mendel found the ratio 1 : 2 : 1 in the second generation."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "Each beaker is a parent with one dominant allele, red (R), and one recessive allele, white (r), in equal numbers. Taking one bead from each beaker without looking is like one sex cell from each parent joining.",
-     "Over many draws the pairs RR, Rr and rr appear in the ratio 1 : 2 : 1."
+     "Each vessel holds equal numbers of red (R) and white (W) beads, so each colour has a probability of ½.",
+     "The probability of a pair is found by multiplying: RR ¼, RW ¼, WR ¼, WW ¼. RW and WR are the same mixed pair, so RR : mixed : WW is 1 : 2 : 1."
     ]
    },
    {
     "heading": "How you will do it",
     "title": "The method, step by step",
     "paras": [
-     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
      "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
     ],
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Put 50 red and 50 white beads in each beaker and mix them.",
-     "Without looking, take one bead from each beaker and record the pair. Put them back. Repeat 100 times.",
+     "Put 50 red and 50 white beads in each vessel and mix them.",
+     "Without looking, take one bead from each vessel, record the pair with a tally mark, and put both back. Do this 50 times.",
+     "Add the two kinds of mixed pair together and work out the ratio.",
      "Answer the questions, then clear up."
     ]
    },
@@ -52,8 +53,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "A tally of 100 pairs and the ratio of the three combinations.",
-     "Why a recessive trait can appear in the offspring of two parents who do not show it.",
+     "How probability explains the patterns of inheritance.",
+     "Why many results are needed before a ratio appears.",
      "Your own record of what you saw at every step, and the readings you took.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -61,6 +62,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 10, Part II (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=844",
+   "note": "Activity 20.2: the bead experiment, page 177–179. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 10 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -141,21 +148,21 @@
    "name": "Measuring cylinder",
    "needed": false,
    "zone": "app",
-   "why": "You count beads; no volumes are measured."
+   "why": "Nothing is measured by volume. You only count and record pairs of beads."
   },
   {
    "id": "microscope",
    "name": "Microscope",
    "needed": false,
    "zone": "app",
-   "why": "The beads are a model, not real cells."
+   "why": "The beads are large enough to see easily."
   }
  ],
  "vessels": [
   {
    "id": "m",
    "kind": "beaker",
-   "label": "Beaker 1: parent",
+   "label": "Vessel 1: 50 red, 50 white",
    "props": {
     "beads": true
    }
@@ -163,7 +170,7 @@
   {
    "id": "f",
    "kind": "beaker",
-   "label": "Beaker 2: parent",
+   "label": "Vessel 2: 50 red, 50 white",
    "props": {
     "beads": true
    }
@@ -179,94 +186,101 @@
  ],
  "steps": [
   {
-   "title": "Put 50 red and 50 white beads in each beaker and mix them",
-   "do": "Fill and mix both beakers",
-   "why": "Each parent is heterozygous, Rr.",
-   "see": "Each beaker holds an even mix of red and white beads.",
+   "title": "Put 50 red and 50 white beads in each vessel and mix them",
+   "do": "Fill and mix both vessels",
+   "why": "Equal numbers give each colour the same chance.",
+   "see": "Each vessel holds an even mix of red and white beads.",
    "set": {},
    "predict": null,
    "wrong": [],
    "read": null
   },
   {
-   "title": "Without looking, take one bead from each beaker and record the pair. Put them back. Repeat 100 times",
-   "do": "Draw 100 pairs and tally them",
-   "why": "Putting the beads back keeps the chances the same for each draw.",
-   "see": "Your tally reads: red and red 26, red and white 49, white and white 25.",
+   "title": "Without looking, take one bead from each vessel, record the pair with a tally mark, and put both back. Do this 50 times",
+   "do": "Draw and record 50 pairs",
+   "why": "Putting the beads back keeps the chances the same for every draw.",
+   "see": "Your tally reads: RR 13, RW 12, WR 12, WW 13.",
    "set": {
     "tally": {
-     "text": "RR 26 · Rr 49 · rr 25"
+     "text": "RR 13 · RW 12 · WR 12 · WW 13"
     }
    },
    "predict": {
-    "q": "Which pair will turn up most often?",
+    "q": "Which result will be most common altogether?",
     "options": [
-     "One red and one white",
-     "Two red",
-     "Two white"
+     "One red and one white (RW or WR)",
+     "Two reds",
+     "Two whites"
     ],
     "answer": 0
    },
-   "wrong": [
-    {
-     "label": "Look into the beakers while choosing",
-     "text": "Biased draw",
-     "why": "Looking lets you pick on purpose. The draw must be by chance, like real fertilisation."
-    }
-   ],
+   "wrong": [],
    "read": {
-    "prompt": "How many red and red pairs does your tally show?",
-    "value": 26,
+    "prompt": "How many red and red (RR) pairs does your tally show?",
+    "value": 13,
     "unit": "",
     "tol": 0
    }
+  },
+  {
+   "title": "Add the two kinds of mixed pair together and work out the ratio",
+   "do": "Find the ratio",
+   "why": "Red-white and white-red are both a mixed pair.",
+   "see": "RR 13 : mixed 24 : WW 13, which is close to 1 : 2 : 1.",
+   "set": {},
+   "predict": null,
+   "wrong": [],
+   "read": null
   }
  ],
  "questions": [
   {
-   "q": "Your results are close to which ratio of RR : Rr : rr?",
+   "q": "Your results are closest to which ratio of RR : mixed : WW?",
    "options": [
     "1 : 2 : 1",
-    "3 : 1 : 0",
-    "1 : 1 : 1"
+    "3 : 1",
+    "1 : 1"
    ],
    "answer": 0,
-   "why": "26 : 49 : 25 is very close to 1 : 2 : 1."
+   "why": "13 : 24 : 13 is close to 1 : 2 : 1, the ratio Mendel found for genotypes."
   },
   {
-   "q": "If red is dominant, what fraction of offspring show the red trait?",
+   "q": "What is the probability of drawing a red bead from one vessel?",
    "options": [
-    "About three quarters",
-    "About half",
-    "About one quarter"
+    "½",
+    "¼",
+    "1"
    ],
    "answer": 0,
-   "why": "RR and Rr both show red: about 75 out of 100."
+   "why": "Half the beads in each vessel are red."
   },
   {
-   "q": "Why must you put the beads back after each draw?",
+   "q": "Why must the beads be put back after each draw?",
    "options": [
     "To keep the chances the same",
     "To save beads",
-    "To make red more likely"
+    "To mix the colours"
    ],
    "answer": 0,
-   "why": "Each fertilisation is independent of the last."
+   "why": "Without putting them back, the numbers in each vessel would change."
   }
  ],
  "si": {
-  "title": "ප්‍රවේණියේ රටා පිළිබඳ පබළු පරීක්ෂණය",
-  "shortTitle": "ප්‍රවේණිය පිළිබඳ පබළු පරීක්ෂණය",
-  "aim": "රතු සහ සුදු පබළු භාවිතයෙන් ඇලීල (alleles) යුගලයක් පරම්පරාවට ලැබෙන ආකාරය ආදර්ශනය කර, ජනිතයන්ගේ අනුපාතය සෙවීම.",
+  "title": "ආවේණියේ රටා පිළිබඳ පබළු පරීක්ෂණය",
+  "shortTitle": "පබළු පරීක්ෂණය",
+  "aim": "භාජන දෙකකින් පබළු ඇද, මෙන්ඩල්ගේ 1 : 2 : 1 අනුපාතයට පසුබිම වූ සම්භාවිතා (probability) රටාව දැකීම.",
   "zoneWhere": "ඔබේ බංකුව",
   "zoneAt": "ඔබේ බංකුවේ",
   "lockText": "ප්‍රායෝගික 6 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ ඔබේ බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "එක් එක් බීකරයට රතු පබළු 50 ක් සහ සුදු පබළු 50 ක් දමා මිශ්‍ර කරන්න"
+    "title": "එක් එක් භාජනයට රතු පබළු 50ක් සහ සුදු පබළු 50ක් දමා මිශ්‍ර කරන්න"
    },
    {
-    "title": "නොබලා එක් එක් බීකරයෙන් පබළුවක් ගෙන යුගලය සටහන් කරන්න. ඒවා ආපසු දමන්න. 100 වාරයක් කරන්න"
+    "title": "නොබලා එක් එක් භාජනයෙන් පබළුවක් බැගින් ගෙන, යුගලය ලකුණු (tally) කර, දෙකම නැවත දමන්න. මෙය 50 වරක් කරන්න"
+   },
+   {
+    "title": "RW සහ WR එකතු කර අනුපාතය සොයන්න"
    }
   ],
   "clothing": {
@@ -291,31 +305,32 @@
    "pages": [
     {
      "heading": "අපි මෙය කරන්නේ ඇයි",
-     "title": "ප්‍රවේණිය පිළිබඳ පබළු පරීක්ෂණය",
+     "title": "පබළු පරීක්ෂණය",
      "paras": [
-      "ජනිතයන්ට එක් එක් ලක්ෂණය සඳහා එක් එක් දෙමාපියෙකුගෙන් එක් ඇලීලයක් ලැබේ. සමහර සංයෝජන අනෙක් ඒවාට වඩා බහුල වන්නේ ඇයිදැයි මෙම ආකෘතිය පෙන්වයි."
+      "සෑම දෙමාපියෙකුම ලක්ෂණයක් සඳහා තමන් සතු සාධක දෙකෙන් එකක් අහඹු ලෙස දරුවාට ලබා දෙයි.",
+      "පබළු ඇදීම මෙම අහඹු බව ආකෘතිගත කරයි; දෙවන පරම්පරාවේ මෙන්ඩල් 1 : 2 : 1 අනුපාතය ලැබුවේ ඇයි දැයි පෙන්වයි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "සෑම බීකරයක්ම එක් ප්‍රමුඛ ඇලීලයක් (dominant, රතු R) සහ එක් නිලීන ඇලීලයක් (recessive, සුදු r) සමාන සංඛ්‍යාවලින් ඇති දෙමාපියෙකි. නොබලා එක් එක් බීකරයෙන් පබළුවක් ගැනීම, එක් එක් දෙමාපියාගෙන් ලිංගික සෛලයක් එක් වීමට සමානයි.",
-      "බොහෝ වාර ගණනකදී RR, Rr සහ rr යුගල 1 : 2 : 1 අනුපාතයට ආසන්නව ලැබේ."
+      "සෑම භාජනයකම රතු (R) සහ සුදු (W) පබළු සමාන ගණනක් ඇත; එබැවින් එක් එක් පාටේ සම්භාවිතාව ½ කි.",
+      "යුගලයක සම්භාවිතාව ගුණ කිරීමෙන් ලැබේ: RR ¼, RW ¼, WR ¼, WW ¼. RW සහ WR එකම මිශ්‍ර යුගලයයි; එබැවින් RR : මිශ්‍ර : WW = 1 : 2 : 1."
      ]
     },
     {
      "heading": "ඔබ මෙය කරන්නේ කෙසේද",
      "title": "ක්‍රමය, පියවරෙන් පියවර",
      "paras": [
-      "පාසලේදී සාමාන්‍යයෙන් මෙය ඔබේ ගුරුවරයා ආදර්ශනයක් (demonstration) ලෙස පෙන්වයි. මෙහිදී ඔබට සෑම පියවරක්ම තනිවම කළ හැකිය.",
       "ඔබ වැඩ කරන අතරතුර සෑම පියවරක්ම බංකුව අසල ලැයිස්තුගත කර ඇත. බොහෝ පියවරවලට පෙර, සිදුවන්නේ කුමක්දැයි අනාවැකි කීමට (predict) ඔබෙන් අසනු ඇත."
      ],
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "එක් එක් බීකරයට රතු පබළු 50 ක් සහ සුදු පබළු 50 ක් දමා මිශ්‍ර කරන්න.",
-      "නොබලා එක් එක් බීකරයෙන් පබළුවක් ගෙන යුගලය සටහන් කරන්න. ඒවා ආපසු දමන්න. 100 වාරයක් කරන්න.",
+      "එක් එක් භාජනයට රතු පබළු 50ක් සහ සුදු පබළු 50ක් දමා මිශ්‍ර කරන්න.",
+      "නොබලා එක් එක් භාජනයෙන් පබළුවක් බැගින් ගෙන, යුගලය ලකුණු (tally) කර, දෙකම නැවත දමන්න. මෙය 50 වරක් කරන්න.",
+      "RW සහ WR එකතු කර අනුපාතය සොයන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -326,8 +341,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "යුගල 100 ක ගණන් කිරීම සහ සංයෝජන තුනේ අනුපාතය.",
-      "ලක්ෂණය නොපෙන්වන දෙමාපියන් දෙදෙනෙකුගේ ජනිතයන්ට නිලීන ලක්ෂණයක් පෙනිය හැක්කේ ඇයි.",
+      "සම්භාවිතාව ආවේණියේ රටා පැහැදිලි කරන ආකාරය.",
+      "අනුපාතයක් පෙනීමට ප්‍රතිඵල බොහොමයක් අවශ්‍ය වන්නේ ඇයි.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක් සහ ඔබ ගත් පාඨාංක (readings).",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

@@ -6,8 +6,8 @@
  "version": 1,
  "title": "Factors affecting the rusting of iron",
  "shortTitle": "Rusting of iron",
- "aim": "Find out what iron needs in order to rust, and what speeds rusting up.",
- "demo": true,
+ "aim": "Show that both air (oxygen) and water are needed for iron to rust, and that salt speeds up rusting.",
+ "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
  "zone": "bench",
@@ -19,28 +19,32 @@
     "heading": "Why we do it",
     "title": "Rusting of iron",
     "paras": [
-     "Rust costs huge amounts every year in damaged bridges, ships and cars. Knowing its causes is the first step to preventing it."
+     "Rusting damages bridges, vehicles and tools. Knowing what causes it shows how to prevent it.",
+     "Your textbook tests each condition with its own pair of tubes."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "Tube A has air and water. Tube B has boiled water, with no dissolved air, under a layer of oil. Tube C has dry air: calcium chloride absorbs the moisture. Tube D has salt water and air."
+     "Rusting is an electrochemical reaction: iron loses electrons, and oxygen and water accept them, forming reddish-brown hydrated iron oxide.",
+     "Boiling removes dissolved air from water, oil stops air dissolving again, and anhydrous calcium chloride removes water vapour from air."
     ]
    },
    {
     "heading": "How you will do it",
     "title": "The method, step by step",
     "paras": [
-     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
      "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
     ],
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Set up the four tubes with a clean nail in each, and stopper them.",
-     "Leave the tubes for one week, then look at the nails.",
+     "Leave the iron nails in dilute hydrochloric acid for about 10 minutes, then wash them.",
+     "Put a nail in cold water in tube A, and a nail in boiled water covered with coconut oil in tube B. Leave for two days.",
+     "Fix two nails to each of two stoppers. Close an empty tube C with one, and a tube D containing anhydrous calcium chloride with the other. Leave for a few days.",
+     "Trap iron wool in an upturned tube standing in water. Leave for a few days.",
+     "Put a cleaned nail in salt solution in tube E and compare it with the nail in tube A after a day.",
      "Answer the questions, then clear up."
     ]
    },
@@ -51,7 +55,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "Rusting needs both water and oxygen, and salt speeds it up.",
+     "That iron needs both oxygen and water to rust.",
+     "That salt speeds up rusting.",
      "Your own record of what you saw at every step.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -59,6 +64,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 11, Part II (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=800",
+   "note": "Activities 12.3.1, 12.3.2, 12.3.3 and 12.3.5: rusting, page 101–106. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 11 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -89,8 +100,8 @@
   {
    "id": "gloves",
    "name": "Disposable gloves",
-   "needed": false,
-   "why": "This practical uses no harmful chemicals or heat, so they are not needed."
+   "needed": true,
+   "why": "Gloves protect your hands from harmful chemicals."
   },
   {
    "id": "ears",
@@ -101,8 +112,8 @@
  ],
  "equipment": [
   {
-   "id": "four-test-tubes-with-stoppers",
-   "name": "Four test tubes with stoppers",
+   "id": "boiling-tubes-and-stoppers",
+   "name": "Boiling tubes and stoppers",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -115,29 +126,36 @@
    "why": ""
   },
   {
-   "id": "four-clean-iron-nails",
-   "name": "Four clean iron nails",
+   "id": "trough-of-water",
+   "name": "Trough of water",
    "needed": true,
    "zone": "app",
    "why": ""
   },
   {
-   "id": "tap-water",
-   "name": "Tap water",
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "cleaned-iron-nails",
+   "name": "Cleaned iron nails",
    "needed": true,
    "zone": "chem",
    "why": ""
   },
   {
-   "id": "boiled-water",
-   "name": "Boiled water",
+   "id": "dilute-hydrochloric-acid",
+   "name": "Dilute hydrochloric acid",
    "needed": true,
    "zone": "chem",
    "why": ""
   },
   {
-   "id": "oil",
-   "name": "Oil",
+   "id": "coconut-oil",
+   "name": "Coconut oil",
    "needed": true,
    "zone": "chem",
    "why": ""
@@ -150,32 +168,46 @@
    "why": ""
   },
   {
-   "id": "salt-water",
-   "name": "Salt water",
+   "id": "iron-wool",
+   "name": "Iron wool",
    "needed": true,
    "zone": "chem",
    "why": ""
   },
   {
-   "id": "bunsen-burner",
-   "name": "Bunsen burner",
-   "needed": false,
-   "zone": "app",
-   "why": "The tubes are left at room temperature."
+   "id": "sodium-chloride",
+   "name": "Sodium chloride",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "water",
+   "name": "Water",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
   },
   {
    "id": "iodine-solution",
    "name": "Iodine solution",
    "needed": false,
    "zone": "chem",
-   "why": "Not used."
+   "why": "Iodine tests for starch."
+  },
+  {
+   "id": "microscope",
+   "name": "Microscope",
+   "needed": false,
+   "zone": "app",
+   "why": "Rust is easy to see by eye."
   }
  ],
  "vessels": [
   {
    "id": "a",
    "kind": "tube",
-   "label": "A: water and air",
+   "label": "A: cold water",
    "props": {
     "level": 0.4,
     "colour": "#EEF6FA",
@@ -185,26 +217,46 @@
   {
    "id": "b",
    "kind": "tube",
-   "label": "B: boiled water, oil",
+   "label": "B: boiled water + oil",
    "props": {
     "level": 0.5,
     "colour": "#EEF6FA",
-    "solid": "#8C8C8C"
+    "solid": "#8C8C8C",
+    "oil": true
    }
   },
   {
    "id": "c",
    "kind": "tube",
-   "label": "C: dry air",
+   "label": "C: air",
    "props": {
-    "level": 0,
-    "solid": "#8C8C8C"
+    "nails": "clean"
    }
   },
   {
    "id": "d",
    "kind": "tube",
-   "label": "D: salt water",
+   "label": "D: dry air",
+   "props": {
+    "nails": "clean",
+    "drier": true
+   }
+  },
+  {
+   "id": "w",
+   "kind": "tube",
+   "label": "Iron wool over water",
+   "props": {
+    "level": 0,
+    "colour": "#CFE6F0",
+    "inverted": true,
+    "wool": true
+   }
+  },
+  {
+   "id": "e",
+   "kind": "tube",
+   "label": "E: salt water",
    "props": {
     "level": 0.4,
     "colour": "#EEF6FA",
@@ -214,43 +266,79 @@
  ],
  "steps": [
   {
-   "title": "Set up the four tubes with a clean nail in each, and stopper them",
-   "do": "Set up tubes A to D",
-   "why": "Each tube removes or adds one factor.",
-   "see": "Four clean grey nails, each in its own conditions.",
+   "title": "Leave the iron nails in dilute hydrochloric acid for about 10 minutes, then wash them",
+   "do": "Clean the nails",
+   "why": "This removes the zinc coating on bought nails.",
+   "see": "The nails are clean grey iron.",
    "set": {},
    "predict": null,
-   "wrong": [
-    {
-     "label": "Leave out the oil layer in tube B",
-     "text": "Air not kept out",
-     "why": "Without oil, air dissolves back into the boiled water, so tube B is no longer air-free."
-    }
-   ],
+   "wrong": [],
    "read": null
   },
   {
-   "title": "Leave the tubes for one week, then look at the nails",
-   "do": "Look after one week",
-   "why": "Rusting is slow.",
-   "see": "A: rusty. B: no rust. C: no rust. D: heavily rusted.",
+   "title": "Put a nail in cold water in tube A, and a nail in boiled water covered with coconut oil in tube B. Leave for two days",
+   "do": "Set up tubes A and B",
+   "why": "B has water but no air.",
+   "see": "The nail in A has rusted. The nail in B has not.",
    "set": {
     "a": {
      "solid": "#A5522A"
-    },
-    "d": {
-     "solid": "#8A3A1A"
     }
    },
    "predict": {
-    "q": "Which nail will rust most?",
+    "q": "Which nail will rust?",
     "options": [
-     "D, in salt water",
-     "B, in boiled water",
-     "C, in dry air"
+     "A, in cold water",
+     "B, in boiled water under oil",
+     "Both"
     ],
     "answer": 0
    },
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Fix two nails to each of two stoppers. Close an empty tube C with one, and a tube D containing anhydrous calcium chloride with the other. Leave for a few days",
+   "do": "Set up tubes C and D",
+   "why": "D has air but no water vapour.",
+   "see": "In C the nails have rusted inside and outside the tube. In D only the parts outside the tube have rusted.",
+   "set": {
+    "c": {
+     "nails": "rust-all"
+    },
+    "d": {
+     "nails": "rust-out"
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Trap iron wool in an upturned tube standing in water. Leave for a few days",
+   "do": "Iron wool over water",
+   "why": "The water level shows how much air is used up.",
+   "see": "The water rises about one fifth of the way up the tube: the oxygen in the air has been used.",
+   "set": {
+    "w": {
+     "level": 0.2
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Put a cleaned nail in salt solution in tube E and compare it with the nail in tube A after a day",
+   "do": "Nail in salt water",
+   "why": "Only the salt is different.",
+   "see": "The nail in salt water has rusted more.",
+   "set": {
+    "e": {
+     "solid": "#8A3A1A"
+    }
+   },
+   "predict": null,
    "wrong": [],
    "read": null
   }
@@ -259,47 +347,56 @@
   {
    "q": "What does iron need in order to rust?",
    "options": [
-    "Water and oxygen",
-    "Water only",
-    "Oxygen only"
+    "Both oxygen and water",
+    "Only water",
+    "Only salt"
    ],
    "answer": 0,
-   "why": "Only tubes with both rusted."
+   "why": "Tube B (no air) and tube D (no water) did not rust."
   },
   {
-   "q": "Why did the nail in salt water rust most?",
+   "q": "Why did the water rise one fifth of the way up the tube of iron wool?",
    "options": [
-    "Salt speeds up rusting",
-    "It had more air",
-    "It was hotter"
+    "Oxygen, a fifth of the air, was used up",
+    "The wool soaked up water",
+    "The water was warm"
    ],
    "answer": 0,
-   "why": "This is why cars rust faster near the sea."
+   "why": "Oxygen makes up about one fifth of air."
   },
   {
-   "q": "Why was the water in tube B boiled?",
+   "q": "Why was the water in tube B boiled and covered with oil?",
    "options": [
-    "To remove dissolved air",
+    "To remove air and keep it out",
     "To kill germs",
-    "To warm the nail"
+    "To add salt"
    ],
    "answer": 0,
-   "why": "Boiling drives out dissolved oxygen."
+   "why": "Boiling drives out dissolved air; oil stops it dissolving again."
   }
  ],
  "si": {
-  "title": "යකඩ මල බැඳීමට බලපාන සාධක",
-  "shortTitle": "යකඩ මල බැඳීම",
-  "aim": "යකඩ මල බැඳීමට අවශ්‍ය දේ සහ මල බැඳීම වේගවත් කරන දේ සොයා ගැනීම.",
+  "title": "යකඩ මලකඩ කෑමට බලපාන සාධක",
+  "shortTitle": "යකඩ මලකඩ කෑම",
+  "aim": "යකඩ මලකඩ කෑමට වාතය (ඔක්සිජන්) සහ ජලය යන දෙකම අවශ්‍ය බවත්, ලුණු මලකඩ කෑම වේගවත් කරන බවත් පෙන්වීම.",
   "zoneWhere": "ඔබේ බංකුව",
   "zoneAt": "ඔබේ බංකුවේ",
   "lockText": "ප්‍රායෝගික 33 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ ඔබේ බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "සෑම නළයකම පිරිසිදු ඇණයක් සහිතව නළ හතර සකසා මුද්‍රා කරන්න"
+    "title": "යකඩ ඇණ මිනිත්තු 10ක් පමණ තනුක හයිඩ්‍රොක්ලෝරික් අම්ලයේ තබා, ඉන්පසු සෝදන්න"
    },
    {
-    "title": "සතියක් තබා, පසුව ඇණ බලන්න"
+    "title": "A නළයේ සීතල ජලයට ඇණයක් ද, B නළයේ පොල් තෙල් ස්තරයකින් වැසූ නටවූ ජලයට ඇණයක් ද දමා දින දෙකක් තබන්න"
+   },
+   {
+    "title": "මූඩි දෙකකට ඇණ දෙක බැගින් සවි කරන්න. එකකින් හිස් C නළය ද, අනෙකෙන් නිර්ජලීය කැල්සියම් ක්ලෝරයිඩ් ඇති D නළය ද වසා දින කිහිපයක් තබන්න"
+   },
+   {
+    "title": "යකඩ කෙඳි (iron wool) ජලයේ උඩු යටිකුරුව සිටවූ නළයක සිර කර දින කිහිපයක් තබන්න"
+   },
+   {
+    "title": "පිරිසිදු කළ ඇණයක් E නළයේ ලුණු ද්‍රාවණයට දමා දිනකට පසු A නළයේ ඇණය සමඟ සංසන්දනය කරන්න"
    }
   ],
   "clothing": {
@@ -313,7 +410,7 @@
    },
    "gloves": {
     "name": "එක්වර භාවිත අත්වැසුම් (disposable gloves)",
-    "why": "මෙම ප්‍රායෝගිකයේ හානිකර රසායනික හෝ තාපය භාවිත නොවන බැවින් ඒවා අවශ්‍ය නැත."
+    "why": "හානිකර රසායනිකවලින් අත්වැසුම් ඔබේ අත් ආරක්ෂා කරයි."
    },
    "ears": {
     "name": "කන් ආරක්ෂක (ear defenders)",
@@ -324,30 +421,34 @@
    "pages": [
     {
      "heading": "අපි මෙය කරන්නේ ඇයි",
-     "title": "යකඩ මල බැඳීම",
+     "title": "යකඩ මලකඩ කෑම",
      "paras": [
-      "මල බැඳීම (rusting) නිසා පාලම්, නැව් සහ මෝටර් රථවලට සෑම වසරකම විශාල හානියක් සිදු වේ. එහි හේතු දැන ගැනීම එය වැළැක්වීමේ පළමු පියවරයි."
+      "මලකඩ කෑම පාලම්, වාහන සහ මෙවලම් හානි කරයි. එයට හේතු දැන ගැනීමෙන් වළක්වන ආකාරය පෙනේ.",
+      "ඔබේ පෙළපොත සෑම තත්ත්වයක්ම තමන්ගේම නළ යුගලයකින් පරීක්ෂා කරයි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "A නළයේ වාතය සහ ජලය ඇත. B නළයේ තෙල් ස්තරයක් යට, දිය වූ වාතය නැති තැම්බූ ජලය ඇත. C නළයේ වියළි වාතය ඇත: කැල්සියම් ක්ලෝරයිඩ් තෙතමනය අවශෝෂණය කරයි. D නළයේ ලුණු ජලය සහ වාතය ඇත."
+      "මලකඩ කෑම විද්‍යුත් රසායනික ප්‍රතික්‍රියාවකි: යකඩ ඉලෙක්ට්‍රෝන දෙන අතර ඔක්සිජන් සහ ජලය ඒවා ලබාගෙන රතු-දුඹුරු සජලීය යකඩ ඔක්සයිඩ් සාදයි.",
+      "නැටවීම ජලයේ දිය වූ වාතය ඉවත් කරයි, තෙල් නැවත වාතය දිය වීම වළක්වයි, නිර්ජලීය කැල්සියම් ක්ලෝරයිඩ් වාතයෙන් ජල වාෂ්ප ඉවත් කරයි."
      ]
     },
     {
      "heading": "ඔබ මෙය කරන්නේ කෙසේද",
      "title": "ක්‍රමය, පියවරෙන් පියවර",
      "paras": [
-      "පාසලේදී සාමාන්‍යයෙන් මෙය ඔබේ ගුරුවරයා ආදර්ශනයක් (demonstration) ලෙස පෙන්වයි. මෙහිදී ඔබට සෑම පියවරක්ම තනිවම කළ හැකිය.",
       "ඔබ වැඩ කරන අතරතුර සෑම පියවරක්ම බංකුව අසල ලැයිස්තුගත කර ඇත. බොහෝ පියවරවලට පෙර, සිදුවන්නේ කුමක්දැයි අනාවැකි කීමට (predict) ඔබෙන් අසනු ඇත."
      ],
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "සෑම නළයකම පිරිසිදු ඇණයක් සහිතව නළ හතර සකසා මුද්‍රා කරන්න.",
-      "සතියක් තබා, පසුව ඇණ බලන්න.",
+      "යකඩ ඇණ මිනිත්තු 10ක් පමණ තනුක හයිඩ්‍රොක්ලෝරික් අම්ලයේ තබා, ඉන්පසු සෝදන්න.",
+      "A නළයේ සීතල ජලයට ඇණයක් ද, B නළයේ පොල් තෙල් ස්තරයකින් වැසූ නටවූ ජලයට ඇණයක් ද දමා දින දෙකක් තබන්න.",
+      "මූඩි දෙකකට ඇණ දෙක බැගින් සවි කරන්න. එකකින් හිස් C නළය ද, අනෙකෙන් නිර්ජලීය කැල්සියම් ක්ලෝරයිඩ් ඇති D නළය ද වසා දින කිහිපයක් තබන්න.",
+      "යකඩ කෙඳි (iron wool) ජලයේ උඩු යටිකුරුව සිටවූ නළයක සිර කර දින කිහිපයක් තබන්න.",
+      "පිරිසිදු කළ ඇණයක් E නළයේ ලුණු ද්‍රාවණයට දමා දිනකට පසු A නළයේ ඇණය සමඟ සංසන්දනය කරන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -358,7 +459,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "මල බැඳීමට ජලය සහ ඔක්සිජන් දෙකම අවශ්‍ය වන අතර, ලුණු එය වේගවත් කරයි.",
+      "යකඩ මලකඩ කෑමට ඔක්සිජන් සහ ජලය යන දෙකම අවශ්‍ය බව.",
+      "ලුණු මලකඩ කෑම වේගවත් කරන බව.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක්.",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

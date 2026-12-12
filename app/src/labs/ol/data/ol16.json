@@ -5,8 +5,8 @@
  "area": "Physics",
  "version": 1,
  "title": "Showing that acceleration is proportional to force",
- "shortTitle": "Force and acceleration",
- "aim": "Pull a trolley with one, two and three stretched rubber bands and show that acceleration is proportional to the force.",
+ "shortTitle": "Newton’s second law",
+ "aim": "Pull a trolley with one, two and three rubber bands at the same stretch, then add mass, and measure the acceleration each time.",
  "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
@@ -17,17 +17,18 @@
   "pages": [
    {
     "heading": "Why we do it",
-    "title": "Force and acceleration",
+    "title": "Newton’s second law",
     "paras": [
-     "Newton's second law, force = mass × acceleration, explains why heavy lorries need big engines and why seat belts matter."
+     "Newton’s second law says that the acceleration of a body depends on the force on it and on its mass: F = ma.",
+     "The textbook shows this with a trolley pulled by rubber bands kept at the same stretch."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "Each rubber band, stretched to the same length, pulls with the same force. You time the trolley over 1 metre from rest; acceleration = 2 × distance ÷ time².",
-     "If acceleration is proportional to force, two bands give twice the acceleration of one."
+     "A rubber band kept at the same stretch pulls with a constant force. Two bands give twice the force, three bands three times.",
+     "Timing the trolley over 1 metre from rest gives its acceleration: a = 2s ÷ t². Adding mass with the same force gives a smaller acceleration."
     ]
    },
    {
@@ -39,9 +40,10 @@
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store.",
-     "Pull the trolley with one band kept at the same stretch, and time it over 1 metre.",
-     "Repeat with two bands side by side.",
+     "Stretch one rubber band to the far end of the trolley and keep that stretch as the trolley moves. Time it over 1 metre.",
+     "Repeat with two bands side by side, stretched the same amount.",
      "Repeat with three bands.",
+     "Put a mass on the trolley to double its mass, and pull with one band again.",
      "Answer the questions, then clear up."
     ]
    },
@@ -52,7 +54,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "Times for one, two and three bands, and the accelerations calculated from them.",
+     "Evidence that acceleration is proportional to force.",
+     "Evidence that, for the same force, more mass gives less acceleration.",
      "Your own record of what you saw at every step, and the readings you took.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -60,6 +63,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 10, Part I (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=844",
+   "note": "Figure 4.6: verifying Newton’s second law with a trolley and rubber bands, page 88–89. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 10 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -142,18 +151,25 @@
    "why": ""
   },
   {
+   "id": "masses",
+   "name": "Masses",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
    "id": "thermometer",
    "name": "Thermometer",
    "needed": false,
    "zone": "app",
-   "why": "Temperature is not measured."
+   "why": "No temperature is measured."
   },
   {
    "id": "spring-balance",
    "name": "Spring balance",
    "needed": false,
    "zone": "app",
-   "why": "Equal stretched bands give equal forces without measuring them."
+   "why": "The force is set by the number of stretched rubber bands."
   }
  ],
  "vessels": [
@@ -174,10 +190,10 @@
  ],
  "steps": [
   {
-   "title": "Pull the trolley with one band kept at the same stretch, and time it over 1 metre",
-   "do": "Pull with one band and time it",
-   "why": "Keeping the same stretch keeps the force the same.",
-   "see": "The stopwatch shows 1.41 seconds. Acceleration = 2 × 1 ÷ 1.41² = 1.0 metres per second squared.",
+   "title": "Stretch one rubber band to the far end of the trolley and keep that stretch as the trolley moves. Time it over 1 metre",
+   "do": "Pull with one band",
+   "why": "A constant stretch gives a constant force.",
+   "see": "The stopwatch shows 1.41 seconds. Acceleration = 2 × 1 ÷ 1.41² = 1.0 metre per second squared.",
    "set": {
     "watch": {
      "text": "1.41 s"
@@ -187,24 +203,18 @@
     }
    },
    "predict": null,
-   "wrong": [
-    {
-     "label": "Let the band go slack as the trolley moves",
-     "text": "Force not kept constant",
-     "why": "A slack band pulls less. Walk along so the stretch stays the same."
-    }
-   ],
+   "wrong": [],
    "read": {
     "prompt": "Time with one band, in seconds",
     "value": 1.41,
     "unit": "s",
-    "tol": 0.005
+    "tol": 0.05
    }
   },
   {
-   "title": "Repeat with two bands side by side",
+   "title": "Repeat with two bands side by side, stretched the same amount",
    "do": "Pull with two bands",
-   "why": "Twice the force.",
+   "why": "The force is now twice as big.",
    "see": "The stopwatch shows 1.00 second. Acceleration = 2.0 metres per second squared.",
    "set": {
     "watch": {
@@ -225,13 +235,13 @@
     "prompt": "Time with two bands, in seconds",
     "value": 1.0,
     "unit": "s",
-    "tol": 0.005
+    "tol": 0.05
    }
   },
   {
    "title": "Repeat with three bands",
    "do": "Pull with three bands",
-   "why": "Three times the force.",
+   "why": "The force is now three times as big.",
    "see": "The stopwatch shows 0.82 seconds. Acceleration = 3.0 metres per second squared.",
    "set": {
     "watch": {
@@ -240,12 +250,29 @@
    },
    "predict": null,
    "wrong": [],
-   "read": {
-    "prompt": "Time with three bands, in seconds",
-    "value": 0.82,
-    "unit": "s",
-    "tol": 0.005
-   }
+   "read": null
+  },
+  {
+   "title": "Put a mass on the trolley to double its mass, and pull with one band again",
+   "do": "Double the mass, one band",
+   "why": "The force is the same as the first run, but the mass is doubled.",
+   "see": "The stopwatch shows 2.00 seconds. Acceleration = 0.5 metres per second squared: half the first value.",
+   "set": {
+    "watch": {
+     "text": "2.00 s"
+    }
+   },
+   "predict": {
+    "q": "With the same force and double the mass, the acceleration will be...",
+    "options": [
+     "Half as big",
+     "Twice as big",
+     "The same"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
   }
  ],
  "questions": [
@@ -257,45 +284,48 @@
     "It halved"
    ],
    "answer": 0,
-   "why": "1.0, 2.0 and 3.0 metres per second squared."
+   "why": "1.0, 2.0, 3.0 metres per second squared: acceleration is proportional to force."
   },
   {
-   "q": "What must stay the same in this experiment?",
+   "q": "What happened when the mass was doubled with the same force?",
    "options": [
-    "The mass of the trolley",
-    "The number of bands",
-    "The time"
+    "The acceleration halved",
+    "The acceleration doubled",
+    "Nothing changed"
    ],
    "answer": 0,
-   "why": "Only the force is changed."
+   "why": "a = F ÷ m, so doubling m halves a."
   },
   {
-   "q": "Which law does this show?",
+   "q": "A force of 10 N acts on a 5 kg mass. What is the acceleration?",
    "options": [
-    "Newton's second law",
-    "Newton's first law",
-    "Archimedes' principle"
+    "2 m s⁻²",
+    "50 m s⁻²",
+    "0.5 m s⁻²"
    ],
    "answer": 0,
-   "why": "Force = mass × acceleration."
+   "why": "a = F ÷ m = 10 ÷ 5 = 2 m s⁻²."
   }
  ],
  "si": {
-  "title": "ත්වරණය බලයට අනුලෝමව සමානුපාතික බව පෙන්වීම",
-  "shortTitle": "බලය සහ ත්වරණය",
-  "aim": "ඇදී ඇති රබර් පටි එකක්, දෙකක් සහ තුනක් මගින් ට්‍රොලියක් ඇද, ත්වරණය බලයට සමානුපාතික බව පෙන්වීම.",
+  "title": "ත්වරණය බලයට සමානුපාතික බව පෙන්වීම",
+  "shortTitle": "නිව්ටන්ගේ දෙවන නියමය",
+  "aim": "එකම ඇදීමකින් යුත් රබර් පටි එකක්, දෙකක් සහ තුනකින් ට්‍රොලියක් ඇද, ඉන්පසු ස්කන්ධය එක් කර, එක් එක් වර ත්වරණය මැනීම.",
   "zoneWhere": "භෞතික විද්‍යා සහ විදුලි බංකුව",
   "zoneAt": "භෞතික විද්‍යා සහ විදුලි බංකුවේ",
   "lockText": "ප්‍රායෝගික 16 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ භෞතික විද්‍යා සහ විදුලි බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "එකම ඇදීමක තබා ගත් එක් පටියකින් ට්‍රොලිය ඇද මීටර් 1 ක් සඳහා කාලය මනින්න"
+    "title": "එක් රබර් පටියක් ට්‍රොලියේ අනෙක් කෙළවර දක්වා ඇද, ට්‍රොලිය චලනය වන අතර එම ඇදීම පවත්වා ගන්න. මීටර 1ක් සඳහා කාලය මනින්න"
    },
    {
-    "title": "පැත්තෙන් පැත්තට තැබූ පටි දෙකකින් නැවත කරන්න"
+    "title": "එකම ප්‍රමාණයට ඇදි පටි දෙකක් පැත්තෙන් පැත්තට තබා නැවත කරන්න"
    },
    {
     "title": "පටි තුනකින් නැවත කරන්න"
+   },
+   {
+    "title": "ට්‍රොලියේ ස්කන්ධය දෙගුණ වන සේ ස්කන්ධයක් තබා, නැවත එක් පටියකින් අදින්න"
    }
   ],
   "clothing": {
@@ -320,17 +350,18 @@
    "pages": [
     {
      "heading": "අපි මෙය කරන්නේ ඇයි",
-     "title": "බලය සහ ත්වරණය",
+     "title": "නිව්ටන්ගේ දෙවන නියමය",
      "paras": [
-      "නිව්ටන්ගේ දෙවන නියමය, බලය = ස්කන්ධය × ත්වරණය (force = mass × acceleration), බර ලොරිවලට විශාල එන්ජින් අවශ්‍ය වන්නේත් ආසන පටි වැදගත් වන්නේත් ඇයිදැයි පැහැදිලි කරයි."
+      "නිව්ටන්ගේ දෙවන නියමය අනුව වස්තුවක ත්වරණය එය මත ක්‍රියා කරන බලය සහ එහි ස්කන්ධය මත රඳා පවතී: F = ma.",
+      "පෙළපොත මෙය එකම ඇදීමකින් යුත් රබර් පටිවලින් ඇදෙන ට්‍රොලියකින් පෙන්වයි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "එකම දිගකට ඇද ඇති සෑම රබර් පටියක්ම එකම බලයකින් අදියි. නිශ්චලතාවයේ සිට මීටර් 1 ක් සඳහා ට්‍රොලියේ කාලය ඔබ මනිනු ලැබේ; ත්වරණය = 2 × දුර ÷ කාලය².",
-      "ත්වරණය බලයට සමානුපාතික නම්, පටි දෙකකින් එක් පටියකට වඩා දෙගුණයක ත්වරණයක් ලැබේ."
+      "එකම ඇදීමක තබා ඇති රබර් පටියක් නියත බලයකින් අදියි. පටි දෙකක් බලය දෙගුණයක් ද, තුනක් තුන්ගුණයක් ද දෙයි.",
+      "නිශ්චලතාවයේ සිට මීටර 1ක් යාමට ගතවන කාලයෙන් ත්වරණය ලැබේ: a = 2s ÷ t². එකම බලය සමඟ ස්කන්ධය වැඩි කළ විට ත්වරණය අඩු වේ."
      ]
     },
     {
@@ -342,9 +373,10 @@
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "එකම ඇදීමක තබා ගත් එක් පටියකින් ට්‍රොලිය ඇද මීටර් 1 ක් සඳහා කාලය මනින්න.",
-      "පැත්තෙන් පැත්තට තැබූ පටි දෙකකින් නැවත කරන්න.",
+      "එක් රබර් පටියක් ට්‍රොලියේ අනෙක් කෙළවර දක්වා ඇද, ට්‍රොලිය චලනය වන අතර එම ඇදීම පවත්වා ගන්න. මීටර 1ක් සඳහා කාලය මනින්න.",
+      "එකම ප්‍රමාණයට ඇදි පටි දෙකක් පැත්තෙන් පැත්තට තබා නැවත කරන්න.",
       "පටි තුනකින් නැවත කරන්න.",
+      "ට්‍රොලියේ ස්කන්ධය දෙගුණ වන සේ ස්කන්ධයක් තබා, නැවත එක් පටියකින් අදින්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -355,7 +387,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "පටි එක, දෙක සහ තුන සඳහා කාල සහ ඒවායින් ගණනය කළ ත්වරණ.",
+      "ත්වරණය බලයට සමානුපාතික බවට සාක්ෂි.",
+      "එකම බලයකදී, ස්කන්ධය වැඩි වූ විට ත්වරණය අඩු වන බවට සාක්ෂි.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක් සහ ඔබ ගත් පාඨාංක (readings).",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

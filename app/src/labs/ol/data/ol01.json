@@ -6,7 +6,7 @@
  "version": 1,
  "title": "Testing living matter for carbon, hydrogen and oxygen",
  "shortTitle": "Carbon, hydrogen and oxygen in living matter",
- "aim": "Heat dried leaves to show that living matter contains carbon, hydrogen and oxygen.",
+ "aim": "Heat dried leaves in a crucible to show that living matter contains hydrogen and oxygen (as water) and carbon.",
  "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
@@ -19,16 +19,16 @@
     "heading": "Why we do it",
     "title": "Carbon, hydrogen and oxygen in living matter",
     "paras": [
-     "Plants and animals are built from compounds such as carbohydrates, proteins and fats. All of them contain the elements carbon, hydrogen and oxygen.",
-     "This practical gives you simple evidence for those elements using only heat and one test chemical."
+     "Plants and animals are built from compounds such as carbohydrates, proteins and fats. Carbon, hydrogen and oxygen are found in all of them.",
+     "Your textbook shows this with two simple activities: heating dried material to collect water, and rubbing the residue on paper to show carbon."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "When living matter is heated without enough air, its compounds break down. Hydrogen and oxygen leave as water vapour, which condenses on the cool part of the tube. Carbon stays behind as a black residue.",
-     "Anhydrous copper(II) sulphate is white. It turns blue when it takes up water, so it shows the droplets are water."
+     "When dried living matter is heated, its compounds break down. Hydrogen and oxygen leave as water vapour, which condenses on a cool glass sheet held above.",
+     "Blue anhydrous cobalt chloride turns pink with water, and white anhydrous copper(II) sulphate turns blue. Carbon is left behind as a black residue that draws lines on paper."
     ]
    },
    {
@@ -40,10 +40,10 @@
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Put the dried leaf pieces into the dry boiling tube.",
-     "Heat the tube gently, pointing its mouth away from everyone.",
-     "Touch a droplet with anhydrous copper(II) sulphate.",
-     "Heat strongly and look at what is left.",
+     "Put the crushed dried leaves into the crucible and heat it.",
+     "Hold a cool glass sheet above the crucible.",
+     "Touch the droplets with cobalt chloride paper and with anhydrous copper(II) sulphate.",
+     "Heat strongly, let it cool, and rub the residue on white paper.",
      "Answer the questions, then clear up."
     ]
    },
@@ -55,7 +55,7 @@
     ],
     "points": [
      "Evidence that living matter contains carbon, hydrogen and oxygen.",
-     "The safe way to heat a test tube.",
+     "The tests for water with cobalt chloride and copper(II) sulphate.",
      "Your own record of what you saw at every step.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -63,6 +63,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 10, Part I (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=844",
+   "note": "Activities 02 and 03: water and carbon in living matter, page 13. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 10 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -111,15 +117,15 @@
  ],
  "equipment": [
   {
-   "id": "dry-boiling-tube",
-   "name": "Dry boiling tube",
+   "id": "crucible",
+   "name": "Crucible",
    "needed": true,
    "zone": "app",
    "why": ""
   },
   {
-   "id": "test-tube-holder",
-   "name": "Test tube holder",
+   "id": "tripod-and-gauze",
+   "name": "Tripod and gauze",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -132,8 +138,22 @@
    "why": ""
   },
   {
-   "id": "watch-glass",
-   "name": "Watch glass",
+   "id": "glass-sheet",
+   "name": "Glass sheet",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "white-paper",
+   "name": "White paper",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "tongs",
+   "name": "Tongs",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -141,6 +161,13 @@
   {
    "id": "dried-leaf-pieces",
    "name": "Dried leaf pieces",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
+   "id": "anhydrous-cobalt-chloride-paper",
+   "name": "Anhydrous cobalt chloride paper",
    "needed": true,
    "zone": "chem",
    "why": ""
@@ -164,16 +191,22 @@
    "name": "Blue litmus paper",
    "needed": false,
    "zone": "chem",
-   "why": "Litmus tests for acids and alkalis. You are testing the droplets for water, which needs anhydrous copper(II) sulphate."
+   "why": "Litmus tests for acids and alkalis. You are testing the droplets for water."
   }
  ],
  "vessels": [
   {
-   "id": "tube",
-   "kind": "tube",
-   "label": "Boiling tube",
+   "id": "cru",
+   "kind": "crucible",
+   "label": "Crucible",
+   "props": {}
+  },
+  {
+   "id": "cocl",
+   "kind": "testpaper",
+   "label": "Cobalt chloride paper",
    "props": {
-    "level": 0
+    "colour": "#3D6FD8"
    }
   },
   {
@@ -184,17 +217,24 @@
     "colour": "#F4F4F0",
     "level": 0.5
    }
+  },
+  {
+   "id": "paper",
+   "kind": "paperline",
+   "label": "White paper",
+   "props": {}
   }
  ],
  "steps": [
   {
-   "title": "Put the dried leaf pieces into the dry boiling tube",
-   "do": "Add the dried leaf pieces",
-   "why": "The tube must be dry, or you could not tell whether droplets came from the leaves.",
-   "see": "The tube holds a small pile of dry, brown-green leaf pieces.",
+   "title": "Put the crushed dried leaves into the crucible and heat it",
+   "do": "Heat the leaves in the crucible",
+   "why": "Heating breaks down the compounds in the leaves.",
+   "see": "The leaves start to darken and give off vapour.",
    "set": {
-    "tube": {
-     "solid": "#7A6A3A"
+    "cru": {
+     "solid": "#6E5A2E",
+     "flame": true
     }
    },
    "predict": null,
@@ -202,51 +242,47 @@
    "read": null
   },
   {
-   "title": "Heat the tube gently, pointing its mouth away from everyone",
-   "do": "Heat gently, mouth pointing away",
-   "why": "Hot vapour and spitting material can shoot out of the mouth of a heated tube.",
-   "see": "Colourless droplets form on the cool upper part of the tube, and the leaves start to darken.",
+   "title": "Hold a cool glass sheet above the crucible",
+   "do": "Hold the glass sheet above",
+   "why": "The vapour condenses on the cool glass.",
+   "see": "Colourless droplets collect on the underside of the glass sheet.",
    "set": {
-    "tube": {
-     "drops": true,
-     "solid": "#3A2E22",
-     "flame": true
+    "cru": {
+     "sheet": true,
+     "drops": true
     }
    },
    "predict": {
-    "q": "What do you expect to see near the cool mouth of the tube?",
+    "q": "What will collect on the cool glass sheet?",
     "options": [
      "Colourless droplets",
-     "A green gas",
-     "Nothing at all"
+     "A black powder",
+     "Nothing"
     ],
     "answer": 0
    },
-   "wrong": [
-    {
-     "label": "Heat it with the mouth pointing at your partner",
-     "text": "Tube pointed at a person",
-     "why": "Hot vapour and spitting material can shoot out of the mouth. Always point it away from everyone."
-    }
-   ],
+   "wrong": [],
    "read": null
   },
   {
-   "title": "Touch a droplet with anhydrous copper(II) sulphate",
-   "do": "Touch a droplet to the powder",
-   "why": "This is the test for water.",
-   "see": "The white powder turns blue where the droplet touches it. The droplets are water.",
+   "title": "Touch the droplets with cobalt chloride paper and with anhydrous copper(II) sulphate",
+   "do": "Test the droplets for water",
+   "why": "These are the two tests for water.",
+   "see": "The blue cobalt chloride paper turns pink, and the white copper(II) sulphate turns blue. The droplets are water.",
    "set": {
+    "cocl": {
+     "colour": "#E58FA6"
+    },
     "dish": {
      "colour": "#3F8FD2"
     }
    },
    "predict": {
-    "q": "What will the anhydrous copper(II) sulphate do if the droplets are water?",
+    "q": "What colour will the blue cobalt chloride paper turn if the droplets are water?",
     "options": [
-     "Turn from white to blue",
-     "Turn from blue to white",
-     "Stay the same"
+     "Pink",
+     "Green",
+     "Stays blue"
     ],
     "answer": 0
    },
@@ -254,72 +290,82 @@
    "read": null
   },
   {
-   "title": "Heat strongly and look at what is left",
-   "do": "Heat strongly, then look inside",
-   "why": "Strong heating leaves only what cannot be driven off as vapour.",
-   "see": "A black residue is left in the bottom of the tube. This black solid is carbon.",
+   "title": "Heat strongly, let it cool, and rub the residue on white paper",
+   "do": "Rub the residue on paper",
+   "why": "Carbon is left behind and marks paper like coal.",
+   "see": "A black residue is left in the crucible, and it draws black lines on the paper. It is carbon.",
    "set": {
-    "tube": {
+    "cru": {
      "solid": "#111111",
-     "flame": false
+     "flame": false,
+     "sheet": false
+    },
+    "paper": {
+     "drawn": true
     }
    },
    "predict": null,
-   "wrong": [],
+   "wrong": [
+    {
+     "label": "Touch the hot crucible to tip out the residue",
+     "text": "Touched a hot crucible",
+     "why": "A crucible stays very hot. Let it cool, and use tongs."
+    }
+   ],
    "read": null
   }
  ],
  "questions": [
   {
-   "q": "The blue colour with anhydrous copper(II) sulphate shows that the droplets are...",
+   "q": "Blue anhydrous cobalt chloride turns pink. This shows the droplets are...",
    "options": [
     "Water",
     "Carbon dioxide",
     "Oil"
    ],
    "answer": 0,
-   "why": "Anhydrous copper(II) sulphate turns from white to blue when it takes up water. Water is made of hydrogen and oxygen, which came from the leaves."
+   "why": "Cobalt chloride paper changes from blue to pink with water. Water contains hydrogen and oxygen from the leaves."
   },
   {
-   "q": "What does the black residue show?",
+   "q": "What do the black lines on the paper show?",
    "options": [
     "Living matter contains carbon",
-    "The tube was dirty",
+    "The paper was burnt",
     "The leaves contained iron"
    ],
    "answer": 0,
-   "why": "Carbon cannot leave as a vapour, so it stays behind as a black solid."
+   "why": "The black residue is carbon, which marks paper like coal."
   },
   {
-   "q": "Why must the mouth of the tube point away from people?",
+   "q": "Why is the glass sheet held above the crucible?",
    "options": [
-    "Hot material can spit out",
-    "It makes the reaction faster",
-    "So the droplets fall out"
+    "So the vapour condenses on it",
+    "To stop the flame",
+    "To keep dust out"
    ],
    "answer": 0,
-   "why": "Heated material can spit out suddenly. Pointing the tube away keeps everyone safe."
+   "why": "Water vapour condenses on the cool glass into droplets that can be tested."
   }
  ],
  "si": {
-  "title": "සජීවී ද්‍රව්‍යවල කාබන්, හයිඩ්‍රජන් සහ ඔක්සිජන් ඇති බව පරීක්ෂා කිරීම",
-  "shortTitle": "සජීවී ද්‍රව්‍යවල කාබන්, හයිඩ්‍රජන් සහ ඔක්සිජන්",
-  "aim": "වියළි කොළ රත් කර, සජීවී ද්‍රව්‍යවල කාබන්, හයිඩ්‍රජන් සහ ඔක්සිජන් අඩංගු බව පෙන්වීම.",
+  "title": "ජීවී ද්‍රව්‍යවල කාබන්, හයිඩ්‍රජන් සහ ඔක්සිජන් ඇති බව පරීක්ෂා කිරීම",
+  "shortTitle": "ජීවී ද්‍රව්‍යවල කාබන්, හයිඩ්‍රජන් සහ ඔක්සිජන්",
+  "aim": "වියළි කොළ මූෂාවක (crucible) රත් කර, ජීවී ද්‍රව්‍යවල හයිඩ්‍රජන් සහ ඔක්සිජන් (ජලය ලෙස) සහ කාබන් ඇති බව පෙන්වීම.",
   "zoneWhere": "ඔබේ බංකුව",
   "zoneAt": "ඔබේ බංකුවේ",
   "lockText": "ප්‍රායෝගික 1 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ ඔබේ බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "වියළි කොළ කැබලි වියළි තාපාංක නළයට දමන්න"
+    "title": "කුඩු කළ වියළි කොළ මූෂාවට දමා රත් කරන්න"
    },
    {
-    "title": "නළයේ කට සෑම කෙනෙකුගෙන්ම ඈතට යොමු කර මෘදුව රත් කරන්න"
+    "title": "මූෂාවට ඉහළින් සිසිල් වීදුරු තහඩුවක් අල්ලන්න"
    },
    {
-    "title": "බිඳිත්තක් නිර්ජලීය කොපර්(II) සල්ෆේට් වලට ස්පර්ශ කරන්න"
+    "title": "බිංදු කොබෝල්ට් ක්ලෝරයිඩ් කඩදාසියෙන් සහ නිර්ජලීය කොපර් සල්ෆේට් වලින් ස්පර්ශ කරන්න"
    },
    {
-    "title": "තදින් රත් කර ඉතිරි වන දේ බලන්න"
+    "title": "හොඳින් රත් කර, සිසිල් වූ පසු ශේෂය සුදු කඩදාසියේ අතුල්ලන්න"
    }
   ],
   "clothing": {
@@ -344,18 +390,18 @@
    "pages": [
     {
      "heading": "අපි මෙය කරන්නේ ඇයි",
-     "title": "සජීවී ද්‍රව්‍යවල කාබන්, හයිඩ්‍රජන් සහ ඔක්සිජන්",
+     "title": "ජීවී ද්‍රව්‍යවල කාබන්, හයිඩ්‍රජන් සහ ඔක්සිජන්",
      "paras": [
-      "ශාක හා සතුන් සෑදී ඇත්තේ කාබෝහයිඩ්‍රේට, ප්‍රෝටීන සහ මේද වැනි සංයෝගවලිනි. මේ සියල්ලේම කාබන්, හයිඩ්‍රජන් සහ ඔක්සිජන් යන මූලද්‍රව්‍ය (elements) අඩංගු වේ.",
-      "තාපය සහ එක් පරීක්ෂණ රසායනිකයක් පමණක් භාවිතයෙන් මෙම මූලද්‍රව්‍ය ඇති බවට සරල සාක්ෂි මෙම ප්‍රායෝගිකයෙන් ලැබේ."
+      "ශාක හා සතුන්ගේ කාබෝහයිඩ්‍රේට, ප්‍රෝටීන හා මේද සියල්ලේම කාබන්, හයිඩ්‍රජන් සහ ඔක්සිජන් ඇත.",
+      "ඔබේ පෙළපොත මෙය සරල ක්‍රියාකාරකම් දෙකකින් පෙන්වයි: රත් කර ජලය එකතු කිරීම සහ ශේෂය කඩදාසියේ අතුල්ලා කාබන් පෙන්වීම."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "ප්‍රමාණවත් වාතය නොමැතිව සජීවී ද්‍රව්‍ය රත් කළ විට එහි සංයෝග බිඳී යයි. හයිඩ්‍රජන් සහ ඔක්සිජන් ජල වාෂ්ප ලෙස ඉවත් වී නළයේ සිසිල් කොටසේ ඝනීභවනය (condense) වේ. කාබන් කළු අවශේෂයක් ලෙස ඉතිරි වේ.",
-      "නිර්ජලීය කොපර්(II) සල්ෆේට් (anhydrous copper(II) sulphate) සුදු පැහැයි. ජලය අවශෝෂණය කළ විට එය නිල් පැහැ වේ. එබැවින් බිඳිති ජලය බව එයින් පෙන්වයි."
+      "වියළි ජීවී ද්‍රව්‍ය රත් කළ විට එහි සංයෝග බිඳී යයි. හයිඩ්‍රජන් සහ ඔක්සිජන් ජල වාෂ්ප ලෙස පිට වී, ඉහළින් අල්ලා ඇති සිසිල් වීදුරු තහඩුව මත ඝනීභවනය වේ.",
+      "නිර්ජලීය කොබෝල්ට් ක්ලෝරයිඩ් (anhydrous cobalt chloride) ජලය සමඟ නිල් සිට රෝස පාට වේ; නිර්ජලීය කොපර් සල්ෆේට් සුදු සිට නිල් වේ. කාබන් කළු ශේෂයක් ලෙස ඉතිරි වී කඩදාසියේ ඉරි අඳියි."
      ]
     },
     {
@@ -367,10 +413,10 @@
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "වියළි කොළ කැබලි වියළි තාපාංක නළයට දමන්න.",
-      "නළයේ කට සෑම කෙනෙකුගෙන්ම ඈතට යොමු කර මෘදුව රත් කරන්න.",
-      "බිඳිත්තක් නිර්ජලීය කොපර්(II) සල්ෆේට් වලට ස්පර්ශ කරන්න.",
-      "තදින් රත් කර ඉතිරි වන දේ බලන්න.",
+      "කුඩු කළ වියළි කොළ මූෂාවට දමා රත් කරන්න.",
+      "මූෂාවට ඉහළින් සිසිල් වීදුරු තහඩුවක් අල්ලන්න.",
+      "බිංදු කොබෝල්ට් ක්ලෝරයිඩ් කඩදාසියෙන් සහ නිර්ජලීය කොපර් සල්ෆේට් වලින් ස්පර්ශ කරන්න.",
+      "හොඳින් රත් කර, සිසිල් වූ පසු ශේෂය සුදු කඩදාසියේ අතුල්ලන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -381,8 +427,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "සජීවී ද්‍රව්‍යවල කාබන්, හයිඩ්‍රජන් සහ ඔක්සිජන් ඇති බවට සාක්ෂි.",
-      "පරීක්ෂණ නළයක් ආරක්ෂිතව රත් කරන ආකාරය.",
+      "ජීවී ද්‍රව්‍යවල කාබන්, හයිඩ්‍රජන් සහ ඔක්සිජන් ඇති බවට සාක්ෂි.",
+      "කොබෝල්ට් ක්ලෝරයිඩ් සහ කොපර් සල්ෆේට් මගින් ජලය සඳහා පරීක්ෂාව.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක්.",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

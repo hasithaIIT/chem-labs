@@ -6,7 +6,7 @@
  "version": 1,
  "title": "Electrolysis of acidulated water, sodium chloride solution and copper sulphate solution",
  "shortTitle": "Electrolysis",
- "aim": "Electrolyse three solutions and identify the products at each electrode.",
+ "aim": "Electrolyse three solutions with carbon electrodes and a 9 V battery, and identify what forms at each electrode.",
  "demo": true,
  "runtime": "activity-v1",
  "room": "ol",
@@ -19,15 +19,16 @@
     "heading": "Why we do it",
     "title": "Electrolysis",
     "paras": [
-     "Electrolysis is used to extract reactive metals, purify copper, plate objects and make chlorine for water treatment."
+     "Electrolysis uses electricity to bring about chemical change. It is used to extract metals, purify copper and electroplate.",
+     "Your textbook electrolyses acidulated water, sodium chloride solution and copper sulphate solution with carbon electrodes."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "Positive ions move to the negative electrode (cathode) and negative ions to the positive electrode (anode), where they gain or lose electrons and form new substances.",
-     "Chlorine is poisonous, so the sodium chloride test is done in the fume cupboard."
+     "Positive ions move to the negative electrode (cathode) and gain electrons. Negative ions move to the positive electrode (anode) and lose electrons.",
+     "Which ion reacts depends on the solution: hydrogen and oxygen from acidulated water, hydrogen and chlorine from salt solution, copper and oxygen from copper sulphate."
     ]
    },
    {
@@ -40,10 +41,10 @@
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Electrolyse acidulated water and collect the gases in upturned tubes.",
-     "Test the cathode gas with a burning splint and the anode gas with a glowing splint.",
-     "Electrolyse sodium chloride solution in the fume cupboard and hold damp blue litmus near the anode.",
-     "Electrolyse copper(II) sulphate solution.",
+     "Fill the cup with acidulated water, cover each carbon rod with an upturned tube of water, and connect the 9 V battery.",
+     "Test the cathode gas with a lighted splint and the anode gas with a glowing splint.",
+     "Electrolyse sodium chloride solution with carbon rods.",
+     "Electrolyse copper sulphate solution with carbon rods.",
      "Answer the questions, then clear up."
     ]
    },
@@ -54,15 +55,21 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "The products at each electrode for three electrolytes.",
-     "The 2 : 1 volume ratio of hydrogen to oxygen from water.",
-     "Your own record of what you saw at every step, and the readings you took.",
+     "What forms at each electrode in three electrolyses.",
+     "Why the volume of hydrogen is twice that of oxygen.",
+     "Your own record of what you saw at every step.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
    }
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 11, Part II (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=800",
+   "note": "Activities 12.2.2 to 12.2.4: electrolysis, page 91–96. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 11 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -105,8 +112,15 @@
  ],
  "equipment": [
   {
-   "id": "electrolysis-cell-with-carbon-electrodes",
-   "name": "Electrolysis cell with carbon electrodes",
+   "id": "plastic-cup-with-two-carbon-rods",
+   "name": "Plastic cup with two carbon rods",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "9-v-battery",
+   "name": "9 V battery",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -119,8 +133,8 @@
    "why": ""
   },
   {
-   "id": "power-supply-6-volts",
-   "name": "Power supply (6 volts)",
+   "id": "connecting-wires",
+   "name": "Connecting wires",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -133,8 +147,8 @@
    "why": ""
   },
   {
-   "id": "damp-blue-litmus-paper",
-   "name": "Damp blue litmus paper",
+   "id": "beakers",
+   "name": "Beakers",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -147,8 +161,8 @@
    "why": ""
   },
   {
-   "id": "concentrated-sodium-chloride-solution",
-   "name": "Concentrated sodium chloride solution",
+   "id": "sodium-chloride-solution",
+   "name": "Sodium chloride solution",
    "needed": true,
    "zone": "chem",
    "why": ""
@@ -161,18 +175,18 @@
    "why": ""
   },
   {
-   "id": "limewater",
-   "name": "Limewater",
-   "needed": false,
-   "zone": "chem",
-   "why": "No carbon dioxide is produced."
-  },
-  {
    "id": "thermometer",
    "name": "Thermometer",
    "needed": false,
    "zone": "app",
-   "why": "Temperature is not measured."
+   "why": "No temperature is measured."
+  },
+  {
+   "id": "limewater",
+   "name": "Limewater",
+   "needed": false,
+   "zone": "chem",
+   "why": "Limewater tests for carbon dioxide, which is not formed here."
   }
  ],
  "vessels": [
@@ -190,7 +204,7 @@
    "label": "Cathode gas",
    "props": {
     "level": 1,
-    "colour": "#EEF6FA",
+    "colour": "#CFE6F0",
     "inverted": true
    }
   },
@@ -200,17 +214,17 @@
    "label": "Anode gas",
    "props": {
     "level": 1,
-    "colour": "#EEF6FA",
+    "colour": "#CFE6F0",
     "inverted": true
    }
   }
  ],
  "steps": [
   {
-   "title": "Electrolyse acidulated water and collect the gases in upturned tubes",
+   "title": "Fill the cup with acidulated water, cover each carbon rod with an upturned tube of water, and connect the 9 V battery",
    "do": "Electrolyse acidulated water",
-   "why": "Water splits into hydrogen and oxygen.",
-   "see": "Gas collects twice as fast at the cathode. After a few minutes the cathode tube holds 20 cubic centimetres and the anode tube 10.",
+   "why": "Gases are collected over each electrode.",
+   "see": "Gas collects in both tubes, about twice as much at the cathode as at the anode.",
    "set": {
     "cat": {
      "level": 0
@@ -224,15 +238,10 @@
    },
    "predict": null,
    "wrong": [],
-   "read": {
-    "prompt": "Volume of gas at the cathode, in cubic centimetres",
-    "value": 20,
-    "unit": "cm³",
-    "tol": 0.5
-   }
+   "read": null
   },
   {
-   "title": "Test the cathode gas with a burning splint and the anode gas with a glowing splint",
+   "title": "Test the cathode gas with a lighted splint and the anode gas with a glowing splint",
    "do": "Test both gases",
    "why": "Identify each gas.",
    "see": "Cathode gas: squeaky pop, hydrogen. Anode gas: relights the glowing splint, oxygen.",
@@ -248,7 +257,8 @@
     "q": "Which gas forms at the cathode?",
     "options": [
      "Hydrogen",
-     "Oxygen"
+     "Oxygen",
+     "Chlorine"
     ],
     "answer": 0
    },
@@ -256,10 +266,10 @@
    "read": null
   },
   {
-   "title": "Electrolyse sodium chloride solution in the fume cupboard and hold damp blue litmus near the anode",
+   "title": "Electrolyse sodium chloride solution with carbon rods",
    "do": "Electrolyse salt solution",
-   "why": "Chlorine bleaches damp litmus.",
-   "see": "A pale green gas at the anode turns the litmus red, then bleaches it white: chlorine. Hydrogen forms at the cathode.",
+   "why": "Chlorine is harmful: work in the fume cupboard.",
+   "see": "Gas bubbles form at both electrodes: chlorine at the anode and hydrogen at the cathode.",
    "set": {
     "cell": {
      "colour": "#EEF6FA",
@@ -273,20 +283,14 @@
     }
    },
    "predict": null,
-   "wrong": [
-    {
-     "label": "Do it on the open bench",
-     "text": "Chlorine released into the room",
-     "why": "Chlorine is poisonous. Use the fume cupboard."
-    }
-   ],
+   "wrong": [],
    "read": null
   },
   {
-   "title": "Electrolyse copper(II) sulphate solution",
+   "title": "Electrolyse copper sulphate solution with carbon rods",
    "do": "Electrolyse copper sulphate",
-   "why": "Copper ions go to the cathode.",
-   "see": "Pink-brown copper coats the cathode, bubbles of oxygen form at the anode, and the blue colour fades.",
+   "why": "Watch both electrodes and the colour.",
+   "see": "Copper is deposited on the cathode, gas bubbles (oxygen) form at the anode, and the blue colour slowly fades.",
    "set": {
     "cell": {
      "colour": "#A9C9E4",
@@ -295,21 +299,29 @@
      "bubbles": true
     }
    },
-   "predict": null,
+   "predict": {
+    "q": "What will form on the cathode?",
+    "options": [
+     "Copper",
+     "Oxygen",
+     "Hydrogen"
+    ],
+    "answer": 0
+   },
    "wrong": [],
    "read": null
   }
  ],
  "questions": [
   {
-   "q": "What forms at the cathode in copper(II) sulphate solution?",
+   "q": "What forms at the cathode in copper sulphate solution?",
    "options": [
     "Copper",
     "Oxygen",
     "Hydrogen"
    ],
    "answer": 0,
-   "why": "Copper ions gain electrons there."
+   "why": "Cu²⁺ + 2e → Cu."
   },
   {
    "q": "Why is the hydrogen volume twice the oxygen volume?",
@@ -319,38 +331,38 @@
     "The cathode is bigger"
    ],
    "answer": 0,
-   "why": "H₂O gives 2 volumes of hydrogen to 1 of oxygen."
+   "why": "2H₂O → 2H₂ + O₂."
   },
   {
-   "q": "How do you identify chlorine?",
+   "q": "Why does the blue colour fade in copper sulphate electrolysis?",
    "options": [
-    "It bleaches damp litmus paper",
-    "It relights a glowing splint",
-    "It pops with a flame"
+    "Copper ions are removed from the solution",
+    "The water evaporates",
+    "The carbon dissolves"
    ],
    "answer": 0,
-   "why": "Chlorine turns litmus red, then white."
+   "why": "The blue colour comes from Cu²⁺ ions."
   }
  ],
  "si": {
-  "title": "ආම්ලික ජලය, සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණය සහ කොපර් සල්ෆේට් ද්‍රාවණයේ විද්‍යුත් විච්ඡේදනය",
+  "title": "ආම්ලික ජලය, සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණය සහ කොපර් සල්ෆේට් ද්‍රාවණය විද්‍යුත් විච්ඡේදනය",
   "shortTitle": "විද්‍යුත් විච්ඡේදනය",
-  "aim": "ද්‍රාවණ තුනක් විද්‍යුත් විච්ඡේදනය කර එක් එක් ඉලෙක්ට්‍රෝඩයේ ඵල හඳුනා ගැනීම.",
+  "aim": "කාබන් ඉලෙක්ට්‍රෝඩ සහ 9 V බැටරියක් භාවිතයෙන් ද්‍රාවණ තුනක් විද්‍යුත් විච්ඡේදනය කර, එක් එක් ඉලෙක්ට්‍රෝඩයේ සෑදෙන දේ හඳුනා ගැනීම.",
   "zoneWhere": "දුම් කුටිය (fume cupboard)",
   "zoneAt": "දුම් කුටියේ",
   "lockText": "ප්‍රායෝගික 31 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ දුම් කුටියේ ඇත.",
   "steps": [
    {
-    "title": "ආම්ලික ජලය විද්‍යුත් විච්ඡේදනය කර යටිකුරු නළවල වායු එකතු කරන්න"
+    "title": "කෝප්පය ආම්ලික ජලයෙන් පුරවා, එක් එක් කාබන් කූර ජලයෙන් පිරුණු උඩු යටිකුරු නළයකින් ආවරණය කර 9 V බැටරිය සම්බන්ධ කරන්න"
    },
    {
-    "title": "කැතෝඩ වායුව දැල්වෙන කූරකින් ද ඇනෝඩ වායුව දැල්වෙන (ගිනිදළු නැති) කූරකින් ද පරීක්ෂා කරන්න"
+    "title": "කැතෝඩ වායුව දැල්වෙන කූරකින් ද ඇනෝඩ වායුව ගිනිදළු නැති දැල්වෙන කූරකින් ද පරීක්ෂා කරන්න"
    },
    {
-    "title": "දුම් කුටියේදී සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණය විද්‍යුත් විච්ඡේදනය කර ඇනෝඩය අසල තෙත් නිල් ලිට්මස් අල්ලන්න"
+    "title": "කාබන් කූරු සමඟ සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණය විද්‍යුත් විච්ඡේදනය කරන්න"
    },
    {
-    "title": "කොපර්(II) සල්ෆේට් ද්‍රාවණය විද්‍යුත් විච්ඡේදනය කරන්න"
+    "title": "කාබන් කූරු සමඟ කොපර් සල්ෆේට් ද්‍රාවණය විද්‍යුත් විච්ඡේදනය කරන්න"
    }
   ],
   "clothing": {
@@ -377,15 +389,16 @@
      "heading": "අපි මෙය කරන්නේ ඇයි",
      "title": "විද්‍යුත් විච්ඡේදනය",
      "paras": [
-      "ක්‍රියාශීලී ලෝහ නිස්සාරණයට, තඹ පිරිසිදු කිරීමට, වස්තූන් ආලේප කිරීමට සහ ජලය පිරිසිදු කිරීමට ක්ලෝරීන් සෑදීමට විද්‍යුත් විච්ඡේදනය (electrolysis) භාවිත වේ."
+      "විද්‍යුත් විච්ඡේදනය (electrolysis) විද්‍යුතය මගින් රසායනික වෙනසක් ඇති කරයි. ලෝහ නිස්සාරණයට, තඹ පිරිසිදු කිරීමට සහ ලෝහාලේපනයට එය භාවිත වේ.",
+      "ඔබේ පෙළපොත කාබන් ඉලෙක්ට්‍රෝඩ සමඟ ආම්ලික ජලය, සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණය සහ කොපර් සල්ෆේට් ද්‍රාවණය විද්‍යුත් විච්ඡේදනය කරයි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "ධන අයන සෘණ ඉලෙක්ට්‍රෝඩය (කැතෝඩය, cathode) වෙතට ද සෘණ අයන ධන ඉලෙක්ට්‍රෝඩය (ඇනෝඩය, anode) වෙතට ද ගමන් කරයි. එහිදී ඒවා ඉලෙක්ට්‍රෝන ලබා ගෙන හෝ ඉවත් කර නව ද්‍රව්‍ය සාදයි.",
-      "ක්ලෝරීන් විෂ සහිත බැවින් සෝඩියම් ක්ලෝරයිඩ් පරීක්ෂණය දුම් කුටියේ කරනු ලැබේ."
+      "ධන අයන සෘණ ඉලෙක්ට්‍රෝඩය (කැතෝඩය) වෙත ගොස් ඉලෙක්ට්‍රෝන ලබා ගනී. සෘණ අයන ධන ඉලෙක්ට්‍රෝඩය (ඇනෝඩය) වෙත ගොස් ඉලෙක්ට්‍රෝන දෙයි.",
+      "ප්‍රතික්‍රියා කරන අයනය ද්‍රාවණය මත රඳා පවතී: ආම්ලික ජලයෙන් හයිඩ්‍රජන් සහ ඔක්සිජන්, ලුණු ද්‍රාවණයෙන් හයිඩ්‍රජන් සහ ක්ලෝරීන්, කොපර් සල්ෆේට් වලින් තඹ සහ ඔක්සිජන්."
      ]
     },
     {
@@ -398,10 +411,10 @@
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "ආම්ලික ජලය විද්‍යුත් විච්ඡේදනය කර යටිකුරු නළවල වායු එකතු කරන්න.",
-      "කැතෝඩ වායුව දැල්වෙන කූරකින් ද ඇනෝඩ වායුව දැල්වෙන (ගිනිදළු නැති) කූරකින් ද පරීක්ෂා කරන්න.",
-      "දුම් කුටියේදී සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණය විද්‍යුත් විච්ඡේදනය කර ඇනෝඩය අසල තෙත් නිල් ලිට්මස් අල්ලන්න.",
-      "කොපර්(II) සල්ෆේට් ද්‍රාවණය විද්‍යුත් විච්ඡේදනය කරන්න.",
+      "කෝප්පය ආම්ලික ජලයෙන් පුරවා, එක් එක් කාබන් කූර ජලයෙන් පිරුණු උඩු යටිකුරු නළයකින් ආවරණය කර 9 V බැටරිය සම්බන්ධ කරන්න.",
+      "කැතෝඩ වායුව දැල්වෙන කූරකින් ද ඇනෝඩ වායුව ගිනිදළු නැති දැල්වෙන කූරකින් ද පරීක්ෂා කරන්න.",
+      "කාබන් කූරු සමඟ සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණය විද්‍යුත් විච්ඡේදනය කරන්න.",
+      "කාබන් කූරු සමඟ කොපර් සල්ෆේට් ද්‍රාවණය විද්‍යුත් විච්ඡේදනය කරන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -412,9 +425,9 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "විද්‍යුත් විච්ඡේද්‍ය තුනක් සඳහා එක් එක් ඉලෙක්ට්‍රෝඩයේ ඵල.",
-      "ජලයෙන් ලැබෙන හයිඩ්‍රජන් සහ ඔක්සිජන්වල 2 : 1 පරිමා අනුපාතය.",
-      "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක් සහ ඔබ ගත් පාඨාංක (readings).",
+      "විද්‍යුත් විච්ඡේදන තුනකදී එක් එක් ඉලෙක්ට්‍රෝඩයේ සෑදෙන දේ.",
+      "හයිඩ්‍රජන් පරිමාව ඔක්සිජන් පරිමාව මෙන් දෙගුණයක් වන්නේ ඇයි.",
+      "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක්.",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]
     }

@@ -6,8 +6,8 @@
  "version": 1,
  "title": "Expansion of solids, liquids and gases",
  "shortTitle": "Thermal expansion",
- "aim": "Show that solids, liquids and gases expand when heated.",
- "demo": true,
+ "aim": "Show that a solid, a liquid and a gas all expand when heated.",
+ "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
  "zone": "phys",
@@ -19,29 +19,30 @@
     "heading": "Why we do it",
     "title": "Thermal expansion",
     "paras": [
-     "Gaps in railway lines and bridges, and loose overhead cables, are all there because materials expand when heated."
+     "Bridges, railway lines and thermometers are all designed around thermal expansion.",
+     "These three textbook activities show expansion of a solid, a liquid and a gas."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "Heating makes particles vibrate or move more, so they take up more space. Gases expand most, then liquids, then solids."
+     "When a substance is heated its particles move more and take up more space, so it expands. It contracts when it cools.",
+     "For the same rise in temperature, gases expand most and solids least."
     ]
    },
    {
     "heading": "How you will do it",
     "title": "The method, step by step",
     "paras": [
-     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
      "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
     ],
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
      "Check that the cold ball passes through the ring, then heat the ball and try again.",
-     "Stand the flask of coloured water in hot water and watch the level in the tube.",
-     "Warm the flask of air with your hands, with its tube under water.",
+     "Fill the test tube with coloured water, fit the stopper and glass tube, mark the level, and stand it in warm water.",
+     "Chill the open plastic bottle in ice water, fit the balloon over its mouth, then stand it in hot water.",
      "Answer the questions, then clear up."
     ]
    },
@@ -52,7 +53,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "Evidence of expansion in all three states of matter.",
+     "Evidence that solids, liquids and gases expand when heated.",
+     "Why the liquid level first dips before it rises.",
      "Your own record of what you saw at every step.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -60,6 +62,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 11, Part II (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=800",
+   "note": "Activities 9.3 to 9.5: expansion of solids, liquids and gases, page 17–21. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 11 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -116,8 +124,8 @@
    "why": ""
   },
   {
-   "id": "flask-with-a-narrow-tube",
-   "name": "Flask with a narrow tube",
+   "id": "test-tube-with-stopper-and-glass-tube",
+   "name": "Test tube with stopper and glass tube",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -130,8 +138,15 @@
    "why": ""
   },
   {
-   "id": "trough-of-water",
-   "name": "Trough of water",
+   "id": "empty-plastic-bottle",
+   "name": "Empty plastic bottle",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "balloon",
+   "name": "Balloon",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -144,18 +159,25 @@
    "why": ""
   },
   {
+   "id": "ice",
+   "name": "Ice",
+   "needed": true,
+   "zone": "chem",
+   "why": ""
+  },
+  {
    "id": "ammeter",
    "name": "Ammeter",
    "needed": false,
    "zone": "app",
-   "why": "No circuits here."
+   "why": "No electricity is involved."
   },
   {
    "id": "spring-balance",
    "name": "Spring balance",
    "needed": false,
    "zone": "app",
-   "why": "No forces are measured."
+   "why": "Nothing is weighed."
   }
  ],
  "vessels": [
@@ -168,73 +190,77 @@
    }
   },
   {
-   "id": "flask",
-   "kind": "narrowflask",
-   "label": "Coloured water in flask",
+   "id": "tube",
+   "kind": "narrowtube",
+   "label": "Coloured water in tube",
    "props": {
-    "level": 0.85,
-    "colour": "#E36A6A"
+    "colour": "#E36A6A",
+    "rise": 0
    }
   },
   {
-   "id": "gas",
-   "kind": "airflask",
-   "label": "Air in flask",
+   "id": "bottle",
+   "kind": "bottle",
+   "label": "Bottle with balloon",
    "props": {
-    "level": 0
+    "size": 0
    }
   }
  ],
  "steps": [
   {
    "title": "Check that the cold ball passes through the ring, then heat the ball and try again",
-   "do": "Heat the ball and try the ring",
+   "do": "Heat the ball",
    "why": "Only the ball is heated.",
-   "see": "The hot ball no longer fits through the ring. After cooling it passes through again.",
+   "see": "The hot ball no longer passes through the ring. After cooling it passes through again.",
    "set": {
     "ball": {
      "text": "Hot ball stuck on the ring"
     }
    },
    "predict": {
-    "q": "Will the hot ball fit through the ring?",
+    "q": "Will the hot ball pass through the ring?",
     "options": [
      "No",
      "Yes"
     ],
     "answer": 0
    },
-   "wrong": [
-    {
-     "label": "Pick up the hot ball by hand to cool it",
-     "text": "Hot metal handled",
-     "why": "The ball stays hot long after it stops glowing. Hold it only by its handle."
-    }
-   ],
-   "read": null
-  },
-  {
-   "title": "Stand the flask of coloured water in hot water and watch the level in the tube",
-   "do": "Warm the flask of water",
-   "why": "Watch closely in the first second.",
-   "see": "The level dips slightly at first, then rises steadily up the tube.",
-   "set": {
-    "flask": {
-     "level": 0.97
-    }
-   },
-   "predict": null,
    "wrong": [],
    "read": null
   },
   {
-   "title": "Warm the flask of air with your hands, with its tube under water",
-   "do": "Warm the air with your hands",
-   "why": "Gases expand a lot even when warmed slightly.",
-   "see": "Bubbles of air come out of the tube.",
+   "title": "Fill the test tube with coloured water, fit the stopper and glass tube, mark the level, and stand it in warm water",
+   "do": "Warm the coloured water",
+   "why": "Watch the level in the glass tube.",
+   "see": "The level drops slightly at first, then rises steadily up the tube.",
    "set": {
-    "gas": {
-     "bubbles": true
+    "tube": {
+     "warm": true,
+     "rise": 1
+    }
+   },
+   "predict": {
+    "q": "What happens to the level first?",
+    "options": [
+     "It drops slightly",
+     "It rises at once",
+     "It does not change"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Chill the open plastic bottle in ice water, fit the balloon over its mouth, then stand it in hot water",
+   "do": "Warm the air in the bottle",
+   "why": "The balloon traps the air.",
+   "see": "The balloon inflates. When the bottle is taken out and cools, the balloon shrinks again.",
+   "set": {
+    "bottle": {
+     "size": 1,
+     "warm": true
     }
    },
    "predict": null,
@@ -247,11 +273,11 @@
    "q": "Why did the water level dip before rising?",
    "options": [
     "The glass expanded first",
-    "The water shrank",
-    "Air got in"
+    "Water contracts when heated",
+    "Air escaped"
    ],
    "answer": 0,
-   "why": "The flask heats up before the water does."
+   "why": "The test tube warmed and expanded before the water did."
   },
   {
    "q": "Which expands most for the same rise in temperature?",
@@ -261,35 +287,35 @@
     "Solids"
    ],
    "answer": 0,
-   "why": "Even hand warmth pushed air out."
+   "why": "The balloon showed how much the air expanded."
   },
   {
    "q": "Why are gaps left between railway lines?",
    "options": [
     "To allow for expansion in hot weather",
     "To save metal",
-    "For drainage"
+    "To drain water"
    ],
    "answer": 0,
-   "why": "Without gaps the rails would buckle."
+   "why": "Rails expand on hot days and would buckle without gaps."
   }
  ],
  "si": {
   "title": "ඝන, ද්‍රව සහ වායුවල ප්‍රසාරණය",
   "shortTitle": "තාප ප්‍රසාරණය",
-  "aim": "රත් කළ විට ඝන, ද්‍රව සහ වායු ප්‍රසාරණය වන බව පෙන්වීම.",
+  "aim": "රත් කළ විට ඝනයක්, ද්‍රවයක් සහ වායුවක් යන සියල්ලම ප්‍රසාරණය වන බව පෙන්වීම.",
   "zoneWhere": "භෞතික විද්‍යා සහ විදුලි බංකුව",
   "zoneAt": "භෞතික විද්‍යා සහ විදුලි බංකුවේ",
   "lockText": "ප්‍රායෝගික 37 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ භෞතික විද්‍යා සහ විදුලි බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "සීතල බෝලය වළල්ල හරහා යන බව පරීක්ෂා කර, පසුව බෝලය රත් කර නැවත උත්සාහ කරන්න"
+    "title": "සීතල බෝලය මුද්ද හරහා යන බව පරීක්ෂා කර, ඉන්පසු බෝලය රත් කර නැවත උත්සාහ කරන්න"
    },
    {
-    "title": "වර්ණ ජල ප්ලාස්කුව උණු ජලයේ තබා නළයේ මට්ටම බලන්න"
+    "title": "පරීක්ෂා නළය වර්ණ ජලයෙන් පුරවා, මූඩිය සහ වීදුරු නළය සවි කර, මට්ටම ලකුණු කර, උණු ජලයේ තබන්න"
    },
    {
-    "title": "නළය ජලය යට තබා වාතය සහිත ප්ලාස්කුව ඔබේ අත්වලින් උණුසුම් කරන්න"
+    "title": "විවෘත ප්ලාස්ටික් බෝතලය අයිස් ජලයේ සිසිල් කර, එහි කටට බැලූනයක් සවි කර, ඉන්පසු උණු ජලයේ තබන්න"
    }
   ],
   "clothing": {
@@ -316,29 +342,30 @@
      "heading": "අපි මෙය කරන්නේ ඇයි",
      "title": "තාප ප්‍රසාරණය",
      "paras": [
-      "දුම්රිය මාර්ග සහ පාලම්වල හිඩැස් සහ ලිහිල් ඉහළ විදුලි රැහැන් ඇත්තේ රත් කළ විට ද්‍රව්‍ය ප්‍රසාරණය (expansion) වන බැවිනි."
+      "පාලම්, දුම්රිය පීලි සහ උෂ්ණත්වමාන සියල්ලම තාප ප්‍රසාරණය (thermal expansion) සලකා නිර්මාණය කෙරේ.",
+      "මෙම පෙළපොත් ක්‍රියාකාරකම් තුන ඝනයක, ද්‍රවයක සහ වායුවක ප්‍රසාරණය පෙන්වයි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "රත් කිරීමෙන් අංශු වැඩියෙන් කම්පනය හෝ චලනය වන බැවින් ඒවා වැඩි ඉඩක් ගනී. වායු වැඩියෙන්ම ප්‍රසාරණය වේ, ඊළඟට ද්‍රව, ඉන්පසු ඝන."
+      "ද්‍රව්‍යයක් රත් කළ විට එහි අංශු වැඩියෙන් චලනය වී වැඩි ඉඩක් ගන්නා බැවින් එය ප්‍රසාරණය වේ. සිසිල් වූ විට සංකෝචනය වේ.",
+      "එකම උෂ්ණත්ව ඉහළ යාමකට, වායු වැඩියෙන්ම ද ඝන අඩුවෙන්ම ද ප්‍රසාරණය වේ."
      ]
     },
     {
      "heading": "ඔබ මෙය කරන්නේ කෙසේද",
      "title": "ක්‍රමය, පියවරෙන් පියවර",
      "paras": [
-      "පාසලේදී සාමාන්‍යයෙන් මෙය ඔබේ ගුරුවරයා ආදර්ශනයක් (demonstration) ලෙස පෙන්වයි. මෙහිදී ඔබට සෑම පියවරක්ම තනිවම කළ හැකිය.",
       "ඔබ වැඩ කරන අතරතුර සෑම පියවරක්ම බංකුව අසල ලැයිස්තුගත කර ඇත. බොහෝ පියවරවලට පෙර, සිදුවන්නේ කුමක්දැයි අනාවැකි කීමට (predict) ඔබෙන් අසනු ඇත."
      ],
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "සීතල බෝලය වළල්ල හරහා යන බව පරීක්ෂා කර, පසුව බෝලය රත් කර නැවත උත්සාහ කරන්න.",
-      "වර්ණ ජල ප්ලාස්කුව උණු ජලයේ තබා නළයේ මට්ටම බලන්න.",
-      "නළය ජලය යට තබා වාතය සහිත ප්ලාස්කුව ඔබේ අත්වලින් උණුසුම් කරන්න.",
+      "සීතල බෝලය මුද්ද හරහා යන බව පරීක්ෂා කර, ඉන්පසු බෝලය රත් කර නැවත උත්සාහ කරන්න.",
+      "පරීක්ෂා නළය වර්ණ ජලයෙන් පුරවා, මූඩිය සහ වීදුරු නළය සවි කර, මට්ටම ලකුණු කර, උණු ජලයේ තබන්න.",
+      "විවෘත ප්ලාස්ටික් බෝතලය අයිස් ජලයේ සිසිල් කර, එහි කටට බැලූනයක් සවි කර, ඉන්පසු උණු ජලයේ තබන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -349,7 +376,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "පදාර්ථයේ අවස්ථා තුනේම ප්‍රසාරණයට සාක්ෂි.",
+      "ඝන, ද්‍රව සහ වායු රත් කළ විට ප්‍රසාරණය වන බවට සාක්ෂි.",
+      "ද්‍රව මට්ටම ඉහළ යාමට පෙර මඳක් පහළ යන්නේ ඇයි.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක්.",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

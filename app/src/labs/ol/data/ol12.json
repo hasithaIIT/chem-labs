@@ -4,9 +4,9 @@
  "grade": 10,
  "area": "Chemistry",
  "version": 1,
- "title": "Displacement of copper by iron",
- "shortTitle": "Iron in copper sulphate",
- "aim": "Put iron in copper(II) sulphate solution and copper in iron(II) sulphate solution, and compare.",
+ "title": "Displacement of a metal from a salt solution",
+ "shortTitle": "Zinc, copper and their salts",
+ "aim": "Show that zinc displaces copper from copper sulphate solution, but copper does not displace zinc from zinc sulphate solution.",
  "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
@@ -17,16 +17,18 @@
   "pages": [
    {
     "heading": "Why we do it",
-    "title": "Iron in copper sulphate",
+    "title": "Zinc, copper and their salts",
     "paras": [
-     "This simple pair of tests shows which of two metals is more reactive, and is how the reactivity series is built up."
+     "A more reactive metal can push a less reactive metal out of a solution of its salt.",
+     "This activity shows which of zinc and copper is more reactive."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "If iron is more reactive than copper, it will push copper out of copper(II) sulphate: Fe + CuSO₄ → FeSO₄ + Cu. Copper should then do nothing in iron(II) sulphate."
+     "Copper sulphate solution is blue because of copper ions. Zinc gives up electrons to them, so copper metal forms as a brown powder and the blue colour fades.",
+     "Copper is less reactive than zinc, so it cannot displace zinc from zinc sulphate. No change is seen."
     ]
    },
    {
@@ -38,8 +40,9 @@
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Clean the iron nail with sandpaper.",
-     "Put the nail in copper(II) sulphate and the copper wire in iron(II) sulphate. Wait 15 minutes.",
+     "Pour copper sulphate solution into one beaker and zinc sulphate solution into the other.",
+     "Add a cleaned zinc granule to the copper sulphate solution.",
+     "Add a piece of copper to the zinc sulphate solution.",
      "Answer the questions, then clear up."
     ]
    },
@@ -50,7 +53,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "Evidence that iron is more reactive than copper.",
+     "How displacement reactions show reactivity.",
+     "Why zinc is above copper in the activity series.",
      "Your own record of what you saw at every step.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -58,6 +62,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 10, Part II (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=844",
+   "note": "Activity 16.7: metals with solutions of other metal salts, page 98. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 10 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -106,15 +116,8 @@
  ],
  "equipment": [
   {
-   "id": "two-test-tubes",
-   "name": "Two test tubes",
-   "needed": true,
-   "zone": "app",
-   "why": ""
-  },
-  {
-   "id": "test-tube-rack",
-   "name": "Test tube rack",
+   "id": "two-beakers",
+   "name": "Two beakers",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -127,15 +130,15 @@
    "why": ""
   },
   {
-   "id": "iron-nail",
-   "name": "Iron nail",
+   "id": "zinc-granules",
+   "name": "Zinc granules",
    "needed": true,
    "zone": "chem",
    "why": ""
   },
   {
-   "id": "copper-wire",
-   "name": "Copper wire",
+   "id": "copper-turnings",
+   "name": "Copper turnings",
    "needed": true,
    "zone": "chem",
    "why": ""
@@ -148,8 +151,8 @@
    "why": ""
   },
   {
-   "id": "iron-ii-sulphate-solution",
-   "name": "Iron(II) sulphate solution",
+   "id": "zinc-sulphate-solution",
+   "name": "Zinc sulphate solution",
    "needed": true,
    "zone": "chem",
    "why": ""
@@ -159,21 +162,21 @@
    "name": "Bunsen burner",
    "needed": false,
    "zone": "app",
-   "why": "Both tubes are left at room temperature."
+   "why": "These reactions happen at room temperature."
   },
   {
    "id": "dilute-hydrochloric-acid",
    "name": "Dilute hydrochloric acid",
    "needed": false,
    "zone": "chem",
-   "why": "Not needed here."
+   "why": "Not needed. Each metal goes into a salt solution."
   }
  ],
  "vessels": [
   {
    "id": "a",
-   "kind": "tube",
-   "label": "Iron in copper sulphate",
+   "kind": "beaker",
+   "label": "Zinc in copper sulphate",
    "props": {
     "level": 0.5,
     "colour": "#3F8FD2"
@@ -181,49 +184,63 @@
   },
   {
    "id": "b",
-   "kind": "tube",
-   "label": "Copper in iron sulphate",
+   "kind": "beaker",
+   "label": "Copper in zinc sulphate",
    "props": {
     "level": 0.5,
-    "colour": "#DDEBD0"
+    "colour": "#EEF6FA"
    }
   }
  ],
  "steps": [
   {
-   "title": "Clean the iron nail with sandpaper",
-   "do": "Rub the nail with sandpaper",
-   "why": "Rust or grease would stop the reaction.",
-   "see": "The nail is shiny grey.",
+   "title": "Pour copper sulphate solution into one beaker and zinc sulphate solution into the other",
+   "do": "Fill the two beakers",
+   "why": "Each metal will go into the salt of the other metal.",
+   "see": "The copper sulphate solution is blue. The zinc sulphate solution is colourless.",
    "set": {},
    "predict": null,
-   "wrong": [
-    {
-     "label": "Use the rusty nail as it is",
-     "text": "Nail not cleaned",
-     "why": "A layer of rust stops the iron touching the solution, so the reaction may not start."
-    }
-   ],
+   "wrong": [],
    "read": null
   },
   {
-   "title": "Put the nail in copper(II) sulphate and the copper wire in iron(II) sulphate. Wait 15 minutes",
-   "do": "Set up both tubes and wait",
-   "why": "The reactions are slow at room temperature.",
-   "see": "The nail is coated with brown copper and the blue solution has turned pale green. The copper wire and its solution have not changed.",
+   "title": "Add a cleaned zinc granule to the copper sulphate solution",
+   "do": "Add zinc to copper sulphate",
+   "why": "Zinc is tested against copper ions.",
+   "see": "A brown powder (copper) forms and the blue colour of the solution slowly gets paler.",
    "set": {
     "a": {
-     "colour": "#CFE3B8",
+     "colour": "#A9C9E4",
      "solid": "#8A4B2A"
-    },
-    "b": {}
+    }
    },
    "predict": {
-    "q": "Which tube will show a change?",
+    "q": "What will happen to the blue colour?",
     "options": [
-     "Iron in copper sulphate",
-     "Copper in iron sulphate",
-     "Both"
+     "It gets paler",
+     "It gets darker",
+     "It turns red"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "Add a piece of copper to the zinc sulphate solution",
+   "do": "Add copper to zinc sulphate",
+   "why": "Copper is tested against zinc ions.",
+   "see": "No change is seen.",
+   "set": {
+    "b": {
+     "solid": "#C8743A"
+    }
+   },
+   "predict": {
+    "q": "Will copper displace zinc?",
+    "options": [
+     "No",
+     "Yes"
     ],
     "answer": 0
    },
@@ -235,46 +252,49 @@
   {
    "q": "Which metal is more reactive?",
    "options": [
-    "Iron",
+    "Zinc",
     "Copper"
    ],
    "answer": 0,
-   "why": "Iron displaced copper, but copper could not displace iron."
+   "why": "Zinc displaced copper, but copper did not displace zinc."
   },
   {
-   "q": "Why did the blue colour fade?",
-   "options": [
-    "Copper ions were removed from the solution",
-    "Water evaporated",
-    "The nail dissolved completely"
-   ],
-   "answer": 0,
-   "why": "Blue comes from copper ions; they became copper metal."
-  },
-  {
-   "q": "What is the brown coating?",
+   "q": "What is the brown powder?",
    "options": [
     "Copper",
-    "Rust",
-    "Iron sulphate"
+    "Zinc",
+    "Rust"
    ],
    "answer": 0,
-   "why": "Copper metal is brown-pink."
+   "why": "Copper ions gained electrons from zinc and became copper metal."
+  },
+  {
+   "q": "Zinc + copper sulphate gives...",
+   "options": [
+    "Zinc sulphate + copper",
+    "Copper oxide + zinc",
+    "No reaction"
+   ],
+   "answer": 0,
+   "why": "CuSO₄ + Zn → ZnSO₄ + Cu."
   }
  ],
  "si": {
-  "title": "යකඩ මගින් කොපර් විස්ථාපනය",
-  "shortTitle": "කොපර් සල්ෆේට්වල යකඩ",
-  "aim": "යකඩ කොපර්(II) සල්ෆේට් ද්‍රාවණයට ද, කොපර් යකඩ(II) සල්ෆේට් ද්‍රාවණයට ද දමා සංසන්දනය කිරීම.",
+  "title": "ලවණ ද්‍රාවණයකින් ලෝහයක් විස්ථාපනය කිරීම",
+  "shortTitle": "සින්ක්, තඹ සහ ඒවායේ ලවණ",
+  "aim": "සින්ක්, කොපර් සල්ෆේට් ද්‍රාවණයෙන් තඹ විස්ථාපනය (displace) කරන නමුත් තඹ, සින්ක් සල්ෆේට් ද්‍රාවණයෙන් සින්ක් විස්ථාපනය නොකරන බව පෙන්වීම.",
   "zoneWhere": "ඔබේ බංකුව",
   "zoneAt": "ඔබේ බංකුවේ",
   "lockText": "ප්‍රායෝගික 12 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ ඔබේ බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "යකඩ ඇණය වැලි කඩදාසියෙන් පිරිසිදු කරන්න"
+    "title": "එක් බීකරයකට කොපර් සල්ෆේට් ද්‍රාවණය ද අනෙකට සින්ක් සල්ෆේට් ද්‍රාවණය ද වත් කරන්න"
    },
    {
-    "title": "ඇණය කොපර්(II) සල්ෆේට් තුළ ද කොපර් කම්බිය යකඩ(II) සල්ෆේට් තුළ ද දමන්න. විනාඩි 15 ක් රැඳී සිටින්න"
+    "title": "කොපර් සල්ෆේට් ද්‍රාවණයට පිරිසිදු කළ සින්ක් කැටයක් එක් කරන්න"
+   },
+   {
+    "title": "සින්ක් සල්ෆේට් ද්‍රාවණයට තඹ කැබැල්ලක් එක් කරන්න"
    }
   ],
   "clothing": {
@@ -299,16 +319,18 @@
    "pages": [
     {
      "heading": "අපි මෙය කරන්නේ ඇයි",
-     "title": "කොපර් සල්ෆේට්වල යකඩ",
+     "title": "සින්ක්, තඹ සහ ඒවායේ ලවණ",
      "paras": [
-      "ලෝහ දෙකෙන් වඩා ක්‍රියාශීලී කුමක්දැයි මෙම සරල පරීක්ෂණ යුගලය පෙන්වයි. සක්‍රියතා ශ්‍රේණිය ගොඩනගන්නේ මේ ආකාරයටයි."
+      "වඩා සක්‍රිය ලෝහයකට අඩු සක්‍රිය ලෝහයක් එහි ලවණ ද්‍රාවණයෙන් ඉවත් කළ හැකිය.",
+      "සින්ක් සහ තඹ අතරින් වඩා සක්‍රිය කුමක්දැයි මෙම ක්‍රියාකාරකම පෙන්වයි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "යකඩ කොපර්වලට වඩා ක්‍රියාශීලී නම්, එය කොපර්(II) සල්ෆේට් වලින් කොපර් ඉවත් කරයි: Fe + CuSO₄ → FeSO₄ + Cu. එවිට කොපර් යකඩ(II) සල්ෆේට් තුළ කිසිවක් නොකළ යුතුය."
+      "කොපර් සල්ෆේට් ද්‍රාවණය නිල් වන්නේ තඹ අයන නිසාය. සින්ක් ඒවාට ඉලෙක්ට්‍රෝන දෙන බැවින් දුඹුරු කුඩු ලෙස තඹ සෑදී නිල් පාට අඩු වේ.",
+      "තඹ සින්ක්වලට වඩා අඩු සක්‍රිය බැවින් සින්ක් සල්ෆේට් වලින් සින්ක් විස්ථාපනය කළ නොහැක. කිසිදු වෙනසක් නොපෙනේ."
      ]
     },
     {
@@ -320,8 +342,9 @@
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "යකඩ ඇණය වැලි කඩදාසියෙන් පිරිසිදු කරන්න.",
-      "ඇණය කොපර්(II) සල්ෆේට් තුළ ද කොපර් කම්බිය යකඩ(II) සල්ෆේට් තුළ ද දමන්න. විනාඩි 15 ක් රැඳී සිටින්න.",
+      "එක් බීකරයකට කොපර් සල්ෆේට් ද්‍රාවණය ද අනෙකට සින්ක් සල්ෆේට් ද්‍රාවණය ද වත් කරන්න.",
+      "කොපර් සල්ෆේට් ද්‍රාවණයට පිරිසිදු කළ සින්ක් කැටයක් එක් කරන්න.",
+      "සින්ක් සල්ෆේට් ද්‍රාවණයට තඹ කැබැල්ලක් එක් කරන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -332,7 +355,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "යකඩ කොපර්වලට වඩා ක්‍රියාශීලී බවට සාක්ෂි.",
+      "විස්ථාපන ප්‍රතික්‍රියා සක්‍රියතාව පෙන්වන ආකාරය.",
+      "සක්‍රියතා ශ්‍රේණියේ සින්ක් තඹට ඉහළින් සිටින්නේ ඇයි.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක්.",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

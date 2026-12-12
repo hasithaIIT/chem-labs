@@ -6,8 +6,8 @@
  "version": 1,
  "title": "Demonstrating mechanical wave motion",
  "shortTitle": "Mechanical waves",
- "aim": "Use a slinky spring and a water tray to show transverse and longitudinal waves.",
- "demo": true,
+ "aim": "Make transverse and longitudinal waves on a slinky with ribbons tied on, and watch how the medium moves.",
+ "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
  "zone": "phys",
@@ -19,29 +19,30 @@
     "heading": "Why we do it",
     "title": "Mechanical waves",
     "paras": [
-     "Sound, earthquakes and water waves are mechanical waves. They carry energy from place to place without carrying the material with them."
+     "Mechanical waves, such as sound and water waves, need a medium to travel through.",
+     "Your textbook uses a slinky with ribbons tied on to show how the particles of the medium move."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "In a transverse wave the particles move at right angles to the direction the wave travels. In a longitudinal wave they move back and forth along it, making compressions and rarefactions."
+     "In a transverse wave the particles move at right angles to the direction the wave travels. In a longitudinal wave they move back and forth along it.",
+     "The wave carries energy along, but each particle only moves about its own position."
     ]
    },
    {
     "heading": "How you will do it",
     "title": "The method, step by step",
     "paras": [
-     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
      "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
     ],
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store.",
-     "Stretch the slinky along the bench and move one end quickly from side to side.",
-     "Now push and pull one end along the line of the slinky.",
-     "Float a cork on the water and make ripples.",
+     "Tie ribbons on the slinky, lay it on the table and shake one end from side to side.",
+     "Fix one end and push and pull the other end along the line of the slinky.",
+     "Float a cork on still water and make ripples.",
      "Answer the questions, then clear up."
     ]
    },
@@ -52,7 +53,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "Examples of transverse and longitudinal waves, and evidence that waves carry energy, not matter.",
+     "The difference between transverse and longitudinal waves.",
+     "That a wave carries energy, not the medium.",
      "Your own record of what you saw at every step.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -60,6 +62,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 11, Part I (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=800",
+   "note": "Activities 4.1 to 4.3: waves on a slinky, page 74–77. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 11 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -108,6 +116,13 @@
    "why": ""
   },
   {
+   "id": "pieces-of-ribbon",
+   "name": "Pieces of ribbon",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
    "id": "ripple-tray-of-water",
    "name": "Ripple tray of water",
    "needed": true,
@@ -126,7 +141,7 @@
    "name": "Ammeter",
    "needed": false,
    "zone": "app",
-   "why": "No circuits here."
+   "why": "No electricity is involved."
   },
   {
    "id": "bunsen-burner",
@@ -140,9 +155,10 @@
   {
    "id": "slinky",
    "kind": "slinky",
-   "label": "Slinky spring",
+   "label": "Slinky with ribbon",
    "props": {
-    "text": "At rest"
+    "text": "At rest",
+    "ribbon": true
    }
   },
   {
@@ -156,10 +172,10 @@
  ],
  "steps": [
   {
-   "title": "Stretch the slinky along the bench and move one end quickly from side to side",
-   "do": "Move one end side to side",
-   "why": "The coils move across the direction of travel.",
-   "see": "A transverse wave of crests and troughs travels along the slinky.",
+   "title": "Tie ribbons on the slinky, lay it on the table and shake one end from side to side",
+   "do": "Shake the slinky sideways",
+   "why": "Watch a ribbon, not the wave.",
+   "see": "A wave travels along the slinky while each ribbon moves from side to side: a transverse wave.",
    "set": {
     "slinky": {
      "text": "Transverse wave: crests and troughs"
@@ -170,10 +186,10 @@
    "read": null
   },
   {
-   "title": "Now push and pull one end along the line of the slinky",
-   "do": "Push and pull one end",
-   "why": "The coils move along the direction of travel.",
-   "see": "Compressions and rarefactions travel along: a longitudinal wave, like sound.",
+   "title": "Fix one end and push and pull the other end along the line of the slinky",
+   "do": "Push and pull the end",
+   "why": "Watch the ribbon again.",
+   "see": "Compressions and rarefactions travel along, and the ribbon moves back and forth along the slinky: a longitudinal wave.",
    "set": {
     "slinky": {
      "text": "Longitudinal wave: compressions and rarefactions"
@@ -191,9 +207,9 @@
    "read": null
   },
   {
-   "title": "Float a cork on the water and make ripples",
+   "title": "Float a cork on still water and make ripples",
    "do": "Make ripples near the cork",
-   "why": "Watch whether the cork travels with the wave.",
+   "why": "Water waves also need a medium.",
    "see": "The cork bobs up and down but stays in the same place.",
    "set": {
     "cork": {
@@ -213,45 +229,45 @@
     "Transverse"
    ],
    "answer": 0,
-   "why": "Air particles vibrate along the direction of travel."
+   "why": "Sound travels as compressions and rarefactions."
   },
   {
-   "q": "What did the cork show?",
-   "options": [
-    "Waves carry energy, not the water itself",
-    "Water moves with the wave",
-    "Corks sink in waves"
-   ],
-   "answer": 0,
-   "why": "It moved up and down only."
-  },
-  {
-   "q": "In a transverse wave, particles move...",
+   "q": "In a transverse wave, the particles move...",
    "options": [
     "At right angles to the direction of travel",
     "Along the direction of travel",
     "Not at all"
    ],
    "answer": 0,
-   "why": "Like the side-to-side slinky."
+   "why": "The ribbons moved sideways as the wave went along."
+  },
+  {
+   "q": "What did the cork show?",
+   "options": [
+    "A wave carries energy, not the water itself",
+    "Water flows with the wave",
+    "Corks sink in waves"
+   ],
+   "answer": 0,
+   "why": "The cork stayed in place while the wave passed."
   }
  ],
  "si": {
-  "title": "යාන්ත්‍රික තරංග චලිතය ආදර්ශනය",
+  "title": "යාන්ත්‍රික තරංග චලිතය පෙන්වීම",
   "shortTitle": "යාන්ත්‍රික තරංග",
-  "aim": "තීර්යක් සහ අන්වායාම තරංග පෙන්වීමට ස්ලින්කි දුන්නක් සහ ජල තැටියක් භාවිත කිරීම.",
+  "aim": "රිබන් බැඳි ස්ලින්කියක් මත තීර්යක් සහ අන්වායාම තරංග සාදා, මාධ්‍යය චලනය වන අයුරු නිරීක්ෂණය කිරීම.",
   "zoneWhere": "භෞතික විද්‍යා සහ විදුලි බංකුව",
   "zoneAt": "භෞතික විද්‍යා සහ විදුලි බංකුවේ",
   "lockText": "ප්‍රායෝගික 34 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ භෞතික විද්‍යා සහ විදුලි බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "ස්ලින්කිය බංකුව දිගේ දිගු කර එක් කෙළවරක් ඉක්මනින් පැත්තෙන් පැත්තට චලනය කරන්න"
+    "title": "ස්ලින්කියට රිබන් බැඳ, මේසය මත තබා එක් කෙළවරක් දෙපැත්තට සොලවන්න"
    },
    {
-    "title": "දැන් එක් කෙළවරක් ස්ලින්කියේ රේඛාව දිගේ තල්ලු කර අදින්න"
+    "title": "එක් කෙළවරක් සවි කර අනෙක් කෙළවර ස්ලින්කියේ රේඛාව ඔස්සේ තල්ලු කර අදින්න"
    },
    {
-    "title": "ජලය මත කිරලයක් පාවෙන්නට හැර රැළි සාදන්න"
+    "title": "නිසල ජලය මත කිරළක් පාවෙන්නට තබා රැළි සාදන්න"
    }
   ],
   "clothing": {
@@ -278,29 +294,30 @@
      "heading": "අපි මෙය කරන්නේ ඇයි",
      "title": "යාන්ත්‍රික තරංග",
      "paras": [
-      "ශබ්දය, භූමිකම්පා සහ ජල තරංග යාන්ත්‍රික තරංග වේ. ඒවා ද්‍රව්‍යය රැගෙන නොගොස් ශක්තිය එක් තැනක සිට තවත් තැනකට ගෙන යයි."
+      "ශබ්දය සහ ජල තරංග වැනි යාන්ත්‍රික තරංග (mechanical waves) ගමන් කිරීමට මාධ්‍යයක් අවශ්‍යය.",
+      "මාධ්‍යයේ අංශු චලනය වන අයුරු පෙන්වීමට ඔබේ පෙළපොත රිබන් බැඳි ස්ලින්කියක් භාවිත කරයි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "තීර්යක් තරංගයක (transverse wave) අංශු තරංගය ගමන් කරන දිශාවට ලම්බකව චලනය වේ. අන්වායාම තරංගයක (longitudinal wave) ඒවා එම දිශාව දිගේ ඉදිරියට පසුපසට චලනය වී, සම්පීඩන සහ විරලන සාදයි."
+      "තීර්යක් තරංගයක (transverse wave) අංශු තරංගය ගමන් කරන දිශාවට ලම්බකව චලනය වේ. අන්වායාම තරංගයක (longitudinal wave) ඒවා එම දිශාව ඔස්සේ ඉදිරියට පසුපසට චලනය වේ.",
+      "තරංගය ශක්තිය රැගෙන යයි, නමුත් සෑම අංශුවක්ම චලනය වන්නේ තමන්ගේම පිහිටීම වටා පමණි."
      ]
     },
     {
      "heading": "ඔබ මෙය කරන්නේ කෙසේද",
      "title": "ක්‍රමය, පියවරෙන් පියවර",
      "paras": [
-      "පාසලේදී සාමාන්‍යයෙන් මෙය ඔබේ ගුරුවරයා ආදර්ශනයක් (demonstration) ලෙස පෙන්වයි. මෙහිදී ඔබට සෑම පියවරක්ම තනිවම කළ හැකිය.",
       "ඔබ වැඩ කරන අතරතුර සෑම පියවරක්ම බංකුව අසල ලැයිස්තුගත කර ඇත. බොහෝ පියවරවලට පෙර, සිදුවන්නේ කුමක්දැයි අනාවැකි කීමට (predict) ඔබෙන් අසනු ඇත."
      ],
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "ස්ලින්කිය බංකුව දිගේ දිගු කර එක් කෙළවරක් ඉක්මනින් පැත්තෙන් පැත්තට චලනය කරන්න.",
-      "දැන් එක් කෙළවරක් ස්ලින්කියේ රේඛාව දිගේ තල්ලු කර අදින්න.",
-      "ජලය මත කිරලයක් පාවෙන්නට හැර රැළි සාදන්න.",
+      "ස්ලින්කියට රිබන් බැඳ, මේසය මත තබා එක් කෙළවරක් දෙපැත්තට සොලවන්න.",
+      "එක් කෙළවරක් සවි කර අනෙක් කෙළවර ස්ලින්කියේ රේඛාව ඔස්සේ තල්ලු කර අදින්න.",
+      "නිසල ජලය මත කිරළක් පාවෙන්නට තබා රැළි සාදන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -311,7 +328,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "තීර්යක් සහ අන්වායාම තරංගවල උදාහරණ, සහ තරංග ද්‍රව්‍යය නොව ශක්තිය ගෙන යන බවට සාක්ෂි.",
+      "තීර්යක් සහ අන්වායාම තරංග අතර වෙනස.",
+      "තරංගයක් ශක්තිය රැගෙන යන නමුත් මාධ්‍යය රැගෙන නොයන බව.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක්.",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]

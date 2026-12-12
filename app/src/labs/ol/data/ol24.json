@@ -63,6 +63,12 @@
  },
  "references": [
   {
+   "title": "Science, Grade 11, Part I (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=800",
+   "note": "Activities 2.2 and 2.6: starch test and oxygen from photosynthesis, page 23, 27. This practical follows that activity."
+  },
+  {
    "title": "Science syllabus, Grade 11 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
    "url": "https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2011.pdf",
@@ -118,8 +124,15 @@
    "why": ""
   },
   {
-   "id": "forceps",
-   "name": "Forceps",
+   "id": "tripod-and-gauze",
+   "name": "Tripod and gauze",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -127,6 +140,13 @@
   {
    "id": "white-tile",
    "name": "White tile",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "trough-of-water",
+   "name": "Trough of water",
    "needed": true,
    "zone": "app",
    "why": ""

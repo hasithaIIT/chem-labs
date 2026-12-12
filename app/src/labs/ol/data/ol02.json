@@ -5,9 +5,9 @@
  "area": "Biology",
  "version": 1,
  "title": "Showing that an enzyme acts as a catalyst",
- "shortTitle": "Enzyme action",
- "aim": "Show that an enzyme in fresh potato speeds up the breakdown of hydrogen peroxide, and that boiling stops it.",
- "demo": true,
+ "shortTitle": "Activity of amylase on starch",
+ "aim": "Use the iodine test every 2 minutes to follow amylase from germinating green gram breaking down starch.",
+ "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
  "zone": "bench",
@@ -17,33 +17,33 @@
   "pages": [
    {
     "heading": "Why we do it",
-    "title": "Enzyme action",
+    "title": "Activity of amylase on starch",
     "paras": [
-     "Enzymes are proteins that act as biological catalysts. They let the reactions of life happen quickly at body temperature.",
-     "This practical shows an enzyme at work, and what happens when heat destroys it."
+     "Enzymes are proteins that act as organic catalysts. They speed up the reactions of life, such as digestion, at body temperature.",
+     "This is the activity in your textbook: amylase from germinating green gram (mung) breaking down starch."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "Hydrogen peroxide slowly breaks down into water and oxygen. Potato cells contain an enzyme, catalase, that makes this happen very fast.",
-     "A catalyst speeds up a reaction without being used up. Boiling changes the shape of an enzyme, so it no longer works."
+     "Iodine solution gives a blue-black colour with starch. Amylase converts starch into maltose, which gives no colour with iodine.",
+     "Testing a drop every 2 minutes shows the starch disappearing: the blue-black colour fades until only the yellow-brown of iodine is left."
     ]
    },
    {
     "heading": "How you will do it",
     "title": "The method, step by step",
     "paras": [
-     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
      "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
     ],
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store and the chemical store.",
-     "Pour the same volume of hydrogen peroxide into all three tubes.",
-     "Add fresh potato to A and boiled potato to B. Add nothing to C.",
-     "Hold a glowing splint in the mouth of tube A.",
+     "Put 2 ml of starch solution into the test tube.",
+     "Add 2 ml of amylase, mix well and start the stopwatch.",
+     "After 2 minutes, put a drop of the mixture on the tile and add a drop of iodine.",
+     "Repeat the test every 2 minutes for about 20 minutes.",
      "Answer the questions, then clear up."
     ]
    },
@@ -54,15 +54,21 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "Evidence that enzymes speed up reactions.",
-     "Evidence that heat destroys enzymes.",
-     "Your own record of what you saw at every step.",
+     "Evidence that an enzyme speeds up the breakdown of starch.",
+     "How to follow a reaction by testing samples over time.",
+     "Your own record of what you saw at every step, and the readings you took.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
    }
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 10, Part I (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=844",
+   "note": "Activity 01: activity of amylase on starch, page 9. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 10 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -111,50 +117,50 @@
  ],
  "equipment": [
   {
-   "id": "three-test-tubes",
-   "name": "Three test tubes",
+   "id": "test-tube",
+   "name": "Test tube",
    "needed": true,
    "zone": "app",
    "why": ""
   },
   {
-   "id": "test-tube-rack",
-   "name": "Test tube rack",
+   "id": "white-tile",
+   "name": "White tile",
    "needed": true,
    "zone": "app",
    "why": ""
   },
   {
-   "id": "wooden-splint",
-   "name": "Wooden splint",
+   "id": "dropper",
+   "name": "Dropper",
    "needed": true,
    "zone": "app",
    "why": ""
   },
   {
-   "id": "bunsen-burner",
-   "name": "Bunsen burner",
+   "id": "stopwatch",
+   "name": "Stopwatch",
    "needed": true,
    "zone": "app",
    "why": ""
   },
   {
-   "id": "hydrogen-peroxide-solution",
-   "name": "Hydrogen peroxide solution",
+   "id": "glass-rod",
+   "name": "Glass rod",
+   "needed": true,
+   "zone": "app",
+   "why": ""
+  },
+  {
+   "id": "starch-solution",
+   "name": "Starch solution",
    "needed": true,
    "zone": "chem",
    "why": ""
   },
   {
-   "id": "fresh-potato-pieces",
-   "name": "Fresh potato pieces",
-   "needed": true,
-   "zone": "chem",
-   "why": ""
-  },
-  {
-   "id": "boiled-potato-pieces",
-   "name": "Boiled potato pieces",
+   "id": "amylase-from-germinating-green-gram",
+   "name": "Amylase from germinating green gram",
    "needed": true,
    "zone": "chem",
    "why": ""
@@ -162,56 +168,61 @@
   {
    "id": "iodine-solution",
    "name": "Iodine solution",
-   "needed": false,
+   "needed": true,
    "zone": "chem",
-   "why": "Iodine tests for starch. Here you are watching for oxygen gas."
+   "why": ""
   },
   {
-   "id": "thermometer",
-   "name": "Thermometer",
+   "id": "hydrogen-peroxide-solution",
+   "name": "Hydrogen peroxide solution",
+   "needed": false,
+   "zone": "chem",
+   "why": "Not needed. You are following starch being broken down, which the iodine test shows."
+  },
+  {
+   "id": "bunsen-burner",
+   "name": "Bunsen burner",
    "needed": false,
    "zone": "app",
-   "why": "You are comparing how fast bubbles form, not measuring temperature."
+   "why": "Amylase works at room temperature. Heating would destroy the enzyme."
   }
  ],
  "vessels": [
   {
-   "id": "a",
+   "id": "t",
    "kind": "tube",
-   "label": "A: fresh potato",
-   "props": {}
+   "label": "Starch and amylase",
+   "props": {
+    "level": 0
+   }
   },
   {
-   "id": "b",
-   "kind": "tube",
-   "label": "B: boiled potato",
-   "props": {}
+   "id": "tile",
+   "kind": "spottile",
+   "label": "Iodine tests on the tile",
+   "props": {
+    "drops": []
+   }
   },
   {
-   "id": "c",
-   "kind": "tube",
-   "label": "C: no potato",
-   "props": {}
+   "id": "watch",
+   "kind": "stopwatch",
+   "label": "Stopwatch",
+   "props": {
+    "text": "0 min"
+   }
   }
  ],
  "steps": [
   {
-   "title": "Pour the same volume of hydrogen peroxide into all three tubes",
-   "do": "Pour hydrogen peroxide into A, B and C",
-   "why": "Equal volumes make it a fair comparison.",
-   "see": "Each tube holds a few cubic centimetres of colourless hydrogen peroxide. A few tiny bubbles appear slowly.",
+   "title": "Put 2 ml of starch solution into the test tube",
+   "do": "Add the starch solution",
+   "why": "Starch is the substance the enzyme acts on.",
+   "see": "The test tube holds a cloudy white starch solution.",
    "set": {
-    "a": {
-     "level": 0.4,
-     "colour": "#EEF6FA"
-    },
-    "b": {
-     "level": 0.4,
-     "colour": "#EEF6FA"
-    },
-    "c": {
-     "level": 0.4,
-     "colour": "#EEF6FA"
+    "t": {
+     "level": 0.3,
+     "colour": "#F2F2EA"
     }
    },
    "predict": null,
@@ -219,26 +230,40 @@
    "read": null
   },
   {
-   "title": "Add fresh potato to A and boiled potato to B. Add nothing to C",
-   "do": "Add the potato pieces",
-   "why": "Tube C is the control: it shows how fast the reaction goes with no enzyme.",
-   "see": "Tube A fizzes strongly and froths up. Tube B shows only a few bubbles, like tube C.",
+   "title": "Add 2 ml of amylase, mix well and start the stopwatch",
+   "do": "Add the amylase and start timing",
+   "why": "Timing shows how fast the starch is used up.",
+   "see": "The mixture looks the same as before. The stopwatch is running.",
    "set": {
-    "a": {
-     "bubbles": true,
-     "solid": "#E9D9A6",
-     "foam": true
+    "t": {
+     "level": 0.55
+    }
+   },
+   "predict": null,
+   "wrong": [],
+   "read": null
+  },
+  {
+   "title": "After 2 minutes, put a drop of the mixture on the tile and add a drop of iodine",
+   "do": "Test a drop with iodine",
+   "why": "Iodine shows whether starch is still there.",
+   "see": "The drop turns blue-black. Starch is still present.",
+   "set": {
+    "tile": {
+     "drops": [
+      "#1F2340"
+     ]
     },
-    "b": {
-     "solid": "#D9C58A"
+    "watch": {
+     "text": "2 min"
     }
    },
    "predict": {
-    "q": "Which tube will bubble fastest?",
+    "q": "What colour will the drop turn if starch is still there?",
     "options": [
-     "A, with fresh potato",
-     "B, with boiled potato",
-     "C, with no potato"
+     "Blue-black",
+     "Yellow-brown",
+     "Pink"
     ],
     "answer": 0
    },
@@ -246,74 +271,98 @@
    "read": null
   },
   {
-   "title": "Hold a glowing splint in the mouth of tube A",
-   "do": "Test the gas with a glowing splint",
-   "why": "A glowing splint relights in oxygen.",
-   "see": "The glowing splint bursts back into flame. The gas is oxygen.",
+   "title": "Repeat the test every 2 minutes for about 20 minutes",
+   "do": "Repeat every 2 minutes",
+   "why": "Each test shows how much starch is left.",
+   "see": "The blue-black colour gets weaker each time. By about 20 minutes the drop stays the yellow-brown colour of iodine: no starch is left.",
    "set": {
-    "a": {
-     "splint": "relit"
+    "tile": {
+     "drops": [
+      "#1F2340",
+      "#262A4C",
+      "#323659",
+      "#454A66",
+      "#5E5E74",
+      "#7C7270",
+      "#998263",
+      "#AE8B52",
+      "#BE9247",
+      "#C9973F"
+     ]
+    },
+    "watch": {
+     "text": "20 min"
     }
    },
-   "predict": null,
-   "wrong": [
-    {
-     "label": "Use a burning splint instead",
-     "text": "Wrong test for oxygen",
-     "why": "A burning splint is the test for hydrogen. Oxygen is tested with a glowing splint, which relights."
-    }
-   ],
-   "read": null
+   "predict": {
+    "q": "What will happen to the blue-black colour over time?",
+    "options": [
+     "It fades to yellow-brown",
+     "It gets darker",
+     "It stays the same"
+    ],
+    "answer": 0
+   },
+   "wrong": [],
+   "read": {
+    "prompt": "After about how many minutes did the drop stay yellow-brown?",
+    "value": 20,
+    "unit": "minutes",
+    "tol": 2
+   }
   }
  ],
  "questions": [
   {
-   "q": "Why does tube B hardly bubble?",
+   "q": "Why does the iodine stop turning blue-black?",
    "options": [
-    "Boiling destroyed the enzyme",
-    "Boiled potato has no water",
-    "The splint was not lit"
+    "Amylase has converted the starch to maltose",
+    "The iodine has run out",
+    "The starch has evaporated"
    ],
    "answer": 0,
-   "why": "Heat changes the shape of an enzyme so it can no longer work."
+   "why": "Amylase breaks starch down into maltose, which gives no colour with iodine."
   },
   {
-   "q": "What is the gas given off in tube A?",
+   "q": "What is an enzyme?",
    "options": [
-    "Oxygen",
-    "Hydrogen",
-    "Carbon dioxide"
+    "A protein that acts as a catalyst",
+    "A type of sugar",
+    "A mineral"
    ],
    "answer": 0,
-   "why": "Hydrogen peroxide breaks down into water and oxygen; the glowing splint relit."
+   "why": "Enzymes are proteins made by living things that speed up reactions."
   },
   {
-   "q": "Why is tube C included?",
+   "q": "Why is a drop tested every 2 minutes?",
    "options": [
-    "It is a control to compare with",
-    "To make more oxygen",
-    "To keep the potato fresh"
+    "To follow how quickly the starch is used up",
+    "To keep the mixture warm",
+    "To add more starch"
    ],
    "answer": 0,
-   "why": "Without the control you could not tell how much faster the enzyme made the reaction."
+   "why": "Regular tests show the starch disappearing step by step."
   }
  ],
  "si": {
   "title": "එන්සයිමයක් උත්ප්‍රේරකයක් ලෙස ක්‍රියා කරන බව පෙන්වීම",
-  "shortTitle": "එන්සයිම ක්‍රියාව",
-  "aim": "නැවුම් අර්තාපල්වල ඇති එන්සයිමයක් හයිඩ්‍රජන් පෙරොක්සයිඩ් බිඳීම වේගවත් කරන බවත්, තැම්බීමෙන් එය නවතින බවත් පෙන්වීම.",
+  "shortTitle": "පිෂ්ටය මත ඇමයිලේස් ක්‍රියාව",
+  "aim": "පැළවෙන මුං ඇට වලින් ලබාගත් ඇමයිලේස් (amylase) පිෂ්ටය බිඳ දමන අයුරු, විනාඩි 2න් 2ට අයඩින් පරීක්ෂාවෙන් අනුගමනය කිරීම.",
   "zoneWhere": "ඔබේ බංකුව",
   "zoneAt": "ඔබේ බංකුවේ",
   "lockText": "ප්‍රායෝගික 2 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ ඔබේ බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "නළ තුනටම සමාන පරිමාවක් හයිඩ්‍රජන් පෙරොක්සයිඩ් වත් කරන්න"
+    "title": "පරීක්ෂා නළයට පිෂ්ට ද්‍රාවණය ml 2ක් දමන්න"
    },
    {
-    "title": "A ට නැවුම් අර්තාපල් ද B ට තැම්බූ අර්තාපල් ද එක් කරන්න. C ට කිසිවක් එක් නොකරන්න"
+    "title": "ඇමයිලේස් ml 2ක් එක් කර හොඳින් මිශ්‍ර කර විරාම ඔරලෝසුව පටන් ගන්න"
    },
    {
-    "title": "A නළයේ කටට දැල්වෙන (ගිනිදළු නැති) කූරක් අල්ලන්න"
+    "title": "විනාඩි 2කට පසු මිශ්‍රණයේ බිංදුවක් උළුව මත තබා අයඩින් බිංදුවක් එක් කරන්න"
+   },
+   {
+    "title": "විනාඩි 20ක් පමණ, විනාඩි 2න් 2ට පරීක්ෂාව නැවත කරන්න"
    }
   ],
   "clothing": {
@@ -338,33 +387,33 @@
    "pages": [
     {
      "heading": "අපි මෙය කරන්නේ ඇයි",
-     "title": "එන්සයිම ක්‍රියාව",
+     "title": "පිෂ්ටය මත ඇමයිලේස් ක්‍රියාව",
      "paras": [
-      "එන්සයිම (enzymes) යනු ජෛව උත්ප්‍රේරක (biological catalysts) ලෙස ක්‍රියා කරන ප්‍රෝටීන ය. ශරීර උෂ්ණත්වයේදී ජීවයේ ප්‍රතික්‍රියා ඉක්මනින් සිදු වීමට ඒවා ඉඩ සලසයි.",
-      "මෙම ප්‍රායෝගිකයෙන් ක්‍රියාත්මක වන එන්සයිමයක් සහ තාපයෙන් එය විනාශ වූ විට සිදුවන දේ පෙන්වයි."
+      "එන්සයිම (enzymes) යනු කාබනික උත්ප්‍රේරක (organic catalysts) ලෙස ක්‍රියා කරන ප්‍රෝටීන ය. ජීරණය වැනි ජීව ප්‍රතික්‍රියා ශරීර උෂ්ණත්වයේදී වේගවත් කරයි.",
+      "මෙය ඔබේ පෙළපොතේ ක්‍රියාකාරකමයි: පැළවෙන මුං ඇට වලින් ලබාගත් ඇමයිලේස් පිෂ්ටය බිඳ දැමීම."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "හයිඩ්‍රජන් පෙරොක්සයිඩ් සෙමින් ජලය සහ ඔක්සිජන් බවට බිඳී යයි. අර්තාපල් සෛලවල ඇති කැටලේස් (catalase) නම් එන්සයිමය මෙය ඉතා වේගයෙන් සිදු කරයි.",
-      "උත්ප්‍රේරකයක් ප්‍රතික්‍රියාවක් වේගවත් කරන නමුත් එය වැය නොවේ. තැම්බීමෙන් එන්සයිමයක හැඩය වෙනස් වන බැවින් එය තවදුරටත් ක්‍රියා නොකරයි."
+      "අයඩින් ද්‍රාවණය පිෂ්ටය සමඟ නිල්-කළු පාටක් දෙයි. ඇමයිලේස් පිෂ්ටය මෝල්ටෝස් (maltose) බවට පත් කරයි; මෝල්ටෝස් අයඩින් සමඟ පාටක් නොදෙයි.",
+      "විනාඩි 2න් 2ට බිංදුවක් පරීක්ෂා කිරීමෙන් පිෂ්ටය අතුරුදහන් වන අයුරු පෙනේ: නිල්-කළු පාට ක්‍රමයෙන් අඩු වී අයඩින්වල කහ-දුඹුරු පාට පමණක් ඉතිරි වේ."
      ]
     },
     {
      "heading": "ඔබ මෙය කරන්නේ කෙසේද",
      "title": "ක්‍රමය, පියවරෙන් පියවර",
      "paras": [
-      "පාසලේදී සාමාන්‍යයෙන් මෙය ඔබේ ගුරුවරයා ආදර්ශනයක් (demonstration) ලෙස පෙන්වයි. මෙහිදී ඔබට සෑම පියවරක්ම තනිවම කළ හැකිය.",
       "ඔබ වැඩ කරන අතරතුර සෑම පියවරක්ම බංකුව අසල ලැයිස්තුගත කර ඇත. බොහෝ පියවරවලට පෙර, සිදුවන්නේ කුමක්දැයි අනාවැකි කීමට (predict) ඔබෙන් අසනු ඇත."
      ],
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් සහ රසායන ද්‍රව්‍ය ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "නළ තුනටම සමාන පරිමාවක් හයිඩ්‍රජන් පෙරොක්සයිඩ් වත් කරන්න.",
-      "A ට නැවුම් අර්තාපල් ද B ට තැම්බූ අර්තාපල් ද එක් කරන්න. C ට කිසිවක් එක් නොකරන්න.",
-      "A නළයේ කටට දැල්වෙන (ගිනිදළු නැති) කූරක් අල්ලන්න.",
+      "පරීක්ෂා නළයට පිෂ්ට ද්‍රාවණය ml 2ක් දමන්න.",
+      "ඇමයිලේස් ml 2ක් එක් කර හොඳින් මිශ්‍ර කර විරාම ඔරලෝසුව පටන් ගන්න.",
+      "විනාඩි 2කට පසු මිශ්‍රණයේ බිංදුවක් උළුව මත තබා අයඩින් බිංදුවක් එක් කරන්න.",
+      "විනාඩි 20ක් පමණ, විනාඩි 2න් 2ට පරීක්ෂාව නැවත කරන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -375,9 +424,9 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "එන්සයිම ප්‍රතික්‍රියා වේගවත් කරන බවට සාක්ෂි.",
-      "තාපය එන්සයිම විනාශ කරන බවට සාක්ෂි.",
-      "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක්.",
+      "එන්සයිමයක් පිෂ්ටය බිඳීම වේගවත් කරන බවට සාක්ෂි.",
+      "කාලයත් සමඟ සාම්පල පරීක්ෂා කර ප්‍රතික්‍රියාවක් අනුගමනය කරන ආකාරය.",
+      "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක් සහ ඔබ ගත් පාඨාංක (readings).",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]
     }

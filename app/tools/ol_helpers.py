@@ -16,9 +16,9 @@ def X(label, text, why):
     """A wrong choice offered beside the right one. Choosing it counts as a technique mistake."""
     return dict(label=label, text=text, why=why)
 
-def S(title, do, why, see, set, pred=None, wrong=None, read=None):
+def S(title, do, why, see, set=None, pred=None, wrong=None, read=None):
     """One step at the bench: what to do, why, what is seen, and how the bench changes."""
-    return dict(title=title, do=do, why=why, see=see, set=set, predict=pred, wrong=wrong or [], read=read)
+    return dict(title=title, do=do, why=why, see=see, set=set or {}, predict=pred, wrong=wrong or [], read=read)
 
 def Q(q, options, answer, why):
     return dict(q=q, options=options, answer=answer, why=why)

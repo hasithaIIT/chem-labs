@@ -5,9 +5,9 @@
  "area": "Physics",
  "version": 1,
  "title": "Force on a current-carrying conductor in a magnetic field",
- "shortTitle": "Motor effect",
- "aim": "Show that a current-carrying conductor in a magnetic field feels a force, and find what decides its direction.",
- "demo": true,
+ "shortTitle": "The motor effect",
+ "aim": "Show that a conductor carrying a current between the poles of a magnet feels a force, and find what reverses it.",
+ "demo": false,
  "runtime": "activity-v1",
  "room": "ol",
  "zone": "phys",
@@ -17,31 +17,32 @@
   "pages": [
    {
     "heading": "Why we do it",
-    "title": "Motor effect",
+    "title": "The motor effect",
     "paras": [
-     "This force, the motor effect, drives every electric motor: fans, pumps, drills and electric vehicles."
+     "Electric motors, loudspeakers and meters all work because a current in a magnetic field feels a force.",
+     "Your textbook shows this with a conductor resting on two brass rods between the poles of a U-magnet."
     ]
    },
    {
     "heading": "How it works",
     "title": "The science behind it",
     "paras": [
-     "A current in a magnetic field feels a force at right angles to both. Fleming's left-hand rule gives its direction: first finger for the field, second finger for the current, thumb for the motion."
+     "The magnetic field of the current interacts with the field of the magnet, producing a force on the conductor.",
+     "Fleming’s left-hand rule gives the direction: first finger the field, second finger the current, thumb the motion."
     ]
    },
    {
     "heading": "How you will do it",
     "title": "The method, step by step",
     "paras": [
-     "In school your teacher usually shows this one as a demonstration. Here you can do every step yourself.",
      "Each step is also listed beside the bench as you work. Before most steps you will be asked to predict what will happen."
     ],
     "points": [
      "Put on the right safety clothing at the entrance.",
      "Collect what you need from the apparatus store.",
-     "Place the rod across the rails between the poles of the magnet and close the switch briefly.",
+     "Place the conductor across the brass rods between the poles of the magnet and close the switch.",
      "Swap the connections to the cells and close the switch again.",
-     "Turn the magnet over, swapping its poles, and close the switch.",
+     "Turn the magnet over to swap its poles, and close the switch.",
      "Answer the questions, then clear up."
     ]
    },
@@ -52,7 +53,8 @@
      "By the end of the practical you will have:"
     ],
     "points": [
-     "The direction of the force, and how reversing the current or the field reverses it.",
+     "That a current-carrying conductor in a magnetic field feels a force.",
+     "What reverses the direction of the force.",
      "Your own record of what you saw at every step.",
      "A quiz score and a list of any technique mistakes. In exam mode both are shown only at the end."
     ]
@@ -60,6 +62,12 @@
   ]
  },
  "references": [
+  {
+   "title": "Science, Grade 11, Part II (textbook)",
+   "publisher": "Educational Publications Department, Sri Lanka (on e-thaksalawa, Ministry of Education)",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/course/view.php?id=800",
+   "note": "Activity 13.3: force on a current-carrying conductor, page 121. This practical follows that activity."
+  },
   {
    "title": "Science syllabus, Grade 11 (revised for learning recovery)",
    "publisher": "National Institute of Education, Sri Lanka",
@@ -108,8 +116,8 @@
    "why": ""
   },
   {
-   "id": "two-copper-rails",
-   "name": "Two copper rails",
+   "id": "two-brass-rods",
+   "name": "Two brass rods",
    "needed": true,
    "zone": "app",
    "why": ""
@@ -154,52 +162,47 @@
    "name": "Thermometer",
    "needed": false,
    "zone": "app",
-   "why": "Not needed."
+   "why": "No temperature is measured."
   }
  ],
  "vessels": [
   {
    "id": "rod",
    "kind": "rails",
-   "label": "Copper rod on rails",
+   "label": "Conductor on brass rods",
    "props": {
-    "text": "Still"
+    "text": "Still",
+    "brass": true
    }
   }
  ],
  "steps": [
   {
-   "title": "Place the rod across the rails between the poles of the magnet and close the switch briefly",
+   "title": "Place the conductor across the brass rods between the poles of the magnet and close the switch",
    "do": "Close the switch",
-   "why": "The rod carries current across the field.",
-   "see": "The rod rolls along the rails, out of the magnet.",
+   "why": "Current flows through the conductor in the magnetic field.",
+   "see": "The conductor moves along the brass rods away from the magnet.",
    "set": {
     "rod": {
-     "text": "Rolls outwards"
+     "text": "Moves away from the magnet"
     }
    },
    "predict": null,
-   "wrong": [
-    {
-     "label": "Leave the switch closed for a long time",
-     "text": "Switch left on",
-     "why": "The rails and rod carry a large current and get hot, and the cells run down. Close it only briefly."
-    }
-   ],
+   "wrong": [],
    "read": null
   },
   {
    "title": "Swap the connections to the cells and close the switch again",
    "do": "Reverse the current",
-   "why": "Only the current direction changes.",
-   "see": "The rod rolls the other way, into the magnet.",
+   "why": "Only the direction of the current is changed.",
+   "see": "The conductor moves along the rods towards the magnet.",
    "set": {
     "rod": {
-     "text": "Rolls inwards"
+     "text": "Moves towards the magnet"
     }
    },
    "predict": {
-    "q": "Which way will the rod move now?",
+    "q": "Which way will the conductor move now?",
     "options": [
      "The opposite way",
      "The same way",
@@ -211,13 +214,13 @@
    "read": null
   },
   {
-   "title": "Turn the magnet over, swapping its poles, and close the switch",
+   "title": "Turn the magnet over to swap its poles, and close the switch",
    "do": "Reverse the field",
-   "why": "Only the field direction changes.",
-   "see": "The rod reverses direction again.",
+   "why": "Only the direction of the field is changed.",
+   "see": "The conductor reverses its direction again.",
    "set": {
     "rod": {
-     "text": "Rolls outwards again"
+     "text": "Direction reversed again"
     }
    },
    "predict": null,
@@ -229,50 +232,50 @@
   {
    "q": "What reverses the direction of the force?",
    "options": [
-    "Reversing the current or the field",
+    "Reversing the current or the magnetic field",
     "Using a longer rod",
-    "Closing the switch twice"
+    "Using more cells"
    ],
    "answer": 0,
-   "why": "Each reversal flipped the motion."
+   "why": "Changing either one reverses the force."
   },
   {
-   "q": "In Fleming's left-hand rule, the thumb shows...",
+   "q": "In Fleming’s left-hand rule, the thumb shows...",
    "options": [
     "The motion",
-    "The field",
-    "The current"
+    "The current",
+    "The field"
    ],
    "answer": 0,
-   "why": "First finger field, second finger current, thumb motion."
+   "why": "Thumb: motion; first finger: field; second finger: current."
   },
   {
    "q": "Which device uses this effect?",
    "options": [
     "An electric motor",
-    "A light bulb",
+    "A dry cell",
     "A thermometer"
    ],
    "answer": 0,
-   "why": "The motor effect turns the coil."
+   "why": "A motor turns because of the force on its current-carrying coil."
   }
  ],
  "si": {
   "title": "චුම්බක ක්ෂේත්‍රයක ධාරාවක් ගෙන යන සන්නායකයක් මත බලය",
   "shortTitle": "මෝටර් ආචරණය",
-  "aim": "චුම්බක ක්ෂේත්‍රයක ඇති ධාරාවක් ගෙන යන සන්නායකයක් බලයක් දැනෙන බවත් එහි දිශාව තීරණය කරන්නේ කුමක්ද යන්නත් පෙන්වීම.",
+  "aim": "චුම්බකයක ධ්‍රැව අතර ධාරාවක් ගෙන යන සන්නායකයකට බලයක් දැනෙන බව පෙන්වා, එය ප්‍රතිවර්ත කරන්නේ කුමක්දැයි සෙවීම.",
   "zoneWhere": "භෞතික විද්‍යා සහ විදුලි බංකුව",
   "zoneAt": "භෞතික විද්‍යා සහ විදුලි බංකුවේ",
   "lockText": "ප්‍රායෝගික 38 සඳහා මෙය අවශ්‍ය නැත. ඔබට අවශ්‍ය සියල්ල ගබඩාවල සහ භෞතික විද්‍යා සහ විදුලි බංකුවේ ඇත.",
   "steps": [
    {
-    "title": "දණ්ඩ චුම්බකයේ ධ්‍රැව අතර රේල් පීලි හරහා තබා ස්විචය මොහොතකට වසන්න"
+    "title": "සන්නායකය චුම්බකයේ ධ්‍රැව අතර පිත්තල කූරු හරහා තබා ස්විචය වසන්න"
    },
    {
-    "title": "කෝෂවලට සම්බන්ධතා මාරු කර නැවත ස්විචය වසන්න"
+    "title": "කෝෂවල සම්බන්ධතා මාරු කර නැවත ස්විචය වසන්න"
    },
    {
-    "title": "චුම්බකය පෙරළා, එහි ධ්‍රැව මාරු කර ස්විචය වසන්න"
+    "title": "චුම්බකයේ ධ්‍රැව මාරු වන සේ එය පෙරළා ස්විචය වසන්න"
    }
   ],
   "clothing": {
@@ -299,29 +302,30 @@
      "heading": "අපි මෙය කරන්නේ ඇයි",
      "title": "මෝටර් ආචරණය",
      "paras": [
-      "මෙම බලය, එනම් මෝටර් ආචරණය (motor effect), සෑම විදුලි මෝටරයක්ම ක්‍රියාත්මක කරයි: පංකා, පොම්ප, සරඹ සහ විදුලි වාහන."
+      "විදුලි මෝටර, ශබ්ද විකාශන සහ මීටර ක්‍රියා කරන්නේ චුම්බක ක්ෂේත්‍රයක ඇති ධාරාවකට බලයක් දැනෙන බැවිනි.",
+      "ඔබේ පෙළපොත මෙය U-චුම්බකයක ධ්‍රැව අතර පිත්තල කූරු දෙකක් මත තැබූ සන්නායකයකින් පෙන්වයි."
      ]
     },
     {
      "heading": "මෙය ක්‍රියා කරන්නේ කෙසේද",
      "title": "මෙහි විද්‍යාත්මක පදනම",
      "paras": [
-      "චුම්බක ක්ෂේත්‍රයක ඇති ධාරාවක් දෙකටම ලම්බකව බලයක් දැනේ. ෆ්ලෙමිංගේ වමත් නීතිය (Fleming's left-hand rule) එහි දිශාව දෙයි: දබර ඇඟිල්ල ක්ෂේත්‍රයට, මැද ඇඟිල්ල ධාරාවට, මාපට ඇඟිල්ල චලිතයට."
+      "ධාරාවේ චුම්බක ක්ෂේත්‍රය චුම්බකයේ ක්ෂේත්‍රය සමඟ අන්තර් ක්‍රියා කර සන්නායකය මත බලයක් ඇති කරයි.",
+      "ෆ්ලෙමින්ගේ වම් අත් නීතිය (Fleming’s left-hand rule) දිශාව දෙයි: දබර ඇඟිල්ල ක්ෂේත්‍රය, මැද ඇඟිල්ල ධාරාව, මාපට ඇඟිල්ල චලිතය."
      ]
     },
     {
      "heading": "ඔබ මෙය කරන්නේ කෙසේද",
      "title": "ක්‍රමය, පියවරෙන් පියවර",
      "paras": [
-      "පාසලේදී සාමාන්‍යයෙන් මෙය ඔබේ ගුරුවරයා ආදර්ශනයක් (demonstration) ලෙස පෙන්වයි. මෙහිදී ඔබට සෑම පියවරක්ම තනිවම කළ හැකිය.",
       "ඔබ වැඩ කරන අතරතුර සෑම පියවරක්ම බංකුව අසල ලැයිස්තුගත කර ඇත. බොහෝ පියවරවලට පෙර, සිදුවන්නේ කුමක්දැයි අනාවැකි කීමට (predict) ඔබෙන් අසනු ඇත."
      ],
      "points": [
       "ඇතුල්වීමේදී නිවැරදි ආරක්ෂිත ඇඳුම් අඳින්න.",
       "උපකරණ ගබඩාවෙන් අවශ්‍ය දේ රැගෙන එන්න.",
-      "දණ්ඩ චුම්බකයේ ධ්‍රැව අතර රේල් පීලි හරහා තබා ස්විචය මොහොතකට වසන්න.",
-      "කෝෂවලට සම්බන්ධතා මාරු කර නැවත ස්විචය වසන්න.",
-      "චුම්බකය පෙරළා, එහි ධ්‍රැව මාරු කර ස්විචය වසන්න.",
+      "සන්නායකය චුම්බකයේ ධ්‍රැව අතර පිත්තල කූරු හරහා තබා ස්විචය වසන්න.",
+      "කෝෂවල සම්බන්ධතා මාරු කර නැවත ස්විචය වසන්න.",
+      "චුම්බකයේ ධ්‍රැව මාරු වන සේ එය පෙරළා ස්විචය වසන්න.",
       "ප්‍රශ්නවලට පිළිතුරු දී, පසුව පිරිසිදු කරන්න."
      ]
     },
@@ -332,7 +336,8 @@
       "ප්‍රායෝගිකය අවසානයේ ඔබට ලැබෙනු ඇත්තේ:"
      ],
      "points": [
-      "බලයේ දිශාව, සහ ධාරාව හෝ ක්ෂේත්‍රය ප්‍රතිවර්තනය කිරීමෙන් එය ප්‍රතිවර්තනය වන ආකාරය.",
+      "චුම්බක ක්ෂේත්‍රයක ධාරාවක් ගෙන යන සන්නායකයකට බලයක් දැනෙන බව.",
+      "බලයේ දිශාව ප්‍රතිවර්ත කරන දේ.",
       "සෑම පියවරකදීම ඔබ දුටු දේ පිළිබඳ ඔබේම වාර්තාවක්.",
       "ප්‍රශ්නාවලියේ ලකුණු සහ ශිල්පීය වැරදි ලැයිස්තුවක්. විභාග ප්‍රකාරයේදී (exam mode) මේ දෙකම පෙන්වන්නේ අවසානයේ පමණි."
      ]
