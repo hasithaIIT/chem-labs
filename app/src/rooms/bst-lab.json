@@ -1,0 +1,162 @@
+{
+  "id": "bst",
+  "subject": "bst",
+  "title": "Bio Systems Technology lab",
+  "intro": "A Bio Systems Technology lab with its field area outside. Wet work, clean tissue culture work, food work and machinery each have their own space. Tap an area to see what is kept there and which practicals use it.",
+  "start": "entry",
+  "zones": [
+    {
+      "id": "field", "name": "Field and surveying area", "x": 20, "y": 20, "w": 360, "h": 70, "kind": "outdoor",
+      "about": "The open ground outside the lab, used for surveying, levelling and the rainwater harvesting model.",
+      "items": [
+        { "name": "Surveying chain and arrows", "use": "Measure distances along the ground." },
+        { "name": "Ranging rods", "use": "Mark points and keep survey lines straight." },
+        { "name": "Prismatic compass", "use": "Measures the bearing of a survey line." },
+        { "name": "Plane table and alidade", "use": "Draw a map in the field as you survey." },
+        { "name": "Dumpy level and levelling staff", "use": "Find differences in height between points." },
+        { "name": "Hand-held Global Positioning System receiver", "use": "Finds and records a location from satellites." },
+        { "name": "Gutters, pipes and storage tank model", "use": "Build the rainwater harvesting structure." }
+      ],
+      "practicals": [5, 6, 7, 8]
+    },
+    {
+      "id": "plant", "name": "Plant propagation and nursery", "x": 20, "y": 100, "w": 120, "h": 120, "kind": "work",
+      "about": "A shaded bench and potting area for propagating plants and raising nursery plants.",
+      "items": [
+        { "name": "Budding knife and grafting knife", "use": "Make clean cuts on the stock and scion." },
+        { "name": "Secateurs", "use": "Cut stems and branches cleanly." },
+        { "name": "Grafting tape and polythene strips", "use": "Hold a graft or bud tightly while it heals." },
+        { "name": "Rooting hormone", "use": "Helps layered stems and cuttings form roots." },
+        { "name": "Potting media and nursery bags", "use": "Grow the new plants." },
+        { "name": "Steam steriliser for media", "use": "Kills pests and disease in nursery media." }
+      ],
+      "practicals": [10, 12]
+    },
+    {
+      "id": "soil", "name": "Soil and water bench", "x": 150, "y": 100, "w": 110, "h": 140, "kind": "work",
+      "about": "Wet bench for soil and water tests, with a sink and running water.",
+      "items": [
+        { "name": "Soil sieves", "use": "Separate soil into particle sizes." },
+        { "name": "Core sampler", "use": "Takes a soil sample of known volume for bulk density." },
+        { "name": "pH meter", "use": "Measures how acidic or alkaline soil and water are." },
+        { "name": "Electrical conductivity meter", "use": "Measures the salt content of soil and water." },
+        { "name": "Munsell soil colour chart", "use": "Gives soil colour a standard name." },
+        { "name": "Water sampling bottles", "use": "Collect water samples without contaminating them." },
+        { "name": "Hand lens and white trays", "use": "Find and identify soil macro-organisms." }
+      ],
+      "practicals": [1, 2, 3, 4, 9]
+    },
+    {
+      "id": "tissue", "name": "Tissue culture room", "x": 270, "y": 100, "w": 110, "h": 100, "kind": "work",
+      "about": "A clean room, kept closed. Everything is sterilised before it goes in.",
+      "items": [
+        { "name": "Laminar air flow cabinet", "use": "Blows filtered air over the work so nothing settles on the cultures." },
+        { "name": "Autoclave", "use": "Sterilises media and tools with high-pressure steam." },
+        { "name": "Culture media and culture bottles", "use": "Feed and hold the plant tissue as it grows." },
+        { "name": "Forceps and scalpels", "use": "Cut and move small plant parts." },
+        { "name": "Spirit lamp and seventy percent alcohol", "use": "Sterilise tools and surfaces during the work." }
+      ],
+      "practicals": [11]
+    },
+    {
+      "id": "food", "name": "Food processing area", "x": 20, "y": 230, "w": 120, "h": 120, "kind": "work",
+      "about": "A clean food bench, kept apart from soil and chemicals.",
+      "items": [
+        { "name": "Gas stove and stainless steel pans", "use": "Heat and cook food during processing." },
+        { "name": "Glass jars and bottle sealer", "use": "Pack preserved food." },
+        { "name": "Food thermometer", "use": "Checks that food reaches a safe temperature." },
+        { "name": "Refractometer", "use": "Measures the sugar content of fruit juice and jam." },
+        { "name": "Coconut scraper and muslin cloth", "use": "Prepare coconut milk for virgin coconut oil." },
+        { "name": "Sensory evaluation booths and score sheets", "use": "Taste panels judge colour, flavour and texture." }
+      ],
+      "practicals": [15, 16, 17, 23]
+    },
+    {
+      "id": "hydro", "name": "Controlled environment house", "x": 270, "y": 210, "w": 110, "h": 100, "kind": "work",
+      "about": "A small protected house where light, water and nutrients are controlled.",
+      "items": [
+        { "name": "Hydroponic channels and reservoir", "use": "Hold plants and the circulating nutrient solution." },
+        { "name": "Small water pump", "use": "Keeps the nutrient solution moving." },
+        { "name": "Nutrient solution", "use": "Feeds the plants in place of soil." },
+        { "name": "Coir and gravel media", "use": "Support plants grown in solid media." }
+      ],
+      "practicals": [18]
+    },
+    {
+      "id": "elec", "name": "Electronics and automation bench", "x": 150, "y": 250, "w": 110, "h": 100, "kind": "work",
+      "about": "Low-voltage electronics for measuring and controlling farm systems.",
+      "items": [
+        { "name": "Digital multimeter", "use": "Measures voltage, current and resistance." },
+        { "name": "Breadboard and vero board", "use": "Build circuits, first for testing and then to keep." },
+        { "name": "Arduino board and cable", "use": "A small programmable controller for automated systems." },
+        { "name": "Soil moisture and temperature sensors", "use": "Let the Arduino board sense the conditions it controls." },
+        { "name": "Relay module and small pump", "use": "Switch a pump or light on and off from the controller." }
+      ],
+      "practicals": [24, 25]
+    },
+    {
+      "id": "machinery", "name": "Farm machinery and irrigation", "x": 270, "y": 320, "w": 110, "h": 100, "kind": "work",
+      "about": "A shed for pumps, sprayers and irrigation kits.",
+      "items": [
+        { "name": "Centrifugal pump", "use": "Lifts water for irrigation. Must be primed before starting." },
+        { "name": "Knapsack sprayer", "use": "Sprays a measured amount of liquid over a crop." },
+        { "name": "Drip irrigation kit", "use": "Delivers water slowly to each plant's roots." },
+        { "name": "Sprinkler heads and pipes", "use": "Spread water over a wider area." },
+        { "name": "Measuring jug and stopwatch", "use": "Calibrate the sprayer's output." }
+      ],
+      "practicals": [19, 20, 21]
+    },
+    {
+      "id": "animal", "name": "Animal and fish corner", "x": 20, "y": 360, "w": 120, "h": 60, "kind": "work",
+      "about": "Aquariums and incubators, away from noise and direct sun.",
+      "items": [
+        { "name": "Aquarium with air pump and filter", "use": "Keeps fish healthy." },
+        { "name": "Larval feed ingredients", "use": "Make feed small enough for fish larvae." },
+        { "name": "Incubator materials", "use": "Box, bulb, thermometer and water tray for a home-made incubator." }
+      ],
+      "practicals": [13, 14]
+    },
+    {
+      "id": "waste", "name": "Waste and energy corner", "x": 150, "y": 360, "w": 110, "h": 60, "kind": "work",
+      "about": "Sorting solid waste and turning it into compost or biogas.",
+      "items": [
+        { "name": "Sorting bins", "use": "Separate waste into types to find its composition." },
+        { "name": "Biogas digester model", "use": "Produces gas from food and animal waste." },
+        { "name": "Compost bin", "use": "Turns plant waste into compost." }
+      ],
+      "practicals": [26]
+    },
+    {
+      "id": "safety", "name": "Safety station", "x": 20, "y": 430, "w": 120, "h": 50, "kind": "safety",
+      "about": "Emergency equipment kept near the door.",
+      "items": [
+        { "name": "Fire extinguisher and fire blanket", "use": "For small fires, especially at the food bench." },
+        { "name": "First aid box", "use": "Treat cuts from knives and tools, and report every injury." },
+        { "name": "Eye wash bottle", "use": "Rinse soil, chemicals or sap out of the eyes." }
+      ],
+      "practicals": []
+    },
+    {
+      "id": "entry", "name": "Entrance · Safety clothing", "x": 150, "y": 430, "w": 110, "h": 50, "kind": "safety",
+      "about": "Put on the right clothing for the work you are doing today.",
+      "items": [
+        { "name": "Lab coat", "use": "For bench work in the lab." },
+        { "name": "Disposable gloves", "use": "For soil, water samples and food handling." },
+        { "name": "Hair net", "use": "For food processing and tissue culture." },
+        { "name": "Rubber boots and sun hat", "use": "For field work and the machinery shed." }
+      ],
+      "practicals": []
+    },
+    {
+      "id": "store", "name": "Sample store and drying oven", "x": 270, "y": 430, "w": 110, "h": 50, "kind": "store",
+      "about": "Samples, chemicals and the drying oven, kept away from the food area.",
+      "items": [
+        { "name": "Drying oven", "use": "Dries soil and timber samples to constant mass." },
+        { "name": "Electronic balance", "use": "Weighs samples before and after drying." },
+        { "name": "Timber samples", "use": "Air-dried pieces for the moisture content test." },
+        { "name": "Desiccator", "use": "Keeps dried samples from taking up water while they cool." }
+      ],
+      "practicals": [2, 22]
+    }
+  ]
+}

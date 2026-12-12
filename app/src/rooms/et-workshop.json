@@ -1,0 +1,159 @@
+{
+  "id": "et",
+  "subject": "et",
+  "title": "Engineering Technology workshop",
+  "intro": "A school engineering workshop, laid out the way real workshops keep their machines and tools. Hot work, machines and electrical work each have their own area. Tap an area to see what is kept there and which practicals use it.",
+  "start": "entry",
+  "zones": [
+    {
+      "id": "welding", "name": "Welding bay", "x": 20, "y": 20, "w": 170, "h": 100, "kind": "work",
+      "about": "Hot work is kept in its own bay, behind welding screens, so sparks and arc light cannot reach anyone else.",
+      "items": [
+        { "name": "Arc welding machine", "use": "Supplies the current that forms the arc between the electrode and the steel." },
+        { "name": "Welding electrodes", "use": "Coated metal rods that melt into the joint as filler." },
+        { "name": "Oxygen and acetylene cylinders", "use": "Feed the gas welding torch. Always chained upright." },
+        { "name": "Gas welding torch and filler rods", "use": "Mixes the gases into a flame hot enough to melt steel." },
+        { "name": "Welding screens", "use": "Stop arc light from reaching people outside the bay." },
+        { "name": "Chipping hammer and wire brush", "use": "Remove slag from a finished weld." }
+      ],
+      "practicals": [10, 11]
+    },
+    {
+      "id": "machine", "name": "Machine shop", "x": 200, "y": 20, "w": 180, "h": 100, "kind": "work",
+      "about": "Fixed machines stand on their own floor space with a painted safety zone around each one.",
+      "items": [
+        { "name": "Centre lathe", "use": "Spins the workpiece so a cutting tool can turn it to size." },
+        { "name": "Pillar drilling machine", "use": "Drills accurate holes in metal and wood." },
+        { "name": "Bench grinder", "use": "Sharpens lathe tools and chisels." },
+        { "name": "Vernier calliper", "use": "Measures lengths and diameters to a tenth of a millimetre or better." },
+        { "name": "Outside micrometer", "use": "Measures small diameters to a hundredth of a millimetre." }
+      ],
+      "practicals": [8]
+    },
+    {
+      "id": "fitting", "name": "Fitting bench", "x": 20, "y": 130, "w": 110, "h": 110, "kind": "work",
+      "about": "Hand work on metal: marking out, sawing, filing and drilling by hand.",
+      "items": [
+        { "name": "Bench vice", "use": "Holds the workpiece firmly while you saw or file." },
+        { "name": "Hacksaw", "use": "Cuts metal bar and sheet." },
+        { "name": "Flat, round and half-round files", "use": "Remove metal and bring a job to its final shape." },
+        { "name": "Scriber and try square", "use": "Mark straight lines and right angles on metal." },
+        { "name": "Centre punch and ball-pein hammer", "use": "Mark the centre of a hole before drilling." },
+        { "name": "Steel rule", "use": "Measures and marks out lengths." }
+      ],
+      "practicals": [9]
+    },
+    {
+      "id": "elec", "name": "Electrical and electronics bench", "x": 140, "y": 130, "w": 120, "h": 150, "kind": "work",
+      "about": "Low-voltage circuit work: testing components, building circuits and looking at signals.",
+      "items": [
+        { "name": "Digital multimeter", "use": "Measures voltage, current and resistance, and tests diodes and transistors." },
+        { "name": "Oscilloscope", "use": "Shows how a voltage changes with time, such as the output of a rectifier." },
+        { "name": "Direct current power supply", "use": "Gives a safe, adjustable voltage for circuits on the bench." },
+        { "name": "Step-down transformer", "use": "Lowers mains voltage to a safe alternating voltage." },
+        { "name": "Breadboard and jumper wires", "use": "Build circuits without soldering." },
+        { "name": "Soldering iron, stand and solder", "use": "Join components to a circuit board." },
+        { "name": "Desoldering pump", "use": "Sucks melted solder away to remove a component." },
+        { "name": "Component drawers", "use": "Resistors, diodes, transistors, capacitors and bells, sorted by type." }
+      ],
+      "practicals": [3, 4, 5, 7]
+    },
+    {
+      "id": "wiring", "name": "Wiring practice board", "x": 270, "y": 130, "w": 110, "h": 110, "kind": "work",
+      "about": "A wall-mounted board for domestic wiring practice. It is connected to the supply only after the teacher checks the circuit.",
+      "items": [
+        { "name": "Consumer unit with miniature circuit breakers", "use": "Protects each circuit from overload." },
+        { "name": "Residual current circuit breaker", "use": "Cuts the supply if current leaks to earth." },
+        { "name": "One-way and two-way switches", "use": "Control a lamp from one or two places." },
+        { "name": "Lamp holders and ceiling roses", "use": "Connect and hold the lamps." },
+        { "name": "Three-pin socket outlets", "use": "Supply power to plugged-in appliances." },
+        { "name": "Cable, wire stripper and screwdrivers", "use": "Run and terminate the wiring." },
+        { "name": "Insulation resistance tester", "use": "Checks the wiring is safe before it is switched on." }
+      ],
+      "practicals": [6]
+    },
+    {
+      "id": "sheet", "name": "Sheet metal and pipe work", "x": 20, "y": 250, "w": 110, "h": 110, "kind": "work",
+      "about": "Cutting, folding and bending sheet metal and pipe.",
+      "items": [
+        { "name": "Tin snips", "use": "Cut thin sheet metal by hand." },
+        { "name": "Folding bars and mallet", "use": "Fold sheet metal along a straight line without marking it." },
+        { "name": "Polyvinyl chloride pipe and pipe cutter", "use": "Pipe for the bending practical, cut square to length." },
+        { "name": "Dry sand and end caps", "use": "Fill the pipe so it bends smoothly without flattening." },
+        { "name": "Hot air gun", "use": "Softens the pipe evenly before bending." },
+        { "name": "Bending former", "use": "Gives the bend its correct radius." }
+      ],
+      "practicals": [12, 13]
+    },
+    {
+      "id": "civil", "name": "Materials testing area", "x": 140, "y": 290, "w": 120, "h": 120, "kind": "work",
+      "about": "Tests on building materials such as sand, aggregate and concrete.",
+      "items": [
+        { "name": "Graduated measuring cylinder", "use": "Measures sand and water volumes for the bulking and silt tests." },
+        { "name": "Salt solution", "use": "Helps silt settle out of sand in the silt test." },
+        { "name": "Set of test sieves", "use": "Separate sand and aggregate by particle size." },
+        { "name": "Slump cone and tamping rod", "use": "Measure how workable fresh concrete is." },
+        { "name": "Spirit level and trowel", "use": "Lay and check masonry work." },
+        { "name": "Sand samples", "use": "Dry and damp river sand for testing." }
+      ],
+      "practicals": [1, 2]
+    },
+    {
+      "id": "pneumatic", "name": "Pneumatics trainer", "x": 270, "y": 250, "w": 110, "h": 110, "kind": "work",
+      "about": "A trainer panel for building compressed air circuits.",
+      "items": [
+        { "name": "Air compressor", "use": "Supplies compressed air to the trainer." },
+        { "name": "Single-acting cylinder", "use": "Pushes out with air and returns with a spring." },
+        { "name": "Double-acting cylinder", "use": "Uses air to push out and to pull back." },
+        { "name": "Directional control valves", "use": "Send air to one side of a cylinder or the other." },
+        { "name": "Air hoses and push-in fittings", "use": "Connect the circuit together." },
+        { "name": "Pressure gauge and regulator", "use": "Set and check the working air pressure." }
+      ],
+      "practicals": [14]
+    },
+    {
+      "id": "safety", "name": "Safety station", "x": 20, "y": 370, "w": 110, "h": 110, "kind": "safety",
+      "about": "Everything needed if something goes wrong, kept near the door and clear of obstructions.",
+      "items": [
+        { "name": "Carbon dioxide fire extinguisher", "use": "For electrical fires. Never use water on live equipment." },
+        { "name": "Dry powder fire extinguisher", "use": "For fires in solids, liquids and gases." },
+        { "name": "Fire blanket and sand bucket", "use": "Smother small fires and hot metal." },
+        { "name": "First aid box", "use": "Treat cuts and minor burns, and report every injury." },
+        { "name": "Emergency stop button", "use": "Cuts power to every machine in the workshop at once." }
+      ],
+      "practicals": []
+    },
+    {
+      "id": "tools", "name": "Tool store", "x": 270, "y": 370, "w": 110, "h": 50, "kind": "store",
+      "about": "Hand tools are signed out and returned to their outline on the tool board.",
+      "items": [
+        { "name": "Tool board", "use": "Each tool hangs on its own outline, so a missing tool is easy to spot." },
+        { "name": "Spanners and pliers", "use": "General assembly work." },
+        { "name": "Measuring tape", "use": "Measures longer lengths." }
+      ],
+      "practicals": []
+    },
+    {
+      "id": "entry", "name": "Entrance · Safety clothing", "x": 140, "y": 420, "w": 120, "h": 60, "kind": "safety",
+      "about": "Put on the right safety clothing before going to any work area.",
+      "items": [
+        { "name": "Cotton overalls", "use": "Cover your clothes. Cotton does not melt onto skin like synthetic cloth." },
+        { "name": "Safety goggles", "use": "Protect your eyes from chips, sparks and dust." },
+        { "name": "Safety boots", "use": "Steel toe caps protect your feet from falling work." },
+        { "name": "Ear defenders", "use": "For noisy machines." },
+        { "name": "Welding helmet and leather gloves", "use": "Only for the welding bay." }
+      ],
+      "practicals": []
+    },
+    {
+      "id": "waste", "name": "Scrap and waste", "x": 270, "y": 430, "w": 110, "h": 50, "kind": "store",
+      "about": "Metal scrap, electronic waste and general waste are kept apart so they can be recycled.",
+      "items": [
+        { "name": "Metal scrap bin", "use": "Offcuts, swarf and used electrodes." },
+        { "name": "Electronic waste box", "use": "Broken components and old circuit boards." },
+        { "name": "Brush and dustpan", "use": "Clear swarf and dust from your bench before you leave." }
+      ],
+      "practicals": []
+    }
+  ]
+}

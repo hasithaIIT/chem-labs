@@ -1,7 +1,9 @@
 import './shell/shell.css';
 import { CONFIG } from './config';
 import { CATALOGUE, UNITS, type CatalogueEntry } from './catalogue/labs';
+import { SUBJECTS, TECH, areasFor, subjectById, type SubjectId, type TechEntry } from './catalogue/technology';
 import { LAB_LOADERS } from './labs/registry';
+import { ROOM_LOADERS } from './rooms/registry';
 import { canOpen, clearDemo, getEntitlements, subscribe, type Customer, type Entitlements } from './services/entitlements';
 import { bestFor, clearState, loadState, recordResult, results, saveState } from './services/progress';
 import { flushOutbox, queued, sendFeedback, type FeedbackKind } from './services/feedback';
@@ -9,11 +11,13 @@ import { online } from './services/api';
 import { loadSettings } from './services/settings';
 import type { LabResult, LabRuntime } from './engine/types';
 
-const APP_VERSION = '0.1.2';
+const APP_VERSION = '0.1.3';
 const app = document.getElementById('app')!;
 const labHost = document.getElementById('labHost')!;
 let ent: Entitlements = { active: false, plan: null, expiresAt: null };
 let unit = 'All';
+let techSubject: SubjectId = 'et';
+let techArea = 'All';
 let running: LabRuntime | null = null;
 
 const esc = (t: unknown) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
@@ -21,7 +25,7 @@ function toast(msg: string) { const t = document.getElementById('shToast')!; t.t
 
 function header(active: string) {
   const link = (h: string, label: string) => `<a href="#${h}" ${active === h ? 'aria-current="page"' : ''}>${label}</a>`;
-  return `<header class="sh-top"><div><h1>${CONFIG.appName}</h1><p>Advanced Level Chemistry practicals · 45 virtual labs</p></div><nav class="sh-nav" aria-label="Main">${link('labs', 'Labs')}${CONFIG.subscriptionsEnabled ? link('subscribe', ent.active ? 'My plan' : 'Subscribe') : ''}${link('improve', 'Suggest a change')}</nav></header>`;
+  return `<header class="sh-top"><div><h1>${CONFIG.appName}</h1><p>Advanced Level practicals · Chemistry and Technology</p></div><nav class="sh-nav" aria-label="Main">${link('labs', 'Chemistry')}${link('tech', 'Technology')}${CONFIG.subscriptionsEnabled ? link('subscribe', ent.active ? 'My plan' : 'Subscribe') : ''}${link('improve', 'Suggest a change')}</nav></header>`;
 }
 
 function tagsFor(e: CatalogueEntry, best: LabResult | undefined) {
@@ -49,6 +53,37 @@ async function catalogueScreen() {
   </main>`;
 }
 
+/** Technology section: a tab per subject, the subject's lab room, and its practicals. */
+function techScreen(id: string) {
+  if (subjectById(id) && id !== techSubject) { techSubject = id as SubjectId; techArea = 'All'; }
+  const s = subjectById(techSubject)!;
+  const all = TECH.filter((e) => e.subject === s.id);
+  const ready = all.filter((e) => e.status === 'ready');
+  const coming = all.filter((e) => e.status !== 'ready' && (techArea === 'All' || e.area === techArea));
+  const card = (e: TechEntry) => `<button type="button" class="sh-card${e.status === 'ready' ? ' ready' : ''}" data-tech="${e.id}"><span class="n">${e.number}</span><span class="t">${esc(e.title)}</span><span class="u">Practical ${e.number} · ${esc(e.area)}</span><span class="tags">${e.status === 'ready' ? '<span class="tag play">Play</span>' : '<span class="tag soon">Coming soon</span>'}</span></button>`;
+  app.innerHTML = header('tech') + `<main class="sh-main">
+    <div class="sh-tabs" role="tablist" aria-label="Technology subjects">${SUBJECTS.map((x) => `<a role="tab" href="#tech-${x.id}" aria-selected="${x.id === s.id}">${esc(x.name)} <span class="sh-count">${TECH.filter((e) => e.subject === x.id).length}</span></a>`).join('')}</div>
+    <section class="sh-room">
+      <div><h2>${esc(s.roomName)}</h2><p class="sh-note">${esc(s.blurb)} Walk in and see where every machine and tool is kept, and which practicals use each area.</p></div>
+      <button type="button" class="sh-btn go" data-room="${s.room}">Walk into the ${s.id === 'et' ? 'workshop' : 'lab'}</button>
+    </section>
+    ${ready.length ? `<h2 class="sh-section">Ready to play <span class="sh-count">${ready.length}</span></h2><div class="sh-grid">${ready.map(card).join('')}</div>` : ''}
+    <h2 class="sh-section">Coming soon <span class="sh-count">${all.length - ready.length}</span></h2>
+    <div class="sh-filters" role="group" aria-label="Filter by area">${['All', ...areasFor(s.id)].map((a) => `<button type="button" data-area="${esc(a)}" aria-pressed="${a === techArea}">${esc(a)}</button>`).join('')}</div>
+    <div class="sh-grid">${coming.map(card).join('')}</div>
+    <p class="sh-note">This practical list is being checked against the National Institute of Education practical manuals, so titles and numbers may change.</p>
+  </main>`;
+}
+
+async function openRoom(id: string): Promise<void> {
+  const loader = ROOM_LOADERS[id];
+  if (!loader) return route('tech');
+  app.innerHTML = '<main class="sh-main"><p class="sh-note">Opening the room…</p></main>';
+  const { data, mount } = await loader();
+  app.innerHTML = '';
+  running = mount(labHost, data, { exit: () => { location.hash = 'tech-' + data.subject; } });
+}
+
 function subscribeScreen() {
   const plans = CONFIG.plans.map((p) => `<div class="sh-plan"><span class="p">${esc(p.name)}</span><span>${p.price ? esc(p.price) : 'Price set at launch'}</span><span class="sh-note">${esc(p.note)}</span><button class="sh-btn go" type="button" data-plan="${p.id}">${ent.active ? 'Switch to this plan' : 'Subscribe'}</button></div>`).join('');
   app.innerHTML = header('subscribe') + `<main class="sh-main"><section class="sh-panel">
@@ -63,7 +98,9 @@ function subscribeScreen() {
 
 async function improveScreen(sent: '' | 'sent' | 'queued' = '') {
   const waiting = await queued();
-  const labOpts = CATALOGUE.map((e) => `<option value="${e.id}">${e.number}. ${esc(e.title.length > 60 ? e.title.slice(0, 57) + '…' : e.title)}</option>`).join('');
+  const short = (t: string) => esc(t.length > 60 ? t.slice(0, 57) + '…' : t);
+  const labOpts = `<optgroup label="Chemistry">${CATALOGUE.map((e) => `<option value="${e.id}">${e.number}. ${short(e.title)}</option>`).join('')}</optgroup>`
+    + SUBJECTS.map((s) => `<optgroup label="${esc(s.name)}"><option value="room-${s.room}">${esc(s.roomName)}</option>${TECH.filter((e) => e.subject === s.id).map((e) => `<option value="${e.id}">${e.number}. ${short(e.title)}</option>`).join('')}</optgroup>`).join('');
   app.innerHTML = header('improve') + `<main class="sh-main"><section class="sh-panel">
     <h2>Suggest a change</h2>
     <p>Found a mistake, want a lab to work differently, or need a new feature? Tell us here. Suggestions are reviewed every week, and the ones we take on go into the next update.</p>
@@ -123,6 +160,8 @@ async function route(h: string = location.hash.slice(1) || 'labs'): Promise<void
   closeLab();
   window.scrollTo(0, 0);
   if (h.startsWith('lab-')) return openLab(h.slice(4));
+  if (h.startsWith('room-')) return openRoom(h.slice(5));
+  if (h === 'tech' || h.startsWith('tech-')) return techScreen(h.slice(5));
   if (h === 'subscribe') { if (!CONFIG.subscriptionsEnabled) { location.hash = 'labs'; return; } return subscribeScreen(); }
   if (h === 'improve') return improveScreen();
   return catalogueScreen();
@@ -134,6 +173,16 @@ app.addEventListener('click', async (ev) => {
   if (card) { location.hash = 'lab-' + card.dataset.lab; return; }
   const u = t.closest<HTMLElement>('[data-unit]');
   if (u) { unit = u.dataset.unit!; return catalogueScreen(); }
+  const room = t.closest<HTMLElement>('[data-room]');
+  if (room) { location.hash = 'room-' + room.dataset.room; return; }
+  const area = t.closest<HTMLElement>('[data-area]');
+  if (area) { techArea = area.dataset.area!; return techScreen(techSubject); }
+  const tech = t.closest<HTMLElement>('[data-tech]');
+  if (tech) {
+    const e = TECH.find((x) => x.id === tech.dataset.tech)!;
+    toast(`Practical ${e.number} is coming soon. You can already walk into the ${subjectById(e.subject)!.roomName} and look around.`);
+    return;
+  }
   const plan = t.closest<HTMLElement>('[data-plan]');
   if (plan) {
     if (online()) { payForm(plan.dataset.plan!); return; }

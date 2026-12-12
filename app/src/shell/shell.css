@@ -47,3 +47,13 @@ button,input,select,textarea{font:inherit}
 .sh-count{font-size:.8rem;background:#E2EAED;color:#24363F;border-radius:999px;padding:2px 9px}
 .sh-card.ready{border-color:#0E7C74;box-shadow:0 0 0 2px rgba(14,124,116,.15)}
 .tag.play{background:#0E7C74;color:#fff}
+
+/* Technology section: subject tabs and the room card */
+.sh-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.sh-tabs a{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;min-height:44px;border-radius:12px;border:1px solid var(--sline);background:#fff;color:var(--sink);text-decoration:none;font-weight:700}
+.sh-tabs a[aria-selected=true]{background:var(--sink);color:#fff;border-color:var(--sink)}
+.sh-tabs a[aria-selected=true] .sh-count{background:#24363F;color:#fff}
+.sh-tabs a:focus-visible{outline:3px solid #7FE0D3;outline-offset:2px}
+.sh-room{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding:16px 18px;border-radius:14px;background:#fff;border:1px solid var(--steal);box-shadow:0 0 0 2px rgba(14,124,116,.12)}
+.sh-room h2{margin:0 0 4px;font:600 22px/1.15 Fredoka,Nunito,sans-serif}
+.sh-room > div{flex:1 1 320px}

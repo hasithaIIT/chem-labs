@@ -45,3 +45,15 @@ A runtime exports `mount(root, data, ctx)` and returns `{ unmount }`. The shell 
 - Procedures, readings and expected observations follow the NIE handbook and standard practice. Anything taken from elsewhere is noted in the lab's README.
 - Every step has a `why`. Every mistake the runtime detects has a short title and a why.
 - Readings are typed by the student at eye level. Nothing that a student would measure is shown as a number before they read it.
+
+## Technology rooms
+
+The Technology section has one room per subject: `app/src/rooms/et-workshop.json` and `app/src/rooms/bst-lab.json`, played by `app/src/rooms/explorer.ts`. Practical lists live in `app/src/catalogue/technology.ts`.
+
+| Field | Meaning |
+|---|---|
+| `id`, `subject` | `et` or `bst`. The room opens at `#room-et` or `#room-bst`. |
+| `title`, `intro`, `start` | Shown at the top of the room; `start` is the area the student begins in (the entrance). |
+| `zones` | Areas on the 400 × 500 map: `id`, `name`, position and size, `kind` (`work`, `store`, `safety`, `outdoor`), `about`, `items` (each with a full `name` and a one-line `use`), and `practicals` (numbers in that subject that use the area). |
+
+`app/src/rooms/rooms.test.ts` checks that areas stay inside the map and do not overlap, that every practical is placed in at least one area, and that names are written in full. When a Technology practical becomes playable, its runtime should draw on its room's map and equipment rather than define a new room.

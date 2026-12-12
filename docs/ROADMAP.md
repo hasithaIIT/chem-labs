@@ -25,7 +25,17 @@ This file is the running record of what is built and what is next. Update it in 
 - GitHub Pages workflow for the web app; Heroku setup (Procfile, Java 21, Postgres via buildpack) and deploy workflow for the backend.
 - Native Android and iOS projects (Capacitor 6) with icons and splash screens; Android workflow for test APKs and signed Play Store bundles. See `docs/DEPLOY.md`.
 
+## Done in 0.1.3
+
+- Technology section, alongside Chemistry: a tab for each subject, Engineering Technology and Bio Systems Technology, with its own practical list and area filter.
+- Two separate lab rooms you can walk around: the Engineering Technology workshop (12 areas) and the Bio Systems Technology lab with its field area (13 areas). Each area lists its equipment in full names, what each item is for, and which practicals use it (`app/src/rooms`).
+- Suggestion form and backend accept Technology practical and room ids (`et01`, `bst12`, `room-et`).
+- Data tests for the rooms: areas inside the map without overlaps, every practical placed in an area, no abbreviations (`npm test`).
+
 ## Next
+
+- Technology: check both practical lists against the National Institute of Education Grade 12 and Grade 13 Practical Activity Manuals and fix titles and numbers. Engineering Technology is the less certain of the two.
+- Technology: build the first playable practicals on the room maps. Suggested start: Engineering Technology 3 and 5 (transistor terminals, half-wave rectification), Bio Systems Technology 3 (soil pH and electrical conductivity).
 
 - Split the Practical 19 runtime further: move balance, pipette, burette and reading views into toolkit components that other labs mount.
 - Build Practicals 3 and 4 (free labs) on those components.
@@ -81,3 +91,57 @@ This file is the running record of what is built and what is next. Update it in 
 | 43 | Preparation of biodiesel | 3 | To build |  |
 | 44 | Determination of the percentage of acetic acid in vinegar | 1 | To build |  |
 | 45 | Determination of dissolved oxygen level in water by the Winkler method | 1 | To build |  |
+
+## Technology section (provisional lists)
+
+Numbers are this app's own until checked against the National Institute of Education manuals. Bio Systems Technology follows the practical activities in the National Institute of Education syllabus. Engineering Technology is drawn from practicals in common use.
+
+### Engineering Technology (room: workshop)
+
+| # | Practical | Area | Status |
+|---|---|---|---|
+| 1 | Testing the bulking of a sand sample | Civil technology | To build |
+| 2 | Finding the silt percentage of a sand sample | Civil technology | To build |
+| 3 | Finding the terminals of a transistor | Electrical and electronic technology | To build |
+| 4 | Building a bell switch circuit | Electrical and electronic technology | To build |
+| 5 | Checking half-wave rectification with an oscilloscope | Electrical and electronic technology | To build |
+| 6 | Wiring a domestic lighting and socket circuit | Electrical and electronic technology | To build |
+| 7 | Soldering and desoldering electronic components | Electrical and electronic technology | To build |
+| 8 | Turning a workpiece on the centre lathe | Mechanical and production technology | To build |
+| 9 | Mechanical fitting: marking out, filing and sawing | Mechanical and production technology | To build |
+| 10 | Joining steel plates by arc welding | Mechanical and production technology | To build |
+| 11 | Joining steel plates by gas welding | Mechanical and production technology | To build |
+| 12 | Making a sheet metal tray | Mechanical and production technology | To build |
+| 13 | Bending a polyvinyl chloride pipe | Mechanical and production technology | To build |
+| 14 | Operating pneumatic actuators and cylinders | Mechanical and production technology | To build |
+
+### Bio Systems Technology (room: lab and field area)
+
+| # | Practical | Area | Status |
+|---|---|---|---|
+| 1 | Finding soil texture, structure, colour and consistency | Soil | To build |
+| 2 | Measuring bulk density, true density and porosity of soil | Soil | To build |
+| 3 | Measuring soil pH and electrical conductivity | Soil | To build |
+| 4 | Identifying soil macro-organisms | Soil | To build |
+| 5 | Chain, compass and plane table surveying | Surveying and levelling | To build |
+| 6 | Levelling by the height of instrument method and drawing contours | Surveying and levelling | To build |
+| 7 | Finding a location with a hand-held Global Positioning System receiver | Surveying and levelling | To build |
+| 8 | Building a model rainwater harvesting structure | Water | To build |
+| 9 | Testing the physical, chemical and biological quality of water | Water | To build |
+| 10 | Propagating plants by layering, budding and grafting | Plant production | To build |
+| 11 | Micro-propagation of plants | Plant production | To build |
+| 12 | Preparing and sterilising nursery media | Plant production | To build |
+| 13 | Building an incubator from local materials | Animal and aquatic production | To build |
+| 14 | Preparing larval feed and maintaining a fish tank | Animal and aquatic production | To build |
+| 15 | Preserving food by different methods | Food science | To build |
+| 16 | Sensory evaluation of a food product | Food science | To build |
+| 17 | Finding the maturity index of a crop and reducing post-harvest loss | Food science | To build |
+| 18 | Building a circulating hydroponic system | Controlled environment agriculture | To build |
+| 19 | Installing and maintaining a centrifugal pump | Farm machinery and irrigation | To build |
+| 20 | Assembling and calibrating a knapsack sprayer | Farm machinery and irrigation | To build |
+| 21 | Installing a drip or simple sprinkler irrigation system | Farm machinery and irrigation | To build |
+| 22 | Finding the moisture content of air-dried timber | Timber | To build |
+| 23 | Extracting virgin coconut oil | Plantation crops | To build |
+| 24 | Measuring voltage, current and resistance on a breadboard circuit | Electronics and automation | To build |
+| 25 | Building an automated system with an Arduino board | Electronics and automation | To build |
+| 26 | Finding the composition of solid waste and producing biogas | Environment | To build |

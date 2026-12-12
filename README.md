@@ -1,6 +1,6 @@
 # Chem Lab
 
-Virtual chemistry lab for the Sri Lankan GCE A/L practicals: all 45 practicals in the NIE handbook, played like a real lab session, with free labs and a subscription for the rest.
+Virtual lab for the Sri Lankan GCE A/L practicals: all 45 chemistry practicals in the NIE handbook, played like a real lab session, with free labs and a subscription for the rest. A Technology section adds separate rooms for Engineering Technology and Bio Systems Technology.
 
 ```
 app/       Web app (Vite + TypeScript). Same build runs in the browser, on PC, and inside Capacitor for iOS and Android.
@@ -44,4 +44,4 @@ Off in v1 (every lab free). One switch turns them on at rollout: `CHEMLAB_SUBSCR
 
 ## Status
 
-Version 0.1.0. Practical 19 is fully playable. The other 44 are listed and tracked in `docs/ROADMAP.md`.
+Version 0.1.3. Chemistry Practical 19 is fully playable; the other 44 are listed and tracked in `docs/ROADMAP.md`. In the Technology section, the Engineering Technology workshop and the Bio Systems Technology lab can be explored area by area; their practicals are listed and tracked in the same file.

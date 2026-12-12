@@ -22,7 +22,8 @@ import org.springframework.web.bind.annotation.*;
 @RestController
 @RequestMapping("/api")
 public class ApiController {
-    private static final String LAB_ID = "p(0[1-9]|[1-3][0-9]|4[0-5])";
+    /** Chemistry practicals p01 to p45; Technology practicals et01, bst01 and so on; Technology rooms room-et and room-bst. */
+    private static final String LAB_ID = "p(0[1-9]|[1-3][0-9]|4[0-5])|(et|bst)(0[1-9]|[1-9][0-9])|room-(et|bst)";
 
     public record ResultIn(@NotBlank @Pattern(regexp = LAB_ID) String labId, @Pattern(regexp = "practice|exam") String mode,
                            @Min(0) @Max(100) int calcScore, @Min(1) @Max(100) int calcOutOf,

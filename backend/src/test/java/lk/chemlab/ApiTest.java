@@ -106,4 +106,16 @@ class ApiTest {
         mvc.perform(post("/api/results").header("X-Device-Id", "device-eeee-0005").contentType(MediaType.APPLICATION_JSON)
                 .content("{\"labId\":\"p99\",\"calcScore\":5,\"calcOutOf\":5}")).andExpect(status().isBadRequest());
     }
+
+    @Test
+    void technologyLabIdsAreAccepted() throws Exception {
+        for (String lab : new String[] { "et03", "bst12", "room-et" }) {
+            mvc.perform(post("/api/feedback").header("X-Device-Id", "device-ffff-0006-" + lab).contentType(MediaType.APPLICATION_JSON)
+                    .content("{\"kind\":\"content\",\"labId\":\"" + lab + "\",\"title\":\"Check this lab\",\"details\":\"The equipment list needs a vernier calliper\"}"))
+               .andExpect(status().isCreated());
+        }
+        mvc.perform(post("/api/feedback").header("X-Device-Id", "device-ffff-0007").contentType(MediaType.APPLICATION_JSON)
+                .content("{\"kind\":\"content\",\"labId\":\"room-zz\",\"title\":\"Check this lab\",\"details\":\"Unknown room should be refused\"}"))
+           .andExpect(status().isBadRequest());
+    }
 }
