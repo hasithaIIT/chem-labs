@@ -3,6 +3,13 @@
  * status: 'ready' labs have a data pack and runtime; the rest show as coming soon.
  * Which labs are free is set in config.ts, not here.
  */
+import type { Reference } from '../toolkit/briefing';
+
+/** Documents the chemistry list is drawn from, shown as links under the list. */
+export const CHEM_SOURCES: Reference[] = [
+  { title: 'G.C.E. (A/L) Chemistry Practical Handbook (2018)', publisher: 'National Institute of Education, Sri Lanka', url: 'https://aceacademy.lk/papers/content/files/2022/02/Chemistry-Resource-Book---Chemistry-Practical-Handbook---English-Medium-.pdf', note: 'All 45 practicals and their titles come from this handbook. Copy hosted by Ace Academy; the publisher\'s site is nie.lk.' },
+];
+
 export interface CatalogueEntry { id: string; number: number; title: string; unit: string; phase: 1 | 2 | 3; status: 'ready' | 'coming' }
 
 const U = {

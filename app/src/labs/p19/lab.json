@@ -1,727 +1,785 @@
 {
- "id": "p19",
- "number": 19,
- "unit": "s, p and d block elements",
- "version": 1,
- "title": "Determination of the concentration of a ferrous ion solution using acidified potassium permanganate",
- "shortTitle": "Fe²⁺ by acidified KMnO₄ titration",
- "aim": "Practise a self-indicator titration: make up an Fe²⁺ solution in a volumetric flask and find its concentration by redox titration.",
- "runtime": "titration-redox-v1",
- "constants": {
-  "molarMassMohr": 392.14,
-  "cKMnO4": 0.02,
-  "pipetteVolume": 25.0,
-  "flaskVolume": 250.0,
-  "weighingBottleMass": 14.2318,
-  "targetSaltMin": 9.5,
-  "targetSaltMax": 10.1,
-  "concordance": 0.1
- },
- "colours": {
-  "kmno4": "#5E1690",
-  "fe": "#E4EEC9",
-  "feY": "#F2E3A0",
-  "pinkLo": "#F6CFE2",
-  "pinkHi": "#C92F7E",
-  "brown": "#9A7350",
-  "clear": "#E2EEF3"
- },
- "zones": [
-  {
-   "id": "hood",
-   "name": "Fume hood",
-   "x": 20,
-   "y": 20,
-   "w": 230,
-   "h": 80,
-   "lock": "Not needed today. This titration gives off no toxic fumes."
-  },
-  {
-   "id": "chem",
-   "name": "Chemical store",
-   "x": 260,
-   "y": 20,
-   "w": 120,
-   "h": 150
-  },
-  {
-   "id": "bal",
-   "name": "Balance room",
-   "x": 20,
-   "y": 110,
-   "w": 100,
-   "h": 110
-  },
-  {
-   "id": "bench",
-   "name": "My bench",
-   "x": 130,
-   "y": 110,
-   "w": 120,
-   "h": 220
-  },
-  {
-   "id": "glass",
-   "name": "Glassware store",
-   "x": 260,
-   "y": 180,
-   "w": 120,
-   "h": 120
-  },
-  {
-   "id": "instr",
-   "name": "Instrument bay",
-   "x": 20,
-   "y": 230,
-   "w": 100,
-   "h": 100,
-   "lock": "Not needed for Practical 19. KMnO₄ is its own indicator."
-  },
-  {
-   "id": "wash",
-   "name": "Wash and dry",
-   "x": 260,
-   "y": 310,
-   "w": 120,
-   "h": 110
-  },
-  {
-   "id": "safety",
-   "name": "Safety station",
-   "x": 20,
-   "y": 340,
-   "w": 100,
-   "h": 140
-  },
-  {
-   "id": "demo",
-   "name": "Demo bench",
-   "x": 130,
-   "y": 340,
-   "w": 120,
-   "h": 80,
-   "lock": "Teacher demonstrations only. Nothing to collect here today."
-  },
-  {
-   "id": "entry",
-   "name": "Entrance · Safety clothing",
-   "x": 130,
-   "y": 430,
-   "w": 120,
-   "h": 50
-  },
-  {
-   "id": "waste",
-   "name": "Waste",
-   "x": 260,
-   "y": 430,
-   "w": 120,
-   "h": 50
-  }
- ],
- "glassware": [
-  {
-   "id": "burette",
-   "name": "Burette 50 cm³",
-   "short": "Burette",
-   "needed": true
-  },
-  {
-   "id": "funnel",
-   "name": "Small funnel",
-   "short": "Funnel",
-   "needed": true
-  },
-  {
-   "id": "pipette",
-   "name": "Pipette 25 cm³ + filler",
-   "short": "Pipette",
-   "needed": true
-  },
-  {
-   "id": "vflask",
-   "name": "Volumetric flask 250 cm³",
-   "short": "Volumetric flask",
-   "needed": true
-  },
-  {
-   "id": "beakerA",
-   "name": "Beaker A (dissolving)",
-   "short": "Beaker A",
-   "needed": true
-  },
-  {
-   "id": "beakerB",
-   "name": "Beaker B (Fe²⁺ to pipette)",
-   "short": "Beaker B",
-   "needed": true
-  },
-  {
-   "id": "wbeaker",
-   "name": "Waste beaker",
-   "short": "Waste beaker",
-   "needed": true
-  },
-  {
-   "id": "conical",
-   "name": "Conical flask 250 cm³",
-   "short": "Conical flask",
-   "needed": true
-  },
-  {
-   "id": "mcyl",
-   "name": "Measuring cylinder 50 cm³",
-   "short": "Measuring cylinder",
-   "needed": true
-  },
-  {
-   "id": "rod",
-   "name": "Glass rod",
-   "short": "Glass rod",
-   "needed": true
-  },
-  {
-   "id": "dropper",
-   "name": "Dropper",
-   "short": "Dropper",
-   "needed": true
-  },
-  {
-   "id": "wbottle",
-   "name": "Weighing bottle",
-   "short": "Weighing bottle",
-   "needed": true
-  },
-  {
-   "id": "spatula",
-   "name": "Spatula",
-   "short": "Spatula",
-   "needed": true
-  },
-  {
-   "id": "washb",
-   "name": "Wash bottle (distilled water)",
-   "short": "Wash bottle",
-   "needed": true
-  },
-  {
-   "id": "tile",
-   "name": "White tile",
-   "short": "White tile",
-   "needed": true
-  },
-  {
-   "id": "clamp",
-   "name": "Clamp stand",
-   "short": "Clamp stand",
-   "needed": true
-  },
-  {
-   "id": "ttube",
-   "name": "Test tubes",
-   "short": "Test tubes",
-   "needed": false
-  },
-  {
-   "id": "sepf",
-   "name": "Separating funnel",
-   "short": "Separating funnel",
-   "needed": false
-  },
-  {
-   "id": "cruc",
-   "name": "Crucible",
-   "short": "Crucible",
-   "needed": false
-  }
- ],
- "chemicals": [
-  {
-   "id": "kmno4",
-   "name": "KMnO₄ 0.0200 mol dm⁻³",
-   "short": "Potassium manganate(VII)",
-   "colour": "#5E1690",
-   "needed": true,
-   "amberBottle": true,
-   "label": "KMnO₄"
-  },
-  {
-   "id": "h2so4",
-   "name": "Dilute H₂SO₄ 1 mol dm⁻³",
-   "short": "Dilute sulfuric acid",
-   "colour": "#E2EEF3",
-   "needed": true,
-   "label": "H₂SO₄"
-  },
-  {
-   "id": "mohr",
-   "name": "Mohr’s salt (NH₄)₂Fe(SO₄)₂·6H₂O",
-   "short": "Ammonium iron(II) sulfate",
-   "colour": "#CFE3B8",
-   "needed": true,
-   "solid": true,
-   "label": "Mohr’s salt"
-  },
-  {
-   "id": "cuso4",
-   "name": "CuSO₄ solution",
-   "short": "Copper(II) sulfate",
-   "colour": "#3E8FD8",
-   "needed": false,
-   "label": "CuSO₄"
-  },
-  {
-   "id": "k2cr2o7",
-   "name": "K₂Cr₂O₇ solution",
-   "short": "Potassium dichromate",
-   "colour": "#E8781C",
-   "needed": false,
-   "label": "K₂Cr₂O₇"
-  },
-  {
-   "id": "fecl3",
-   "name": "FeCl₃ solution",
-   "short": "Iron(III) chloride",
-   "colour": "#C9902A",
-   "needed": false,
-   "label": "FeCl₃"
-  },
-  {
-   "id": "naoh",
-   "name": "NaOH solution",
-   "short": "Sodium hydroxide",
-   "colour": "#E2EEF3",
-   "needed": false,
-   "label": "NaOH"
-  }
- ],
- "washable": [
-  "burette",
-  "funnel",
-  "pipette",
-  "vflask",
-  "beakerA",
-  "beakerB",
-  "wbeaker",
-  "conical",
-  "mcyl",
-  "rod",
-  "dropper",
-  "wbottle"
- ],
- "steps": [
-  {
-   "phase": "Get ready",
-   "title": "Put on your lab coat, goggles and gloves",
-   "zone": "entry",
-   "done": {
-    "all": [
-     {
-      "path": "ppe.coat",
-      "op": "truthy"
-     },
-     {
-      "path": "ppe.goggles",
-      "op": "truthy"
-     },
-     {
-      "path": "ppe.gloves",
-      "op": "truthy"
-     }
-    ]
-   },
-   "why": "KMnO₄ stains and oxidises skin, and sulfuric acid is corrosive. Goggles protect your eyes from splashes when you pour and swirl."
-  },
-  {
-   "phase": "Get ready",
-   "title": "Collect the glassware",
-   "zone": "glass",
-   "done": {
-    "fn": "allNeededGlass"
-   },
-   "why": "Having everything at your bench first means you never leave a solution half-made or a burette open while you fetch something."
-  },
-  {
-   "phase": "Get ready",
-   "title": "Collect the chemicals",
-   "zone": "chem",
-   "done": {
-    "all": [
-     {
-      "path": "inv.kmno4",
-      "op": "truthy"
-     },
-     {
-      "path": "inv.h2so4",
-      "op": "truthy"
-     },
-     {
-      "path": "inv.mohr",
-      "op": "truthy"
-     }
-    ]
-   },
-   "why": "KMnO₄ of known concentration is the titrant. Mohr’s salt is a stable source of Fe²⁺ that resists air oxidation. Dilute H₂SO₄ supplies the H⁺ the reaction needs."
-  },
-  {
-   "phase": "Get ready",
-   "title": "Wash the glassware and dry the weighing bottle",
-   "zone": "wash",
-   "done": {
-    "fn": "allWashed"
-   },
-   "why": "Grease makes drops cling so volumes come out wrong, and residue can react with KMnO₄. The weighing bottle must also be dry, or you weigh water as well as salt."
-  },
-  {
-   "phase": "Make the Fe²⁺ solution",
-   "title": "Zero the balance with the doors closed",
-   "zone": "bal",
-   "done": {
-    "path": "bal.zeroed",
-    "op": "truthy"
-   },
-   "why": "Air currents push on the pan. Zeroing with the doors closed and the pan empty makes every later reading start from a true zero."
-  },
-  {
-   "phase": "Make the Fe²⁺ solution",
-   "title": "Weigh the bottle with about 9.8 g of salt",
-   "zone": "bal",
-   "done": {
-    "path": "bal.m1",
-    "op": "notNull"
-   },
-   "why": "9.80 g of Mohr’s salt in 250 cm³ gives about 0.100 mol dm⁻³ (392.14 g mol⁻¹ × 0.100 × 0.250). You record the full bottle first."
-  },
-  {
-   "phase": "Make the Fe²⁺ solution",
-   "title": "Tip the salt into beaker A",
-   "zone": "bench",
-   "done": {
-    "path": "bA.salt",
-    "op": "gt",
-    "value": 0
-   },
-   "why": "Tip, don’t scrape. A few crystals always stay behind, which is exactly why you weigh by difference."
-  },
-  {
-   "phase": "Make the Fe²⁺ solution",
-   "title": "Reweigh the empty bottle",
-   "zone": "bal",
-   "done": {
-    "path": "bal.m2",
-    "op": "notNull"
-   },
-   "why": "Mass of salt used = full bottle − empty bottle. Any crystals left in the bottle are subtracted automatically."
-  },
-  {
-   "phase": "Make the Fe²⁺ solution",
-   "title": "Measure about 40 cm³ of dilute H₂SO₄ in the cylinder",
-   "zone": "bench",
-   "done": {
-    "path": "f.acid40",
-    "op": "truthy"
-   },
-   "why": "A measuring cylinder is accurate enough for a reagent you only need roughly. The acid stops Fe²⁺ hydrolysing and slows its oxidation by air."
-  },
-  {
-   "phase": "Make the Fe²⁺ solution",
-   "title": "Dissolve it, stirring with a glass rod",
-   "zone": "bench",
-   "done": {
-    "path": "bA.diss",
-    "op": "gte",
-    "value": 1
-   },
-   "why": "Undissolved crystals that reach the flask dissolve slowly, and any left in the beaker are lost. Stir until the solution is clear."
-  },
-  {
-   "phase": "Make the Fe²⁺ solution",
-   "title": "Pour down the glass rod through the funnel",
-   "zone": "bench",
-   "done": {
-    "path": "vf.transferred",
-    "op": "truthy"
-   },
-   "why": "The rod guides the liquid into the funnel so nothing runs down the outside of the beaker and is lost."
-  },
-  {
-   "phase": "Make the Fe²⁺ solution",
-   "title": "Rinse beaker, rod and funnel into the flask",
-   "zone": "bench",
-   "done": {
-    "all": [
-     {
-      "path": "vf.rinses",
-      "op": "gte",
-      "value": 3
-     },
-     {
-      "path": "vf.funnelRinsed",
-      "op": "truthy"
-     }
-    ]
-   },
-   "why": "Solution clings to the glass. Three small rinses carry almost all of it into the flask."
-  },
-  {
-   "phase": "Make the Fe²⁺ solution",
-   "title": "Remove the funnel and fill to just below the mark",
-   "zone": "bench",
-   "done": {
-    "path": "vf.vol",
-    "op": "gte",
-    "value": 247
-   },
-   "why": "Liquid left in the funnel stem would drip in later. Stop about 1 cm below the mark so the last part can go in drop by drop."
-  },
-  {
-   "phase": "Make the Fe²⁺ solution",
-   "title": "Make up to the mark with a dropper at eye level",
-   "zone": "bench",
-   "done": {
-    "path": "vf.madeUp",
-    "op": "truthy"
-   },
-   "why": "The mark defines 250.00 cm³ only when the bottom of the meniscus sits on it with your eye level. Overshooting cannot be undone."
-  },
-  {
-   "phase": "Make the Fe²⁺ solution",
-   "title": "Stopper and invert ten times",
-   "zone": "bench",
-   "done": {
-    "path": "vf.mixed",
-    "op": "gte",
-    "value": 10
-   },
-   "why": "The solution is denser at the bottom until it is mixed. Unmixed solution gives a different amount of Fe²⁺ in every pipette."
-  },
-  {
-   "phase": "Burette",
-   "title": "Rinse the burette twice with KMnO₄",
-   "zone": "bench",
-   "done": {
-    "path": "bu.rinses",
-    "op": "gte",
-    "value": 2
-   },
-   "why": "Water left inside would dilute the KMnO₄, so you would need more of it and the titre would come out too big. Turn the burette so the rinse wets every part of the wall."
-  },
-  {
-   "phase": "Burette",
-   "title": "Fill above zero and remove the funnel",
-   "zone": "bench",
-   "done": {
-    "all": [
-     {
-      "path": "bu.filled",
-      "op": "truthy"
-     },
-     {
-      "not": {
-       "path": "funnelAt",
-       "op": "eq",
-       "value": "burette"
+  "id": "p19",
+  "number": 19,
+  "unit": "s, p and d block elements",
+  "version": 1,
+  "title": "Determination of the concentration of a ferrous ion solution using acidified potassium permanganate",
+  "shortTitle": "Fe²⁺ by acidified KMnO₄ titration",
+  "aim": "Practise a self-indicator titration: make up an Fe²⁺ solution in a volumetric flask and find its concentration by redox titration.",
+  "briefing": {
+    "pages": [
+      {
+        "heading": "Why we do it",
+        "title": "Finding how much iron(II) a solution holds",
+        "paras": [
+          "Iron(II) compounds are used in iron tablets, in water treatment and in industry, and chemists often need to know exactly how much iron(II) a solution contains. A titration measures it accurately using only glassware and a solution of known concentration.",
+          "This practical also builds the core skills of volumetric analysis: weighing by difference, making a standard solution, and using a pipette and a burette accurately. You will use them again in many other practicals."
+        ]
+      },
+      {
+        "heading": "How it works",
+        "title": "Potassium permanganate is its own indicator",
+        "figure": "titration-end-point",
+        "paras": [
+          "Acidified potassium permanganate is a strong oxidising agent. Each MnO₄⁻ ion takes five electrons, turning five Fe²⁺ ions into Fe³⁺: MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O.",
+          "While any Fe²⁺ is left in the flask, each drop of purple permanganate loses its colour at once. One drop after the last Fe²⁺ has reacted leaves the solution pale pink. That first permanent pale pink is the end point, so no other indicator is needed.",
+          "Dilute sulphuric acid supplies the H⁺ ions. Without enough acid a brown solid forms instead, and the result is wrong."
+        ]
+      },
+      {
+        "heading": "How you will do it",
+        "title": "The method, step by step",
+        "paras": [
+          "You will follow this method in the lab. Each step is also listed beside the bench as you work."
+        ],
+        "points": [
+          "Weigh about 9.8 g of Mohr's salt (ammonium iron(II) sulphate) by difference on the analytical balance.",
+          "Dissolve it in dilute sulphuric acid and make it up to exactly 250.0 cm³ in a volumetric flask.",
+          "Rinse the burette with the 0.0200 mol dm⁻³ potassium permanganate solution, then fill it.",
+          "Pipette 25.00 cm³ of the iron(II) solution into a conical flask and add about 10 cm³ of dilute sulphuric acid.",
+          "Titrate to the first permanent pale pink: one rough run, then accurate runs until two titres agree within 0.10 cm³.",
+          "Calculate: moles of MnO₄⁻ = concentration × volume; moles of Fe²⁺ = 5 × moles of MnO₄⁻; concentration of Fe²⁺ = moles of Fe²⁺ ÷ 0.02500 dm³."
+        ]
+      },
+      {
+        "heading": "What you will come out with",
+        "title": "Your results and your skills",
+        "paras": [
+          "By the end of the practical you will have:"
+        ],
+        "points": [
+          "Two concordant titres that agree within 0.10 cm³, and their mean.",
+          "The concentration of iron(II) in your flask, to three significant figures.",
+          "A check against your weighing: with good technique the two agree within about 1 percent.",
+          "Marks for your calculation and a list of any technique mistakes, such as reading a scale above eye level or forgetting to rinse. In exam mode both are shown only at the end."
+        ]
       }
-     }
     ]
-   },
-   "why": "Drips from a funnel left in place fall in during the titration and change the reading."
   },
-  {
-   "phase": "Burette",
-   "title": "Open the tap fully to clear the jet",
-   "zone": "bench",
-   "done": {
-    "all": [
-     {
-      "path": "bu.filled",
-      "op": "truthy"
-     },
-     {
-      "not": {
-       "path": "bu.bubble",
-       "op": "truthy"
-      }
-     }
-    ]
-   },
-   "why": "A bubble in the jet that escapes mid-titration is counted as KMnO₄ delivered even though none was. A quick full flow into the waste beaker pushes it out."
+  "references": [
+    {
+      "title": "G.C.E. (A/L) Chemistry Practical Handbook (2018)",
+      "publisher": "National Institute of Education, Sri Lanka",
+      "url": "https://aceacademy.lk/papers/content/files/2022/02/Chemistry-Resource-Book---Chemistry-Practical-Handbook---English-Medium-.pdf",
+      "note": "Practical 19 follows this handbook. Copy hosted by Ace Academy; the publisher's site is nie.lk."
+    }
+  ],
+  "runtime": "titration-redox-v1",
+  "constants": {
+    "molarMassMohr": 392.14,
+    "cKMnO4": 0.02,
+    "pipetteVolume": 25.0,
+    "flaskVolume": 250.0,
+    "weighingBottleMass": 14.2318,
+    "targetSaltMin": 9.5,
+    "targetSaltMax": 10.1,
+    "concordance": 0.1
   },
-  {
-   "phase": "Burette",
-   "title": "Touch off the hanging drop",
-   "zone": "bench",
-   "done": {
-    "path": "f.touched",
-    "op": "truthy"
-   },
-   "why": "A drop hanging from the tip has already left the burette. Remove it before reading, or it ends up in your flask unmeasured."
+  "colours": {
+    "kmno4": "#5E1690",
+    "fe": "#E4EEC9",
+    "feY": "#F2E3A0",
+    "pinkLo": "#F6CFE2",
+    "pinkHi": "#C92F7E",
+    "brown": "#9A7350",
+    "clear": "#E2EEF3"
   },
-  {
-   "phase": "Burette",
-   "title": "Read the top of the meniscus at eye level",
-   "zone": "bench",
-   "done": {
-    "any": [
-     {
-      "path": "titres.length",
-      "op": "gt",
-      "value": 0
-     },
-     {
-      "path": "cur.initial",
-      "op": "notNull"
-     }
-    ]
-   },
-   "why": "KMnO₄ is too dark to see the bottom of the meniscus, so you read the top. With your eye level, the graduation rings look like flat lines and there is no parallax."
-  },
-  {
-   "phase": "Pipette",
-   "title": "Rinse beaker B and the pipette with the Fe²⁺ solution",
-   "zone": "bench",
-   "done": {
-    "all": [
-     {
-      "path": "bB.rinsed",
-      "op": "truthy"
-     },
-     {
-      "path": "pi.rinses",
-      "op": "gte",
-      "value": 2
-     }
-    ]
-   },
-   "why": "Water left in either would dilute the sample, so the titre would come out too small."
-  },
-  {
-   "phase": "Pipette",
-   "title": "Fill above the mark, wipe, adjust to the mark",
-   "zone": "bench",
-   "done": {
-    "path": "f.pipetted",
-    "op": "truthy"
-   },
-   "why": "Wiping removes drops on the outside of the stem. Touching the tip to the beaker wall removes the hanging drop so exactly 25.00 cm³ is left."
-  },
-  {
-   "phase": "Pipette",
-   "title": "Let it drain with the tip on the flask wall",
-   "zone": "bench",
-   "done": {
-    "path": "f.delivered",
-    "op": "truthy"
-   },
-   "why": "The pipette is calibrated to deliver with the last drop left in the tip. Blowing it out adds extra solution."
-  },
-  {
-   "phase": "Pipette",
-   "title": "Add about 10 cm³ dilute H₂SO₄ to the flask",
-   "zone": "bench",
-   "done": {
-    "path": "f.acidCo",
-    "op": "truthy"
-   },
-   "why": "Without acid, MnO₄⁻ is only reduced to brown MnO₂, not colourless Mn²⁺, and the 1 : 5 ratio no longer holds."
-  },
-  {
-   "phase": "Titrate",
-   "title": "Do a rough titration first",
-   "zone": "bench",
-   "done": {
-    "path": "titres.length",
-    "op": "gte",
-    "value": 1
-   },
-   "why": "A quick rough run shows roughly where the end point is, so in the accurate runs you can add quickly up to about 1 cm³ before it."
-  },
-  {
-   "phase": "Titrate",
-   "title": "Accurate run: fast, then drop by drop while swirling",
-   "zone": "bench",
-   "done": {
-    "path": "titres.length",
-    "op": "gte",
-    "value": 2
-   },
-   "why": "Swirling mixes each drop in. Near the end point one drop (about 0.05 cm³) is the difference between a good titre and an overshoot."
-  },
-  {
-   "phase": "Titrate",
-   "title": "Wash the walls down and use half drops at the end",
-   "zone": "bench",
-   "done": {
-    "path": "f.wallWash",
-    "op": "truthy"
-   },
-   "why": "Drops of KMnO₄ stuck to the flask wall have not reacted yet. Washing them down with distilled water does not change the amount of Fe²⁺, only the volume."
-  },
-  {
-   "phase": "Titrate",
-   "title": "Repeat until two accurate titres agree within 0.10 cm³",
-   "zone": "bench",
-   "done": {
-    "fn": "concordant"
-   },
-   "why": "Two accurate titres that agree closely show your technique is precise. Their mean is the value you use."
-  },
-  {
-   "phase": "Finish",
-   "title": "Do the calculation yourself",
-   "zone": "bench",
-   "done": {
-    "path": "calc.checked",
-    "op": "truthy"
-   },
-   "why": "Working through the mole calculation yourself is what the examiner marks. Each step follows from the balanced equation."
-  },
-  {
-   "phase": "Finish",
-   "title": "Clear up and dispose of waste",
-   "zone": "waste",
-   "done": {
-    "path": "f.clean",
-    "op": "truthy"
-   },
-   "why": "Solutions containing manganese and iron go in the aqueous metal waste, not down the sink, and the glassware goes back clean."
-  }
- ],
- "calculation": [
-  {
-   "label": "Mean of your concordant accurate titres",
-   "unit": "cm³",
-   "placeholder": "for example 25.05",
-   "check": "meanConcordant",
-   "tolerance": 0.006
-  },
-  {
-   "label": "Moles of MnO₄⁻ used",
-   "unit": "mol",
-   "placeholder": "for example 5.01e-4",
-   "check": "molesTitrant",
-   "tolerance": 0.01
-  },
-  {
-   "label": "Moles of Fe²⁺ in 25.00 cm³",
-   "unit": "mol",
-   "placeholder": "for example 2.50e-3",
-   "check": "molesAnalyte",
-   "tolerance": 0.01
-  },
-  {
-   "label": "Concentration of Fe²⁺ in the flask",
-   "unit": "mol dm⁻³",
-   "placeholder": "for example 0.100",
-   "check": "concentration",
-   "tolerance": 0.01
-  },
-  {
-   "label": "Concentration expected from your weighing",
-   "unit": "mol dm⁻³",
-   "placeholder": "for example 0.100",
-   "check": "expectedFromMass",
-   "tolerance": 0.01
-  }
- ]
+  "zones": [
+    {
+      "id": "hood",
+      "name": "Fume hood",
+      "x": 20,
+      "y": 20,
+      "w": 230,
+      "h": 80,
+      "lock": "Not needed today. This titration gives off no toxic fumes."
+    },
+    {
+      "id": "chem",
+      "name": "Chemical store",
+      "x": 260,
+      "y": 20,
+      "w": 120,
+      "h": 150
+    },
+    {
+      "id": "bal",
+      "name": "Balance room",
+      "x": 20,
+      "y": 110,
+      "w": 100,
+      "h": 110
+    },
+    {
+      "id": "bench",
+      "name": "My bench",
+      "x": 130,
+      "y": 110,
+      "w": 120,
+      "h": 220
+    },
+    {
+      "id": "glass",
+      "name": "Glassware store",
+      "x": 260,
+      "y": 180,
+      "w": 120,
+      "h": 120
+    },
+    {
+      "id": "instr",
+      "name": "Instrument bay",
+      "x": 20,
+      "y": 230,
+      "w": 100,
+      "h": 100,
+      "lock": "Not needed for Practical 19. KMnO₄ is its own indicator."
+    },
+    {
+      "id": "wash",
+      "name": "Wash and dry",
+      "x": 260,
+      "y": 310,
+      "w": 120,
+      "h": 110
+    },
+    {
+      "id": "safety",
+      "name": "Safety station",
+      "x": 20,
+      "y": 340,
+      "w": 100,
+      "h": 140
+    },
+    {
+      "id": "demo",
+      "name": "Demo bench",
+      "x": 130,
+      "y": 340,
+      "w": 120,
+      "h": 80,
+      "lock": "Teacher demonstrations only. Nothing to collect here today."
+    },
+    {
+      "id": "entry",
+      "name": "Entrance · Safety clothing",
+      "x": 130,
+      "y": 430,
+      "w": 120,
+      "h": 50
+    },
+    {
+      "id": "waste",
+      "name": "Waste",
+      "x": 260,
+      "y": 430,
+      "w": 120,
+      "h": 50
+    }
+  ],
+  "glassware": [
+    {
+      "id": "burette",
+      "name": "Burette 50 cm³",
+      "short": "Burette",
+      "needed": true
+    },
+    {
+      "id": "funnel",
+      "name": "Small funnel",
+      "short": "Funnel",
+      "needed": true
+    },
+    {
+      "id": "pipette",
+      "name": "Pipette 25 cm³ + filler",
+      "short": "Pipette",
+      "needed": true
+    },
+    {
+      "id": "vflask",
+      "name": "Volumetric flask 250 cm³",
+      "short": "Volumetric flask",
+      "needed": true
+    },
+    {
+      "id": "beakerA",
+      "name": "Beaker A (dissolving)",
+      "short": "Beaker A",
+      "needed": true
+    },
+    {
+      "id": "beakerB",
+      "name": "Beaker B (Fe²⁺ to pipette)",
+      "short": "Beaker B",
+      "needed": true
+    },
+    {
+      "id": "wbeaker",
+      "name": "Waste beaker",
+      "short": "Waste beaker",
+      "needed": true
+    },
+    {
+      "id": "conical",
+      "name": "Conical flask 250 cm³",
+      "short": "Conical flask",
+      "needed": true
+    },
+    {
+      "id": "mcyl",
+      "name": "Measuring cylinder 50 cm³",
+      "short": "Measuring cylinder",
+      "needed": true
+    },
+    {
+      "id": "rod",
+      "name": "Glass rod",
+      "short": "Glass rod",
+      "needed": true
+    },
+    {
+      "id": "dropper",
+      "name": "Dropper",
+      "short": "Dropper",
+      "needed": true
+    },
+    {
+      "id": "wbottle",
+      "name": "Weighing bottle",
+      "short": "Weighing bottle",
+      "needed": true
+    },
+    {
+      "id": "spatula",
+      "name": "Spatula",
+      "short": "Spatula",
+      "needed": true
+    },
+    {
+      "id": "washb",
+      "name": "Wash bottle (distilled water)",
+      "short": "Wash bottle",
+      "needed": true
+    },
+    {
+      "id": "tile",
+      "name": "White tile",
+      "short": "White tile",
+      "needed": true
+    },
+    {
+      "id": "clamp",
+      "name": "Clamp stand",
+      "short": "Clamp stand",
+      "needed": true
+    },
+    {
+      "id": "ttube",
+      "name": "Test tubes",
+      "short": "Test tubes",
+      "needed": false
+    },
+    {
+      "id": "sepf",
+      "name": "Separating funnel",
+      "short": "Separating funnel",
+      "needed": false
+    },
+    {
+      "id": "cruc",
+      "name": "Crucible",
+      "short": "Crucible",
+      "needed": false
+    }
+  ],
+  "chemicals": [
+    {
+      "id": "kmno4",
+      "name": "KMnO₄ 0.0200 mol dm⁻³",
+      "short": "Potassium manganate(VII)",
+      "colour": "#5E1690",
+      "needed": true,
+      "amberBottle": true,
+      "label": "KMnO₄"
+    },
+    {
+      "id": "h2so4",
+      "name": "Dilute H₂SO₄ 1 mol dm⁻³",
+      "short": "Dilute sulfuric acid",
+      "colour": "#E2EEF3",
+      "needed": true,
+      "label": "H₂SO₄"
+    },
+    {
+      "id": "mohr",
+      "name": "Mohr’s salt (NH₄)₂Fe(SO₄)₂·6H₂O",
+      "short": "Ammonium iron(II) sulfate",
+      "colour": "#CFE3B8",
+      "needed": true,
+      "solid": true,
+      "label": "Mohr’s salt"
+    },
+    {
+      "id": "cuso4",
+      "name": "CuSO₄ solution",
+      "short": "Copper(II) sulfate",
+      "colour": "#3E8FD8",
+      "needed": false,
+      "label": "CuSO₄"
+    },
+    {
+      "id": "k2cr2o7",
+      "name": "K₂Cr₂O₇ solution",
+      "short": "Potassium dichromate",
+      "colour": "#E8781C",
+      "needed": false,
+      "label": "K₂Cr₂O₇"
+    },
+    {
+      "id": "fecl3",
+      "name": "FeCl₃ solution",
+      "short": "Iron(III) chloride",
+      "colour": "#C9902A",
+      "needed": false,
+      "label": "FeCl₃"
+    },
+    {
+      "id": "naoh",
+      "name": "NaOH solution",
+      "short": "Sodium hydroxide",
+      "colour": "#E2EEF3",
+      "needed": false,
+      "label": "NaOH"
+    }
+  ],
+  "washable": [
+    "burette",
+    "funnel",
+    "pipette",
+    "vflask",
+    "beakerA",
+    "beakerB",
+    "wbeaker",
+    "conical",
+    "mcyl",
+    "rod",
+    "dropper",
+    "wbottle"
+  ],
+  "steps": [
+    {
+      "phase": "Get ready",
+      "title": "Put on your lab coat, goggles and gloves",
+      "zone": "entry",
+      "done": {
+        "all": [
+          {
+            "path": "ppe.coat",
+            "op": "truthy"
+          },
+          {
+            "path": "ppe.goggles",
+            "op": "truthy"
+          },
+          {
+            "path": "ppe.gloves",
+            "op": "truthy"
+          }
+        ]
+      },
+      "why": "KMnO₄ stains and oxidises skin, and sulfuric acid is corrosive. Goggles protect your eyes from splashes when you pour and swirl."
+    },
+    {
+      "phase": "Get ready",
+      "title": "Collect the glassware",
+      "zone": "glass",
+      "done": {
+        "fn": "allNeededGlass"
+      },
+      "why": "Having everything at your bench first means you never leave a solution half-made or a burette open while you fetch something."
+    },
+    {
+      "phase": "Get ready",
+      "title": "Collect the chemicals",
+      "zone": "chem",
+      "done": {
+        "all": [
+          {
+            "path": "inv.kmno4",
+            "op": "truthy"
+          },
+          {
+            "path": "inv.h2so4",
+            "op": "truthy"
+          },
+          {
+            "path": "inv.mohr",
+            "op": "truthy"
+          }
+        ]
+      },
+      "why": "KMnO₄ of known concentration is the titrant. Mohr’s salt is a stable source of Fe²⁺ that resists air oxidation. Dilute H₂SO₄ supplies the H⁺ the reaction needs."
+    },
+    {
+      "phase": "Get ready",
+      "title": "Wash the glassware and dry the weighing bottle",
+      "zone": "wash",
+      "done": {
+        "fn": "allWashed"
+      },
+      "why": "Grease makes drops cling so volumes come out wrong, and residue can react with KMnO₄. The weighing bottle must also be dry, or you weigh water as well as salt."
+    },
+    {
+      "phase": "Make the Fe²⁺ solution",
+      "title": "Zero the balance with the doors closed",
+      "zone": "bal",
+      "done": {
+        "path": "bal.zeroed",
+        "op": "truthy"
+      },
+      "why": "Air currents push on the pan. Zeroing with the doors closed and the pan empty makes every later reading start from a true zero."
+    },
+    {
+      "phase": "Make the Fe²⁺ solution",
+      "title": "Weigh the bottle with about 9.8 g of salt",
+      "zone": "bal",
+      "done": {
+        "path": "bal.m1",
+        "op": "notNull"
+      },
+      "why": "9.80 g of Mohr’s salt in 250 cm³ gives about 0.100 mol dm⁻³ (392.14 g mol⁻¹ × 0.100 × 0.250). You record the full bottle first."
+    },
+    {
+      "phase": "Make the Fe²⁺ solution",
+      "title": "Tip the salt into beaker A",
+      "zone": "bench",
+      "done": {
+        "path": "bA.salt",
+        "op": "gt",
+        "value": 0
+      },
+      "why": "Tip, don’t scrape. A few crystals always stay behind, which is exactly why you weigh by difference."
+    },
+    {
+      "phase": "Make the Fe²⁺ solution",
+      "title": "Reweigh the empty bottle",
+      "zone": "bal",
+      "done": {
+        "path": "bal.m2",
+        "op": "notNull"
+      },
+      "why": "Mass of salt used = full bottle − empty bottle. Any crystals left in the bottle are subtracted automatically."
+    },
+    {
+      "phase": "Make the Fe²⁺ solution",
+      "title": "Measure about 40 cm³ of dilute H₂SO₄ in the cylinder",
+      "zone": "bench",
+      "done": {
+        "path": "f.acid40",
+        "op": "truthy"
+      },
+      "why": "A measuring cylinder is accurate enough for a reagent you only need roughly. The acid stops Fe²⁺ hydrolysing and slows its oxidation by air."
+    },
+    {
+      "phase": "Make the Fe²⁺ solution",
+      "title": "Dissolve it, stirring with a glass rod",
+      "zone": "bench",
+      "done": {
+        "path": "bA.diss",
+        "op": "gte",
+        "value": 1
+      },
+      "why": "Undissolved crystals that reach the flask dissolve slowly, and any left in the beaker are lost. Stir until the solution is clear."
+    },
+    {
+      "phase": "Make the Fe²⁺ solution",
+      "title": "Pour down the glass rod through the funnel",
+      "zone": "bench",
+      "done": {
+        "path": "vf.transferred",
+        "op": "truthy"
+      },
+      "why": "The rod guides the liquid into the funnel so nothing runs down the outside of the beaker and is lost."
+    },
+    {
+      "phase": "Make the Fe²⁺ solution",
+      "title": "Rinse beaker, rod and funnel into the flask",
+      "zone": "bench",
+      "done": {
+        "all": [
+          {
+            "path": "vf.rinses",
+            "op": "gte",
+            "value": 3
+          },
+          {
+            "path": "vf.funnelRinsed",
+            "op": "truthy"
+          }
+        ]
+      },
+      "why": "Solution clings to the glass. Three small rinses carry almost all of it into the flask."
+    },
+    {
+      "phase": "Make the Fe²⁺ solution",
+      "title": "Remove the funnel and fill to just below the mark",
+      "zone": "bench",
+      "done": {
+        "path": "vf.vol",
+        "op": "gte",
+        "value": 247
+      },
+      "why": "Liquid left in the funnel stem would drip in later. Stop about 1 cm below the mark so the last part can go in drop by drop."
+    },
+    {
+      "phase": "Make the Fe²⁺ solution",
+      "title": "Make up to the mark with a dropper at eye level",
+      "zone": "bench",
+      "done": {
+        "path": "vf.madeUp",
+        "op": "truthy"
+      },
+      "why": "The mark defines 250.00 cm³ only when the bottom of the meniscus sits on it with your eye level. Overshooting cannot be undone."
+    },
+    {
+      "phase": "Make the Fe²⁺ solution",
+      "title": "Stopper and invert ten times",
+      "zone": "bench",
+      "done": {
+        "path": "vf.mixed",
+        "op": "gte",
+        "value": 10
+      },
+      "why": "The solution is denser at the bottom until it is mixed. Unmixed solution gives a different amount of Fe²⁺ in every pipette."
+    },
+    {
+      "phase": "Burette",
+      "title": "Rinse the burette twice with KMnO₄",
+      "zone": "bench",
+      "done": {
+        "path": "bu.rinses",
+        "op": "gte",
+        "value": 2
+      },
+      "why": "Water left inside would dilute the KMnO₄, so you would need more of it and the titre would come out too big. Turn the burette so the rinse wets every part of the wall."
+    },
+    {
+      "phase": "Burette",
+      "title": "Fill above zero and remove the funnel",
+      "zone": "bench",
+      "done": {
+        "all": [
+          {
+            "path": "bu.filled",
+            "op": "truthy"
+          },
+          {
+            "not": {
+              "path": "funnelAt",
+              "op": "eq",
+              "value": "burette"
+            }
+          }
+        ]
+      },
+      "why": "Drips from a funnel left in place fall in during the titration and change the reading."
+    },
+    {
+      "phase": "Burette",
+      "title": "Open the tap fully to clear the jet",
+      "zone": "bench",
+      "done": {
+        "all": [
+          {
+            "path": "bu.filled",
+            "op": "truthy"
+          },
+          {
+            "not": {
+              "path": "bu.bubble",
+              "op": "truthy"
+            }
+          }
+        ]
+      },
+      "why": "A bubble in the jet that escapes mid-titration is counted as KMnO₄ delivered even though none was. A quick full flow into the waste beaker pushes it out."
+    },
+    {
+      "phase": "Burette",
+      "title": "Touch off the hanging drop",
+      "zone": "bench",
+      "done": {
+        "path": "f.touched",
+        "op": "truthy"
+      },
+      "why": "A drop hanging from the tip has already left the burette. Remove it before reading, or it ends up in your flask unmeasured."
+    },
+    {
+      "phase": "Burette",
+      "title": "Read the top of the meniscus at eye level",
+      "zone": "bench",
+      "done": {
+        "any": [
+          {
+            "path": "titres.length",
+            "op": "gt",
+            "value": 0
+          },
+          {
+            "path": "cur.initial",
+            "op": "notNull"
+          }
+        ]
+      },
+      "why": "KMnO₄ is too dark to see the bottom of the meniscus, so you read the top. With your eye level, the graduation rings look like flat lines and there is no parallax."
+    },
+    {
+      "phase": "Pipette",
+      "title": "Rinse beaker B and the pipette with the Fe²⁺ solution",
+      "zone": "bench",
+      "done": {
+        "all": [
+          {
+            "path": "bB.rinsed",
+            "op": "truthy"
+          },
+          {
+            "path": "pi.rinses",
+            "op": "gte",
+            "value": 2
+          }
+        ]
+      },
+      "why": "Water left in either would dilute the sample, so the titre would come out too small."
+    },
+    {
+      "phase": "Pipette",
+      "title": "Fill above the mark, wipe, adjust to the mark",
+      "zone": "bench",
+      "done": {
+        "path": "f.pipetted",
+        "op": "truthy"
+      },
+      "why": "Wiping removes drops on the outside of the stem. Touching the tip to the beaker wall removes the hanging drop so exactly 25.00 cm³ is left."
+    },
+    {
+      "phase": "Pipette",
+      "title": "Let it drain with the tip on the flask wall",
+      "zone": "bench",
+      "done": {
+        "path": "f.delivered",
+        "op": "truthy"
+      },
+      "why": "The pipette is calibrated to deliver with the last drop left in the tip. Blowing it out adds extra solution."
+    },
+    {
+      "phase": "Pipette",
+      "title": "Add about 10 cm³ dilute H₂SO₄ to the flask",
+      "zone": "bench",
+      "done": {
+        "path": "f.acidCo",
+        "op": "truthy"
+      },
+      "why": "Without acid, MnO₄⁻ is only reduced to brown MnO₂, not colourless Mn²⁺, and the 1 : 5 ratio no longer holds."
+    },
+    {
+      "phase": "Titrate",
+      "title": "Do a rough titration first",
+      "zone": "bench",
+      "done": {
+        "path": "titres.length",
+        "op": "gte",
+        "value": 1
+      },
+      "why": "A quick rough run shows roughly where the end point is, so in the accurate runs you can add quickly up to about 1 cm³ before it."
+    },
+    {
+      "phase": "Titrate",
+      "title": "Accurate run: fast, then drop by drop while swirling",
+      "zone": "bench",
+      "done": {
+        "path": "titres.length",
+        "op": "gte",
+        "value": 2
+      },
+      "why": "Swirling mixes each drop in. Near the end point one drop (about 0.05 cm³) is the difference between a good titre and an overshoot."
+    },
+    {
+      "phase": "Titrate",
+      "title": "Wash the walls down and use half drops at the end",
+      "zone": "bench",
+      "done": {
+        "path": "f.wallWash",
+        "op": "truthy"
+      },
+      "why": "Drops of KMnO₄ stuck to the flask wall have not reacted yet. Washing them down with distilled water does not change the amount of Fe²⁺, only the volume."
+    },
+    {
+      "phase": "Titrate",
+      "title": "Repeat until two accurate titres agree within 0.10 cm³",
+      "zone": "bench",
+      "done": {
+        "fn": "concordant"
+      },
+      "why": "Two accurate titres that agree closely show your technique is precise. Their mean is the value you use."
+    },
+    {
+      "phase": "Finish",
+      "title": "Do the calculation yourself",
+      "zone": "bench",
+      "done": {
+        "path": "calc.checked",
+        "op": "truthy"
+      },
+      "why": "Working through the mole calculation yourself is what the examiner marks. Each step follows from the balanced equation."
+    },
+    {
+      "phase": "Finish",
+      "title": "Clear up and dispose of waste",
+      "zone": "waste",
+      "done": {
+        "path": "f.clean",
+        "op": "truthy"
+      },
+      "why": "Solutions containing manganese and iron go in the aqueous metal waste, not down the sink, and the glassware goes back clean."
+    }
+  ],
+  "calculation": [
+    {
+      "label": "Mean of your concordant accurate titres",
+      "unit": "cm³",
+      "placeholder": "for example 25.05",
+      "check": "meanConcordant",
+      "tolerance": 0.006
+    },
+    {
+      "label": "Moles of MnO₄⁻ used",
+      "unit": "mol",
+      "placeholder": "for example 5.01e-4",
+      "check": "molesTitrant",
+      "tolerance": 0.01
+    },
+    {
+      "label": "Moles of Fe²⁺ in 25.00 cm³",
+      "unit": "mol",
+      "placeholder": "for example 2.50e-3",
+      "check": "molesAnalyte",
+      "tolerance": 0.01
+    },
+    {
+      "label": "Concentration of Fe²⁺ in the flask",
+      "unit": "mol dm⁻³",
+      "placeholder": "for example 0.100",
+      "check": "concentration",
+      "tolerance": 0.01
+    },
+    {
+      "label": "Concentration expected from your weighing",
+      "unit": "mol dm⁻³",
+      "placeholder": "for example 0.100",
+      "check": "expectedFromMass",
+      "tolerance": 0.01
+    }
+  ]
 }

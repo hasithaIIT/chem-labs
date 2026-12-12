@@ -1,6 +1,7 @@
 import { createToolkit } from '../../toolkit/glassware.js';
 import { r2, r20, sci, mix, parseNum } from '../../engine/numbers';
 import { evalCond } from '../../engine/conditions';
+import { briefingCard, briefingStep } from '../../toolkit/briefing';
 import '../../toolkit/lab.css';
 
 /**
@@ -11,7 +12,7 @@ import '../../toolkit/lab.css';
 const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
 const MARKUP = (d) => `<header class="top">
 <div><button class="chip exit" id="exitLab" type="button">← All labs</button><h1>Chem Lab · Practical ${esc(String(d.number))}</h1><p>${esc(d.shortTitle)}</p></div>
-<div class="meta"><span class="chip" id="mode">Practice</span><span class="chip" id="stars">★★★</span><span class="chip">Mistakes <b id="mcount">0</b></span><span class="chip">Steps <b id="scount">0</b></span></div>
+<div class="meta"><button class="chip overview" id="overview" type="button">Overview</button><span class="chip" id="mode">Practice</span><span class="chip" id="stars">★★★</span><span class="chip">Mistakes <b id="mcount">0</b></span><span class="chip">Steps <b id="scount">0</b></span></div>
 </header>
 <div class="wrap">
 <main class="col">
@@ -57,7 +58,7 @@ function fresh() { return { scene:'map', at:'entry', mode:'practice', ppe:{coat:
   bu:{R:null,rinses:0,rinsing:0,tilted:0,filled:0,bubble:1,hanging:0,dil:1,burst:0},
   pi:{vol:0,suck:0,rinses:0,tilted:0,wiped:0,touched:0,full:0,del:0},
   co:{fe:0,acid:0,added:0,brown:0,flash:0,water:0}, swirl:1, eye:0,
-  cur:{initial:null,veq:null,checked:0,over:0,hangErr:0}, titres:[], mistakes:[], f:{}, intro:1, modal:null, timer:null,
+  cur:{initial:null,veq:null,checked:0,over:0,hangErr:0}, titres:[], mistakes:[], f:{}, intro:1, brief:0, review:0, modal:null, timer:null,
   calc:{a:['','','','',''], checked:0} }; }
 let S = fresh();
 let HOLD = null, DRAG = null, TOASTT = null, lastOv = null, lastActs = null, lastCalc = null;
@@ -272,8 +273,8 @@ function buretteZoom() { const app = S.bu.R - S.eye * 0.35; const base = Math.fl
 function cylZoom() { const m = S.modal; const app = S.mc.vol + S.eye * .8; const base = Math.max(0, Math.floor(app / 2) * 2 - 4); const px = 22; let sc = ''; for (let v = base; v <= base + 10; v += 1) { const y = 210 - (v - base) * px; sc += v % 2 === 0 ? ringMark(y, 80, 140) + `<text x="72" y="${y + 4}" font-size="12" text-anchor="end" fill="#24363F">${v}</text>` : `<line x1="80" x2="100" y1="${y}" y2="${y}" stroke="#24363F"/>`; } const ly = 210 - (app - base) * px; void m;
   return `<svg class="zoom" viewBox="0 0 220 220" width="220" height="220"><rect x="80" y="0" width="60" height="220" fill="#F4F8FA" stroke="#9FB3BB"/>${S.mc.vol > 0 ? `<rect x="80" y="${Math.max(0, ly)}" width="60" height="${220 - Math.max(0, ly)}" fill="#CFE2EB"/><path d="M80 ${ly - 4} Q110 ${ly + 8} 140 ${ly - 4}" fill="none" stroke="#6E8796" stroke-width="1.5"/>` : ''}${sc}</svg>`; }
 function ovModel() {
+  if (S.intro || S.review) return { key:'brief' + S.brief + (S.review ? 'r' : ''), html:briefingCard(data.briefing, S.brief, { review:!!S.review, title:`Practical ${data.number}: ${data.shortTitle}`, references:data.references, startHtml:`<p>Tap zones on the lab map to walk there. At your bench, <b>drag</b> items onto each other, or tap one and then tap where it goes. You read every scale yourself at eye level and write the values into your notebook. At the end you do the calculation.</p><p><b>Practice</b> shows hints and explains every step. <b>Exam</b> hides them and marks your technique and calculation at the end. You can reopen this overview at any time from the Overview button.</p><div class="row"><button class="btn go" type="button" data-ov="practice">Start in practice mode</button><button class="btn" type="button" data-ov="exam">Start in exam mode</button></div>` }) };
   if (S.timer) { const t = S.timer; return { key:'timer:' + t.key + t.label, html:`<div class="ov"><div class="card"><h2>${t.label}</h2><div class="ring" id="dyn1"></div>${exam() ? '' : `<div class="why"><b>Why this matters</b>${t.why}</div>`}<div class="row">${t.total > 4 ? '<button class="btn" type="button" data-ov="ff">Fast-forward ×10</button>' : ''}</div></div></div>`, dyn:{ dyn1:ring(t.left, t.total) } }; }
-  if (S.intro) return { key:'intro', html:`<div class="ov"><div class="card"><h2>Welcome to the lab</h2><p>Find the concentration of an iron(II) solution by titrating it with potassium permanganate, exactly as in the Advanced Level practical.</p><p>Tap zones on the lab map to walk there. At your bench, <b>drag</b> items onto each other, or tap one and then tap where it goes. You read every scale yourself at eye level and write the values into your notebook. At the end you do the calculation.</p><p><b>Practice</b> shows hints and explains every step. <b>Exam</b> hides them and marks your technique and calculation at the end.</p><div class="row"><button class="btn go" type="button" data-ov="practice">Start in practice mode</button><button class="btn" type="button" data-ov="exam">Start in exam mode</button></div></div></div>` };
   const m = S.modal; if (!m) return null;
   if (m.t === 'why') { const st = STEPS[m.i]; return { key:'why' + m.i, html:`<div class="ov"><div class="card"><h2>${m.i + 1}. ${st[1]}</h2><div class="why"><b>Why this matters</b>${st[4]}</div><div class="row"><button class="btn go" type="button" data-ov="go:${st[2]}">Go to ${ZONES.find((z) => z.id === st[2]).name}</button><button class="btn" type="button" data-ov="close">Close</button></div></div></div>` }; }
   if (m.t === 'rinsefill') return { key:'rf', html:`<div class="ov"><div class="card"><h2>Rinse or fill?</h2><p>The burette is clean but still wet with distilled water. What do you do with the KMnO₄?</p><div class="row"><button class="btn go" type="button" data-ov="rinse">Pour in about 5 cm³ to rinse</button><button class="btn" type="button" data-ov="fill">Fill it up</button></div></div></div>` };
@@ -356,7 +357,7 @@ svg.addEventListener('pointermove', (e) => { if (!DRAG) return; const p = svgPt(
 svg.addEventListener('pointerup', (e) => { if (!DRAG) return; const d = DRAG; DRAG = null; if (d.moved) { d.el.style.display = 'none'; const t = document.elementFromPoint(e.clientX, e.clientY); d.el.style.display = ''; d.el.removeAttribute('transform'); let tgt = t && t.closest('[data-drop]'); if (tgt && tgt.dataset.drop === d.id) tgt = tgt.parentElement && tgt.parentElement.closest('[data-drop]'); if (tgt) drop(d.id, tgt.dataset.drop); else render(); } else { if (S.sel && S.sel !== d.id && d.el.dataset.drop) { drop(S.sel, d.el.dataset.drop); return; } S.sel = S.sel === d.id ? null : d.id; render(); } });
 svg.addEventListener('pointercancel', () => { if (DRAG) { DRAG.el.removeAttribute('transform'); DRAG = null; render(); } });
 svg.addEventListener('click', (e) => { const t = e.target.closest('[data-tap]'); if (t) return tap(t.dataset.tap); const dp = e.target.closest('[data-drop]'); if (dp && S.sel && !dp.dataset.drag) drop(S.sel, dp.dataset.drop); });
-on(document, 'click', (e) => { const b = e.target.closest('button'); if (!b) return; if (b.id === 'back') { S.scene = 'map'; S.sel = null; return render(); } if (b.dataset.act) return act(b.dataset.act); if (b.dataset.bal) return bal(b.dataset.bal); if (b.dataset.ov) return ovAct(b.dataset.ov); if (b.dataset.why != null) { S.modal = { t:'why', i:+b.dataset.why }; return render(); }
+on(document, 'click', (e) => { const b = e.target.closest('button'); if (!b) return; if (b.id === 'back') { S.scene = 'map'; S.sel = null; return render(); } if (b.dataset.act) return act(b.dataset.act); if (b.dataset.bal) return bal(b.dataset.bal); if (b.dataset.ov) return ovAct(b.dataset.ov); if (b.dataset.brief) { const n = briefingStep(b.dataset.brief, S.brief, data.briefing, !!S.review); if (n == null) { S.review = 0; S.brief = 0; } else S.brief = n; render(); const c = root.querySelector('.ov .card'); if (c) c.scrollTo(0, 0); return; } if (b.id === 'overview') { if (!S.intro) { S.review = 1; S.brief = 0; render(); } return; } if (b.dataset.why != null) { S.modal = { t:'why', i:+b.dataset.why }; return render(); }
   if (b.dataset.cact === 'check') { if (S.calc.a.some((x) => !String(x).trim())) { $('cerr').textContent = 'Fill in all five answers first.'; return; } if (S.calc.a.some((x) => !isFinite(parseNum(x)))) { $('cerr').textContent = 'One of your answers is not a number. Use a form like 0.100 or 5.01e-4.'; return; } S.calc.checked = 1; render(); const sc = calcScoreNow(); ctx.finish({ labId:data.id, mode:S.mode, techniqueMistakes:S.mistakes.map((m) => ({ key:m.key, text:m.text })), calcScore:sc, calcOutOf:5, readings:{ titres:S.titres, m1:S.bal.m1, m2:S.bal.m2 }, finishedAt:new Date().toISOString() }); } });
 on(document, 'input', (e) => { const t = e.target; if (t.id === 'tapr') { const v = +t.value; if (v > 0 && !S.bu.wasOpen) S.bu.wasOpen = 1; S.tap = v; } else if (t.id === 'eye') { S.eye = (+t.value) / 100; render(); } else if (t.dataset.cq != null) { S.calc.a[+t.dataset.cq] = t.value; const er = $('cerr'); if (er) er.textContent = ''; } else if (t.id === 'rdval') { const er = $('rderr'); if (er) er.textContent = ''; } });
 on(document, 'keydown', (e) => { if (e.key === 'Enter' && e.target.id === 'rdval') { e.preventDefault(); recordRead(e.target.value); } });
@@ -374,7 +375,7 @@ const iv = setInterval(() => { let dirty = 0; if (++saveTick % 30 === 0) ctx.sav
   if (S.co.flash > .02) { const dist = S.cur.veq ? S.cur.veq - S.co.added : 9; S.co.flash *= S.swirl ? (dist > 2 ? .45 : .8) : .97; if (S.co.flash <= .02) S.co.flash = 0; dirty = 1; }
   if (S.scene === 'bal' && S.bal.onPan && (S.bal.doors || !S.bal.stable)) dirty = 1; if (dirty) render(); }, 100);
 window.labState = () => JSON.parse(JSON.stringify(S));
-const start = (data0) => { if (data0 && data0.ppe) { S = Object.assign(fresh(), data0); S.timer = null; S.modal = null; } render(); };
+const start = (data0) => { if (data0 && data0.ppe) { S = Object.assign(fresh(), data0); S.timer = null; S.modal = null; S.review = 0; S.brief = 0; } render(); };
 start(ctx.saved);
 on(document.getElementById('exitLab'), 'click', () => { ctx.save(snapshot()); ctx.exit(); });
 return { unmount() { ctx.save(snapshot()); clearInterval(iv); clearTimeout(TOASTT); cleanups.forEach((f) => f()); root.innerHTML = ''; delete window.labState; } };

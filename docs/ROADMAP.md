@@ -38,6 +38,11 @@ This file is the running record of what is built and what is next. Update it in 
 - Shared lab screen styles moved to `app/src/toolkit/lab.css` so chemistry and technology runtimes use the same look.
 - The workshop map shows a Play link next to any practical that is ready.
 
+## Done in 0.1.5
+
+- Pre-lab briefing before the hands-on part of every playable lab (Chemistry Practical 19 and Engineering Technology Practical 3): why we do it, how it works with a diagram, the method step by step, and what the student comes out with. Reopened any time from the Overview button in the lab header (`app/src/toolkit/briefing.ts`).
+- Sources: every playable lab links the documents it is based on at the end of its briefing, and the Chemistry and Technology lists link theirs at the bottom of the page. See "Sources" below.
+
 ## Next
 
 - Technology: check both practical lists against the National Institute of Education Grade 12 and Grade 13 Practical Activity Manuals and fix titles and numbers. Engineering Technology is the less certain of the two.
@@ -151,3 +156,14 @@ Numbers are this app's own until checked against the National Institute of Educa
 | 24 | Measuring voltage, current and resistance on a breadboard circuit | Electronics and automation | To build |
 | 25 | Building an automated system with an Arduino board | Electronics and automation | To build |
 | 26 | Finding the composition of solid waste and producing biogas | Environment | To build |
+
+## Sources
+
+Every lab and list links the documents it is drawn from. Add a source in the same change as the content it supports.
+
+| What | Source |
+|---|---|
+| Chemistry list, Practical 19 | [G.C.E. (A/L) Chemistry Practical Handbook (2018), National Institute of Education](https://aceacademy.lk/papers/content/files/2022/02/Chemistry-Resource-Book---Chemistry-Practical-Handbook---English-Medium-.pdf) (copy hosted by Ace Academy) |
+| Bio Systems Technology list | [Bio Systems Technology syllabus, Grades 12 and 13, National Institute of Education](https://nie.lk/pdffiles/tg/eALSyl%20BST.pdf); [Practical Activity Manual, listed on the resources page](https://nie.lk/showom3) |
+| Engineering Technology list | [Grade 12 and 13 Practical Activity Manuals, listed on the resources page](https://nie.lk/showom3) (not yet checked); [Mr Tech Practical Center](https://practicals.mrtech.lk/); [StudentLanka practical videos](https://studentlanka.com/2019/01/03/a-l-engineering-technology-et-download-practical-videos/); [Open University of Sri Lanka workshop practice course](https://www.studysrilanka.org/short-course-in-introduction-to-workshop-practice-ousl-2023/) |
+| Engineering Technology Practical 3 | The manuals above; [Meter check of a transistor, All About Circuits](https://www.allaboutcircuits.com/textbook/semiconductors/chpt-4/meter-check-transistor-bjt/) |

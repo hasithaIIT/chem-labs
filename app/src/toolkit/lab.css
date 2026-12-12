@@ -87,3 +87,25 @@ th:first-child,td:first-child{text-align:left}
 .step .w{color:#6A3C05;font-size:14px}
 
 .chip.exit{border:0;color:#fff;cursor:pointer;margin-bottom:6px;font:inherit;font-size:13px}
+
+/* Pre-lab briefing (toolkit/briefing.ts) */
+.brief{gap:12px}
+.brief p{line-height:1.55}
+.brief-head{margin:0;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--teal)}
+.brief-dots{display:flex;gap:6px}
+.brief-dots i{width:22px;height:6px;border-radius:3px;background:#D5DFE2}
+.brief-dots i.past{background:#7FC8BF}
+.brief-dots i.on{background:var(--teal)}
+.brief-points{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:15px}
+.brief-fig{background:#F4F8F9;border-radius:12px;padding:10px}
+.brief-fig svg{display:block;width:100%;height:auto;max-height:260px}
+.brief-skip{margin-left:auto;border-color:transparent;background:none;color:var(--mute);font-weight:600}
+.chip.overview{border:0;color:#fff;cursor:pointer;font:inherit;font-size:13px}
+.chip.overview:focus-visible{outline:3px solid #7FE0D3;outline-offset:2px}
+.sources{border-top:1px solid var(--line);padding-top:10px}
+.sources h3{margin:0 0 6px;font-size:14px;color:var(--mute)}
+.sources ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.sources li{display:flex;flex-direction:column;font-size:14px}
+.sources a{color:var(--teal);font-weight:700;text-decoration:underline;overflow-wrap:anywhere}
+.sources span{color:var(--mute);font-size:13px}
+.sources a:focus-visible{outline:3px solid #7FE0D3;outline-offset:2px}

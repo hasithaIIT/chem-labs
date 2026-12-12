@@ -7,6 +7,8 @@
  * use until it is checked against the Grade 12 and Grade 13 Practical Activity Manuals.
  * Numbers are this app's own and may change when the lists are checked. See docs/ROADMAP.md.
  */
+import type { Reference } from '../toolkit/briefing';
+
 export type SubjectId = 'et' | 'bst';
 
 export interface Subject {
@@ -16,6 +18,8 @@ export interface Subject {
   room: string;
   roomName: string;
   blurb: string;
+  /** Documents the practical list is drawn from, shown as links under the list. */
+  sources: Reference[];
 }
 
 export interface TechEntry { id: string; subject: SubjectId; number: number; title: string; area: string; status: 'ready' | 'coming' }
@@ -24,10 +28,20 @@ export const SUBJECTS: Subject[] = [
   {
     id: 'et', name: 'Engineering Technology', room: 'et', roomName: 'Engineering Technology workshop',
     blurb: 'Civil, mechanical, electrical and electronic practicals in a school engineering workshop.',
+    sources: [
+      { title: 'Grade 12 and Grade 13 Engineering Technology Practical Activity Manuals', publisher: 'National Institute of Education, Sri Lanka', url: 'https://nie.lk/showom3', note: 'The official manuals, listed on the National Institute of Education resources page. This list is being checked against them.' },
+      { title: 'Mr Tech Practical Center', publisher: 'Mr Tech', url: 'https://practicals.mrtech.lk/', note: 'Practicals in common use: sand tests, transistor terminals, the lathe.' },
+      { title: 'Advanced Level Engineering Technology practical videos', publisher: 'StudentLanka', url: 'https://studentlanka.com/2019/01/03/a-l-engineering-technology-et-download-practical-videos/', note: 'Pipe bending and half-wave rectification practicals.' },
+      { title: 'Short course in introduction to workshop practice', publisher: 'Open University of Sri Lanka, via StudySriLanka', url: 'https://www.studysrilanka.org/short-course-in-introduction-to-workshop-practice-ousl-2023/', note: 'Workshop skills for Engineering Technology students: lathe, fitting, welding, sheet metal, wiring and soldering.' },
+    ],
   },
   {
     id: 'bst', name: 'Bio Systems Technology', room: 'bst', roomName: 'Bio Systems Technology lab',
     blurb: 'Soil, water, plants, food, farm machinery and automation, indoors and in the field.',
+    sources: [
+      { title: 'Bio Systems Technology syllabus, Grades 12 and 13', publisher: 'National Institute of Education, Sri Lanka', url: 'https://nie.lk/pdffiles/tg/eALSyl%20BST.pdf', note: 'The practical list follows the practical activities in this syllabus.' },
+      { title: 'Biosystems Technology Practical Activity Manual', publisher: 'National Institute of Education, Sri Lanka', url: 'https://nie.lk/showom3', note: 'Listed on the National Institute of Education resources page. This list is being checked against it.' },
+    ],
   },
 ];
 

@@ -6,47 +6,297 @@
   "title": "Finding the terminals of a transistor",
   "shortTitle": "Finding the terminals of a transistor",
   "aim": "Use a digital multimeter on diode test to find the base, emitter and collector of an unmarked transistor, and whether it is NPN or PNP.",
+  "briefing": {
+    "pages": [
+      {
+        "heading": "Why we do it",
+        "title": "Every transistor leg has a job",
+        "paras": [
+          "A transistor is a small electronic switch and amplifier. It has three legs: the base, the emitter and the collector. A small current into the base controls a much bigger current between the collector and the emitter.",
+          "Before you can use one in a circuit, you need to know which leg is which. Markings wear off, and different makes put the legs in a different order. Connect one the wrong way round and the circuit will not work, or the transistor can be damaged when the power goes on.",
+          "This practical teaches you to find out for yourself with a multimeter, the way technicians do when there is no datasheet."
+        ]
+      },
+      {
+        "heading": "How it works",
+        "title": "Two junctions that meet at the base",
+        "figure": "transistor-junctions",
+        "paras": [
+          "Inside, a transistor is three layers of silicon. In an NPN transistor a thin P-type base sits between two N-type layers. In a PNP transistor it is the other way round. Where two layers meet is a junction, and a junction lets current through in one direction only, like a diode.",
+          "On diode test the meter pushes a small current out of its red probe and back in through its black probe. If the junction lets it through, the display shows the voltage across the junction: about 0.6 to 0.7 volts for silicon. If not, it shows OL, which means open."
+        ]
+      },
+      {
+        "heading": "How you will do it",
+        "title": "The method, step by step",
+        "paras": [
+          "You will follow this method in the workshop. Each step is also listed beside the bench as you work."
+        ],
+        "points": [
+          "Set up: black lead in the common socket, red lead in the volts and ohms socket, dial on diode test. Touch the probes together and check the meter reads close to zero.",
+          "Test all six pairs of legs: each pair once with the red probe on one leg, and once with it on the other. Write down every reading.",
+          "Find the base: only two of the six pairs conduct. The leg that appears in both is the base.",
+          "Find the type: if the red probe was on the base when it conducted, the transistor is NPN. If the black probe was on the base, it is PNP.",
+          "Tell the emitter from the collector: the base to emitter junction gives the slightly higher reading, because the emitter is more heavily doped. The other leg is the collector."
+        ]
+      },
+      {
+        "heading": "What you will come out with",
+        "title": "Your results and your skills",
+        "paras": [
+          "By the end of the practical you will have:"
+        ],
+        "points": [
+          "A table of six readings: two of about 0.6 to 0.7 volts, and four showing OL.",
+          "The base, the type, the emitter and the collector, worked out from your own readings.",
+          "The habit of setting up a multimeter and checking it before you trust it, which you will use in every electronics practical.",
+          "A mark for your conclusions and a list of any technique mistakes. In exam mode both are shown only at the end."
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "Grade 12 Engineering Technology Practical Activity Manual (2017)",
+      "publisher": "National Institute of Education, Sri Lanka",
+      "url": "https://nie.lk/showom3",
+      "note": "Listed on the National Institute of Education resources page. This lab is being checked against it."
+    },
+    {
+      "title": "Meter check of a transistor (bipolar junction transistor)",
+      "publisher": "All About Circuits, Lessons in Electric Circuits",
+      "url": "https://www.allaboutcircuits.com/textbook/semiconductors/chpt-4/meter-check-transistor-bjt/",
+      "note": "The diode test method, and why the base to emitter junction reads slightly higher."
+    }
+  ],
   "runtime": "transistor-terminals-v1",
   "room": "et",
-  "source": "Standard digital multimeter diode test method. To be checked against the National Institute of Education Grade 12 Engineering Technology Practical Activity Manual.",
-  "activeZones": ["entry", "elec"],
+  "activeZones": [
+    "entry",
+    "elec"
+  ],
   "lockText": "Not needed for Practical 3. Everything you need is at the electrical and electronics bench.",
-  "constants": { "vbeMin": 0.64, "vbeMax": 0.72, "gapMin": 0.02, "gapMax": 0.06, "readTolerance": 0.0015 },
+  "constants": {
+    "vbeMin": 0.64,
+    "vbeMax": 0.72,
+    "gapMin": 0.02,
+    "gapMax": 0.06,
+    "readTolerance": 0.0015
+  },
   "clothing": [
-    { "id": "overalls", "name": "Cotton overalls", "needed": true, "why": "Cotton overalls keep loose clothing away from tools and do not melt onto skin." },
-    { "id": "helmet", "name": "Welding helmet", "needed": false, "why": "Only for the welding bay. There is no arc light at the electronics bench." },
-    { "id": "gloves", "name": "Leather welding gloves", "needed": false, "why": "Only for hot work. They would make it hard to hold the probes on thin transistor legs." },
-    { "id": "ears", "name": "Ear defenders", "needed": false, "why": "Only near noisy machines. The electronics bench is quiet." }
+    {
+      "id": "overalls",
+      "name": "Cotton overalls",
+      "needed": true,
+      "why": "Cotton overalls keep loose clothing away from tools and do not melt onto skin."
+    },
+    {
+      "id": "helmet",
+      "name": "Welding helmet",
+      "needed": false,
+      "why": "Only for the welding bay. There is no arc light at the electronics bench."
+    },
+    {
+      "id": "gloves",
+      "name": "Leather welding gloves",
+      "needed": false,
+      "why": "Only for hot work. They would make it hard to hold the probes on thin transistor legs."
+    },
+    {
+      "id": "ears",
+      "name": "Ear defenders",
+      "needed": false,
+      "why": "Only near noisy machines. The electronics bench is quiet."
+    }
   ],
   "equipment": [
-    { "id": "meter", "name": "Digital multimeter", "needed": true, "why": "" },
-    { "id": "trans", "name": "Unknown transistor", "needed": true, "why": "" },
-    { "id": "scope", "name": "Oscilloscope", "needed": false, "why": "An oscilloscope shows signals that change with time. Here you only need steady junction readings, which the multimeter gives." },
-    { "id": "psu", "name": "Direct current power supply", "needed": false, "why": "The transistor is tested on its own, out of any circuit. The multimeter's own battery supplies the small test current." },
-    { "id": "res", "name": "Resistor", "needed": false, "why": "No resistor is needed. You are testing the transistor by itself." }
+    {
+      "id": "meter",
+      "name": "Digital multimeter",
+      "needed": true,
+      "why": ""
+    },
+    {
+      "id": "trans",
+      "name": "Unknown transistor",
+      "needed": true,
+      "why": ""
+    },
+    {
+      "id": "scope",
+      "name": "Oscilloscope",
+      "needed": false,
+      "why": "An oscilloscope shows signals that change with time. Here you only need steady junction readings, which the multimeter gives."
+    },
+    {
+      "id": "psu",
+      "name": "Direct current power supply",
+      "needed": false,
+      "why": "The transistor is tested on its own, out of any circuit. The multimeter's own battery supplies the small test current."
+    },
+    {
+      "id": "res",
+      "name": "Resistor",
+      "needed": false,
+      "why": "No resistor is needed. You are testing the transistor by itself."
+    }
   ],
   "mistakes": {
-    "redCurrent": { "text": "Red lead in a current socket", "why": "The current sockets are for measuring current in series with a circuit. The meter cannot test junctions from there, and on a live circuit it would short it and blow the fuse. Use the volts and ohms socket." },
-    "blackNotCommon": { "text": "Black lead not in the common socket", "why": "The black lead always goes in the common socket. It is the reference point for every measurement the meter makes." },
-    "wrongDial": { "text": "Testing on the wrong dial setting", "why": "Voltage and current settings measure a circuit that is already powered. To test a junction the meter must push its own small current through it, and that is what diode test does." },
-    "resistanceMode": { "text": "Testing on resistance instead of diode test", "why": "On the resistance range many digital meters do not push enough voltage to turn a junction on, so a good junction can read as open. Diode test shows the junction voltage directly." },
-    "noCheck": { "text": "Did not check the meter first", "why": "Touching the probes together first shows the leads and the meter work. Without that check, a broken lead would make every reading look open." },
-    "misread": { "text": "Reading written down wrongly", "why": "Write exactly what the display shows, including OL for an open circuit, before you move the probes." }
+    "redCurrent": {
+      "text": "Red lead in a current socket",
+      "why": "The current sockets are for measuring current in series with a circuit. The meter cannot test junctions from there, and on a live circuit it would short it and blow the fuse. Use the volts and ohms socket."
+    },
+    "blackNotCommon": {
+      "text": "Black lead not in the common socket",
+      "why": "The black lead always goes in the common socket. It is the reference point for every measurement the meter makes."
+    },
+    "wrongDial": {
+      "text": "Testing on the wrong dial setting",
+      "why": "Voltage and current settings measure a circuit that is already powered. To test a junction the meter must push its own small current through it, and that is what diode test does."
+    },
+    "resistanceMode": {
+      "text": "Testing on resistance instead of diode test",
+      "why": "On the resistance range many digital meters do not push enough voltage to turn a junction on, so a good junction can read as open. Diode test shows the junction voltage directly."
+    },
+    "noCheck": {
+      "text": "Did not check the meter first",
+      "why": "Touching the probes together first shows the leads and the meter work. Without that check, a broken lead would make every reading look open."
+    },
+    "misread": {
+      "text": "Reading written down wrongly",
+      "why": "Write exactly what the display shows, including OL for an open circuit, before you move the probes."
+    }
   },
   "steps": [
-    { "phase": "Safety", "title": "Put on cotton overalls", "zone": "entry", "done": { "path": "ppe.overalls" }, "why": "Overalls are worn for all workshop practicals. Only the clothing the job needs: welding gear is for the welding bay." },
-    { "phase": "Collect", "title": "Collect the digital multimeter and the unknown transistor", "zone": "elec", "done": { "all": [ { "path": "inv.meter" }, { "any": [ { "path": "inv.trans" }, { "path": "f.returned" } ] } ] }, "why": "Take only what the practical needs from the component drawers. The meter's battery powers the test, so no power supply is used." },
-    { "phase": "Set up", "title": "Plug the black lead into the common socket and the red lead into the volts and ohms socket", "zone": "elec", "done": { "path": "f.leadsOk" }, "why": "In diode test the red lead is positive and the black lead is negative. That tells you which way current flows through each junction." },
-    { "phase": "Set up", "title": "Turn the dial to diode test", "zone": "elec", "done": { "path": "f.diodeSet" }, "why": "Diode test pushes a small current through a junction and shows the voltage across it: about 0.6 to 0.7 volts for a silicon junction that conducts, and OL for one that does not." },
-    { "phase": "Set up", "title": "Touch the probes together and check the meter reads close to zero", "zone": "elec", "done": { "path": "f.shorted" }, "why": "A reading near zero proves the leads and the meter work, so an OL later really means the junction is not conducting." },
-    { "phase": "Test", "title": "Test all six pairs of legs and write down each reading", "zone": "elec", "done": { "fn": "allPairs" }, "why": "A transistor is two junctions back to back. Testing every pair in both directions shows which two pairs conduct, and that tells you everything else." },
-    { "phase": "Conclude", "title": "Work out the base, the type, the emitter and the collector", "zone": "elec", "done": { "path": "calc.checked" }, "why": "Use only your own readings. The base is the leg common to both readings that conduct." },
-    { "phase": "Finish", "title": "Switch the multimeter off and put the transistor back in its drawer", "zone": "elec", "done": { "all": [ { "path": "f.off" }, { "path": "f.returned" } ] }, "why": "A meter left on diode test drains its battery. Components go back to their own drawer so the next group can find them." }
+    {
+      "phase": "Safety",
+      "title": "Put on cotton overalls",
+      "zone": "entry",
+      "done": {
+        "path": "ppe.overalls"
+      },
+      "why": "Overalls are worn for all workshop practicals. Only the clothing the job needs: welding gear is for the welding bay."
+    },
+    {
+      "phase": "Collect",
+      "title": "Collect the digital multimeter and the unknown transistor",
+      "zone": "elec",
+      "done": {
+        "all": [
+          {
+            "path": "inv.meter"
+          },
+          {
+            "any": [
+              {
+                "path": "inv.trans"
+              },
+              {
+                "path": "f.returned"
+              }
+            ]
+          }
+        ]
+      },
+      "why": "Take only what the practical needs from the component drawers. The meter's battery powers the test, so no power supply is used."
+    },
+    {
+      "phase": "Set up",
+      "title": "Plug the black lead into the common socket and the red lead into the volts and ohms socket",
+      "zone": "elec",
+      "done": {
+        "path": "f.leadsOk"
+      },
+      "why": "In diode test the red lead is positive and the black lead is negative. That tells you which way current flows through each junction."
+    },
+    {
+      "phase": "Set up",
+      "title": "Turn the dial to diode test",
+      "zone": "elec",
+      "done": {
+        "path": "f.diodeSet"
+      },
+      "why": "Diode test pushes a small current through a junction and shows the voltage across it: about 0.6 to 0.7 volts for a silicon junction that conducts, and OL for one that does not."
+    },
+    {
+      "phase": "Set up",
+      "title": "Touch the probes together and check the meter reads close to zero",
+      "zone": "elec",
+      "done": {
+        "path": "f.shorted"
+      },
+      "why": "A reading near zero proves the leads and the meter work, so an OL later really means the junction is not conducting."
+    },
+    {
+      "phase": "Test",
+      "title": "Test all six pairs of legs and write down each reading",
+      "zone": "elec",
+      "done": {
+        "fn": "allPairs"
+      },
+      "why": "A transistor is two junctions back to back. Testing every pair in both directions shows which two pairs conduct, and that tells you everything else."
+    },
+    {
+      "phase": "Conclude",
+      "title": "Work out the base, the type, the emitter and the collector",
+      "zone": "elec",
+      "done": {
+        "path": "calc.checked"
+      },
+      "why": "Use only your own readings. The base is the leg common to both readings that conduct."
+    },
+    {
+      "phase": "Finish",
+      "title": "Switch the multimeter off and put the transistor back in its drawer",
+      "zone": "elec",
+      "done": {
+        "all": [
+          {
+            "path": "f.off"
+          },
+          {
+            "path": "f.returned"
+          }
+        ]
+      },
+      "why": "A meter left on diode test drains its battery. Components go back to their own drawer so the next group can find them."
+    }
   ],
   "questions": [
-    { "id": "base", "label": "Which leg is the base?", "options": ["1", "2", "3"] },
-    { "id": "type", "label": "What type of transistor is it?", "options": ["NPN", "PNP"] },
-    { "id": "emitter", "label": "Which leg is the emitter?", "options": ["1", "2", "3"] },
-    { "id": "collector", "label": "Which leg is the collector?", "options": ["1", "2", "3"] }
+    {
+      "id": "base",
+      "label": "Which leg is the base?",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "type",
+      "label": "What type of transistor is it?",
+      "options": [
+        "NPN",
+        "PNP"
+      ]
+    },
+    {
+      "id": "emitter",
+      "label": "Which leg is the emitter?",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "id": "collector",
+      "label": "Which leg is the collector?",
+      "options": [
+        "1",
+        "2",
+        "3"
+      ]
+    }
   ]
 }

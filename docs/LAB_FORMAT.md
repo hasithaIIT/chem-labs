@@ -15,6 +15,8 @@ Each practical is a data pack, `app/src/labs/<id>/lab.json`, played by a runtime
 | `zones` | Lab map zones: `id`, `name`, position and size on the 400 × 500 map, optional `lock` text for zones not used in this practical. |
 | `glassware`, `chemicals` | Items on the shelves. `needed: false` items are distractors: picking one explains it is not needed. Chemicals carry `colour`, `amberBottle`, `solid`. |
 | `washable` | Items that must be washed before use. |
+| `briefing` | Pages shown before the hands-on part and from the Overview button: `heading` ("Why we do it", "How it works", "How you will do it", "What you will come out with"), `title`, `paras`, optional `points` and `figure` (a diagram name from `app/src/toolkit/briefing.ts`). |
+| `references` | Documents the lab is based on: `title`, `publisher`, `url` (https only), optional `note`. Shown as links at the end of the briefing. |
 | `steps` | The procedure, in order: `phase`, `title`, `zone`, `done` (a condition), `why` (the explanation shown on tap and in timers). |
 | `calculation` | Questions the student answers at the end: `label`, `unit`, `placeholder`, `check` (a named marking rule in the runtime), `tolerance`. |
 
@@ -42,7 +44,8 @@ A runtime exports `mount(root, data, ctx)` and returns `{ unmount }`. The shell 
 
 ## Rules for new labs
 
-- Procedures, readings and expected observations follow the NIE handbook and standard practice. Anything taken from elsewhere is noted in the lab's README.
+- Procedures, readings and expected observations follow the NIE handbook and standard practice. Every source goes in the lab's `references` with a link, and in the Sources table in `docs/ROADMAP.md`.
+- Every lab has a `briefing` with the four pages above, so students know why, how and what they will come out with before they start.
 - Every step has a `why`. Every mistake the runtime detects has a short title and a why.
 - Readings are typed by the student at eye level. Nothing that a student would measure is shown as a number before they read it.
 

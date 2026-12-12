@@ -1,6 +1,7 @@
 import '../../toolkit/lab.css';
 import './lab.css';
 import { evalCond, type Cond } from '../../engine/conditions';
+import { briefingCard, briefingStep, type Briefing, type Reference } from '../../toolkit/briefing';
 import type { LabContext, LabRuntime } from '../../engine/types';
 import room from '../../rooms/et-workshop.json';
 import type { RoomData } from '../../rooms/types';
@@ -16,6 +17,7 @@ import {
 interface Thing { id: string; name: string; needed: boolean; why: string }
 export interface TransistorLabData {
   id: string; number: number; version: number; title: string; shortTitle: string; aim: string; runtime: string;
+  briefing: Briefing; references: Reference[];
   activeZones: string[]; lockText: string;
   constants: { vbeMin: number; vbeMax: number; gapMin: number; gapMax: number; readTolerance: number };
   clothing: Thing[]; equipment: Thing[];
@@ -31,6 +33,8 @@ interface State {
   table: Record<string, string>; mistakes: { key: string; text: string; why: string }[];
   f: { leadsOk?: boolean; diodeSet?: boolean; shorted?: boolean; off?: boolean; returned?: boolean };
   calc: { a: Answers; checked: boolean; score: number }; truth: Truth; recording: boolean;
+  /** Briefing page on screen, and whether it was reopened from the Overview button. */
+  brief: number; review: boolean;
 }
 
 const esc = (t: unknown) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
@@ -53,10 +57,10 @@ export function mount(root: HTMLElement, data: TransistorLabData, ctx: LabContex
   const fresh = (): State => ({
     v: data.version, scene: 'map', at: 'entry', mode: 'practice', intro: true, ppe: {}, inv: {}, hold: 'red',
     leads: { red: null, black: null }, dial: 'off', probes: { red: null, black: null }, table: {}, mistakes: [], f: {},
-    calc: { a: { base: '', type: '', emitter: '', collector: '' }, checked: false, score: 0 }, truth: makeTruth(data.constants), recording: false,
+    calc: { a: { base: '', type: '', emitter: '', collector: '' }, checked: false, score: 0 }, truth: makeTruth(data.constants), recording: false, brief: 0, review: false,
   });
   const saved = ctx.saved as State | null;
-  let S: State = saved && saved.v === data.version && saved.truth ? { ...saved, recording: false } : fresh();
+  let S: State = saved && saved.v === data.version && saved.truth ? { ...saved, recording: false, brief: 0, review: false } : fresh();
   const FNS = { allPairs: (s: State) => PAIRS.every(([r, b]) => s.table[pairKey(r, b)] != null) };
   const STEPS = data.steps.map((st) => ({ ...st, ok: (s: State) => evalCond(st.done, s, FNS) }));
   const exam = () => S.mode === 'exam';
@@ -65,7 +69,7 @@ export function mount(root: HTMLElement, data: TransistorLabData, ctx: LabContex
   root.classList.add('lab-root');
   root.innerHTML = `<header class="top">
 <div><button class="chip exit" id="exitLab" type="button">← Engineering Technology practicals</button><h1>Practical ${data.number}</h1><p>${esc(data.shortTitle)}</p></div>
-<div class="meta"><span class="chip" id="mode">Practice</span><span class="chip">Mistakes <b id="mcount">0</b></span><span class="chip">Steps <b id="scount">0</b></span></div>
+<div class="meta"><button class="chip overview" id="overview" type="button">Overview</button><span class="chip" id="mode">Practice</span><span class="chip">Mistakes <b id="mcount">0</b></span><span class="chip">Steps <b id="scount">0</b></span></div>
 </header>
 <div class="wrap">
 <main class="col">
@@ -239,7 +243,8 @@ export function mount(root: HTMLElement, data: TransistorLabData, ctx: LabContex
     return h + '</section>';
   }
   function overlay() {
-    if (S.intro) return `<div class="ov"><div class="card"><h2>Practical ${data.number}: ${esc(data.title)}</h2><p>${esc(data.aim)}</p><p>Tap areas on the workshop map to walk there. At the bench, tap the lead you are holding, then a socket to plug it in or a transistor leg to touch its probe there. You read the meter yourself and write each value down. At the end you work out the terminals from your own readings.</p><p><b>Practice</b> shows hints and explains every mistake. <b>Exam</b> hides them until the end.</p><div class="row"><button class="btn go" type="button" data-ov="practice">Start in practice mode</button><button class="btn" type="button" data-ov="exam">Start in exam mode</button></div></div></div>`;
+    if (S.intro || S.review) return briefingCard(data.briefing, S.brief, { review: S.review, title: `Practical ${data.number}: ${data.title}`, references: data.references,
+      startHtml: '<p>Tap areas on the workshop map to walk there. At the bench, tap the lead you are holding, then a socket to plug it in or a transistor leg to touch its probe there. You read the meter yourself and write each value down. At the end you work out the terminals from your own readings.</p><p><b>Practice</b> shows hints and explains every mistake. <b>Exam</b> hides them until the end. You can reopen this overview at any time from the Overview button.</p><div class="row"><button class="btn go" type="button" data-ov="practice">Start in practice mode</button><button class="btn" type="button" data-ov="exam">Start in exam mode</button></div>' });
     if (S.recording) {
       const d = shown();
       return `<div class="ov"><div class="card"><h2>Write down the reading</h2><p>Red probe on leg ${S.probes.red}, black probe on leg ${S.probes.black}.</p><div class="lcd" aria-label="Meter display">${esc(d)}<small>${d !== 'OL' ? DIAL_UNIT[S.dial] : ''}</small></div><div class="field"><label for="rIn">What does the display show? Type the number in volts, or OL.</label><input id="rIn" inputmode="decimal" autocomplete="off"></div><p class="err" id="rErr"></p><div class="row"><button class="btn go" type="button" data-ov="save">Write it down</button><button class="btn" type="button" data-ov="close">Cancel</button></div></div></div>`;
@@ -355,6 +360,13 @@ export function mount(root: HTMLElement, data: TransistorLabData, ctx: LabContex
     const g = t.closest<SVGElement>('[data-tap]'); if (g) return tap(g.dataset.tap!);
     const b = t.closest<HTMLElement>('[data-act]'); if (b) return act(b.dataset.act!);
     const o = t.closest<HTMLElement>('[data-ov]'); if (o) return ovAct(o.dataset.ov!);
+    const br = t.closest<HTMLElement>('[data-brief]');
+    if (br) {
+      const next = briefingStep(br.dataset.brief!, S.brief, data.briefing, S.review);
+      if (next == null) { S.review = false; S.brief = 0; } else S.brief = next;
+      render(); root.querySelector('.ov .card')?.scrollTo(0, 0); return;
+    }
+    if (t.closest('#overview')) { if (!S.intro) { S.review = true; S.brief = 0; render(); } return; }
     const w = t.closest<HTMLElement>('[data-why]'); if (w) { const st = STEPS[Number(w.dataset.why)]; toast(st.title, exam() ? undefined : st.why); return; }
     if (t.closest('#back')) { S.scene = 'map'; render(); return; }
     if (t.closest('#exitLab')) { ctx.save(S); ctx.exit(); }

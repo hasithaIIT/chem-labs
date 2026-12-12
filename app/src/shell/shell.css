@@ -57,3 +57,9 @@ button,input,select,textarea{font:inherit}
 .sh-room{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding:16px 18px;border-radius:14px;background:#fff;border:1px solid var(--steal);box-shadow:0 0 0 2px rgba(14,124,116,.12)}
 .sh-room h2{margin:0 0 4px;font:600 22px/1.15 Fredoka,Nunito,sans-serif}
 .sh-room > div{flex:1 1 320px}
+.sh-sources{background:#fff;border:1px solid var(--sline);border-radius:14px;padding:14px 16px}
+.sh-sources h3{margin:0 0 8px;font-size:15px}
+.sh-sources ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.sh-sources li{display:flex;flex-direction:column;font-size:14px}
+.sh-sources a{color:var(--steal);font-weight:700;overflow-wrap:anywhere}
+.sh-sources span{color:var(--smute);font-size:13px}

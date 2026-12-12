@@ -1,6 +1,7 @@
 import './shell/shell.css';
 import { CONFIG } from './config';
-import { CATALOGUE, UNITS, type CatalogueEntry } from './catalogue/labs';
+import { CATALOGUE, CHEM_SOURCES, UNITS, type CatalogueEntry } from './catalogue/labs';
+import { sourcesList } from './toolkit/briefing';
 import { SUBJECTS, TECH, areasFor, subjectById, type SubjectId, type TechEntry } from './catalogue/technology';
 import { LAB_LOADERS } from './labs/registry';
 import { ROOM_LOADERS } from './rooms/registry';
@@ -11,7 +12,7 @@ import { online } from './services/api';
 import { loadSettings } from './services/settings';
 import type { LabResult, LabRuntime } from './engine/types';
 
-const APP_VERSION = '0.1.4';
+const APP_VERSION = '0.1.5';
 const app = document.getElementById('app')!;
 const labHost = document.getElementById('labHost')!;
 let ent: Entitlements = { active: false, plan: null, expiresAt: null };
@@ -50,6 +51,7 @@ async function catalogueScreen() {
     <h2 class="sh-section">Coming soon <span class="sh-count">${45 - readyLabs.length}</span></h2>
     <div class="sh-filters" role="group" aria-label="Filter by unit">${['All', ...UNITS].map((u) => `<button type="button" data-unit="${esc(u)}" aria-pressed="${u === unit}">${esc(u)}</button>`).join('')}</div>
     <div class="sh-grid">${coming.length ? coming.map(card).join('') : '<p class="sh-note">Every practical in this unit is ready to play.</p>'}</div>
+    <div class="sh-sources">${sourcesList(CHEM_SOURCES)}</div>
   </main>`;
 }
 
@@ -72,7 +74,7 @@ async function techScreen(id: string) {
     <h2 class="sh-section">Coming soon <span class="sh-count">${all.length - ready.length}</span></h2>
     <div class="sh-filters" role="group" aria-label="Filter by area">${['All', ...areasFor(s.id)].map((a) => `<button type="button" data-area="${esc(a)}" aria-pressed="${a === techArea}">${esc(a)}</button>`).join('')}</div>
     <div class="sh-grid">${coming.map(card).join('')}</div>
-    <p class="sh-note">This practical list is being checked against the National Institute of Education practical manuals, so titles and numbers may change.</p>
+    <div class="sh-sources"><p class="sh-note">This practical list is being checked against the National Institute of Education practical manuals, so titles and numbers may change.</p>${sourcesList(s.sources)}</div>
   </main>`;
 }
 
