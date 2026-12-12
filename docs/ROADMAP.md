@@ -54,6 +54,7 @@ This file is the running record of what is built and what is next. Update it in 
 ## Next
 
 - Deploy the backend (see `docs/DEPLOY.md`) so the user counter and results sync start working; until then the app runs in offline mode.
+- Until then, a temporary Google Form ("Chem Lab sign-ins", in the owner's Google Drive) receives each new sign-in name once per device. When the backend counts users, set `signInForm` to `null` in `app/src/config.ts` and delete the code marked TEMPORARY in `app/src/services/user.ts`.
 - Technology: check both practical lists against the National Institute of Education Grade 12 and Grade 13 Practical Activity Manuals and fix titles and numbers. Engineering Technology is the less certain of the two.
 - Technology: next playable practicals on the room maps. Suggested: Engineering Technology 5 (half-wave rectification with an oscilloscope, reusing the Practical 3 bench) and Bio Systems Technology 3 (soil pH and electrical conductivity).
 
