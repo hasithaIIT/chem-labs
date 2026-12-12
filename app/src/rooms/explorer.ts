@@ -2,6 +2,7 @@ import './explorer.css';
 import type { RoomContext, RoomData, RoomRuntime, RoomZone } from './types';
 import { TECH, subjectById } from '../catalogue/technology';
 import { OL } from '../catalogue/ordinary';
+import { onLang, pick, t, langToggle } from '../i18n';
 
 /**
  * Room explorer: walk around a subject's lab room on its floor map and see what each area holds.
@@ -26,37 +27,46 @@ function lines(name: string, w: number): string[] {
 }
 
 export function mount(root: HTMLElement, room: RoomData, ctx: RoomContext): RoomRuntime {
-  const subject = room.subject === 'ol' ? { name: 'Ordinary Level Science', section: 'Ordinary Level section' } : { name: subjectById(room.subject)!.name, section: 'Technology section' };
-  const entry = (n: number): { id: string; title: string; status: string } | undefined => room.subject === 'ol' ? OL.find((e) => e.number === n) : TECH.find((e) => e.subject === room.subject && e.number === n);
+  const subject = () => room.subject === 'ol' ? { name: t('nav.ol'), section: '' } : { name: subjectById(room.subject)!.name, section: 'Technology section' };
+  const R = room as RoomData & { titleSi?: string; introSi?: string };
+  const zname = (z: RoomZone) => pick(z.name, (z as RoomZone & { nameSi?: string }).nameSi);
+  const entry = (n: number): { id: string; title: string; status: string } | undefined => {
+    if (room.subject !== 'ol') return TECH.find((e) => e.subject === room.subject && e.number === n);
+    const e = OL.find((x) => x.number === n);
+    return e && { ...e, title: pick(e.title, e.titleSi) };
+  };
   let at = room.start;
   const visited = new Set<string>([at]);
 
+  let map: SVGSVGElement, panel: HTMLElement, count: HTMLElement;
+  function frame() {
   root.classList.add('rx-root');
-  root.innerHTML = `<header class="rx-top">
-    <div><button class="rx-chip rx-exit" type="button" data-exit="1">← ${esc(subject.name)} practicals</button><h1>${esc(room.title)}</h1><p>${esc(subject.name)} · ${esc(subject.section)}</p></div>
-    <div class="rx-meta"><span class="rx-chip">Areas visited <b id="rxCount">1</b> of ${room.zones.length}</span></div>
-  </header>
-  <div class="rx-wrap">
-    <main class="rx-col">
-      <p class="rx-hint">${esc(room.intro)}</p>
-      <div class="rx-stage"><svg id="rxMap" viewBox="0 0 400 500" role="group" aria-label="${esc(room.title)} floor map"></svg></div>
-      <div class="rx-legend" aria-hidden="true"><span><i style="background:${FILL.work}"></i>Work area</span><span><i style="background:${FILL.store}"></i>Store</span><span><i style="background:${FILL.safety}"></i>Safety</span>${room.zones.some((z) => z.kind === 'outdoor') ? `<span><i style="background:${FILL.outdoor}"></i>Outdoors</span>` : ''}</div>
-    </main>
-    <aside class="rx-panel" id="rxPanel" aria-live="polite"></aside>
-  </div>`;
-
-  const map = root.querySelector<SVGSVGElement>('#rxMap')!;
-  const panel = root.querySelector<HTMLElement>('#rxPanel')!;
-  const count = root.querySelector<HTMLElement>('#rxCount')!;
+    root.innerHTML = `<header class="rx-top">
+      <div><button class="rx-chip rx-exit" type="button" data-exit="1">← ${esc(t('room.back', { name: subject().name }).replace('← ', ''))}</button><h1>${esc(pick(room.title, R.titleSi))}</h1><p>${esc(subject().name)}${subject().section ? ' · ' + esc(subject().section) : ''}</p></div>
+      <div class="rx-meta">${room.subject === 'ol' ? langToggle('dark') : ''}<span class="rx-chip">${t('room.visited')} <b id="rxCount">${visited.size}</b> ${t('room.of')} ${room.zones.length}</span></div>
+    </header>
+    <div class="rx-wrap">
+      <main class="rx-col">
+        <p class="rx-hint">${esc(pick(room.intro, R.introSi))}</p>
+        <div class="rx-stage"><svg id="rxMap" viewBox="0 0 400 500" role="group" aria-label="${esc(room.title)} floor map"></svg></div>
+        <div class="rx-legend" aria-hidden="true"><span><i style="background:${FILL.work}"></i>${t('room.legend.work')}</span><span><i style="background:${FILL.store}"></i>${t('room.legend.store')}</span><span><i style="background:${FILL.safety}"></i>${t('room.legend.safety')}</span>${room.zones.some((z) => z.kind === 'outdoor') ? `<span><i style="background:${FILL.outdoor}"></i>${t('room.legend.outdoor')}</span>` : ''}</div>
+      </main>
+      <aside class="rx-panel" id="rxPanel" aria-live="polite"></aside>
+    </div>`;
+  
+      map = root.querySelector<SVGSVGElement>('#rxMap')!;
+    panel = root.querySelector<HTMLElement>('#rxPanel')!;
+    count = root.querySelector<HTMLElement>('#rxCount')!;
+  }
 
   function drawMap() {
     let s = '<rect width="400" height="500" fill="#C9D9DD"/><rect x="10" y="10" width="380" height="480" rx="14" fill="#EEF4F5" stroke="#9FB3BB"/>';
     for (const z of room.zones) {
       const sel = z.id === at;
-      const ls = lines(z.name, z.w);
+      const ls = lines(zname(z), z.w);
       const y0 = z.y + z.h / 2 - ((ls.length - 1) * 13) / 2 + 4;
       const label = ls.map((l, i) => `<tspan x="${z.x + z.w / 2}" y="${y0 + i * 13}">${esc(l)}</tspan>`).join('');
-      s += `<g class="rx-zone" data-zone="${z.id}" role="button" tabindex="0" aria-label="${esc(z.name)}${visited.has(z.id) ? ', visited' : ''}" aria-pressed="${sel}">
+      s += `<g class="rx-zone" data-zone="${z.id}" role="button" tabindex="0" aria-label="${esc(zname(z))}${visited.has(z.id) ? ' ✓' : ''}" aria-pressed="${sel}">
         <rect x="${z.x}" y="${z.y}" width="${z.w}" height="${z.h}" rx="10" fill="${FILL[z.kind]}" stroke="${sel ? '#0E7C74' : '#7E949D'}" stroke-width="${sel ? 3 : 1}"/>
         <text font-size="12" font-weight="700" fill="#24363F" text-anchor="middle">${label}</text>
         ${visited.has(z.id) && !sel ? `<circle cx="${z.x + z.w - 12}" cy="${z.y + 12}" r="6" fill="#0E7C74"/><path d="M${z.x + z.w - 15} ${z.y + 12} l2 2.5 l4 -5" stroke="#fff" stroke-width="1.8" fill="none"/>` : ''}
@@ -70,11 +80,11 @@ export function mount(root: HTMLElement, room: RoomData, ctx: RoomContext): Room
   function drawPanel() {
     const z = room.zones.find((q) => q.id === at)!;
     const used = z.practicals.length
-      ? `<h3>Used in</h3><ul class="rx-used">${z.practicals.map((n) => (() => { const e = entry(n); return `<li><b>Practical ${n}</b> ${esc(e?.title ?? '')}${e?.status === 'ready' ? ` <a class="rx-play" href="#lab-${e.id}">Play</a>` : ''}</li>`; })()).join('')}</ul>`
+      ? `<h3>${t('room.used')}</h3><ul class="rx-used">${z.practicals.map((n) => (() => { const e = entry(n); return `<li><b>${t('card.practical', { n })}</b> ${esc(e?.title ?? '')}${e?.status === 'ready' ? ` <a class="rx-play" href="#lab-${e.id}">${t('card.play')}</a>` : ''}</li>`; })()).join('')}</ul>`
       : '';
-    panel.innerHTML = `<h2>${esc(z.name)}</h2><p class="rx-about">${esc(z.about)}</p>
-      <h3>Kept here</h3><ul class="rx-items">${z.items.map((i) => `<li><b>${esc(i.name)}</b><span>${esc(i.use)}</span></li>`).join('')}</ul>${used}
-      ${z.practicals.some((n) => entry(n)?.status !== 'ready') ? '<p class="rx-note">More practicals for this room are being built. Each one is played here, step by step, with this equipment.</p>' : ''}`;
+    panel.innerHTML = `<h2>${esc(zname(z))}</h2><p class="rx-about">${esc(z.about)}</p>
+      <h3>${t('room.kept')}</h3><ul class="rx-items">${z.items.map((i) => `<li><b>${esc(i.name)}</b><span>${esc(i.use)}</span></li>`).join('')}</ul>${used}
+      ${z.practicals.some((n) => entry(n)?.status !== 'ready') ? `<p class="rx-note">${t('room.more')}</p>` : ''}`;
   }
 
   function go(id: string) {
@@ -99,12 +109,14 @@ export function mount(root: HTMLElement, room: RoomData, ctx: RoomContext): Room
   };
   root.addEventListener('click', onClick);
   root.addEventListener('keydown', onKey);
-  drawMap(); drawPanel();
+  const offLang = onLang(() => { frame(); drawMap(); drawPanel(); });
+  frame(); drawMap(); drawPanel();
 
   return {
     unmount() {
       root.removeEventListener('click', onClick);
       root.removeEventListener('keydown', onKey);
+      offLang();
       root.innerHTML = '';
       root.classList.remove('rx-root');
     },

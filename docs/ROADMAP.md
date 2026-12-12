@@ -51,8 +51,17 @@ This file is the running record of what is built and what is next. Update it in 
 - **Name sign-in**: every section stays locked until the student types a name (2 to 40 letters, any script). Only the name is kept. With a backend connected it is sent once a day, and the owner-only admin page on the backend (`/admin.html`, with the admin token; not part of the student app) shows total students, new and active in the last 7 days, and the latest 50 names. Backend: `POST /api/me/sign-in`, `GET /api/admin/users/stats`.
 - **Popups on phones**: every lab popup opens as a bottom sheet with the lab still visible above it, and a Hide button shrinks it to a bar. Toasts move to the top of the screen on phones so they never cover buttons.
 
+## Done in 0.3.0
+
+- **English | සිංහල switch** in the app header and inside Ordinary Level labs. English is the default; the choice is remembered on the device. Anything not translated yet shows in English, so screens can mix the two.
+- **Sinhala for the Ordinary Level section**: the app's own words (menus, name screen, step card, notebook, quiz, hints, popups), all 38 practical titles, the four overview pages of every practical, step titles, the lab map and room. Key scientific terms carry the English term in brackets, for example උත්ප්ලාවකය (upthrust).
+- Chemistry and Technology show a "Sinhala coming soon" note when Sinhala is chosen.
+- Sinhala font (Noto Sans Sinhala). Words live in `app/src/i18n.ts`; Ordinary Level Sinhala lives in `app/tools/ol_si.py` and is built into each lab by `tools/ol_labs.py`.
+
 ## Next
 
+- Sinhala, next round: the detailed step text, predictions, quiz questions and equipment names inside Ordinary Level labs; then Chemistry and Technology. Ask a Sinhala-medium science teacher to review the terms in `app/tools/ol_si.py`.
+- Tamil: add `ta` to `LANGS` in `app/src/i18n.ts` with its own dictionary.
 - Deploy the backend (see `docs/DEPLOY.md`) so the user counter and results sync start working; until then the app runs in offline mode.
 - Until then, a temporary Google Form ("Chem Lab sign-ins", in the owner's Google Drive) receives each new sign-in name once per device. When the backend counts users, set `signInForm` to `null` in `app/src/config.ts` and delete the code marked TEMPORARY in `app/src/services/user.ts`.
 - Technology: check both practical lists against the National Institute of Education Grade 12 and Grade 13 Practical Activity Manuals and fix titles and numbers. Engineering Technology is the less certain of the two.

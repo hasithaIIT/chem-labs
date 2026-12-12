@@ -3,6 +3,8 @@
  * comes out with, shown before the hands-on part and again from the Overview button.
  * The words live in each lab's data pack under "briefing"; the diagrams are drawn here.
  */
+import { t } from '../i18n';
+
 export interface BriefingPage {
   /** Small label above the title: "Why we do it", "How it works", "What you will come out with". */
   heading: string;
@@ -63,7 +65,7 @@ export const FIGURES: Record<string, () => string> = {
 const safeUrl = (u: string) => (/^https:\/\//.test(u) ? u : '#');
 
 /** A "Sources" list of links, used in briefings and under practical lists. Links open in a new tab. */
-export function sourcesList(refs: Reference[] | undefined, heading = 'Sources'): string {
+export function sourcesList(refs: Reference[] | undefined, heading = t('brief.sources')): string {
   if (!refs?.length) return '';
   return `<div class="sources"><h3>${esc(heading)}</h3><ul>${refs.map((r) => `<li><a href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a><span>${esc(r.publisher)}${r.note ? ` · ${esc(r.note)}` : ''}</span></li>`).join('')}</ul></div>`;
 }
@@ -77,16 +79,16 @@ export function briefingCard(b: Briefing, page: number, opts: { review: boolean;
   const total = b.pages.length + (opts.review ? 0 : 1);
   const p = Math.max(0, Math.min(page, total - 1));
   const dots = Array.from({ length: total }, (_, i) => `<i class="${i === p ? 'on' : i < p ? 'past' : ''}"></i>`).join('');
-  const back = p > 0 ? '<button class="btn" type="button" data-brief="back">Back</button>' : '';
+  const back = p > 0 ? `<button class="btn" type="button" data-brief="back">${t('brief.back')}</button>` : '';
   let body: string;
   if (p < b.pages.length) {
     const pg = b.pages[p];
     const fig = pg.figure && FIGURES[pg.figure] ? `<div class="brief-fig">${FIGURES[pg.figure]()}</div>` : '';
     const last = p === b.pages.length - 1;
     body = `<p class="brief-head">${esc(pg.heading)}</p><h2>${esc(pg.title)}</h2>${pg.paras.map((t) => `<p>${esc(t)}</p>`).join('')}${fig}${pg.points?.length ? `<ul class="brief-points">${pg.points.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}${last ? sourcesList(opts.references) : ''}
-      <div class="row">${back}${last && opts.review ? '<button class="btn go" type="button" data-brief="close">Back to the lab</button>' : `<button class="btn go" type="button" data-brief="next">${last ? 'Start the practical' : 'Next'}</button>`}${opts.review ? '' : p === 0 ? '<button class="btn brief-skip" type="button" data-brief="skip">Skip the overview</button>' : ''}</div>`;
+      <div class="row">${back}${last && opts.review ? `<button class="btn go" type="button" data-brief="close">${t('brief.close')}</button>` : `<button class="btn go" type="button" data-brief="next">${last ? t('brief.start') : t('brief.next')}</button>`}${opts.review ? '' : p === 0 ? `<button class="btn brief-skip" type="button" data-brief="skip">${t('brief.skip')}</button>` : ''}</div>`;
   } else {
-    body = `<p class="brief-head">Ready</p><h2>${esc(opts.title)}</h2>${opts.startHtml}<div class="row">${back}</div>`;
+    body = `<p class="brief-head">${t('brief.ready')}</p><h2>${esc(opts.title)}</h2>${opts.startHtml}<div class="row">${back}</div>`;
   }
   return `<div class="ov"><div class="card brief" role="dialog" aria-label="Practical overview"><div class="brief-dots" aria-label="Page ${p + 1} of ${total}">${dots}</div>${body}</div></div>`;
 }

@@ -2,12 +2,15 @@
   "id": "ol",
   "subject": "ol",
   "title": "School science lab",
+  "titleSi": "පාසල් විද්‍යාගාරය",
+  "introSi": "10 සහ 11 ශ්‍රේණි ප්‍රායෝගික සඳහා පාසල් විද්‍යාගාරයක්, පාසල් උපකරණ සහ රසායනික ද්‍රව්‍ය තබන ආකාරයටම සකසා ඇත. එහි තබා ඇති දේ සහ එය භාවිත කරන ප්‍රායෝගික බැලීමට ස්ථානයක් තට්ටු කරන්න.",
   "start": "entry",
   "intro": "A school science lab for Grade 10 and Grade 11 practicals, laid out the way schools keep their apparatus and chemicals. Tap an area to see what is kept there and which practicals use it.",
   "zones": [
     {
       "id": "demo",
       "name": "Teacher's demonstration bench",
+      "nameSi": "ගුරු ආදර්ශන බංකුව",
       "x": 20,
       "y": 20,
       "w": 250,
@@ -29,6 +32,7 @@
     {
       "id": "fume",
       "name": "Fume cupboard",
+      "nameSi": "දුම් කුටිය",
       "x": 280,
       "y": 20,
       "w": 100,
@@ -53,6 +57,7 @@
     {
       "id": "app",
       "name": "Apparatus store",
+      "nameSi": "උපකරණ ගබඩාව",
       "x": 20,
       "y": 100,
       "w": 110,
@@ -117,6 +122,7 @@
     {
       "id": "bench",
       "name": "My bench",
+      "nameSi": "මගේ බංකුව",
       "x": 140,
       "y": 100,
       "w": 130,
@@ -156,6 +162,7 @@
     {
       "id": "chem",
       "name": "Chemical store",
+      "nameSi": "රසායන ද්‍රව්‍ය ගබඩාව",
       "x": 280,
       "y": 100,
       "w": 100,
@@ -206,6 +213,7 @@
     {
       "id": "bio",
       "name": "Microscope and biology bench",
+      "nameSi": "අන්වීක්ෂ සහ ජීව විද්‍යා බංකුව",
       "x": 20,
       "y": 230,
       "w": 110,
@@ -229,6 +237,7 @@
     {
       "id": "phys",
       "name": "Physics and electricity bench",
+      "nameSi": "භෞතික විද්‍යා සහ විදුලි බංකුව",
       "x": 280,
       "y": 230,
       "w": 100,
@@ -272,6 +281,7 @@
     {
       "id": "table",
       "name": "Balance table",
+      "nameSi": "තුලා මේසය",
       "x": 140,
       "y": 310,
       "w": 130,
@@ -295,6 +305,7 @@
     {
       "id": "sink",
       "name": "Sinks and wash area",
+      "nameSi": "සින්ක් සහ සේදීමේ ස්ථානය",
       "x": 20,
       "y": 350,
       "w": 110,
@@ -316,6 +327,7 @@
     {
       "id": "gas",
       "name": "Heating area",
+      "nameSi": "රත් කිරීමේ ස්ථානය",
       "x": 280,
       "y": 350,
       "w": 100,
@@ -337,6 +349,7 @@
     {
       "id": "safety",
       "name": "Safety station",
+      "nameSi": "ආරක්ෂක ස්ථානය",
       "x": 20,
       "y": 430,
       "w": 110,
@@ -362,6 +375,7 @@
     {
       "id": "entry",
       "name": "Entrance · Safety clothing",
+      "nameSi": "ඇතුල්වීම · ආරක්ෂිත ඇඳුම්",
       "x": 140,
       "y": 430,
       "w": 130,
@@ -426,6 +440,7 @@
     {
       "id": "waste",
       "name": "Waste",
+      "nameSi": "අපද්‍රව්‍ය",
       "x": 280,
       "y": 430,
       "w": 100,

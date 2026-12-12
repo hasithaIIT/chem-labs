@@ -1,11 +1,11 @@
 :root{--sbg:#DCE8EA;--spanel:#FFFFFF;--sink:#16232B;--smute:#51636D;--sline:#C9D6DA;--steal:#0E7C74;--stealS:#D6EFEB;--samber:#FDF0DD}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--sbg);color:var(--sink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip}
+body{background:var(--sbg);color:var(--sink);font:16px/1.5 Nunito,'Noto Sans Sinhala',system-ui,sans-serif;overflow-x:clip}
 button,input,select,textarea{font:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 .sh-top{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;padding:14px max(16px,3vw);background:#16232B;color:#fff;padding-top:max(14px,env(safe-area-inset-top))}
-.sh-top h1{margin:0;font:600 clamp(22px,3vw,28px)/1.1 Fredoka,Nunito,sans-serif}
+.sh-top h1{margin:0;font:600 clamp(22px,3vw,28px)/1.1 Fredoka,'Noto Sans Sinhala',Nunito,sans-serif}
 .sh-top p{margin:2px 0 0;font-size:13px;color:#B9CBD1}
 .sh-nav{display:flex;gap:8px;flex-wrap:wrap}
 .sh-nav a{color:#fff;text-decoration:none;padding:8px 12px;border-radius:999px;background:#24363F;font-size:14px;font-weight:700;min-height:40px;display:inline-flex;align-items:center}
@@ -20,17 +20,17 @@ button,input,select,textarea{font:inherit}
 .sh-card{display:flex;flex-direction:column;gap:8px;text-align:left;padding:14px;border-radius:14px;border:1px solid var(--sline);background:#fff;cursor:pointer;color:var(--sink);min-height:150px}
 .sh-card:hover{border-color:var(--steal)}
 .sh-card:focus-visible,.sh-btn:focus-visible,.sh-nav a:focus-visible{outline:3px solid #7FE0D3;outline-offset:2px}
-.sh-card .n{font:600 22px/1 Fredoka,Nunito,sans-serif;color:var(--steal)}
+.sh-card .n{font:600 22px/1 Fredoka,'Noto Sans Sinhala',Nunito,sans-serif;color:var(--steal)}
 .sh-card .t{font-weight:700;font-size:15px;line-height:1.35}
 .sh-card .u{font-size:13px;color:var(--smute)}
 .sh-card .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
 .tag{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:#EEF4F5;color:var(--smute);white-space:nowrap}
 .tag.free{background:var(--stealS);color:#075A53}.tag.lock{background:#2B3E48;color:#fff}.tag.soon{background:var(--samber);color:#6A3C05}.tag.done{background:#E6E9FB;color:#2E3A8C}
 .sh-panel{background:#fff;border:1px solid var(--sline);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:14px;max-width:760px;width:100%;align-self:center}
-.sh-panel h2{margin:0;font:600 26px/1.15 Fredoka,Nunito,sans-serif}
+.sh-panel h2{margin:0;font:600 26px/1.15 Fredoka,'Noto Sans Sinhala',Nunito,sans-serif}
 .sh-plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
 .sh-plan{border:1px solid var(--sline);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
-.sh-plan .p{font:600 24px/1.1 Fredoka,Nunito,sans-serif}
+.sh-plan .p{font:600 24px/1.1 Fredoka,'Noto Sans Sinhala',Nunito,sans-serif}
 .sh-btn{padding:11px 18px;min-height:44px;border-radius:12px;border:1px solid var(--sline);background:#fff;color:var(--sink);font-weight:700;cursor:pointer}
 .sh-btn.go{background:var(--steal);border-color:var(--steal);color:#fff}
 .sh-note{font-size:14px;color:var(--smute);margin:0}
@@ -55,7 +55,7 @@ button,input,select,textarea{font:inherit}
 .sh-tabs a[aria-selected=true] .sh-count{background:#24363F;color:#fff}
 .sh-tabs a:focus-visible{outline:3px solid #7FE0D3;outline-offset:2px}
 .sh-room{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding:16px 18px;border-radius:14px;background:#fff;border:1px solid var(--steal);box-shadow:0 0 0 2px rgba(14,124,116,.12)}
-.sh-room h2{margin:0 0 4px;font:600 22px/1.15 Fredoka,Nunito,sans-serif}
+.sh-room h2{margin:0 0 4px;font:600 22px/1.15 Fredoka,'Noto Sans Sinhala',Nunito,sans-serif}
 .sh-room > div{flex:1 1 320px}
 .sh-sources{background:#fff;border:1px solid var(--sline);border-radius:14px;padding:14px 16px}
 .sh-sources h3{margin:0 0 8px;font-size:15px}
@@ -71,3 +71,15 @@ button,input,select,textarea{font:inherit}
 .sh-name{margin-top:6vh}
 .tag.demo{background:#E6E9FB;color:#2E3A8C}
 @media (max-width:700px){ .sh-toast{bottom:auto;top:max(12px,env(safe-area-inset-top))} }
+
+/* Language switch (English | සිංහල). Used in the app header and inside labs. */
+.sh-right{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:flex-end}
+.lang-toggle{display:inline-flex;padding:3px;border-radius:999px;background:#EEF4F5;border:1px solid var(--sline,#C9D6DA);gap:2px}
+.lang-toggle button{border:0;background:transparent;padding:6px 12px;min-height:34px;border-radius:999px;font:inherit;font-size:14px;font-weight:700;color:#24363F;cursor:pointer}
+.lang-toggle button[aria-pressed=true]{background:#0E7C74;color:#fff}
+.lang-toggle.dark{background:#24363F;border-color:#24363F}
+.lang-toggle.dark button{color:#C9D6DA}
+.lang-toggle.dark button[aria-pressed=true]{background:#0E7C74;color:#fff}
+.lang-toggle button:focus-visible{outline:3px solid #7FE0D3;outline-offset:1px}
+.sh-soon{margin:0;padding:12px 14px;border-radius:12px;background:#FDF0DD;color:#6A3C05;font-weight:600}
+:lang(si) body,:lang(si) .lab-root,:lang(si) .rx-root{line-height:1.6}

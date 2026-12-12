@@ -12,9 +12,10 @@ import { flushOutbox, queued, sendFeedback, type FeedbackKind } from './services
 import { online } from './services/api';
 import { loadSettings } from './services/settings';
 import { cleanName, getUser, signIn, sync, type User } from './services/user';
+import { installLangSwitch, lang, langToggle, onLang, pick, t } from './i18n';
 import type { LabResult, LabRuntime } from './engine/types';
 
-const APP_VERSION = '0.2.0';
+const APP_VERSION = '0.3.0';
 const app = document.getElementById('app')!;
 const labHost = document.getElementById('labHost')!;
 let ent: Entitlements = { active: false, plan: null, expiresAt: null };
@@ -33,7 +34,12 @@ function toast(msg: string) { const t = document.getElementById('shToast')!; t.t
 
 function header(active: string) {
   const link = (h: string, label: string) => `<a href="#${h}" ${active === h ? 'aria-current="page"' : ''}>${label}</a>`;
-  return `<header class="sh-top"><div><h1>${CONFIG.appName}</h1><p>${user ? `Hi ${esc(user.name)} · <a class="sh-who" href="#name">Not you? Change name</a>` : 'Ordinary and Advanced Level practicals'}</p></div><nav class="sh-nav" aria-label="Main">${link('ol', 'Ordinary Level')}${link('labs', 'Chemistry')}${link('tech', 'Technology')}${CONFIG.subscriptionsEnabled ? link('subscribe', ent.active ? 'My plan' : 'Subscribe') : ''}${link('improve', 'Suggest a change')}</nav></header>`;
+  return `<header class="sh-top"><div><h1>${CONFIG.appName}</h1><p>${user ? `${esc(t('app.hi', { name: user.name }))} · <a class="sh-who" href="#name">${t('app.changeName')}</a>` : t('app.tagline')}</p></div><div class="sh-right">${langToggle('dark')}<nav class="sh-nav" aria-label="Main">${link('ol', t('nav.ol'))}${link('labs', t('nav.chem'))}${link('tech', t('nav.tech'))}${CONFIG.subscriptionsEnabled ? link('subscribe', ent.active ? t('nav.plan') : t('nav.subscribe')) : ''}${link('improve', t('nav.improve'))}</nav></div></header>`;
+}
+
+/** Shown on sections that are not translated yet, only when Sinhala is chosen. */
+function soonNote() {
+  return lang() === 'si' ? `<p class="sh-soon" lang="si">${t('soon.si')}</p>` : '';
 }
 
 function tagsFor(e: CatalogueEntry, best: LabResult | undefined) {
@@ -51,7 +57,7 @@ async function catalogueScreen() {
   const readyLabs = CATALOGUE.filter((e) => e.status === 'ready');
   const coming = CATALOGUE.filter((e) => e.status !== 'ready' && (unit === 'All' || e.unit === unit));
   const card = (e: CatalogueEntry) => `<button type="button" class="sh-card${e.status === 'ready' ? ' ready' : ''}" data-lab="${e.id}"><span class="n">${e.number}</span><span class="t">${esc(e.title)}</span><span class="u">Practical ${e.number} · ${esc(e.unit)}</span><span class="tags">${e.status === 'ready' ? '<span class="tag play">Play</span>' : ''}${tagsFor(e, bestFor(all, e.id))}</span></button>`;
-  app.innerHTML = header('labs') + `<main class="sh-main">
+  app.innerHTML = header('labs') + `<main class="sh-main">${soonNote()}
     <div class="sh-banner"><span>${!CONFIG.subscriptionsEnabled ? '<b>Every lab is free</b> while we launch. Tell us what to improve.' : ent.active ? `Subscribed${ent.demo ? ' (demo on this device)' : ''}: <b>all labs unlocked</b>` : `<b>${CONFIG.freeLabs.length} labs free.</b> Subscribe to unlock the rest.`}</span><span class="sh-note">All 45 practicals for the General Certificate of Education Advanced Level, from the National Institute of Education handbook. ${readyLabs.length} ready to play now, with more added every release.</span></div>
     <h2 class="sh-section">Ready to play <span class="sh-count">${readyLabs.length}</span></h2>
     <div class="sh-grid">${readyLabs.map(card).join('')}</div>
@@ -64,11 +70,11 @@ async function catalogueScreen() {
 
 /** Every section is locked until the student enters a name. */
 function nameScreen(changing = false) {
-  app.innerHTML = `<header class="sh-top"><div><h1>${CONFIG.appName}</h1><p>Ordinary and Advanced Level practicals</p></div></header><main class="sh-main"><section class="sh-panel sh-name">
-    <h2>${changing ? 'Change your name' : 'Welcome to the virtual lab'}</h2>
-    <p>${changing ? 'Type the name you want to use.' : 'Type your name to start. We only keep your name, to greet you and to count how many students use the lab. No email or password is needed.'}</p>
-    <form id="nameForm" novalidate><div class="sh-field"><label for="nameIn">Your name</label><input id="nameIn" maxlength="40" autocomplete="given-name" value="${changing && user ? esc(user.name) : ''}" placeholder="For example: Nimali"></div>
-    <p class="sh-err" id="nameErr"></p><div class="sh-row"><button class="sh-btn go" type="submit">${changing ? 'Save' : 'Start'}</button>${changing ? '<a class="sh-btn" href="#labs">Cancel</a>' : ''}</div></form>
+  app.innerHTML = `<header class="sh-top"><div><h1>${CONFIG.appName}</h1><p>${t('app.tagline')}</p></div><div class="sh-right">${langToggle('dark')}</div></header><main class="sh-main"><section class="sh-panel sh-name">
+    <h2>${changing ? t('name.change') : t('name.welcome')}</h2>
+    <p>${changing ? t('name.introChange') : t('name.intro')}</p>
+    <form id="nameForm" novalidate><div class="sh-field"><label for="nameIn">${t('name.label')}</label><input id="nameIn" maxlength="40" autocomplete="given-name" value="${changing && user ? esc(user.name) : ''}" placeholder="${t('name.placeholder')}"></div>
+    <p class="sh-err" id="nameErr"></p><div class="sh-row"><button class="sh-btn go" type="submit">${changing ? t('name.save') : t('name.start')}</button>${changing ? `<a class="sh-btn" href="#ol">${t('name.cancel')}</a>` : ''}</div></form>
   </section></main>`;
   (document.getElementById('nameIn') as HTMLInputElement).focus();
 }
@@ -78,16 +84,19 @@ async function olScreen(arg: string) {
   if (arg === '10' || arg === '11') { const g = Number(arg) as 10 | 11; if (g !== olGrade) { olGrade = g; olArea = 'All'; } }
   const done = await results();
   const list = OL.filter((e) => e.grade === olGrade && (olArea === 'All' || e.area === olArea));
-  const card = (e: OlEntry) => `<button type="button" class="sh-card ready" data-ol="${e.id}"><span class="n">${e.number}</span><span class="t">${esc(e.title)}</span><span class="u">Practical ${e.number} · Grade ${e.grade} ${esc(e.area)}</span><span class="tags"><span class="tag play">Play</span>${e.demo ? '<span class="tag demo">Teacher demonstration</span>' : ''}${tagsFor(e as unknown as CatalogueEntry, bestFor(done, e.id)).replace('<span class="tag soon">Coming soon</span>', '')}</span></button>`;
+  const card = (e: OlEntry) => {
+    const best = bestFor(done, e.id);
+    return `<button type="button" class="sh-card ready" data-ol="${e.id}"><span class="n">${e.number}</span><span class="t">${esc(pick(e.title, e.titleSi))}</span><span class="u">${t('card.practical', { n: e.number })} · ${t('ol.grade', { g: e.grade })} · ${t(`area.${e.area}` as 'area.Biology')}</span><span class="tags"><span class="tag play">${t('card.play')}</span>${e.demo ? `<span class="tag demo">${t('card.demo')}</span>` : ''}${best ? `<span class="tag done">${t('card.done', { s: best.calcScore, o: best.calcOutOf })}</span>` : ''}</span></button>`;
+  };
   app.innerHTML = header('ol') + `<main class="sh-main">
-    <div class="sh-tabs" role="tablist" aria-label="Grades">${([10, 11] as const).map((g) => `<a role="tab" href="#ol-${g}" aria-selected="${g === olGrade}">Grade ${g} Science <span class="sh-count">${OL.filter((e) => e.grade === g).length}</span></a>`).join('')}</div>
+    <div class="sh-tabs" role="tablist" aria-label="Grades">${([10, 11] as const).map((g) => `<a role="tab" href="#ol-${g}" aria-selected="${g === olGrade}">${t('ol.grade', { g })} <span class="sh-count">${OL.filter((e) => e.grade === g).length}</span></a>`).join('')}</div>
     <section class="sh-room">
-      <div><h2>School science lab</h2><p class="sh-note">Every Ordinary Level Science practical from the current National Institute of Education syllabus, all playable. Practicals your teacher usually demonstrates are marked, and here you can do them yourself.</p></div>
-      <button type="button" class="sh-btn go" data-room="ol">Walk into the lab</button>
+      <div><h2>${t('ol.roomTitle')}</h2><p class="sh-note">${t('ol.roomText')}</p></div>
+      <button type="button" class="sh-btn go" data-room="ol">${t('ol.walk')}</button>
     </section>
-    <div class="sh-filters" role="group" aria-label="Filter by area">${['All', 'Biology', 'Chemistry', 'Physics'].map((a) => `<button type="button" data-olarea="${a}" aria-pressed="${a === olArea}">${a}</button>`).join('')}</div>
+    <div class="sh-filters" role="group" aria-label="${t('ol.filter')}">${['All', 'Biology', 'Chemistry', 'Physics'].map((a) => `<button type="button" data-olarea="${a}" aria-pressed="${a === olArea}">${t(`area.${a}` as 'area.All')}</button>`).join('')}</div>
     <div class="sh-grid">${list.map(card).join('')}</div>
-    <div class="sh-sources"><p class="sh-note">The list follows the current Grade 10 and Grade 11 Science syllabi, which were revised for learning recovery. A new syllabus is being introduced, with the first Ordinary Level examination under it planned for 2029.</p>${sourcesList(OL_SOURCES)}</div>
+    <div class="sh-sources"><p class="sh-note">${t('ol.note')}</p>${sourcesList(OL_SOURCES)}</div>
   </main>`;
 }
 
@@ -100,7 +109,7 @@ async function techScreen(id: string) {
   const ready = all.filter((e) => e.status === 'ready');
   const coming = all.filter((e) => e.status !== 'ready' && (techArea === 'All' || e.area === techArea));
   const card = (e: TechEntry) => `<button type="button" class="sh-card${e.status === 'ready' ? ' ready' : ''}" data-tech="${e.id}"><span class="n">${e.number}</span><span class="t">${esc(e.title)}</span><span class="u">Practical ${e.number} · ${esc(e.area)}</span><span class="tags">${e.status === 'ready' ? '<span class="tag play">Play</span>' + tagsFor(e as unknown as CatalogueEntry, bestFor(done, e.id)).replace('<span class="tag soon">Coming soon</span>', '') : '<span class="tag soon">Coming soon</span>'}</span></button>`;
-  app.innerHTML = header('tech') + `<main class="sh-main">
+  app.innerHTML = header('tech') + `<main class="sh-main">${soonNote()}
     <div class="sh-tabs" role="tablist" aria-label="Technology subjects">${SUBJECTS.map((x) => `<a role="tab" href="#tech-${x.id}" aria-selected="${x.id === s.id}">${esc(x.name)} <span class="sh-count">${TECH.filter((e) => e.subject === x.id).length}</span></a>`).join('')}</div>
     <section class="sh-room">
       <div><h2>${esc(s.roomName)}</h2><p class="sh-note">${esc(s.blurb)} Walk in and see where every machine and tool is kept, and which practicals use each area.</p></div>
@@ -150,7 +159,7 @@ async function improveScreen(sent: '' | 'sent' | 'queued' = '') {
   const short = (t: string) => esc(t.length > 60 ? t.slice(0, 57) + '…' : t);
   const labOpts = `<optgroup label="Ordinary Level Science"><option value="room-ol">School science lab</option>${OL.map((e) => `<option value="${e.id}">${e.number}. ${short(e.title)}</option>`).join('')}</optgroup><optgroup label="Chemistry">${CATALOGUE.map((e) => `<option value="${e.id}">${e.number}. ${short(e.title)}</option>`).join('')}</optgroup>`
     + SUBJECTS.map((s) => `<optgroup label="${esc(s.name)}"><option value="room-${s.room}">${esc(s.roomName)}</option>${TECH.filter((e) => e.subject === s.id).map((e) => `<option value="${e.id}">${e.number}. ${short(e.title)}</option>`).join('')}</optgroup>`).join('');
-  app.innerHTML = header('improve') + `<main class="sh-main"><section class="sh-panel">
+  app.innerHTML = header('improve') + `<main class="sh-main">${soonNote()}<section class="sh-panel">
     <h2>Suggest a change</h2>
     <p>Found a mistake, want a lab to work differently, or need a new feature? Tell us here. Suggestions are reviewed every week, and the ones we take on go into the next update.</p>
     ${sent ? `<p class="sh-ok" role="status">${sent === 'sent' ? 'Thank you! Your suggestion was sent.' : 'Thank you! Your suggestion is saved and will be sent when the app is online.'}</p>` : ''}
@@ -196,6 +205,7 @@ async function openLab(id: string): Promise<void> {
   const loader = LAB_LOADERS[id];
   if (!loader || e.status !== 'ready') { toast(`Practical ${e.number} is coming soon.`); location.hash = home; return; }
   app.innerHTML = '<main class="sh-main"><p class="sh-note">Opening the lab…</p></main>';
+  if (!ol && lang() === 'si') toast(t('soon.si'));
   const { data, mount } = await loader();
   app.innerHTML = '';
   running = mount(labHost, data, {
@@ -257,12 +267,12 @@ app.addEventListener('submit', async (ev) => {
   if ((ev.target as HTMLElement).id === 'nameForm') {
     ev.preventDefault();
     const raw = (document.getElementById('nameIn') as HTMLInputElement).value;
-    if (!cleanName(raw)) { document.getElementById('nameErr')!.textContent = 'Type a name of 2 to 40 letters. Sinhala, Tamil and English are all fine.'; return; }
+    if (!cleanName(raw)) { document.getElementById('nameErr')!.textContent = t('name.error'); return; }
     const first = !user;
     user = await signIn(raw);
-    const go = first ? afterName : 'labs';
+    const go = first ? afterName : 'ol';
     if (location.hash.slice(1) === go) void route(go); else location.hash = go;
-    toast(first ? `Welcome, ${user.name}!` : 'Name saved.');
+    toast(first ? t('name.welcomeToast', { name: user.name }) : t('name.saved'));
     return;
   }
 
@@ -279,6 +289,8 @@ app.addEventListener('submit', async (ev) => {
 app.addEventListener('input', (ev) => { if ((ev.target as HTMLElement).closest('#fb')) { const e = document.getElementById('fbErr'); if (e) e.textContent = ''; } });
 
 window.addEventListener('hashchange', () => { void route(); });
+installLangSwitch();
+onLang(() => { if (!running) void route(); });
 (async () => { await loadSettings(); user = await getUser(); ent = await getEntitlements(); void flushOutbox(); void sync(); await route(); })();
 
 export { clearState };
