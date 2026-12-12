@@ -8,11 +8,11 @@ export const CONFIG = {
    */
   subscriptionsEnabled: (import.meta.env.VITE_SUBSCRIPTIONS_ENABLED as string | undefined) === 'true',
   /** Labs anyone can open without a subscription (only matters when subscriptions are on). */
-  freeLabs: ['p03', 'p04', 'p19'],
+  freeLabs: ['p03', 'p04', 'p19', 'et03'],
   /** Backend base URL, e.g. https://api.example.lk. Empty means offline demo mode (no real payments). */
   apiBase: (import.meta.env.VITE_API_BASE as string | undefined) ?? '',
   plans: [
-    { id: 'monthly', name: 'Monthly', price: null as string | null, note: 'All 45 labs, cancel any time' },
-    { id: 'yearly', name: 'Full Advanced Level year', price: null as string | null, note: 'All 45 labs for 12 months' },
+    { id: 'monthly', name: 'Monthly', price: null as string | null, note: 'Every lab, cancel any time' },
+    { id: 'yearly', name: 'Full Advanced Level year', price: null as string | null, note: 'Every lab for 12 months' },
   ],
 };

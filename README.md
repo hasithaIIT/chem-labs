@@ -44,4 +44,4 @@ Off in v1 (every lab free). One switch turns them on at rollout: `CHEMLAB_SUBSCR
 
 ## Status
 
-Version 0.1.3. Chemistry Practical 19 is fully playable; the other 44 are listed and tracked in `docs/ROADMAP.md`. In the Technology section, the Engineering Technology workshop and the Bio Systems Technology lab can be explored area by area; their practicals are listed and tracked in the same file.
+Version 0.1.4. Chemistry Practical 19 and Engineering Technology Practical 3 (finding the terminals of a transistor) are fully playable. In the Technology section, the Engineering Technology workshop and the Bio Systems Technology lab can also be explored area by area. Every practical is listed and tracked in `docs/ROADMAP.md`.

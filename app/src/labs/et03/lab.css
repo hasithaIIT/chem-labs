@@ -1,0 +1,6 @@
+/* Practical 3 extras on top of the shared lab styles. */
+.lcd{align-self:center;min-width:12ch;padding:10px 16px;border-radius:8px;background:#C9D8B6;border:6px solid #2B3338;font:700 34px/1.1 ui-monospace,Menlo,monospace;color:#1E2B20;text-align:right}
+.lcd small{font-size:14px;margin-left:6px}
+.q select{padding:10px 12px;font-size:16px;border-radius:10px;border:1px solid #9FB3BB;background:#fff;width:100%}
+.q select:focus-visible{outline:3px solid #7FE0D3;outline-offset:2px}
+.acts .note{align-self:center}

@@ -26,7 +26,7 @@ function lines(name: string, w: number): string[] {
 
 export function mount(root: HTMLElement, room: RoomData, ctx: RoomContext): RoomRuntime {
   const subject = subjectById(room.subject)!;
-  const titleOf = (n: number) => TECH.find((e) => e.subject === room.subject && e.number === n)?.title ?? '';
+  const entry = (n: number) => TECH.find((e) => e.subject === room.subject && e.number === n);
   let at = room.start;
   const visited = new Set<string>([at]);
 
@@ -69,11 +69,11 @@ export function mount(root: HTMLElement, room: RoomData, ctx: RoomContext): Room
   function drawPanel() {
     const z = room.zones.find((q) => q.id === at)!;
     const used = z.practicals.length
-      ? `<h3>Used in</h3><ul class="rx-used">${z.practicals.map((n) => `<li><b>Practical ${n}</b> ${esc(titleOf(n))}</li>`).join('')}</ul>`
+      ? `<h3>Used in</h3><ul class="rx-used">${z.practicals.map((n) => (() => { const e = entry(n); return `<li><b>Practical ${n}</b> ${esc(e?.title ?? '')}${e?.status === 'ready' ? ` <a class="rx-play" href="#lab-${e.id}">Play</a>` : ''}</li>`; })()).join('')}</ul>`
       : '';
     panel.innerHTML = `<h2>${esc(z.name)}</h2><p class="rx-about">${esc(z.about)}</p>
       <h3>Kept here</h3><ul class="rx-items">${z.items.map((i) => `<li><b>${esc(i.name)}</b><span>${esc(i.use)}</span></li>`).join('')}</ul>${used}
-      <p class="rx-note">The practicals for this room are being built. Each one will be played here, step by step, with this equipment.</p>`;
+      ${z.practicals.some((n) => entry(n)?.status !== 'ready') ? '<p class="rx-note">More practicals for this room are being built. Each one is played here, step by step, with this equipment.</p>' : ''}`;
   }
 
   function go(id: string) {

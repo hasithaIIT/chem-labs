@@ -1,7 +1,7 @@
 import { createToolkit } from '../../toolkit/glassware.js';
 import { r2, r20, sci, mix, parseNum } from '../../engine/numbers';
 import { evalCond } from '../../engine/conditions';
-import './lab.css';
+import '../../toolkit/lab.css';
 
 /**
  * Runtime for redox titration labs (first used by Practical 19).

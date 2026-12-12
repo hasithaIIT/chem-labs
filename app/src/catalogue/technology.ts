@@ -77,8 +77,14 @@ const BST_RAW: [string, string][] = [
   ['Finding the composition of solid waste and producing biogas', 'Environment'],
 ];
 
+/** Technology practicals with a data pack and runtime in src/labs. */
+const READY = new Set(['et03']);
+
 const build = (subject: SubjectId, raw: [string, string][]): TechEntry[] =>
-  raw.map(([title, area], i) => ({ id: subject + String(i + 1).padStart(2, '0'), subject, number: i + 1, title, area, status: 'coming' }));
+  raw.map(([title, area], i) => {
+    const id = subject + String(i + 1).padStart(2, '0');
+    return { id, subject, number: i + 1, title, area, status: READY.has(id) ? 'ready' : 'coming' };
+  });
 
 export const TECH: TechEntry[] = [...build('et', ET_RAW), ...build('bst', BST_RAW)];
 

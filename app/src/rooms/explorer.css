@@ -29,3 +29,5 @@
 .rx-used b{color:#0E7C74;margin-right:4px}
 .rx-note{margin:6px 0 0;padding:10px 12px;border-radius:10px;background:#FDF0DD;color:#6A3C05;font-size:14px}
 .rx-exit:focus-visible{outline:3px solid #7FE0D3;outline-offset:2px}
+.rx-play{display:inline-block;margin-left:6px;padding:2px 10px;border-radius:999px;background:#0E7C74;color:#fff;font-weight:700;font-size:12px;text-decoration:none}
+.rx-play:focus-visible{outline:3px solid #7FE0D3;outline-offset:2px}

@@ -57,3 +57,9 @@ The Technology section has one room per subject: `app/src/rooms/et-workshop.json
 | `zones` | Areas on the 400 × 500 map: `id`, `name`, position and size, `kind` (`work`, `store`, `safety`, `outdoor`), `about`, `items` (each with a full `name` and a one-line `use`), and `practicals` (numbers in that subject that use the area). |
 
 `app/src/rooms/rooms.test.ts` checks that areas stay inside the map and do not overlap, that every practical is placed in at least one area, and that names are written in full. When a Technology practical becomes playable, its runtime should draw on its room's map and equipment rather than define a new room.
+
+## Technology practicals
+
+A Technology practical is a data pack and runtime in `app/src/labs/<id>`, like the chemistry labs, and is marked ready in `READY` in `app/src/catalogue/technology.ts`. It does not draw its own room: its map is the subject's room file, and `activeZones` says which areas it uses (the rest show `lockText`).
+
+The first one, `et03` (runtime `transistor-terminals-v1`), keeps its physics in `transistor.ts` with no drawing code, so it is unit tested in `transistor.test.ts`. Its data pack has `clothing` and `equipment` (each with `needed` and a `why` shown when a student picks something not needed), `mistakes` (text and why, keyed by the runtime), `steps` with conditions, and `questions` for the conclusions. The same rule applies as for chemistry: the student reads every value from the instrument and types it; nothing they would measure is shown in a table before they read it.

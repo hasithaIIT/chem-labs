@@ -11,7 +11,7 @@ import { online } from './services/api';
 import { loadSettings } from './services/settings';
 import type { LabResult, LabRuntime } from './engine/types';
 
-const APP_VERSION = '0.1.3';
+const APP_VERSION = '0.1.4';
 const app = document.getElementById('app')!;
 const labHost = document.getElementById('labHost')!;
 let ent: Entitlements = { active: false, plan: null, expiresAt: null };
@@ -54,13 +54,14 @@ async function catalogueScreen() {
 }
 
 /** Technology section: a tab per subject, the subject's lab room, and its practicals. */
-function techScreen(id: string) {
+async function techScreen(id: string) {
+  const done = await results();
   if (subjectById(id) && id !== techSubject) { techSubject = id as SubjectId; techArea = 'All'; }
   const s = subjectById(techSubject)!;
   const all = TECH.filter((e) => e.subject === s.id);
   const ready = all.filter((e) => e.status === 'ready');
   const coming = all.filter((e) => e.status !== 'ready' && (techArea === 'All' || e.area === techArea));
-  const card = (e: TechEntry) => `<button type="button" class="sh-card${e.status === 'ready' ? ' ready' : ''}" data-tech="${e.id}"><span class="n">${e.number}</span><span class="t">${esc(e.title)}</span><span class="u">Practical ${e.number} · ${esc(e.area)}</span><span class="tags">${e.status === 'ready' ? '<span class="tag play">Play</span>' : '<span class="tag soon">Coming soon</span>'}</span></button>`;
+  const card = (e: TechEntry) => `<button type="button" class="sh-card${e.status === 'ready' ? ' ready' : ''}" data-tech="${e.id}"><span class="n">${e.number}</span><span class="t">${esc(e.title)}</span><span class="u">Practical ${e.number} · ${esc(e.area)}</span><span class="tags">${e.status === 'ready' ? '<span class="tag play">Play</span>' + tagsFor(e as unknown as CatalogueEntry, bestFor(done, e.id)).replace('<span class="tag soon">Coming soon</span>', '') : '<span class="tag soon">Coming soon</span>'}</span></button>`;
   app.innerHTML = header('tech') + `<main class="sh-main">
     <div class="sh-tabs" role="tablist" aria-label="Technology subjects">${SUBJECTS.map((x) => `<a role="tab" href="#tech-${x.id}" aria-selected="${x.id === s.id}">${esc(x.name)} <span class="sh-count">${TECH.filter((e) => e.subject === x.id).length}</span></a>`).join('')}</div>
     <section class="sh-room">
@@ -84,12 +85,22 @@ async function openRoom(id: string): Promise<void> {
   running = mount(labHost, data, { exit: () => { location.hash = 'tech-' + data.subject; } });
 }
 
+/** "Chemistry practicals 3, 4 and 19, and Engineering Technology Practical 3" */
+function freeLabsText() {
+  const nums = (pre: string) => CONFIG.freeLabs.filter((id) => new RegExp(`^${pre}\\d`).test(id)).map((id) => Number(id.replace(/\D/g, '')));
+  const list = (n: number[]) => n.length > 1 ? `${n.slice(0, -1).join(', ')} and ${n[n.length - 1]}` : String(n[0]);
+  const parts: string[] = [];
+  const chem = nums('p'); if (chem.length) parts.push(`Chemistry ${chem.length > 1 ? 'practicals' : 'Practical'} ${list(chem)}`);
+  for (const s of SUBJECTS) { const n = nums(s.id); if (n.length) parts.push(`${s.name} ${n.length > 1 ? 'practicals' : 'Practical'} ${list(n)}`); }
+  return parts.join(', and ');
+}
+
 function subscribeScreen() {
   const plans = CONFIG.plans.map((p) => `<div class="sh-plan"><span class="p">${esc(p.name)}</span><span>${p.price ? esc(p.price) : 'Price set at launch'}</span><span class="sh-note">${esc(p.note)}</span><button class="sh-btn go" type="button" data-plan="${p.id}">${ent.active ? 'Switch to this plan' : 'Subscribe'}</button></div>`).join('');
   app.innerHTML = header('subscribe') + `<main class="sh-main"><section class="sh-panel">
     <h2>${ent.active ? 'Your plan' : 'Unlock every lab'}</h2>
     ${ent.active ? `<p class="sh-ok">Active: ${esc(ent.plan)}${ent.expiresAt ? ' · renews or ends ' + esc(new Date(ent.expiresAt).toLocaleDateString()) : ''}${ent.demo ? ' · demo unlock on this device only' : ''}</p>` : ''}
-    <p>Practicals ${CONFIG.freeLabs.map((id) => Number(id.slice(1))).join(', ')} are free. A subscription opens all 45, including every new lab as it is released, with practice and exam modes and your results saved.</p>
+    <p>${freeLabsText()} are free. A subscription opens every lab, Chemistry and Technology, including every new lab as it is released, with practice and exam modes and your results saved.</p>
     <div class="sh-plans">${plans}</div>
     <p class="sh-note">${online() ? 'On the web you pay securely through PayHere. In the iPhone and Android apps you pay through the App Store or Google Play.' : 'Demo mode: no backend is connected, so subscribing only unlocks the labs on this device. No payment is taken.'}</p>
     ${ent.demo ? '<button class="sh-btn" type="button" data-clear-demo="1">Remove demo unlock</button>' : ''}
@@ -138,11 +149,13 @@ async function submitPay() {
 }
 
 async function openLab(id: string): Promise<void> {
-  const e = CATALOGUE.find((x) => x.id === id);
+  const tech = TECH.find((x) => x.id === id);
+  const e = CATALOGUE.find((x) => x.id === id) ?? tech;
   if (!e) return route('labs');
+  const home = tech ? 'tech-' + tech.subject : 'labs';
   if (!canOpen(id, ent)) { location.hash = 'subscribe'; toast('This lab is for subscribers.'); return; }
   const loader = LAB_LOADERS[id];
-  if (!loader || e.status !== 'ready') { toast(`Practical ${e.number} is coming soon.`); location.hash = 'labs'; return; }
+  if (!loader || e.status !== 'ready') { toast(`Practical ${e.number} is coming soon.`); location.hash = home; return; }
   app.innerHTML = '<main class="sh-main"><p class="sh-note">Opening the lab…</p></main>';
   const { data, mount } = await loader();
   app.innerHTML = '';
@@ -150,7 +163,7 @@ async function openLab(id: string): Promise<void> {
     saved: await loadState(id),
     save: (s) => { void saveState(id, s); },
     finish: (r) => { void recordResult(r); },
-    exit: () => { location.hash = 'labs'; },
+    exit: () => { location.hash = home; },
   });
 }
 
@@ -176,10 +189,11 @@ app.addEventListener('click', async (ev) => {
   const room = t.closest<HTMLElement>('[data-room]');
   if (room) { location.hash = 'room-' + room.dataset.room; return; }
   const area = t.closest<HTMLElement>('[data-area]');
-  if (area) { techArea = area.dataset.area!; return techScreen(techSubject); }
+  if (area) { techArea = area.dataset.area!; return void techScreen(techSubject); }
   const tech = t.closest<HTMLElement>('[data-tech]');
   if (tech) {
     const e = TECH.find((x) => x.id === tech.dataset.tech)!;
+    if (e.status === 'ready') { location.hash = 'lab-' + e.id; return; }
     toast(`Practical ${e.number} is coming soon. You can already walk into the ${subjectById(e.subject)!.roomName} and look around.`);
     return;
   }

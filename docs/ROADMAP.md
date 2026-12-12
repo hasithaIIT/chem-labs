@@ -32,10 +32,16 @@ This file is the running record of what is built and what is next. Update it in 
 - Suggestion form and backend accept Technology practical and room ids (`et01`, `bst12`, `room-et`).
 - Data tests for the rooms: areas inside the map without overlaps, every practical placed in an area, no abbreviations (`npm test`).
 
+## Done in 0.1.4
+
+- First playable Technology practical: Engineering Technology Practical 3, finding the terminals of a transistor (`app/src/labs/et03`). Safety clothing at the workshop entrance, components from the drawers, leads into the right sockets, diode test, a meter check, all six probe pairs read and written down by the student, then base, type, emitter and collector worked out from their own readings. A random transistor and leg order every attempt; practice and exam modes; results saved like the chemistry labs. Free when subscriptions are switched on.
+- Shared lab screen styles moved to `app/src/toolkit/lab.css` so chemistry and technology runtimes use the same look.
+- The workshop map shows a Play link next to any practical that is ready.
+
 ## Next
 
 - Technology: check both practical lists against the National Institute of Education Grade 12 and Grade 13 Practical Activity Manuals and fix titles and numbers. Engineering Technology is the less certain of the two.
-- Technology: build the first playable practicals on the room maps. Suggested start: Engineering Technology 3 and 5 (transistor terminals, half-wave rectification), Bio Systems Technology 3 (soil pH and electrical conductivity).
+- Technology: next playable practicals on the room maps. Suggested: Engineering Technology 5 (half-wave rectification with an oscilloscope, reusing the Practical 3 bench) and Bio Systems Technology 3 (soil pH and electrical conductivity).
 
 - Split the Practical 19 runtime further: move balance, pipette, burette and reading views into toolkit components that other labs mount.
 - Build Practicals 3 and 4 (free labs) on those components.
@@ -102,7 +108,7 @@ Numbers are this app's own until checked against the National Institute of Educa
 |---|---|---|---|
 | 1 | Testing the bulking of a sand sample | Civil technology | To build |
 | 2 | Finding the silt percentage of a sand sample | Civil technology | To build |
-| 3 | Finding the terminals of a transistor | Electrical and electronic technology | To build |
+| 3 | Finding the terminals of a transistor | Electrical and electronic technology | Playable |
 | 4 | Building a bell switch circuit | Electrical and electronic technology | To build |
 | 5 | Checking half-wave rectification with an oscilloscope | Electrical and electronic technology | To build |
 | 6 | Wiring a domestic lighting and socket circuit | Electrical and electronic technology | To build |
