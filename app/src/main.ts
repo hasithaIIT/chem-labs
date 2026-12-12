@@ -11,7 +11,7 @@ import { bestFor, clearState, loadState, recordResult, results, saveState } from
 import { flushOutbox, queued, sendFeedback, type FeedbackKind } from './services/feedback';
 import { online } from './services/api';
 import { loadSettings } from './services/settings';
-import { cleanName, getUser, signIn, sync, userStats, type User } from './services/user';
+import { cleanName, getUser, signIn, sync, type User } from './services/user';
 import type { LabResult, LabRuntime } from './engine/types';
 
 const APP_VERSION = '0.2.0';
@@ -71,24 +71,6 @@ function nameScreen(changing = false) {
     <p class="sh-err" id="nameErr"></p><div class="sh-row"><button class="sh-btn go" type="submit">${changing ? 'Save' : 'Start'}</button>${changing ? '<a class="sh-btn" href="#labs">Cancel</a>' : ''}</div></form>
   </section></main>`;
   (document.getElementById('nameIn') as HTMLInputElement).focus();
-}
-
-/** For the owner: how many people use the app. Needs the backend and its admin token. */
-async function adminScreen(token = sessionStorage.getItem('chemlab.admin') ?? '') {
-  let body = '';
-  if (!online()) body = '<p class="sh-err">No backend is connected to this build, so there is nothing to count yet. The counter starts once the backend is deployed and the web app is built with its address.</p>';
-  else if (token) {
-    try {
-      const s = await userStats(token);
-      sessionStorage.setItem('chemlab.admin', token);
-      const d = (x: string | null) => (x ? new Date(x).toLocaleDateString() : '—');
-      body = `<div class="sh-stats"><div><b>${s.users}</b><span>students in total</span></div><div><b>${s.activeLast7Days}</b><span>used it in the last 7 days</span></div><div><b>${s.newLast7Days}</b><span>new in the last 7 days</span></div></div>
-        <h3>Latest ${s.recent.length}</h3><table class="sh-table"><thead><tr><th>Name</th><th>First seen</th><th>Last seen</th></tr></thead><tbody>${s.recent.map((r) => `<tr><td>${esc(r.name)}</td><td>${d(r.firstSeen)}</td><td>${d(r.lastSeen)}</td></tr>`).join('')}</tbody></table>`;
-    } catch { sessionStorage.removeItem('chemlab.admin'); body = '<p class="sh-err">That token was not accepted.</p>'; }
-  }
-  app.innerHTML = header('admin') + `<main class="sh-main"><section class="sh-panel"><h2>Users</h2>
-    ${online() && !body.includes('sh-stats') ? '<form id="adminForm" novalidate><div class="sh-field"><label for="adminIn">Admin token</label><input id="adminIn" type="password" autocomplete="off"></div><div class="sh-row" style="margin-top:10px"><button class="sh-btn go" type="submit">Show users</button></div></form>' : ''}
-    ${body}</section></main>`;
 }
 
 /** Ordinary Level section: Grade 10 and Grade 11 Science, every practical playable, in one school science lab. */
@@ -229,7 +211,6 @@ function closeLab() { if (running) { running.unmount(); running = null; labHost.
 async function route(h: string = location.hash.slice(1) || 'labs'): Promise<void> {
   closeLab();
   window.scrollTo(0, 0);
-  if (h === 'admin') return adminScreen();
   if (!user) { if (h !== 'name') afterName = h; return nameScreen(); }
   if (h === 'name') return nameScreen(true);
   if (h.startsWith('lab-')) return openLab(h.slice(4));
@@ -284,7 +265,7 @@ app.addEventListener('submit', async (ev) => {
     toast(first ? `Welcome, ${user.name}!` : 'Name saved.');
     return;
   }
-  if ((ev.target as HTMLElement).id === 'adminForm') { ev.preventDefault(); return void adminScreen((document.getElementById('adminIn') as HTMLInputElement).value.trim()); }
+
   if ((ev.target as HTMLElement).id !== 'fb') return;
   ev.preventDefault();
   const v = (id: string) => (document.getElementById(id) as HTMLInputElement).value.trim();

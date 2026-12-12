@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Chem Lab · Users</title>
+<style>
+  body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#DCE8EA;color:#16232B}
+  main{max-width:760px;margin:0 auto;padding:24px 16px}
+  section{background:#fff;border:1px solid #C9D6DA;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:14px}
+  h1{margin:0;font-size:26px}
+  label{font-weight:700;display:block;margin-bottom:6px}
+  input{width:100%;box-sizing:border-box;padding:10px 12px;font-size:16px;border-radius:10px;border:1px solid #9FB3BB}
+  button{padding:11px 18px;border-radius:12px;border:0;background:#0E7C74;color:#fff;font-weight:700;font-size:16px;cursor:pointer;margin-top:10px}
+  .err{color:#C23B3B;margin:0}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+  .stats div{border:1px solid #C9D6DA;border-radius:12px;padding:12px 14px}
+  .stats b{display:block;font-size:30px;color:#0E7C74}
+  .stats span{font-size:13px;color:#51636D}
+  table{border-collapse:collapse;width:100%;font-size:14px}
+  th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #C9D6DA}
+</style>
+</head>
+<body>
+<main><section>
+  <h1>Users</h1>
+  <form id="f"><label for="t">Admin token</label><input id="t" type="password" autocomplete="off"><button type="submit">Show users</button></form>
+  <p class="err" id="e"></p>
+  <div id="out"></div>
+</section></main>
+<script>
+  // Owner-only page, served by the backend and not part of the student app. The data needs the admin token.
+  const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const day = (x) => (x ? new Date(x).toLocaleDateString() : '—');
+  async function load(token) {
+    const res = await fetch('/api/admin/users/stats', { headers: { 'X-Admin-Token': token } });
+    if (!res.ok) { sessionStorage.removeItem('chemlab.admin'); document.getElementById('e').textContent = 'That token was not accepted.'; return; }
+    sessionStorage.setItem('chemlab.admin', token);
+    const s = await res.json();
+    document.getElementById('f').hidden = true; document.getElementById('e').textContent = '';
+    document.getElementById('out').innerHTML = `<div class="stats"><div><b>${s.users}</b><span>students in total</span></div><div><b>${s.activeLast7Days}</b><span>used it in the last 7 days</span></div><div><b>${s.newLast7Days}</b><span>new in the last 7 days</span></div></div>
+      <h2>Latest ${s.recent.length}</h2><table><thead><tr><th>Name</th><th>First seen</th><th>Last seen</th></tr></thead><tbody>${s.recent.map((r) => `<tr><td>${esc(r.name)}</td><td>${day(r.firstSeen)}</td><td>${day(r.lastSeen)}</td></tr>`).join('')}</tbody></table>`;
+  }
+  document.getElementById('f').addEventListener('submit', (ev) => { ev.preventDefault(); load(document.getElementById('t').value.trim()); });
+  const saved = sessionStorage.getItem('chemlab.admin'); if (saved) load(saved);
+</script>
+</body>
+</html>

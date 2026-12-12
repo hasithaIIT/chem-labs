@@ -1,6 +1,6 @@
 # Chem Lab
 
-Virtual lab for Sri Lankan GCE practicals: all 38 Ordinary Level Science practicals (playable), all 45 Advanced Level chemistry practicals in the NIE handbook, and a Technology section with separate rooms for Engineering Technology and Bio Systems Technology. Students sign in with a name only, and the admin page counts how many use it.
+Virtual lab for Sri Lankan GCE practicals: all 38 Ordinary Level Science practicals (playable), all 45 Advanced Level chemistry practicals in the NIE handbook, and a Technology section with separate rooms for Engineering Technology and Bio Systems Technology. Students sign in with a name only, and an owner-only admin page on the backend counts how many use it.
 
 ```
 app/       Web app (Vite + TypeScript). Same build runs in the browser, on PC, and inside Capacitor for iOS and Android.

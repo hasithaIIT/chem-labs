@@ -74,4 +74,4 @@ No Mac: a GitHub Actions macOS runner with fastlane, or a hosted mobile CI such 
 
 ## User counter
 
-Students sign in with a name only. The count of users appears on the admin page, `https://<your-site>/#admin`, after you enter `CHEMLAB_ADMIN_TOKEN`. It needs the backend to be deployed and the web app built with `API_BASE`; without them the app works offline and there is nothing to count. Make sure `CHEMLAB_ALLOWED_ORIGINS` includes the GitHub Pages address, or the browser will block the sign-in call.
+Students sign in with a name only. The count of users is on the admin page served by the backend, not the student app: `https://<your-backend>/admin.html`. Enter `CHEMLAB_ADMIN_TOKEN` to see it. Students never see a link to it, and the numbers are only returned with the token. It needs the backend to be deployed and the web app built with `API_BASE`; without them the app works offline and there is nothing to count. Make sure `CHEMLAB_ALLOWED_ORIGINS` includes the GitHub Pages address, or the browser will block the sign-in call.

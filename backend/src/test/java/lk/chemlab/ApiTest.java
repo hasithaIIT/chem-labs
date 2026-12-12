@@ -135,4 +135,10 @@ class ApiTest {
         assertThat(stats.get("activeLast7Days").asLong()).isGreaterThanOrEqualTo(1);
         assertThat(stats.get("recent").get(0).get("name").asText()).isEqualTo("Nimal Perera");
     }
+
+    @Test
+    void adminPageIsServedByTheBackendAndNotIndexed() throws Exception {
+        String html = mvc.perform(get("/admin.html")).andExpect(status().isOk()).andReturn().getResponse().getContentAsString();
+        assertThat(html).contains("Admin token").contains("noindex");
+    }
 }

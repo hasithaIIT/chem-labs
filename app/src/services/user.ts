@@ -3,7 +3,7 @@ import { storage } from './storage';
 
 /**
  * Name-only sign-in. The student gives a name before using any section. It is kept on the device and,
- * when a backend is connected, sent once a day so the admin page can count how many people use the app.
+ * when a backend is connected, sent once a day so the owner can count how many people use the app (backend admin page).
  */
 export interface User { name: string; syncedOn?: string }
 const KEY = 'chemlab.user';
@@ -36,6 +36,3 @@ export async function sync(u: User | null = null): Promise<void> {
     await storage.set(KEY, { ...user, syncedOn: today });
   } catch { /* tried again next time the app opens */ }
 }
-
-export interface UserStats { users: number; newLast7Days: number; activeLast7Days: number; recent: { name: string; firstSeen: string; lastSeen: string | null }[] }
-export const userStats = (token: string) => api<UserStats>('/api/admin/users/stats', { headers: { 'X-Admin-Token': token } });
