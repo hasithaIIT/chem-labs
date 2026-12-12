@@ -4,6 +4,8 @@
  */
 export interface Vessel { id: string; kind: string; label: string; props: Record<string, any> }
 
+import { BENCH, scaled } from './kit';
+
 const esc = (t: unknown) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
 const GLASS = 'fill="#F4FAFC" fill-opacity=".55" stroke="#6E8796" stroke-width="1.6"';
 
@@ -162,7 +164,107 @@ function cell(v: Vessel, cx: number, base: number) {
   return s;
 }
 
-const DRAW: Record<string, (v: Vessel, cx: number, base: number) => string> = { tube, beaker, flask, vflask, dish, lid, meter, bulb, leaf, device, slide, flower, pot, ramp, lever, screen, funnel, paper, cell };
+/* ---------- real instruments and specimens, drawn from the store pictures (kit.ts) ---------- */
+const K = 1.3;
+const big = (svg: string, cx: number, gy: number, k = K) => scaled(svg, cx, gy, k);
+const note = (cx: number, y: number, t: string) => (t ? wrapText(cx, y, t, 9.5, 22, '#16232B', 600) : '');
+const reading = (cx: number, y: number, t: string) => `<rect x="${cx - 34}" y="${y - 14}" width="68" height="19" rx="3" fill="#1E2B20"/><text x="${cx}" y="${y}" font-size="${String(t).length > 8 ? 10 : 12.5}" font-family="ui-monospace,Menlo,monospace" font-weight="700" fill="#B6F09E" text-anchor="middle">${esc(t || '—')}</text>`;
+const obj = (art: (x: number, g: number) => string, k = K) => (v: Vessel, cx: number, base: number) => big(art(cx, base - 26), cx, base - 26, k) + note(cx, base - 10, v.props.text ?? '');
+const gauge = (art: (x: number, g: number) => string, k = K) => (v: Vessel, cx: number, base: number) => big(art(cx, base - 30), cx, base - 30, k) + reading(cx, base - 8, v.props.text ?? '');
+const hand = (t: string, cx: number, base: number) => (/sprout|Buds/i.test(t) ? [-14, 4, 18].map((d, i) => `<path d="M${cx + d} ${base - 60 + i * 3} q-2 -10 4 -14" stroke="#5FA84A" stroke-width="2.4" fill="none"/>`).join('') : '');
+
+function microscopeK(v: Vessel, cx: number, base: number) { return obj(B.microscope)(v, cx, base); }
+function tuberK(v: Vessel, cx: number, base: number) { return big(B.tuber(cx, base - 26), cx, base - 26) + hand(v.props.text ?? '', cx, base) + note(cx, base - 10, v.props.text ?? ''); }
+function ribbonK(v: Vessel, cx: number, base: number) {
+  const t = String(v.props.text ?? ''), ash = /ash/i.test(t);
+  const art = ash ? `<path d="M${cx - 30} ${base - 26} q8 -14 18 -6 q8 -12 20 -2 q10 -6 12 8 Z" fill="#F4F4EE" stroke="#B7C3C8"/>` : big(B.ribbon(cx, base - 26), cx, base - 26);
+  return art + note(cx, base - 10, t);
+}
+function blockK(v: Vessel, cx: number, base: number) {
+  const t = String(v.props.text ?? ''), moving = /slid/i.test(t);
+  return big(B.woodBlock(cx + 6, base - 26, true), cx, base - 26) + (moving ? `<path d="M${cx + 42} ${base - 50} h14 M${cx + 42} ${base - 42} h20 M${cx + 42} ${base - 34} h12" stroke="#56707C" stroke-width="2"/>` : '') + note(cx, base - 10, t);
+}
+function keyK(v: Vessel, cx: number, base: number) { const t = String(v.props.text ?? ''); return big(B.key(cx, base - 26, /copper/i.test(t) ? '#C8743A' : '#8C969B'), cx, base - 26) + note(cx, base - 10, t); }
+function slinkyK(v: Vessel, cx: number, base: number) {
+  const t = String(v.props.text ?? ''), tr = /transverse/i.test(t), lo = /longitudinal/i.test(t), y = base - 52;
+  let s = '';
+  for (let i = 0; i < 20; i++) {
+    const p = i / 19, x = lo ? cx - 56 + 112 * (p + .045 * Math.sin(p * Math.PI * 4)) : cx - 56 + 112 * p, dy = tr ? Math.sin(p * Math.PI * 4) * 12 : 0;
+    s += `<ellipse cx="${x.toFixed(1)}" cy="${(y + dy).toFixed(1)}" rx="3.4" ry="12" fill="none" stroke="#8C969B" stroke-width="1.8"/>`;
+  }
+  return s + note(cx, base - 10, t);
+}
+function corkWaterK(v: Vessel, cx: number, base: number) { return big(B.rippleTray(cx, base - 26), cx, base - 26, 1.2) + scaled(B.cork(cx, base - 40), cx, base - 40, .7) + note(cx, base - 10, v.props.text ?? ''); }
+function railsK(v: Vessel, cx: number, base: number) {
+  return big(B.rails(cx, base - 26) + B.copperRod(cx - 8, base - 28), cx, base - 26, 1.15) + note(cx, base - 10, v.props.text ?? '');
+}
+function eurekaK(v: Vessel, cx: number, base: number) { return big(B.eureka(cx - 8, base, v.props.level ?? 0), cx, base, 1.45); }
+function troughK(v: Vessel, cx: number, base: number) {
+  let s = big(B.trough(cx, base), cx, base, 1.35);
+  if (v.props.bubbles) s += bubbles(cx, base - 36, base - 8, 70);
+  return s;
+}
+function hydrillaK(v: Vessel, cx: number, base: number) {
+  const p = v.props;
+  let s = beaker({ ...v, props: { level: p.level ?? .7, colour: p.colour } }, cx, base);
+  s += `<path d="M${cx - 24} ${base - 8} L${cx - 4} ${base - 40} V${base - 60} H${cx + 4} V${base - 40} L${cx + 24} ${base - 8}" ${GLASS}/>`;
+  s += `<rect x="${cx - 7}" y="${base - 110}" width="14" height="54" rx="7" ${GLASS}/>`;
+  s += Array.from({ length: 5 }, (_, i) => { const px = cx - 10 + i * 5, py = base - 14 - i * 4; return `<path d="M${px - 5} ${py - 3} l10 6 M${px - 5} ${py + 3} l10 -6" stroke="#4E9A3E" stroke-width="1.8"/>`; }).join('') + `<line x1="${cx - 12}" y1="${base - 10}" x2="${cx + 10}" y2="${base - 30}" stroke="#3E7A2E" stroke-width="2"/>`;
+  if (p.bubbles) s += bubbles(cx, base - 104, base - 46, 8) + `<rect x="${cx - 5}" y="${base - 108}" width="10" height="18" rx="5" fill="#fff" opacity=".6"/>`;
+  return s;
+}
+function genFlaskK(v: Vessel, cx: number, base: number) {
+  const p = v.props, L = p.level ?? 0, r = 34, cy = base - r, dy = Math.sqrt(r * r - 64), fy = r - 3, fx = Math.sqrt(r * r - fy * fy);
+  let s = `<clipPath id="gf-${v.id}"><circle cx="${cx}" cy="${cy}" r="${r - 1}"/></clipPath>`;
+  if (L > 0) s += `<rect x="${cx - r}" y="${base - 3 - 2 * r * L}" width="${2 * r}" height="${2 * r * L}" fill="${p.colour ?? '#EEF6FA'}" clip-path="url(#gf-${v.id})"/>`;
+  if (p.solid) s += [-14, -4, 6, 14].map((d) => `<circle cx="${cx + d}" cy="${base - 7}" r="4" fill="${p.solid}"/>`).join('');
+  if (p.bubbles && L > 0) s += bubbles(cx, base - 2 * r * L, base - 8, 40);
+  s += `<path d="M${cx - 8} ${base - 96} V${cy - dy} A${r} ${r} 0 0 0 ${cx - fx} ${cy + fy} H${cx + fx} A${r} ${r} 0 0 0 ${cx + 8} ${cy - dy} V${base - 96}" ${GLASS}/><rect x="${cx - 10}" y="${base - 100}" width="20" height="10" rx="2" fill="#B5643A"/>`;
+  s += scaled(B.thistle(cx - 4, base - 38), cx - 4, base - 38, 1.3);
+  s += B.glassPath(`M${cx + 5} ${base - 92} V${base - 112} H${cx + 50} V${base - 40}`);
+  return s;
+}
+function distilK(v: Vessel, cx: number, base: number) { return big(B.distillation(cx, base - 4), cx, base - 4, 1.35) + (v.props.flame ? flameUnder(cx - 43, base - 8) : ''); }
+function leafFlaskK(v: Vessel, cx: number, base: number) {
+  const leafSvg = B.leafShape(cx, base, v.props.colour ?? '#4E9A3E');
+  return big(B.conical(cx, base, { level: .45 }), cx, base, 1.5) + `<g transform="translate(${cx} ${base - 72}) rotate(90) scale(.8) translate(${-cx} ${-(base - 26)})">${leafSvg}</g>` +
+    `<path d="M${cx - 9} ${base - 84} h18 l-2 12 h-14 Z" fill="#C49A6C" stroke="#8A6A3A"/><line x1="${cx}" y1="${base - 84}" x2="${cx}" y2="${base - 72}" stroke="#8A6A3A"/>`;
+}
+function narrowFlaskK(v: Vessel, cx: number, base: number) {
+  const p = v.props, L = p.level ?? 0, col = p.colour ?? '#EEF6FA', k = 1.6, top = base - 60 * k;
+  const rise = Math.max(0, Math.min(1, (L - .8) / .2));
+  return big(B.roundFlask(cx, base, { r: 17, neck: 8, col, level: Math.min(.92, L) }) + `<rect x="${cx - 5.5}" y="${base - 46}" width="11" height="7" rx="1" fill="#B5643A"/>`, cx, base, k) +
+    `<rect x="${cx - 2}" y="${top}" width="4" height="${60 * k - 26 * k}" fill="#EAF4F8" stroke="#6E8796" stroke-width=".8"/>` +
+    (L > 0 ? `<rect x="${cx - 1.2}" y="${base - 40 * k - rise * 30}" width="2.4" height="${rise * 30 + 6 * k}" fill="${col}"/>` : '');
+}
+function airFlaskK(v: Vessel, cx: number, base: number) {
+  const k = 1.4;
+  let s = big(B.roundFlask(cx - 20, base, { r: 17, neck: 8 }) + `<rect x="${cx - 25.5}" y="${base - 46}" width="11" height="7" rx="1" fill="#B5643A"/>`, cx - 20, base, k);
+  s += big(B.beaker(cx + 36, base, { level: .6 }), cx + 36, base, k);
+  s += B.glassPath(`M${cx - 20} ${base - 46 * k} V${base - 84} H${cx + 36} V${base - 12}`);
+  if (v.props.bubbles) s += bubbles(cx + 36, base - 30, base - 8, 14);
+  return s;
+}
+
+const B = BENCH;
+/** The number in an instrument's reading, e.g. "1.20 A" → 1.2; 0 when there is none yet. */
+const num = (v: Vessel) => { const n = parseFloat(String(v.props.text ?? '')); return Number.isFinite(n) ? n : 0; };
+const offScale = (v: Vessel) => /off scale/i.test(String(v.props.text ?? ''));
+const DRAW: Record<string, (v: Vessel, cx: number, base: number) => string> = {
+  tube, beaker, flask, vflask, dish, lid, meter, bulb, leaf, device, slide, flower, pot, ramp, lever, screen, funnel, paper, cell,
+  microscope: microscopeK, tuber: tuberK, ribbon: ribbonK, sodium: obj(B.sodiumOil), block: blockK, egg: obj(B.egg), key: keyK, slinky: slinkyK,
+  corkwater: corkWaterK, ballring: obj(B.ballRing), rails: railsK,
+  thermometer: (v, cx, base) => gauge((x, g) => B.thermometer(x, g, (num(v) + 10) / 120), 1.25)(v, cx, base),
+  stopwatch: (v, cx, base) => gauge((x, g) => B.stopwatch(x, g, num(v)), 1.25)(v, cx, base),
+  springbal: (v, cx, base) => gauge((x, g) => B.springBalance(x, g, 1, num(v) / 10), 1.25)(v, cx, base),
+  balance: (v, cx, base) => big(B.balance(cx, base - 10, v.props.text ?? ''), cx, base - 10, 1.7),
+  ammeter: (v, cx, base) => gauge((x, g) => B.meterArt(x, g, 'A', offScale(v) ? 1.08 : num(v) / 1.5), 1.2)(v, cx, base),
+  voltmeter: (v, cx, base) => gauge((x, g) => B.meterArt(x, g, 'V', offScale(v) ? 1.08 : num(v) / 7.5), 1.2)(v, cx, base),
+  tally: obj(B.tally, 1.1), rule: gauge(B.metreRule, 1.15),
+  eureka: eurekaK, trough: troughK, hydrilla: hydrillaK, genflask: genFlaskK, distil: distilK, leafflask: leafFlaskK, narrowflask: narrowFlaskK, airflask: airFlaskK,
+};
+/** Every bench kind the lab data may use. */
+export const BENCH_KINDS = Object.keys(DRAW);
 
 /** The whole bench: up to three items per row, one or two rows, each with its label underneath. */
 export function drawBench(vessels: Vessel[]): string {

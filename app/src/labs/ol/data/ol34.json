@@ -139,7 +139,7 @@
  "vessels": [
   {
    "id": "slinky",
-   "kind": "device",
+   "kind": "slinky",
    "label": "Slinky spring",
    "props": {
     "text": "At rest"
@@ -147,7 +147,7 @@
   },
   {
    "id": "cork",
-   "kind": "device",
+   "kind": "corkwater",
    "label": "Cork on water",
    "props": {
     "text": "Still"

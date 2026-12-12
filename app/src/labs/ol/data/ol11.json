@@ -196,7 +196,7 @@
  "vessels": [
   {
    "id": "na",
-   "kind": "device",
+   "kind": "sodium",
    "label": "Sodium",
    "props": {
     "text": "Under oil"
@@ -204,7 +204,7 @@
   },
   {
    "id": "trough",
-   "kind": "beaker",
+   "kind": "trough",
    "label": "Water trough",
    "props": {
     "level": 0.5,

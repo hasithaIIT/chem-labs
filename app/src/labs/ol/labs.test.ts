@@ -2,6 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { OL } from '../../catalogue/ordinary';
 import room from '../../rooms/ol-lab.json';
 import type { ActivityLabData } from './runtime';
+import { ART } from './kit';
+import { BENCH_KINDS, drawBench } from './draw';
 
 const packs = import.meta.glob<{ default: ActivityLabData }>('./data/*.json', { eager: true });
 const labs = Object.values(packs).map((m) => m.default);
@@ -20,6 +22,22 @@ describe('Ordinary Level Science', () => {
 });
 
 describe.each(labs.map((l) => [l.id, l] as const))('%s', (_id, lab) => {
+  it('has its own picture for every item in the stores', () => {
+    for (const e of lab.equipment) {
+      expect(ART[e.id], `${e.id} has no picture`).toBeTypeOf('function');
+      const svg = ART[e.id](100, 100);
+      expect(svg.length, e.id).toBeGreaterThan(80);
+      expect(svg, e.id).not.toMatch(/NaN|undefined/);
+    }
+  });
+  it('draws every bench item as the real thing, not a stand-in box or dial', () => {
+    for (const v of lab.vessels) {
+      expect(BENCH_KINDS, v.id).toContain(v.kind);
+      expect(['device', 'meter'], `${v.id} (${v.label}) uses a stand-in drawing`).not.toContain(v.kind);
+    }
+    expect(drawBench(lab.vessels)).not.toMatch(/NaN|undefined/);
+  });
+
   it('uses areas that exist in the science lab', () => {
     for (const z of lab.activeZones) expect(zones.has(z), z).toBe(true);
     expect(lab.activeZones).toContain(lab.zone);

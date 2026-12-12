@@ -185,7 +185,7 @@
  "vessels": [
   {
    "id": "bal",
-   "kind": "meter",
+   "kind": "balance",
    "label": "Balance",
    "props": {
     "text": "0.00 g"

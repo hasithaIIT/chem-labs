@@ -191,7 +191,7 @@
   },
   {
    "id": "egg",
-   "kind": "device",
+   "kind": "egg",
    "label": "Egg",
    "props": {
     "text": ""

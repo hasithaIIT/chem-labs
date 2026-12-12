@@ -189,7 +189,7 @@
  "vessels": [
   {
    "id": "flask",
-   "kind": "flask",
+   "kind": "genflask",
    "label": "Zinc + acid",
    "props": {
     "level": 0.3,

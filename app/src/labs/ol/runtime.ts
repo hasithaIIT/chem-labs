@@ -7,6 +7,10 @@ import { enhanceSheets } from '../../toolkit/sheet';
 import room from '../../rooms/ol-lab.json';
 import type { RoomData, RoomZone } from '../../rooms/types';
 import { drawBench, wrapText, type Vessel } from './draw';
+import { ART } from './kit';
+
+/** Shown only if an item ever lacks a picture; labs.test.ts fails before that can ship. */
+const missingArt = (x: number, g: number) => `<rect x="${x - 20}" y="${g - 40}" width="40" height="40" rx="4" fill="#F4FAFC" stroke="#C0392B" stroke-dasharray="3 2"/>`;
 
 /**
  * activity-v1: the runtime for every Ordinary Level Science practical. Everything specific to a practical is in its
@@ -166,8 +170,7 @@ export function mount(root: HTMLElement, data: ActivityLabData, ctx: LabContext)
     const cols = 3, rowH = 112;
     items.forEach((e, i) => {
       const x = 70 + (i % cols) * 130, y = 80 + Math.floor(i / cols) * rowH, has = S.inv[e.id];
-      const art = zone === 'chem' ? `<rect x="${x - 14}" y="${y + 6}" width="28" height="44" rx="6" fill="#E9F1F3" stroke="#6E8796"/><rect x="${x - 7}" y="${y - 2}" width="14" height="10" rx="2" fill="#56707C"/><rect x="${x - 11}" y="${y + 22}" width="22" height="14" fill="#fff" stroke="#B7C3C8"/>`
-        : `<path d="M${x - 16} ${y + 4} v40 a4 4 0 0 0 4 4 h24 a4 4 0 0 0 4 -4 v-40" fill="#F4FAFC" stroke="#6E8796" stroke-width="1.6"/>`;
+      const art = (ART[e.id] ?? missingArt)(x, y + 54);
       s += `<g data-tap="take:${e.id}" style="cursor:pointer;opacity:${has ? .4 : 1}">${hit(x - 60, y - 6, 120, rowH - 8)}<rect x="${x - 58}" y="${y - 6}" width="116" height="${rowH - 10}" rx="10" fill="#FFFFFF" fill-opacity=".6" stroke="#C9D6DA"/>${art}${wrapText(x, y + 66, e.name, 10, 20)}${has ? tick(x + 44, y + 6) : ''}</g>`;
     });
     return s;

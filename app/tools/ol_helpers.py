@@ -1,7 +1,7 @@
 """Small helpers so each O/L practical reads like a lab sheet. See ol_labs.py."""
 
 def V(id, kind, label, **props):
-    """A vessel or instrument drawn on the bench. kind: tube, beaker, flask, vflask, dish, lid, meter, bulb, leaf, device, slide, flower, pot, ramp, lever, screen, funnel, paper, cell."""
+    """A vessel or instrument drawn on the bench. kind: one of BENCH_KINDS in src/labs/ol/draw.ts, e.g. tube, beaker, flask, thermometer, stopwatch, microscope (labs.test.ts checks)."""
     return dict(id=id, kind=kind, label=label, props=props)
 
 def P(question, options, answer):

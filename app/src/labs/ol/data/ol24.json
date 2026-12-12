@@ -215,7 +215,7 @@
   },
   {
    "id": "hyd",
-   "kind": "beaker",
+   "kind": "hydrilla",
    "label": "Hydrilla under a funnel",
    "props": {
     "level": 0.7,

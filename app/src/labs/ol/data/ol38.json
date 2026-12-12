@@ -160,7 +160,7 @@
  "vessels": [
   {
    "id": "rod",
-   "kind": "device",
+   "kind": "rails",
    "label": "Copper rod on rails",
    "props": {
     "text": "Still"

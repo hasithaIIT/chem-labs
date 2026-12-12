@@ -207,7 +207,7 @@
   },
   {
    "id": "koh",
-   "kind": "leaf",
+   "kind": "leafflask",
    "label": "Leaf in flask",
    "props": {
     "colour": "#4E9A3E"

@@ -172,7 +172,7 @@
   },
   {
    "id": "watch",
-   "kind": "meter",
+   "kind": "stopwatch",
    "label": "Stopwatch",
    "props": {
     "text": "0.00 s"

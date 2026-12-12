@@ -177,7 +177,7 @@
  "vessels": [
   {
    "id": "potato",
-   "kind": "device",
+   "kind": "tuber",
    "label": "Potato tuber",
    "props": {
     "text": ""

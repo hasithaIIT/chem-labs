@@ -154,7 +154,7 @@
  "vessels": [
   {
    "id": "block",
-   "kind": "device",
+   "kind": "block",
    "label": "Block on bench",
    "props": {
     "text": "At rest"
@@ -162,7 +162,7 @@
   },
   {
    "id": "sb",
-   "kind": "meter",
+   "kind": "springbal",
    "label": "Spring balance",
    "props": {
     "text": "0.0 N"

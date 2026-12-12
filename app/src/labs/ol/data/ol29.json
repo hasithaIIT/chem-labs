@@ -200,7 +200,7 @@
   },
   {
    "id": "t",
-   "kind": "meter",
+   "kind": "thermometer",
    "label": "Thermometer",
    "props": {
     "text": "28 °C"

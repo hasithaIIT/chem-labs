@@ -175,7 +175,7 @@
   },
   {
    "id": "key",
-   "kind": "device",
+   "kind": "key",
    "label": "Iron key",
    "props": {
     "text": "Grey"

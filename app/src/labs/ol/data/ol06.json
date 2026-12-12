@@ -170,7 +170,7 @@
   },
   {
    "id": "tally",
-   "kind": "meter",
+   "kind": "tally",
    "label": "Tally",
    "props": {
     "text": ""

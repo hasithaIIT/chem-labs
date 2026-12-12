@@ -168,7 +168,7 @@
  "vessels": [
   {
    "id": "v",
-   "kind": "meter",
+   "kind": "voltmeter",
    "label": "Voltmeter",
    "props": {
     "text": "0.0 V"
@@ -176,7 +176,7 @@
   },
   {
    "id": "a",
-   "kind": "meter",
+   "kind": "ammeter",
    "label": "Ammeter",
    "props": {
     "text": "0.00 A"

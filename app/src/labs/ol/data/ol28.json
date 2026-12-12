@@ -204,7 +204,7 @@
   },
   {
    "id": "dist",
-   "kind": "flask",
+   "kind": "distil",
    "label": "Distillation",
    "props": {
     "level": 0.5,

@@ -170,7 +170,7 @@
   },
   {
    "id": "rule",
-   "kind": "meter",
+   "kind": "rule",
    "label": "Lens to screen",
    "props": {
     "text": ""

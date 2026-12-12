@@ -183,7 +183,7 @@
   },
   {
    "id": "scope",
-   "kind": "device",
+   "kind": "microscope",
    "label": "Microscope",
    "props": {
     "text": "Not focused"

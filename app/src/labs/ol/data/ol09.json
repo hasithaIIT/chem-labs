@@ -196,7 +196,7 @@
  "vessels": [
   {
    "id": "mg",
-   "kind": "device",
+   "kind": "ribbon",
    "label": "Magnesium ribbon",
    "props": {
     "text": "Shiny grey ribbon"

@@ -168,7 +168,7 @@
  "vessels": [
   {
    "id": "sb",
-   "kind": "meter",
+   "kind": "springbal",
    "label": "Spring balance",
    "props": {
     "text": "0.0 N"
@@ -176,7 +176,7 @@
   },
   {
    "id": "can",
-   "kind": "beaker",
+   "kind": "eureka",
    "label": "Eureka can",
    "props": {
     "level": 0.7,

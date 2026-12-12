@@ -161,7 +161,7 @@
  "vessels": [
   {
    "id": "ball",
-   "kind": "device",
+   "kind": "ballring",
    "label": "Ball and ring",
    "props": {
     "text": "Ball passes through"
@@ -169,7 +169,7 @@
   },
   {
    "id": "flask",
-   "kind": "vflask",
+   "kind": "narrowflask",
    "label": "Coloured water in flask",
    "props": {
     "level": 0.85,
@@ -178,7 +178,7 @@
   },
   {
    "id": "gas",
-   "kind": "flask",
+   "kind": "airflask",
    "label": "Air in flask",
    "props": {
     "level": 0
