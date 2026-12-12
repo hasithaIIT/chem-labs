@@ -252,7 +252,7 @@
    "see": "The glowing splint bursts back into flame. The gas is oxygen.",
    "set": {
     "a": {
-     "flame": true
+     "splint": "relit"
     }
    },
    "predict": null,

@@ -24,8 +24,26 @@ const bubbles = (cx: number, top: number, bottom: number, w: number) => {
 };
 const flameUnder = (cx: number, y: number) => `<path d="M${cx} ${y + 26} c-9 -6 -7 -16 0 -26 c7 10 9 20 0 26 Z" fill="#F2A33A"/><path d="M${cx} ${y + 26} c-4 -4 -3 -9 0 -14 c3 5 4 10 0 14 Z" fill="#FFE08A"/>`;
 
+/** A splint held at the mouth of a tube: "relit" (glowing splint bursts into flame) or "pop" (burning splint, squeaky pop). */
+function splintAt(kind: string, x: number, y: number) {
+  const stick = `<line x1="${x + 34}" y1="${y - 26}" x2="${x + 3}" y2="${y - 3}" stroke="#E2C48C" stroke-width="3.2" stroke-linecap="round"/><line x1="${x + 34}" y1="${y - 26}" x2="${x + 3}" y2="${y - 3}" stroke="#8A6A3A" stroke-width=".6"/>`;
+  const flame = `<path d="M${x} ${y - 16} C${x + 6} ${y - 9} ${x + 5} ${y - 3} ${x + 1} ${y - 1} C${x - 4} ${y - 3} ${x - 5} ${y - 9} ${x} ${y - 16} Z" fill="#F2A33A"/><path d="M${x} ${y - 9} c2 3 2 6 0 7 c-2 -1 -2 -4 0 -7 Z" fill="#FFE08A"/>`;
+  if (kind === 'pop') return stick + flame + `<path d="M${x - 14} ${y - 18} l-6 -6 M${x - 16} ${y - 6} h-9 M${x - 10} ${y - 26} l-2 -8" stroke="#E07A1A" stroke-width="2" stroke-linecap="round"/>` + `<text x="${x - 22}" y="${y - 30}" font-size="10" font-weight="800" fill="#C0561A" text-anchor="middle">pop!</text>`;
+  return stick + flame;
+}
 function tube(v: Vessel, cx: number, base: number) {
   const p = v.props, top = base - 120, h = 110 * (p.level ?? 0);
+  if (p.inverted) {
+    // Upturned in a trough of water: closed end at the top. level 1 = full of water, 0 = full of gas.
+    // While a splint test is shown, the tube is lifted out of the water and held mouth-down.
+    const lifted = !!p.splint, mouth = lifted ? base - 34 : base - 14;
+    let s = lifted ? '' : `<rect x="${cx - 30}" y="${base - 30}" width="60" height="28" fill="#DCEBF2"/>`;
+    if (h > 0) s += `<rect x="${cx - 11}" y="${mouth - h * .9}" width="22" height="${h * .9}" fill="${p.colour ?? '#EEF6FA'}"/>`;
+    s += `<path d="M${cx - 13} ${mouth} V${top + 13} A13 13 0 0 1 ${cx + 13} ${top + 13} V${mouth}" ${GLASS}/>`;
+    if (!lifted) s += `<path d="M${cx - 32} ${base - 32} V${base - 3} Q${cx - 32} ${base} ${cx - 29} ${base} H${cx + 29} Q${cx + 32} ${base} ${cx + 32} ${base - 3} V${base - 32}" ${GLASS}/>`;
+    else s += splintAt(p.splint, cx, mouth + 18);
+    return s;
+  }
   let s = `<rect x="${cx - 13}" y="${top}" width="26" height="120" rx="13" ${GLASS}/>`;
   if (h > 0) s += `<rect x="${cx - 11}" y="${base - 4 - h}" width="22" height="${h}" rx="${Math.min(11, h / 2)}" fill="${p.colour ?? '#EEF6FA'}"/>`;
   if (p.solid) s += `<ellipse cx="${cx}" cy="${base - 9}" rx="9" ry="5" fill="${p.solid}"/>`;
@@ -33,6 +51,7 @@ function tube(v: Vessel, cx: number, base: number) {
   if (p.foam) s += `<ellipse cx="${cx}" cy="${base - 6 - h}" rx="12" ry="6" fill="#fff" opacity=".9"/>`;
   if (p.drops) s += [0, 1, 2, 3].map((i) => `<circle cx="${cx - 7 + i * 5}" cy="${top + 14 + (i % 2) * 8}" r="1.8" fill="#BFE0EE" stroke="#7FA7B8" stroke-width=".6"/>`).join('');
   if (p.flame) s += flameUnder(cx, base + 2);
+  if (p.splint) s += splintAt(p.splint, cx, top - 2);
   return s;
 }
 function beaker(v: Vessel, cx: number, base: number) {
@@ -161,6 +180,7 @@ function cell(v: Vessel, cx: number, base: number) {
   s += `<rect x="${cx - 26}" y="${base - 84}" width="8" height="66" fill="${p.solid ? '#8A4B2A' : '#3A3A3A'}"/><rect x="${cx + 18}" y="${base - 84}" width="8" height="66" fill="#3A3A3A"/>`;
   s += `<text x="${cx - 22}" y="${base - 88}" font-size="10" font-weight="700" text-anchor="middle" fill="#24363F">−</text><text x="${cx + 22}" y="${base - 88}" font-size="10" font-weight="700" text-anchor="middle" fill="#24363F">+</text>`;
   if (p.bubbles) s += bubbles(cx - 22, base - 56, base - 18, 10) + bubbles(cx + 22, base - 56, base - 18, 10);
+  if (p.gas === 'chlorine') s += bubbles(cx + 22, base - 56, base - 18, 10) + `<ellipse cx="${cx + 22}" cy="${base - 96}" rx="16" ry="9" fill="#D8E8A0" opacity=".75"/><text x="${cx + 44}" y="${base - 100}" font-size="9" font-weight="700" fill="#5E7A2A">Cl₂</text>`;
   return s;
 }
 
@@ -220,7 +240,8 @@ function genFlaskK(v: Vessel, cx: number, base: number) {
   if (p.solid) s += [-14, -4, 6, 14].map((d) => `<circle cx="${cx + d}" cy="${base - 7}" r="4" fill="${p.solid}"/>`).join('');
   if (p.bubbles && L > 0) s += bubbles(cx, base - 2 * r * L, base - 8, 40);
   s += `<path d="M${cx - 8} ${base - 96} V${cy - dy} A${r} ${r} 0 0 0 ${cx - fx} ${cy + fy} H${cx + fx} A${r} ${r} 0 0 0 ${cx + 8} ${cy - dy} V${base - 96}" ${GLASS}/><rect x="${cx - 10}" y="${base - 100}" width="20" height="10" rx="2" fill="#B5643A"/>`;
-  s += scaled(B.thistle(cx - 4, base - 38), cx - 4, base - 38, 1.3);
+  // Thistle funnel: cup above the stopper, stem reaching below the acid so no gas escapes through it.
+  s += `<path d="M${cx - 18} ${base - 124} H${cx + 10} L${cx} ${base - 112} H${cx - 8} Z" ${GLASS}/><ellipse cx="${cx - 4}" cy="${base - 106}" rx="5" ry="6" ${GLASS}/><rect x="${cx - 6}" y="${base - 100}" width="4" height="92" ${GLASS}/>`;
   s += B.glassPath(`M${cx + 5} ${base - 92} V${base - 112} H${cx + 50} V${base - 40}`);
   return s;
 }

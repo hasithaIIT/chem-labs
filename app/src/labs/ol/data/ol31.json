@@ -190,7 +190,8 @@
    "label": "Cathode gas",
    "props": {
     "level": 1,
-    "colour": "#EEF6FA"
+    "colour": "#EEF6FA",
+    "inverted": true
    }
   },
   {
@@ -199,7 +200,8 @@
    "label": "Anode gas",
    "props": {
     "level": 1,
-    "colour": "#EEF6FA"
+    "colour": "#EEF6FA",
+    "inverted": true
    }
   }
  ],
@@ -234,7 +236,14 @@
    "do": "Test both gases",
    "why": "Identify each gas.",
    "see": "Cathode gas: squeaky pop, hydrogen. Anode gas: relights the glowing splint, oxygen.",
-   "set": {},
+   "set": {
+    "cat": {
+     "splint": "pop"
+    },
+    "an": {
+     "splint": "relit"
+    }
+   },
    "predict": {
     "q": "Which gas forms at the cathode?",
     "options": [
@@ -253,7 +262,14 @@
    "see": "A pale green gas at the anode turns the litmus red, then bleaches it white: chlorine. Hydrogen forms at the cathode.",
    "set": {
     "cell": {
-     "colour": "#EEF6E4"
+     "colour": "#EEF6FA",
+     "gas": "chlorine"
+    },
+    "cat": {
+     "splint": null
+    },
+    "an": {
+     "splint": null
     }
    },
    "predict": null,
@@ -274,7 +290,9 @@
    "set": {
     "cell": {
      "colour": "#A9C9E4",
-     "solid": "#8A4B2A"
+     "solid": "#8A4B2A",
+     "gas": null,
+     "bubbles": true
     }
    },
    "predict": null,
