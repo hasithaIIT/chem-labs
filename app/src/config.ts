@@ -1,6 +1,6 @@
 /** App-wide settings. Change these without touching the code. */
 export const CONFIG = {
-  appName: 'Chem Lab',
+  appName: 'SL Science Lab',
   /**
    * Subscriptions master switch. false (v1): every lab is free, no Subscribe tab, no paywall.
    * When the app is connected to a backend, the backend's setting (GET /api/config) overrides this,

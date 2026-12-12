@@ -1,4 +1,4 @@
-# Deploying Chem Lab
+# Deploying SL Science Lab
 
 One codebase, three places students can get it:
 

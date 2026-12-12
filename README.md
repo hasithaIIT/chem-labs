@@ -1,4 +1,4 @@
-# Chem Lab
+# SL Science Lab
 
 Virtual lab for Sri Lankan GCE practicals: all 38 Ordinary Level Science practicals (playable), all 45 Advanced Level chemistry practicals in the NIE handbook, and a Technology section with separate rooms for Engineering Technology and Bio Systems Technology. Students sign in with a name only, and an owner-only admin page on the backend counts how many use it.
 

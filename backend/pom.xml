@@ -11,8 +11,8 @@
   <groupId>lk.chemlab</groupId>
   <artifactId>chem-lab-backend</artifactId>
   <version>0.1.1</version>
-  <name>Chem Lab backend</name>
-  <description>Accounts, subscriptions, lab results and improvement suggestions for the Chem Lab app</description>
+  <name>SL Science Lab backend</name>
+  <description>Accounts, subscriptions, lab results and improvement suggestions for the SL Science Lab app</description>
   <properties>
     <java.version>21</java.version>
   </properties>

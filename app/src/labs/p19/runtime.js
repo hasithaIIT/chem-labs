@@ -12,7 +12,7 @@ import '../../toolkit/lab.css';
  */
 const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
 const MARKUP = (d) => `<header class="top">
-<div><button class="chip exit" id="exitLab" type="button">← All labs</button><h1>Chem Lab · Practical ${esc(String(d.number))}</h1><p>${esc(d.shortTitle)}</p></div>
+<div><button class="chip exit" id="exitLab" type="button">← All labs</button><h1>SL Science Lab · Practical ${esc(String(d.number))}</h1><p>${esc(d.shortTitle)}</p></div>
 <div class="meta"><button class="chip overview" id="overview" type="button">Overview</button><span class="chip" id="mode">Practice</span><span class="chip" id="stars">★★★</span><span class="chip">Mistakes <b id="mcount">0</b></span><span class="chip">Steps <b id="scount">0</b></span></div>
 </header>
 <div class="wrap">

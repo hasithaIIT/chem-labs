@@ -84,7 +84,7 @@ public class PayHereService {
         f.put("city", c.city());
         f.put("country", "Sri Lanka");
         f.put("order_id", orderId);
-        f.put("items", "Chem Lab " + plan.name());
+        f.put("items", "SL Science Lab " + plan.name());
         f.put("currency", plan.currency());
         f.put("amount", amount(plan.amount()));
         f.put("recurrence", plan.recurrence());

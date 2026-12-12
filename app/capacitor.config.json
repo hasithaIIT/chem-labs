@@ -1,6 +1,6 @@
 {
   "appId": "lk.chemlab.app",
-  "appName": "Chem Lab",
+  "appName": "SL Science Lab",
   "webDir": "dist",
   "server": { "androidScheme": "https" }
 }
