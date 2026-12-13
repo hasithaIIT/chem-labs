@@ -461,5 +461,79 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "9 (A)(i)(a)",
+   "essence": "Asks which apparatus set-up is used to obtain pure salt crystals from a salt and sand mixture.",
+   "point": "Dissolve in water, filter off the sand as residue, then evaporate the filtrate to leave the salt.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "9 (A)(i)(b)",
+   "essence": "Asks which apparatus set-up is used to separate and identify the dyes in a food colouring.",
+   "point": "Paper chromatography separates a coloured mixture into separate bands of different colours.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "9 (A)(i)(e)",
+   "essence": "Asks which apparatus set-up is used to separate the components of leaf pigments (chlorophyll extract).",
+   "point": "Paper chromatography of the green leaf extract separates it into bands of different colours.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
+   "q": "3 (A)(ii)",
+   "essence": "Asks for the name of the labelled apparatus with water flowing in and out, used in all three distillation set-ups.",
+   "point": "The vapour is cooled in a (Liebig) condenser, from which pure distilled water drips.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
+   "q": "3 (A)(iii)(c)",
+   "essence": "Asks which distillation method is most suitable for obtaining salt-free pure water from sea water.",
+   "point": "Simple distillation: the water boils off and condenses as pure water, while the dissolved salts stay behind in the flask.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "9 (A)(ii)",
+   "essence": "Asks for two separation techniques used to extract common salt from sea water.",
+   "point": "Salt is separated from its solution by evaporation of the water (and crystallisation), leaving white salt behind.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "9 (A)(iv)",
+   "essence": "Asks for a labelled diagram of a school lab set-up to obtain drinking water from sea water by simple distillation.",
+   "point": "Distillation: heat the salt water in a flask, vapour condenses in a water-cooled condenser, pure water collects; salts stay in the flask.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "6 (C)(iii)",
+   "essence": "Asks which separation technique is best for identifying three pigments added to a food, the pigments being soluble in ethanol.",
+   "point": "Paper chromatography separates a coloured mixture into separate bands, as the green leaf extract separates.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  }
+ ]
 }

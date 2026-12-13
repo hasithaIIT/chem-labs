@@ -486,5 +486,79 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
+   "q": "9 (A)(i)",
+   "essence": "Asks why the temperature rises when hydrochloric acid and sodium hydroxide solutions are mixed in a polystyrene cup.",
+   "point": "Neutralisation is exothermic: heat is given out, so the temperature in the cup rises.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
+   "q": "9 (A)(iii)",
+   "essence": "Asks whether using solid sodium hydroxide (same moles) instead of solution would give the same maximum temperature, and why.",
+   "point": "No: dissolving solid sodium hydroxide itself gives out heat (temperature rises on dissolving), so the final temperature would be higher.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "I",
+   "q": "32",
+   "essence": "Asks what type of reaction takes place between a strong acid and a strong base.",
+   "point": "It is a neutralisation that gives out heat (exothermic); the temperature of the mixture rises.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "II",
+   "q": "6 (B)(iv)(a)",
+   "essence": "Shows an apparatus for measuring the heat change of an acid-base reaction and asks what feature reduces heat loss.",
+   "point": "The reaction is done in a heat-insulating container such as a polystyrene cup, which reduces heat loss to the surroundings.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "II",
+   "q": "6 (B)(v)(a)",
+   "essence": "Equal volumes of acid and base are mixed in the insulated cup; asks which readings are needed to find the temperature change.",
+   "point": "Record the initial temperature of the acid and base solutions and the highest temperature reached after mixing; the difference is the temperature rise.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "6 (A)(iv)(b)",
+   "essence": "Asks for an observation made when sodium hydroxide reacts with hydrochloric acid.",
+   "point": "Neutralisation is exothermic: the mixture and container get warmer and the thermometer reading rises.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "II",
+   "q": "9 (A)(ii)(b)",
+   "essence": "Asks to calculate the heat change when NaOH and HCl solutions are mixed in an insulated vessel and the temperature rises 5 degrees C.",
+   "point": "Heat released = mass of solution x specific heat capacity x temperature rise (200 g of solution, 4200 J/kg/degree C, 5 degrees C = 4200 J).",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "I",
+   "q": "22",
+   "essence": "Asks which energy-level diagram matches the reaction of solid sodium hydroxide with dilute hydrochloric acid, which gives out heat.",
+   "point": "Neutralisation of NaOH by HCl is exothermic (temperature rises), so the products lie at a lower energy level than the reactants.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  }
+ ]
 }

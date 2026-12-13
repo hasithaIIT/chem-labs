@@ -377,5 +377,25 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "I",
+   "q": "14",
+   "essence": "Asks for the nature of the image of a real object that a convex mirror always forms.",
+   "point": "A convex mirror always gives a small, upright (virtual) image, smaller than the object, wherever the object is placed.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "II",
+   "q": "7 (v)(a)",
+   "essence": "Asks which type of curved mirror is used as a vehicle side mirror.",
+   "point": "A convex mirror is used; it always gives a small, upright image.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  }
+ ]
 }

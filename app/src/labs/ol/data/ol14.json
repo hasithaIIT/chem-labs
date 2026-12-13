@@ -549,5 +549,106 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "6 (A)(i)",
+   "essence": "Asks the advantage of finely powdering the ore, limestone and coke mixture before heating in the blast furnace.",
+   "point": "Powdering increases the surface area of the reactants, so the reaction happens faster (powder reacts faster than chips).",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "I",
+   "q": "32",
+   "essence": "Asks whether a catalyst increases reaction rate and whether its chemical composition changes by the end of the reaction.",
+   "point": "Manganese dioxide makes gas form much faster, and its mass is unchanged at the end: a catalyst speeds a reaction without being used up.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
+   "q": "6 (A)(ii)",
+   "essence": "Asks for the role of manganese dioxide in the decomposition of hydrogen peroxide.",
+   "point": "Manganese dioxide is a catalyst: it makes oxygen form much faster and is not used up.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "6 (B)(iv)",
+   "essence": "Asks why calcium carbonate powder gives the needed gas volume sooner than the same mass of chips.",
+   "point": "Powder has a larger surface area than chips, so it reacts faster with the acid and gas bubbles form faster.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "I",
+   "q": "30",
+   "essence": "Asks what conclusion follows from iron wool burning at once when heated while an iron nail only glows red-hot.",
+   "point": "Rate depends on the physical state of the reactant: a larger surface area (wool, powder) reacts faster than a lump (nail, chips).",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "I",
+   "q": "31",
+   "essence": "Compares zinc pieces or powder with dilute or concentrated hydrochloric acid and asks which combination releases hydrogen fastest.",
+   "point": "Larger surface area (powder) and higher acid concentration both increase the rate, so zinc powder with concentrated acid is fastest.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "6 (D)(ii)",
+   "essence": "Asks for two ways to increase the rate of the reaction between zinc and dilute hydrochloric acid in the flask.",
+   "point": "Rate increases with powdered zinc (larger surface area), more concentrated acid, warming, or adding a catalyst.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "7 (iv)(a)",
+   "essence": "Asks which of three magnesium and hydrochloric acid set-ups, differing in piece size and acid concentration, reacts fastest.",
+   "point": "Rate increases with greater surface area (smaller pieces) and higher acid concentration, so the set-up with small pieces in 0.2 mol dm⁻³ acid is fastest.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "7 (iv)(b)(I)",
+   "essence": "Asks which rate factor is tested by comparing set-ups that differ only in the size of the magnesium pieces.",
+   "point": "Surface area: smaller pieces expose more surface, so gas forms faster.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "7 (iv)(b)(II)",
+   "essence": "Asks which rate factor is tested by comparing set-ups that differ only in acid concentration.",
+   "point": "Concentration: the more concentrated acid gives gas bubbles faster.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "7 (iv)(d)",
+   "essence": "Asks how to identify the fastest reaction if the gas produced cannot be collected.",
+   "point": "Watch the bubbling and time how long the magnesium takes to disappear; the fastest reaction fizzes most and the metal disappears soonest.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  }
+ ]
 }

@@ -433,5 +433,61 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "9 (A)(v)(a)",
+   "essence": "Asks at which electrode a larger gas volume is released when acidulated water is electrolysed.",
+   "point": "About twice as much gas collects at the cathode as at the anode.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "9 (A)(v)(b)",
+   "essence": "Asks which gas is given off at the electrode producing the larger volume.",
+   "point": "The cathode gas is hydrogen; it burns with a squeaky pop.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "9 (A)(v)(a)",
+   "essence": "Asks for the half-reaction at the cathode when copper sulphate solution is electrolysed with carbon electrodes.",
+   "point": "Copper is deposited on the cathode: Cu2+ + 2e- -> Cu.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "9 (A)(v)(b)",
+   "essence": "Asks how the colour of copper sulphate solution changes during electrolysis with carbon electrodes.",
+   "point": "As copper ions are deposited on the cathode, the blue colour of the solution slowly fades.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "II",
+   "q": "9 (A)(v)(a)",
+   "essence": "Asks what colour change occurs in aqueous copper(II) sulphate electrolysed with two carbon electrodes.",
+   "point": "The blue colour of the copper sulphate solution slowly fades during electrolysis with carbon electrodes.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "II",
+   "q": "9 (A)(v)(b)",
+   "essence": "Asks the reason for the colour change of copper(II) sulphate solution during electrolysis with carbon electrodes.",
+   "point": "Blue copper(II) ions are removed as copper metal deposited on the cathode, and carbon anodes do not replace them, so the colour fades.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  }
+ ]
 }

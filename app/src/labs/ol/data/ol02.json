@@ -432,5 +432,34 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "2 (B)(ii)(a)",
+   "essence": "Asks why the iodine test still gives a blue colour at 15 minutes in the starch-amylase mixture.",
+   "point": "A blue-black colour with iodine means starch is still present; the enzyme has not yet broken all of it down.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "2 (B)(ii)(b)",
+   "essence": "Asks why the iodine test gives a yellow-brown colour at 35 minutes.",
+   "point": "Iodine stays yellow-brown when no starch is left: amylase has broken down all the starch.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "2 (B)(iv)",
+   "essence": "Asks which substance in the experiment takes part in the reaction but is not chemically changed.",
+   "point": "Amylase, the enzyme, acts as a catalyst: it speeds up starch breakdown and remains chemically unchanged.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  }
+ ]
 }

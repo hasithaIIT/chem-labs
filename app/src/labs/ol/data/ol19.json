@@ -310,5 +310,43 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "4 (B)(iii)(c)",
+   "essence": "Asks for the mass m of the hanging weight that balances the scale, using equal clockwise and anticlockwise moments.",
+   "point": "At balance, anticlockwise moment = clockwise moment: 500 N x 0.05 m = (m x 10) x 1.00 m, so m = 2.5 kg.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "7 (B)(i)(a)",
+   "essence": "Asks for the moment of a 10 N force applied at the end of a 30 cm spanner, in SI units.",
+   "point": "Moment = force x perpendicular distance from the pivot = 10 N x 0.30 m = 3 N m.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "7 (B)(ii)",
+   "essence": "Asks how to increase the turning effect on the spanner using the same 10 N force.",
+   "point": "The turning effect depends on force and distance from the pivot, so apply the force further from the bolt (a longer handle).",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "4 (A)(i)",
+   "essence": "True/false: a door opens most easily when a perpendicular force is applied very close to the hinge.",
+   "point": "False: turning effect = force × distance from the pivot, so a force far from the hinge has the greatest turning effect.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  }
+ ]
 }

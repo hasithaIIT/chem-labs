@@ -426,5 +426,34 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2016,
+   "held": null,
+   "paper": "II",
+   "q": "3 (i)(a)",
+   "essence": "Asks which test tube (salt or sugar in water, sugar or grease in kerosene) forms a solid-liquid heterogeneous mixture.",
+   "point": "Sugar stays almost undissolved in kerosene, giving a heterogeneous mixture; in water it dissolves to form a homogeneous solution.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
+  },
+  {
+   "year": 2016,
+   "held": null,
+   "paper": "II",
+   "q": "3 (ii)(b)",
+   "essence": "Asks which factor affecting solubility each pair of test tubes shows (water at two temperatures; sugar in water vs kerosene; sugar vs grease in kerosene).",
+   "point": "Sugar in water vs kerosene shows the nature of the solvent; different solutes in one solvent show the nature of the solute.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "8 (A)(ii)(a)",
+   "essence": "Asks for the name of a solution that leaves some undissolved magnesium chloride at the bottom after more solute is added and stirred.",
+   "point": "When no more solute dissolves and some stays undissolved, as with the salt in the practical, the solution is saturated.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  }
+ ]
 }

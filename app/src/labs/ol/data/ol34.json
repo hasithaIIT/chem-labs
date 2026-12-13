@@ -336,5 +336,79 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "I",
+   "q": "25",
+   "essence": "Asks which statements about transverse, longitudinal and electromagnetic waves are correct, including how medium particles vibrate in a transverse wave.",
+   "point": "In a transverse wave the particles (ribbon) vibrate at right angles to the direction the wave travels; in a longitudinal wave they vibrate along it.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
+   "q": "4 (B)(i)",
+   "essence": "Asks which type of wave a water surface wave is, judged by the direction in which the water particles vibrate.",
+   "point": "Particles vibrating at right angles to the direction of travel make a transverse wave.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
+   "q": "4 (B)(iii)",
+   "essence": "Asks why a light piece of styrofoam on a water surface carrying waves only moves up and down.",
+   "point": "In a transverse wave the medium vibrates across the travel direction and is not carried along; a floating cork bobs up and down in place.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "9 (B)(iv)(a)",
+   "essence": "Asks what type of mechanical wave sound is as it travels through air.",
+   "point": "Sound is a longitudinal wave, like the push-pull wave on a slinky.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "9 (B)(iv)(b)",
+   "essence": "Asks how the air particles behave as the sound wave travels through them.",
+   "point": "Particles vibrate back and forth along the direction of travel, forming compressions and rarefactions, and do not move along with the wave.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "I",
+   "q": "19",
+   "essence": "Asks which statement about waves is true, covering transverse and longitudinal waves, wavelength and the need for a medium.",
+   "point": "Mechanical waves carry energy without carrying the medium along: the cork bobs up and down but stays in place.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  },
+  {
+   "year": 2016,
+   "held": null,
+   "paper": "II",
+   "q": "4 (i)",
+   "essence": "Asks which of the listed waves travels by compressions and rarefactions.",
+   "point": "Longitudinal waves such as sound (and ultrasound) travel as compressions and rarefactions, like the push-pull wave on a slinky.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "1 (iv)",
+   "essence": "Asks which type of mechanical wave the small ripples on the sea surface are.",
+   "point": "Water surface ripples are transverse waves: the medium (like the cork) moves up and down at right angles to the direction the wave travels.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  }
+ ]
 }

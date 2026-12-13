@@ -399,5 +399,97 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "I",
+   "q": "31",
+   "essence": "Asks for the mass of glucose needed to make 1 dm3 of 0.1 mol dm-3 glucose solution.",
+   "point": "Mass = concentration x volume x molar mass = 0.1 x 1 x 180 = 18 g.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "I",
+   "q": "11",
+   "essence": "Asks for the mass of sodium chloride contained in 100 cm3 of a 1.0 mol dm-3 NaCl solution.",
+   "point": "Mass = concentration x volume (dm3) x molar mass: 1.0 x 0.100 x 58.5 = 5.85 g.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "6 (A)(iv)(a)",
+   "essence": "Asks for two items of laboratory glassware needed to prepare 500 cm3 of 1.00 mol dm-3 sodium hydroxide solution.",
+   "point": "A solution of exact concentration is made by dissolving in a beaker and making up to the mark in a volumetric flask (with a funnel and glass rod).",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "6 (A)(iv)(b)",
+   "essence": "Asks for the mass of sodium hydroxide needed to make 500 cm3 of 1.00 mol dm-3 solution.",
+   "point": "Mass = concentration x volume x molar mass = 1.00 x 0.500 x 40 = 20 g.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "6 (A)(iv)(c)",
+   "essence": "Asks for two preparation errors that could make the solution slightly less concentrated than 1.00 mol dm-3.",
+   "point": "Errors include not transferring all solution and washings into the flask, filling past the mark, or weighing too little solute.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "I",
+   "q": "14",
+   "essence": "Asks for the mass of glucose needed to make 500 cubic centimetres of a 1.0 mol per cubic decimetre solution, given its relative molecular mass of 180.",
+   "point": "Mass = concentration × volume in dm³ × molar mass: 1.0 × 0.500 × 180 = 90 g, the same calculation used to prepare a standard solution.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "II",
+   "q": "6 (C)(ii)(a)",
+   "essence": "Asks for the mass of sodium chloride needed to make 100 cm3 of 1.00 mol dm-3 solution.",
+   "point": "Mass = concentration x volume in dm3 x molar mass = 1.00 x 0.100 x 58.5 = 5.85 g.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "II",
+   "q": "6 (C)(ii)(b)",
+   "essence": "Asks for the steps, in order, to prepare that standard sodium chloride solution in the laboratory.",
+   "point": "Weigh the salt, dissolve in a little distilled water, transfer with rinsings to a volumetric flask, then make up to the mark and mix.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  },
+  {
+   "year": 2016,
+   "held": null,
+   "paper": "II",
+   "q": "3 (iii)(a)",
+   "essence": "Asks for the number of moles in 1.9 g of magnesium chloride (Mg = 24, Cl = 35.5).",
+   "point": "Moles = mass ÷ molar mass; MgCl₂ = 95 g/mol, so 1.9 ÷ 95 = 0.02 mol.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
+  },
+  {
+   "year": 2016,
+   "held": null,
+   "paper": "II",
+   "q": "3 (iii)(b)",
+   "essence": "Asks for the concentration of the magnesium chloride solution when 1.9 g gives a total volume of 10 cm³.",
+   "point": "Concentration = moles ÷ volume in dm³: 0.02 mol ÷ 0.010 dm³ = 2 mol dm⁻³.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
+  }
+ ]
 }

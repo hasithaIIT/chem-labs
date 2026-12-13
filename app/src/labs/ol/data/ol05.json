@@ -364,5 +364,25 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "II",
+   "q": "5 (B)(ii)(a)",
+   "essence": "Asks the student to name the three parts that make up the gynoecium of a flower.",
+   "point": "The carpel (gynoecium) is made of the stigma, the style and the ovary, which holds the ovules.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  },
+  {
+   "year": 2016,
+   "held": null,
+   "paper": "I",
+   "q": "24",
+   "essence": "Asks the student to pick, from a labelled longitudinal section of a bisexual flower, one part of the gynoecium and one of the androecium.",
+   "point": "Gynoecium (carpel): stigma, style, ovary with ovules. Androecium: stamens, each with an anther and filament.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
+  }
+ ]
 }

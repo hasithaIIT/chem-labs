@@ -344,5 +344,16 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "8 (B)(iv)(a)",
+   "essence": "With a battery and switch connected across metal rails, asks what is observed when current flows through the rod lying in the magnetic field.",
+   "point": "A current-carrying conductor in a magnetic field feels a force, so the rod moves along the rails.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  }
+ ]
 }

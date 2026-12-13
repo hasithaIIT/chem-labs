@@ -441,5 +441,97 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
+   "q": "2 (A)(ii)",
+   "essence": "Asks what is observed in the green and the white regions of a variegated leaf after the iodine test.",
+   "point": "Green parts turn blue-black (starch present); white parts show no change and stay the yellow-brown colour of iodine.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
+   "q": "2 (A)(iii)",
+   "essence": "Asks what conclusion follows from the different starch-test results in the green and white parts of a variegated leaf.",
+   "point": "Only the green parts made starch, so chlorophyll is needed for photosynthesis.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "I",
+   "q": "29",
+   "essence": "Asks which photosynthesis factor is tested by a set-up with two leaves in polythene bags, one over aqueous KOH.",
+   "point": "Potassium hydroxide absorbs carbon dioxide, so the set-up tests whether carbon dioxide is needed for photosynthesis.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "5 (B)(iii)",
+   "essence": "Asks whether the student agrees that a simple lab experiment cannot show water is essential for photosynthesis, with a reason.",
+   "point": "Agree: CO2, light and chlorophyll can each be removed from a leaf, but water cannot be removed without the leaf dying, so it cannot be tested this way.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "2 (B)(i)",
+   "essence": "A leaf partly covered by black and clear glass strips is starch-tested; asks which factor needed for photosynthesis the set-up investigates.",
+   "point": "Covering part of a leaf with an opaque cover tests whether light is needed for photosynthesis.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "2 (B)(ii)",
+   "essence": "Asks why the plant was kept in darkness for 48 hours before the experiment.",
+   "point": "Keeping the plant in the dark destarches it, so any starch found later must have been made during the experiment.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "2 (B)(iii)",
+   "essence": "Asks the colour seen after the iodine starch test in the part under black glass, under clear glass, and in the part exposed directly to light.",
+   "point": "Parts that received light turn blue-black with iodine (starch made); the part kept dark stays the yellow-brown colour of iodine (no starch).",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "I",
+   "q": "19",
+   "essence": "Asks how a variegated leaf, partly covered with black paper and left in sunlight, looks after a starch test.",
+   "point": "Only green parts that received light turn blue-black; white parts and the covered part give no starch colour.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "2 (C)(i)",
+   "essence": "Asks for the aim of an experiment where a potted plant is kept in light under a glass jar containing aqueous KOH.",
+   "point": "KOH absorbs carbon dioxide, so the set-up tests whether carbon dioxide is needed for photosynthesis (starch production).",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "2 (C)(ii)",
+   "essence": "Asks the student to draw and label a suitable control set-up for the KOH photosynthesis experiment.",
+   "point": "The control is identical but with water (not KOH) in the dish, so carbon dioxide stays available and the leaves make starch.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  }
+ ]
 }

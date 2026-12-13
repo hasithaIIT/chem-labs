@@ -340,5 +340,16 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "I",
+   "q": "34",
+   "essence": "Asks which statement about electroplating a metal onto iron is incorrect.",
+   "point": "In electroplating the iron object is the cathode, the electrolyte is a solution of a salt of the plating metal, and direct current is used.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  }
+ ]
 }

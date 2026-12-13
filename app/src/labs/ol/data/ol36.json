@@ -377,5 +377,115 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "8 (B)(i)(b)",
+   "essence": "Asks for three features of the image formed when a candle is 20 cm from a convex lens of focal length 15 cm.",
+   "point": "Object between one and two focal lengths gives a real, inverted, magnified image beyond 2F, which can be caught on a screen.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "8 (B)(ii)(a)",
+   "essence": "Asks within what distance from the lens a small insect must be placed to use the convex lens as a magnifying glass.",
+   "point": "For a magnifying glass the object must be closer to the lens than its focal length (less than 15 cm here).",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "8 (B)(ii)(b)",
+   "essence": "Asks whether the magnified image of the insect seen through the lens can be obtained on a screen.",
+   "point": "No; a magnifying glass gives an upright, enlarged virtual image, which cannot be formed on a screen.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "7 (A)(i)(b)",
+   "essence": "Asks for two features of the image when an object is between a convex lens and its focus.",
+   "point": "Closer than the focal length a convex lens acts as a magnifier: the image is upright, enlarged and virtual, not formed on a screen.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "7 (A)(ii)(b)",
+   "essence": "Asks for two features of the image a concave lens forms wherever the object is placed.",
+   "point": "A concave lens always gives an upright, smaller (diminished) virtual image.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "II",
+   "q": "7 (A)(i)",
+   "essence": "A hand lens is used to read small print, burn cotton with sunlight and form an image of a tree on a wall; asks the type of lens.",
+   "point": "A hand lens (magnifying glass) is a convex lens.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "II",
+   "q": "7 (A)(ii)",
+   "essence": "Asks between which two points relative to the lens the label must be placed to read small print with the hand lens.",
+   "point": "For a magnifying glass the object must be between the lens (optical centre) and its principal focus, giving an enlarged upright image.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "II",
+   "q": "7 (A)(v)",
+   "essence": "Asks two features of the image of a tree outside formed on a wall inside the house using the convex lens.",
+   "point": "A distant object gives a real, inverted, diminished image near the focal point, which can be caught on a screen or wall.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "7 (A)(iii)",
+   "essence": "For a convex lens with marked points at F and 2F, asks two features of the image of an object placed between 2F and F.",
+   "point": "An object between one and two focal lengths gives a real, inverted, magnified image formed beyond 2F on the other side.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "7 (A)(iv)",
+   "essence": "Asks the student to describe a simple activity to find the approximate focal length of a convex lens.",
+   "point": "Focus a sharp image of a distant object (window or sun) on a screen and measure the lens-to-screen distance; this is the focal length.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "I",
+   "q": "26",
+   "essence": "Asks where a label with very small print should be placed when reading it through a convex lens.",
+   "point": "Used as a magnifying glass, the object must be closer to the lens than its focal point, giving a large upright image.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "I",
+   "q": "18",
+   "essence": "Asks which device could form an image of a flower pot on a white vertical screen.",
+   "point": "Only a real image can be caught on a screen; a convex lens forms one, while plane mirrors, convex mirrors and concave lenses give only virtual images.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  }
+ ]
 }

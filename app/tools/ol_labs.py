@@ -19,6 +19,17 @@ LABS = sorted([_new.get(l['n'], l) for l in G10 + G11], key=lambda l: l['n'])
 for l in LABS: l.update(PATCH.get(l['n'], {}))
 SI.update(SI_NEW)
 
+# Past O/L Science papers on e-thaksalawa (Ministry of Education), by examination year; "held" is the year it was sat when later.
+PAPERS = {2015: (9069, None), 2016: (9067, None), 2017: (9065, None), 2018: (9059, None), 2019: (9056, None), 2020: (9053, None),
+          2021: (9051, 2022), 2022: (9047, 2023), 2023: (48858, 2024), 2024: (48857, 2025)}
+def past_for(lid):
+    """Past questions tagged to this practical in tools/ol_past.json, newest first, each in our own words with a link to the official paper."""
+    path = os.path.join(os.path.dirname(__file__), 'ol_past.json')
+    rows = [r for r in (json.load(open(path)) if os.path.exists(path) else []) if r['lab'] == lid]
+    key = lambda r: (-r['year'], r['paper'], [int(x) if x.isdigit() else x for x in re.findall(r'\d+|\D+', r['q'])])
+    return [dict(year=r['year'], held=PAPERS[r['year']][1], paper=r['paper'], q=r['q'], essence=r['essence'], point=r['point'],
+                 url='https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=%d' % PAPERS[r['year']][0]) for r in sorted(rows, key=key)]
+
 SOURCES = {
   10: [dict(title='Science syllabus, Grade 10 (revised for learning recovery)', publisher='National Institute of Education, Sri Lanka',
             url='https://nie.lk/pdffiles/lostrec/eLearningLostRecovers%20Science%20Gr%2010.pdf', note='The practical activities and which are teacher demonstrations.'),
@@ -69,7 +80,7 @@ def build(l):
       activeZones=['entry'] + stores + [l['zone']],
       lockText='Not needed for Practical %d. Everything you need is in the stores and at %s.' % (l['n'], ZONE_WHERE[l['zone']]),
       clothing=clothing(l), equipment=eq, vessels=l['vessels'], steps=l['steps'], questions=l['quiz'],
-      si=si_block(l, None, stores, reads),
+      si=si_block(l, None, stores, reads), past=past_for(lid),
     )
 
 def si_block(l, b, stores, reads):

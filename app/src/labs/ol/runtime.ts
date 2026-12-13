@@ -36,7 +36,10 @@ export interface ActivityLabData {
   clothing: Thing[]; equipment: Thing[]; vessels: Vessel[]; steps: Step[];
   questions: { q: string; options: string[]; answer: number; why: string }[];
   si?: SinhalaBlock | null;
+  /** Past O/L exam questions this practical prepares for, summarised in our own words (tools/ol_past.json). */
+  past?: PastQuestion[];
 }
+export interface PastQuestion { year: number; held: number | null; paper: 'I' | 'II'; q: string; essence: string; point: string; url: string }
 interface State {
   v: number; scene: string; at: string; mode: 'practice' | 'exam'; intro: boolean; brief: number; review: boolean;
   ppe: Record<string, boolean>; inv: Record<string, boolean>;
@@ -95,12 +98,22 @@ export function mount(root: HTMLElement, data: ActivityLabData, ctx: LabContext)
   const $ = (id: string) => root.querySelector<HTMLElement>('#' + id)!;
   let unsheet = () => {};
   let lastOv = '';
+  let showPast = false;
+  /** The past exam questions, newest first, each with its source paper. The key point is folded away so students try first. */
+  function pastCard() {
+    const list = data.past ?? [];
+    const items = list.map((p) => {
+      const y = p.held ? t('past.held', { y: p.year, h: p.held }) : String(p.year);
+      return `<li><b>${esc(t('past.line', { y, p: p.paper, q: p.q }))}</b><p>${esc(p.essence)}</p><details><summary>${t('past.point')}</summary><p>${esc(p.point)}</p></details><a href="${esc(/^https:\/\//.test(p.url) ? p.url : '#')}" target="_blank" rel="noopener noreferrer">${t('past.open')}</a></li>`;
+    }).join('');
+    return `<div class="ov"><div class="card brief past" role="dialog" aria-label="${esc(t('past.title'))}"><p class="brief-head">${t('past.title')}</p><h2>${esc(W.short())}</h2><p>${t('past.note')}</p><ul class="past-list">${items}</ul><div class="row"><button class="btn go" type="button" data-past="close">${t('brief.close')}</button></div></div></div>`;
+  }
   /** The frame of the lab screen. Rebuilt when the language changes; progress is kept in S. */
   function frame() {
     root.classList.add('lab-root');
     root.innerHTML = `<header class="top">
 <div><button class="chip exit" id="exitLab" type="button">${t('lab.back')}</button><h1>${t('card.practical', { n: data.number })}</h1><p>${esc(W.short())} · ${t('lab.gradeLine', { g: data.grade, area: W.area() })}${data.demo ? ' · ' + t('lab.demo') : ''}</p></div>
-<div class="meta">${langToggle('dark')}<button class="chip overview" id="overview" type="button">${t('lab.overview')}</button><span class="chip" id="mode"></span><span class="chip">${t('lab.mistakes')} <b id="mcount">0</b></span><span class="chip">${t('lab.steps')} <b id="scount">0</b></span></div>
+<div class="meta">${langToggle('dark')}<button class="chip overview" id="overview" type="button">${t('lab.overview')}</button>${data.past?.length ? `<button class="chip overview" id="pastQ" type="button">${t('lab.past')} <b>${data.past.length}</b></button>` : ''}<span class="chip" id="mode"></span><span class="chip">${t('lab.mistakes')} <b id="mcount">0</b></span><span class="chip">${t('lab.steps')} <b id="scount">0</b></span></div>
 </header>
 <div class="wrap">
 <main class="col">
@@ -256,7 +269,7 @@ export function mount(root: HTMLElement, data: ActivityLabData, ctx: LabContext)
     $('scount').textContent = `${list.filter((s) => s.ok()).length}/${list.length}`;
     $('mcount').textContent = exam() && !S.checked ? '?' : String(S.mistakes.length);
     $('mode').textContent = exam() ? t('lab.exam') : t('lab.practice');
-    const ov = S.intro || S.review ? briefingCard(W.briefing(), S.brief, { review: S.review, title: `${t('card.practical', { n: data.number })}: ${W.title()}`, references: data.references, startHtml: startHtml() }) : '';
+    const ov = S.intro || S.review ? briefingCard(W.briefing(), S.brief, { review: S.review, title: `${t('card.practical', { n: data.number })}: ${W.title()}`, references: data.references, startHtml: startHtml() }) : showPast ? pastCard() : '';
     if (ov !== lastOv) { $('ov').innerHTML = ov; lastOv = ov; }
     (root.querySelector('#rIn') as HTMLInputElement | null)?.focus({ preventScroll: true });
   }
@@ -325,7 +338,9 @@ export function mount(root: HTMLElement, data: ActivityLabData, ctx: LabContext)
     const br = el.closest<HTMLElement>('[data-brief]');
     if (br) { const n = briefingStep(br.dataset.brief!, S.brief, W.briefing(), S.review); if (n == null) { S.review = false; S.brief = 0; } else S.brief = n; render(); root.querySelector('.ov .card')?.scrollTo(0, 0); return; }
     const w = el.closest<HTMLElement>('[data-why]'); if (w) { const st = STEPS()[Number(w.dataset.why)]; toast(st.title, exam() ? undefined : st.why); return; }
-    if (el.closest('#overview')) { if (!S.intro) { S.review = true; S.brief = 0; render(); } return; }
+    if (el.closest('#pastQ')) { if (!S.intro) { S.review = false; showPast = true; render(); root.querySelector('.ov .card')?.scrollTo(0, 0); } return; }
+    if (el.closest('[data-past]')) { showPast = false; render(); return; }
+    if (el.closest('#overview')) { showPast = false; if (!S.intro) { S.review = true; S.brief = 0; render(); } return; }
     if (el.closest('#back')) { S.scene = 'map'; render(); return; }
     if (el.closest('#exitLab')) { ctx.save(S); ctx.exit(); }
   };

@@ -433,5 +433,124 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "2 (B)(i)",
+   "essence": "Asks what is observed some time after setting up a water plant under a funnel and test tube in sunlight.",
+   "point": "Gas bubbles rise from the plant and collect in the test tube, pushing the water level down.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "2 (B)(ii)",
+   "essence": "Asks which test should be done on the collected gas to reach a conclusion.",
+   "point": "Insert a glowing splint into the collected gas; it relights, showing the gas is oxygen.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "2 (B)(iii)",
+   "essence": "Asks what conclusion can be drawn from the photosynthesis gas-collection experiment.",
+   "point": "Oxygen is produced (given off) by green plants during photosynthesis.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
+   "q": "2 (A)(i)",
+   "essence": "Asks for the chemical used to detect starch when a variegated leaf is tested.",
+   "point": "Iodine solution is added to the decolourised leaf; starch-containing parts turn blue-black.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "2 (A)(i)(a)",
+   "essence": "Asks why the leaf is boiled in water in the first step of a starch test.",
+   "point": "Boiling in water kills the cells and softens the leaf (it goes limp), letting alcohol and iodine get in.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "2 (A)(i)(b)",
+   "essence": "Asks why the leaf is then boiled in alcohol in the second step.",
+   "point": "Hot alcohol removes the chlorophyll, leaving the leaf pale so the iodine colour change can be seen.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "2 (A)(i)(c)",
+   "essence": "Asks why a water bath is used to heat the alcohol in the second step.",
+   "point": "Alcohol is flammable, so it is heated indirectly in a hot water bath, never over a naked flame.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "2 (A)(ii)",
+   "essence": "Asks what colour change is seen in the alcohol in the boiling tube during the second step.",
+   "point": "The colourless alcohol turns green as chlorophyll dissolves out of the leaf.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "II",
+   "q": "2 (C)(i)",
+   "essence": "Hydrilla under an inverted funnel and test tube is placed in sunlight; asks which gas collects in the test tube.",
+   "point": "Oxygen, produced by photosynthesis, collects in the test tube.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "II",
+   "q": "2 (C)(ii)",
+   "essence": "Asks for a test to identify the gas collected from the water plant and the observation expected.",
+   "point": "Insert a glowing splint into the gas: it relights, showing oxygen.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "8 (A)(ii)(a)",
+   "essence": "Asks which gas is mainly present in the bubbles released by submerged pond plants on a sunny day.",
+   "point": "The bubbles from submerged plants in light are mainly oxygen, shown by a glowing splint relighting.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "8 (A)(ii)(b)",
+   "essence": "Asks which process produces the gas bubbles released by submerged aquatic plants.",
+   "point": "The oxygen is given off by photosynthesis in the green plant in light.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "II",
+   "q": "2 (B)(iii)",
+   "essence": "Asks how to confirm that the gas collected from the water plant is oxygen.",
+   "point": "Insert a glowing splint into the gas; it relights, showing the gas is oxygen.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  }
+ ]
 }

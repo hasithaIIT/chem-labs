@@ -348,5 +348,34 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "I",
+   "q": "37",
+   "essence": "Forces of 4 N and 3 N act on an object; asks which statements about the possible maximum, minimum and constant value of the resultant are correct.",
+   "point": "Forces in the same direction add (7 N maximum); in opposite directions they subtract (1 N minimum); the resultant is not always 5 N.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2016,
+   "held": null,
+   "paper": "I",
+   "q": "37",
+   "essence": "Asks for the value of a force X acting opposite a 15 N force when the body moves with a 10 N resultant in X's direction.",
+   "point": "For opposite forces along one line, resultant = difference: X − 15 = 10, so X = 25 N.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "4 (B)(iv)",
+   "essence": "Asks for the unbalanced force on a cupboard pushed with 150 N while friction of 135 N acts against it.",
+   "point": "Two forces along the same line in opposite directions give a resultant equal to their difference: 150 − 135 = 15 N.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  }
+ ]
 }

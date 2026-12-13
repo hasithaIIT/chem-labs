@@ -531,5 +531,70 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "I",
+   "q": "23",
+   "essence": "Uses which metals release hydrogen with dilute acid and which displace others from salt solutions to place three metals in the activity series.",
+   "point": "Metals above hydrogen (Mg, Al, Zn, Fe) fizz with dilute acid giving hydrogen; copper gives no bubbles, so a metal that does not react with acid is lowest.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "6 (A)(vii)(b)",
+   "essence": "Asks for a method to separate the copper from an alloy of copper, magnesium and iron.",
+   "point": "Add dilute acid: magnesium and iron react and dissolve, copper does not react, so copper can be filtered off.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "I",
+   "q": "17",
+   "essence": "Asks which statement about metals is false, including the claim that every metal reacts with acid to release hydrogen.",
+   "point": "Not all metals react with dilute acid: magnesium, aluminium and zinc fizz, iron slowly, but copper gives no hydrogen bubbles.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "3 (B)(iii)(a)",
+   "essence": "Asks which period 3 element reacts rapidly with cold water.",
+   "point": "Sodium reacts vigorously with cold water, darting over the surface with a hissing sound.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "3 (B)(iii)(b)",
+   "essence": "Asks how to confirm that a basic solution forms after that element reacts with water.",
+   "point": "Red litmus paper turns blue in the water after sodium reacts, showing an alkali has formed.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "9 (A)(i)",
+   "essence": "From how copper and two metals react with water and dilute acid, asks for the three metals in decreasing order of reactivity.",
+   "point": "A metal reacting fast with cold water (like sodium) is most reactive, one reacting only with hot water (like magnesium) next, copper least.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "I",
+   "q": "24",
+   "essence": "Asks which metal does not react with cold water but does react with hot water.",
+   "point": "Magnesium shows no change in cold water but gives gas bubbles in hot water.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  }
+ ]
 }

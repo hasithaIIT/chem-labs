@@ -453,5 +453,34 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "I",
+   "q": "8",
+   "essence": "Asks what type of reaction a metal displacing zinc from zinc sulphate solution is.",
+   "point": "One metal replacing another in a salt solution, like zinc with copper sulphate, is a single displacement reaction.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "II",
+   "q": "3 (B)(i)",
+   "essence": "A metal M burns in oxygen to give a white powder X and reacts with Y to give magnesium chloride and a colourless gas Z; asks to identify M, X, Y and Z.",
+   "point": "Magnesium fizzes in dilute hydrochloric acid (Y), giving hydrogen (Z) that burns with a squeaky pop.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "3 (B)(i)(c)",
+   "essence": "Asks in which test tube a precipitate forms; one has barium chloride solution added to sodium sulphate solution.",
+   "point": "Barium chloride and a sulphate solution undergo double displacement, forming a white precipitate of barium sulphate at once.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  }
+ ]
 }

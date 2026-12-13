@@ -412,5 +412,43 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
+   "q": "6 (A)(iv)",
+   "essence": "Asks which property of the collected gas makes a glowing splint burst into flame.",
+   "point": "Oxygen supports combustion, so it relights a glowing splint.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "II",
+   "q": "3 (B)(i)",
+   "essence": "A metal M burns in oxygen to give a white powder X and reacts with Y to give magnesium chloride and a colourless gas Z; asks to identify M, X, Y and Z.",
+   "point": "Magnesium burns with a dazzling white flame leaving white magnesium oxide (X), so M is magnesium.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "II",
+   "q": "3 (B)(i)",
+   "essence": "Asks which of three given compounds can be used to prepare oxygen gas in the laboratory.",
+   "point": "Potassium permanganate gives off oxygen when heated, relighting a glowing splint.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "II",
+   "q": "3 (B)(ii)",
+   "essence": "Asks what type of chemical reaction occurs when oxygen is made by heating that single compound.",
+   "point": "Heating potassium permanganate alone breaks it into simpler substances and oxygen: a decomposition reaction.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  }
+ ]
 }

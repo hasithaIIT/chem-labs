@@ -467,5 +467,25 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
+   "q": "6 (B)(i)",
+   "essence": "Asks for the factors that are essential for iron to corrode (rust).",
+   "point": "Both water and oxygen (air) are needed; a nail without either does not rust.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
+   "q": "6 (B)(iv)",
+   "essence": "Asks what advantage is gained by adding sodium chloride to the gel used in the iron-corrosion experiment.",
+   "point": "Salt speeds up rusting; the nail in salt water rusts more.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  }
+ ]
 }

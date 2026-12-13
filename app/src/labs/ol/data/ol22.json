@@ -404,5 +404,88 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "4 (A)(i)",
+   "essence": "Asks to name the pictured instruments (ammeter, voltmeter, switch) used to measure the current through and voltage across a bulb.",
+   "point": "The circuit uses an ammeter to measure current, a voltmeter to measure potential difference, and a switch (key) to open and close the circuit.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "4 (A)(ii)",
+   "essence": "Asks to complete a circuit diagram with standard symbols, placing the ammeter, voltmeter and switch correctly around a bulb.",
+   "point": "Ammeter and switch go in series in the main circuit; the voltmeter is connected across (in parallel with) the component.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "4 (A)(iii)",
+   "essence": "Asks how the ammeter and the voltmeter are each connected in the circuit.",
+   "point": "The ammeter is connected in series; the voltmeter is connected in parallel across the component being tested.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "4 (A)(iv)",
+   "essence": "Asks what extra component must be added to the circuit to vary the brightness of the bulb.",
+   "point": "A rheostat (variable resistor) in series changes the current, and so the brightness, as it does for the nichrome coil.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "4 (A)(i)",
+   "essence": "In a circuit to study voltage and current through a nichrome coil, asks the name for the way the four dry cells are connected.",
+   "point": "The cells are joined end to end, positive to negative, which is a series connection giving a larger total voltage.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "4 (A)(ii)",
+   "essence": "Asks the student to draw the standard symbol of the instrument that must be connected in the gap of the incomplete voltage-current circuit.",
+   "point": "An ammeter (circle with A) is connected in series with the nichrome coil to measure the current; the voltmeter is already across the coil.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "4 (A)(iii)",
+   "essence": "Asks why a rheostat is included in the voltage-current circuit.",
+   "point": "The rheostat changes the current through the coil, giving several pairs of voltmeter and ammeter readings.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "4 (A)(v)",
+   "essence": "Shows a straight-line graph of voltage against current for the coil and asks what physical quantity its gradient represents.",
+   "point": "V ÷ I is constant for the coil, so the gradient of the V against I graph is the resistance of the nichrome coil.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "4 (B)(v)(a)",
+   "essence": "Asks the student to draw, with standard symbols, the circuit used to verify Ohm's law.",
+   "point": "Cell, switch, rheostat, ammeter in series with the resistance coil, and a voltmeter connected in parallel across the coil.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  }
+ ]
 }

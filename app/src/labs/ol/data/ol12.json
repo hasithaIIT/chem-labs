@@ -363,5 +363,61 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "I",
+   "q": "23",
+   "essence": "Uses displacement results between metals and salt solutions, together with reactions with acid, to order three metals in the activity series.",
+   "point": "A more reactive metal displaces a less reactive one from its salt solution; if it cannot, it lies below that metal (copper cannot displace zinc).",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "3 (B)(i)(c)",
+   "essence": "Asks to identify the red-brown solid formed when a metal is placed in copper sulphate solution.",
+   "point": "A more reactive metal displaces copper from copper sulphate solution, depositing red-brown copper while the blue colour fades.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "9 (A)(i)(b)",
+   "essence": "Asks what type of reaction occurs when metal L is added to the sulphate of metal M and M is deposited.",
+   "point": "A more reactive metal pushing a less reactive one out of its salt solution is a displacement reaction, as with zinc and copper sulphate.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "9 (A)(i)(c)",
+   "essence": "Asks which of the two metals, L or M, is higher in the activity series.",
+   "point": "The metal that displaces the other from its salt solution (L) is the more reactive one, as zinc is above copper.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "I",
+   "q": "28",
+   "essence": "Asks which metal X can displace zinc from zinc sulphate solution to form XSO4.",
+   "point": "Only a metal above zinc in the activity series displaces it; copper does not displace zinc from zinc sulphate, but magnesium does.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "3 (B)(i)(b)",
+   "essence": "Asks in which test tube no change is seen; one has copper turnings added to zinc sulphate solution.",
+   "point": "Copper is less reactive than zinc, so it cannot displace zinc from zinc sulphate solution: no change is seen.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  }
+ ]
 }

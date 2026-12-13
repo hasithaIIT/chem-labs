@@ -412,5 +412,79 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "3 (B)(ii)",
+   "essence": "Asks how the colourless gas released when the metal reacts with hydrochloric acid is identified experimentally.",
+   "point": "The gas is hydrogen: bring a lighted splint to it and it burns with a squeaky pop.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "6 (D)(i)",
+   "essence": "Shows a student's apparatus for making hydrogen from zinc and dilute hydrochloric acid and asks for two mistakes in it.",
+   "point": "The thistle funnel must dip below the acid so gas cannot escape, and hydrogen should be collected over water (or in an inverted jar), not in an upright jar.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "6 (D)(iii)",
+   "essence": "Asks for a test, with its observation, to confirm that the gas produced is hydrogen.",
+   "point": "Bring a lighted splint to the gas: it burns with a squeaky pop, showing hydrogen.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "3 (A)(iv)",
+   "essence": "Asks which metal reacts with dilute acid to give hydrogen and leave zinc chloride solution.",
+   "point": "Hydrogen is prepared from zinc and dilute hydrochloric acid, leaving zinc chloride in solution.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "3 (A)(v)",
+   "essence": "Asks which dilute acid is added to the metal to prepare hydrogen and leave zinc chloride.",
+   "point": "Dilute hydrochloric acid is added to zinc through the thistle funnel; the chloride shows the acid was hydrochloric.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "3 (A)(vi)",
+   "essence": "Asks what is observed when a lighted splint is held to the hydrogen gas.",
+   "point": "Hydrogen burns with a squeaky pop when a lighted splint is brought near.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "3 (B)(i)(a)",
+   "essence": "Asks in which of four test tubes gas bubbles can clearly be seen; one has zinc added to dilute hydrochloric acid.",
+   "point": "Zinc reacts with dilute hydrochloric acid and fizzes steadily, giving off hydrogen gas bubbles.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "3 (B)(ii)",
+   "essence": "Asks for the balanced chemical equation for zinc reacting with dilute hydrochloric acid in tube B.",
+   "point": "Zn + 2HCl → ZnCl₂ + H₂; zinc and dilute hydrochloric acid give zinc chloride and hydrogen gas.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  }
+ ]
 }

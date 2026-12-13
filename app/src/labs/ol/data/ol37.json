@@ -384,5 +384,43 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "4 (B)(i)",
+   "essence": "Asks what each of two heating set-ups is meant to demonstrate: coloured water in a tube, and air with a water drop.",
+   "point": "Set-up A shows that a liquid expands when heated; set-up B shows that a gas (air) expands when heated.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "4 (B)(ii)",
+   "essence": "Asks what changes are seen in the narrow glass tubes of the two set-ups when heated for a while.",
+   "point": "The coloured water level rises up the tube in A, and the water drop is pushed upward in B as the air expands.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "I",
+   "q": "37",
+   "essence": "Asks how the coloured water level in a narrow tube changes when the tube's flask is heated in a water bath.",
+   "point": "The level first drops slightly as the glass expands, then rises steadily past the starting mark as the liquid expands more.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "3 (C)(i)",
+   "essence": "Asks what happens to the volume of gas in a balloon when it is moved from room temperature into a refrigerator at 10 °C.",
+   "point": "Gases expand when heated and contract when cooled, so the gas volume decreases and the balloon shrinks.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  }
+ ]
 }

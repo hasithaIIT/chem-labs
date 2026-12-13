@@ -396,5 +396,70 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "I",
+   "q": "26",
+   "essence": "Asks what condition must be met for a solid object to float in a liquid.",
+   "point": "A floating object's weight equals the upthrust, so its weight (and mass) equals that of the liquid it displaces; the balance reads zero.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "9 (B)(iii)(a)",
+   "essence": "Explains, in terms of forces, why a device with an air chamber and a partly filled tank floats in water.",
+   "point": "A floating object's weight equals the upthrust on it, so its apparent weight in water is zero.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "I",
+   "q": "27",
+   "essence": "Asks what happens to an object when the largest upthrust water can exert on it is less than its weight.",
+   "point": "If the maximum upthrust is smaller than the weight, the object sinks completely, like object C in the sinking and floating practical.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "I",
+   "q": "12",
+   "essence": "Asks which statement is true for a wooden block floating partly submerged in a liquid.",
+   "point": "For a floating object the upthrust equals its whole weight (the balance reads zero).",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "I",
+   "q": "27",
+   "essence": "Asks for the upthrust on a swan of known mass floating at rest on a pond.",
+   "point": "For a floating object the upthrust equals its weight (the balance reads zero), so 1.3 kg gives 13 N.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "1 (v)(a)",
+   "essence": "Asks for the upthrust on a floating ship of mass 75 000 kg, using g = 10 m/s².",
+   "point": "A floating object's upthrust equals its weight (apparent weight is zero), so upthrust = 75 000 × 10 = 750 000 N.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "1 (v)(b)",
+   "essence": "Asks why a small piece of iron sinks in water while a ship made of iron floats.",
+   "point": "An object floats when the upthrust can equal its weight; the hollow ship displaces enough water for upthrust to match its weight, the small solid piece cannot.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  }
+ ]
 }

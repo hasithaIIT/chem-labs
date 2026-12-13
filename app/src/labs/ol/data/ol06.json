@@ -349,5 +349,34 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "I",
+   "q": "27",
+   "essence": "Asks how many different genotypes and phenotypes arise among offspring of a cross between two Tt parents.",
+   "point": "Crossing two hybrids gives three genotypes in a 1 : 2 : 1 ratio (TT, Tt, tt) and two phenotypes when T is dominant.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "I",
+   "q": "10",
+   "essence": "Two parents carrying the recessive thalassaemia gene (Tt) have offspring; asks the ratio of patients to healthy carriers to healthy individuals.",
+   "point": "Tt × Tt gives TT : Tt : tt = 1 : 2 : 1, so patients (tt) : carriers (Tt) : healthy (TT) is 1 : 2 : 1.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "5 (C)(ii)(c)",
+   "essence": "After crossing two heterozygous round-seeded pea plants, asks for the genotype ratio of the F2 generation.",
+   "point": "Crossing two Rr parents gives RR : Rr : rr in the ratio 1 : 2 : 1, the pattern modelled by drawing bead pairs.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  }
+ ]
 }

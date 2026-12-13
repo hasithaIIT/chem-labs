@@ -67,6 +67,15 @@ describe.each(labs.map((l) => [l.id, l] as const))('%s', (_id, lab) => {
     expect(lab.references[0].note).toMatch(/page \d/);
     for (const r of lab.references) expect(r.url).toMatch(/^https:\/\//);
   });
+  it('lists its past exam questions with their paper, in our own words', () => {
+    for (const p of lab.past ?? []) {
+      expect(p.year).toBeGreaterThanOrEqual(2015); expect(p.year).toBeLessThanOrEqual(2024);
+      expect(['I', 'II']).toContain(p.paper); expect(p.q).toMatch(/^\d{1,2}\b/);
+      expect(p.url).toMatch(/^https:\/\/e-thaksalawa\.moe\.gov\.lk\/lcms\/mod\/resource\/view\.php\?id=\d+$/);
+      expect(p.essence.split(/\s+/).length, p.essence).toBeLessThanOrEqual(40);
+      expect(p.point.split(/\s+/).length, p.point).toBeLessThanOrEqual(35);
+    }
+  });
   it('writes names in full', () => {
     for (const t of [...lab.equipment.map((e) => e.name), ...lab.clothing.map((c) => c.name), ...lab.steps.map((s) => s.title), lab.title]) expect(full(t), t).not.toMatch(ABBR);
   });

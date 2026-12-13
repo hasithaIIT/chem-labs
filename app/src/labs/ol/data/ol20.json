@@ -379,5 +379,25 @@
     }
    ]
   }
- }
+ },
+ "past": [
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "9 (B)(i)",
+   "essence": "Asks the student to state Archimedes' principle.",
+   "point": "An object partly or fully immersed in a fluid feels an upthrust equal to the weight of fluid it displaces.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "9 (B)(ii)(a)",
+   "essence": "Asks which force makes a rubber ball released from the bottom of still water rise to the surface.",
+   "point": "Upthrust from the water acts upward on the ball and is greater than its weight.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  }
+ ]
 }
