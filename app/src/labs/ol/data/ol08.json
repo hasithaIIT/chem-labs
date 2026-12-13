@@ -339,6 +339,8 @@
    "q": "10",
    "essence": "Asks which statement correctly describes a physical property of ionic compounds.",
    "point": "Ionic compounds such as sodium chloride have high melting and boiling points; heated beside wax, the salt crystals do not melt while wax melts quickly.",
+   "essenceSi": "අයනික සංයෝගවල භෞතික ගුණයක් නිවැරදිව විස්තර කරන ප්‍රකාශය කුමක්දැයි අසයි.",
+   "pointSi": "සෝඩියම් ක්ලෝරයිඩ් වැනි අයනික සංයෝගවල ද්‍රවාංකය හා තාපාංකය ඉහළ ය. ඉටි සමඟ එකට රත් කළ විට ඉටි ඉක්මනින් උණු වුවත් ලුණු ස්ඵටික උණු නොවේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   }
  ]

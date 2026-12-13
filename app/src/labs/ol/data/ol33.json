@@ -476,6 +476,8 @@
    "q": "6 (B)(i)",
    "essence": "Asks for the factors that are essential for iron to corrode (rust).",
    "point": "Both water and oxygen (air) are needed; a nail without either does not rust.",
+   "essenceSi": "යකඩ විඛාදනයට (මල බැඳීමට) අත්‍යවශ්‍ය සාධක මොනවාදැයි අසයි.",
+   "pointSi": "ජලය හා ඔක්සිජන් (වාතය) යන දෙක ම අවශ්‍ය වේ; ඉන් එකක් හෝ නොමැති විට ඇණය මල නොබැඳේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -485,6 +487,8 @@
    "q": "6 (B)(iv)",
    "essence": "Asks what advantage is gained by adding sodium chloride to the gel used in the iron-corrosion experiment.",
    "point": "Salt speeds up rusting; the nail in salt water rusts more.",
+   "essenceSi": "යකඩ විඛාදන පරීක්‍ෂණයේ දී භාවිත කරන ජෙලි මාධ්‍යයට සෝඩියම් ක්ලෝරයිඩ් එක් කිරීමෙන් ලැබෙන වාසිය කුමක්දැයි අසයි.",
+   "pointSi": "ලුණු මල බැඳීම වේගවත් කරයි; ලුණු ජලයේ ඇති ඇණය වැඩියෙන් මල බැඳේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -494,6 +498,8 @@
    "q": "9 (A)(ii)(c)",
    "essence": "Asks why sodium chloride is added to the jelly medium in an experiment on the corrosion of iron.",
    "point": "Salt speeds up rusting (it makes the medium conduct), so results appear sooner; a nail in salt water rusts more.",
+   "essenceSi": "යකඩ විඛාදනය පිළිබඳ පරීක්ෂණයක දී ජෙලි මාධ්‍යයට සෝඩියම් ක්ලෝරයිඩ් එක් කරන්නේ ඇයිදැයි අසයි.",
+   "pointSi": "සෝඩියම් ක්ලෝරයිඩ් නිසා මාධ්‍යය විද්‍යුතය සන්නයනය කරන බැවින් යකඩ මල බැඳීම වේගවත් වී ප්‍රතිඵල ඉක්මනින් ලැබේ; ලුණු ජලයේ ඇති ඇණයක් වැඩියෙන් මල බැඳේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   }
  ]

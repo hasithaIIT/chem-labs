@@ -358,6 +358,8 @@
    "q": "27",
    "essence": "Asks how many different genotypes and phenotypes arise among offspring of a cross between two Tt parents.",
    "point": "Crossing two hybrids gives three genotypes in a 1 : 2 : 1 ratio (TT, Tt, tt) and two phenotypes when T is dominant.",
+   "essenceSi": "Tt ප්‍රවේණිදර්ශය ඇති ජීවීන් දෙදෙනකු අන්තරාභිජනනය කළ විට, ජනිතයන් අතර ඇති විය හැකි වෙනස් ප්‍රවේණිදර්ශ හා රූපානුදර්ශ කොපමණදැයි අසයි.",
+   "pointSi": "Tt වැනි දෙමුහුන් ජීවීන් දෙදෙනකු අන්තරාභිජනනය කළ විට TT, Tt, tt යන ප්‍රවේණිදර්ශ තුන 1 : 2 : 1 අනුපාතයෙන් ද, T ප්‍රමුඛ වන විට රූපානුදර්ශ දෙකක් ද ලැබේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -367,6 +369,8 @@
    "q": "8 (A)(v)",
    "essence": "Asks the student to explain with a Punnett square why seeds of a round-seeded bean plant grow into mostly round-seeded and some wrinkled-seeded plants.",
    "point": "A heterozygous parent self-crossed gives genotypes in a 1 : 2 : 1 ratio; with round dominant this gives about 3 round : 1 wrinkled.",
+   "essenceSi": "රවුම් බීජ දරන ගෙවතු මෑ ශාකයක බීජවලින් වැවූ ශාක බොහොමයක් රවුම් බීජ ද සෙසු ඒවා හැකිළුණු බීජ ද දරන්නේ ඇයිදැයි පනට් කොටුව ඇසුරෙන් පැහැදිලි කරන්නට අසයි.",
+   "pointSi": "විෂමයුග්මජ ශාකයක් ස්වපරාගණය වූ විට ප්‍රවේණි දර්ශ 1 : 2 : 1 අනුපාතයෙන් ලැබේ; රවුම් ලක්ෂණය ප්‍රමුඛ නිසා රවුම් 3 : හැකිළුණු 1 පමණ අනුපාතයක් ලැබේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -376,6 +380,8 @@
    "q": "10",
    "essence": "Two parents carrying the recessive thalassaemia gene (Tt) have offspring; asks the ratio of patients to healthy carriers to healthy individuals.",
    "point": "Tt × Tt gives TT : Tt : tt = 1 : 2 : 1, so patients (tt) : carriers (Tt) : healthy (TT) is 1 : 2 : 1.",
+   "essenceSi": "නිලීන තැලසීමියා ජානය දරන (Tt) දෙමාපියන් දෙදෙනකුගේ දරුවන් අතර තැලසීමියා රෝගීන්, නිරෝගී රෝග වාහකයන් හා නිරෝගී පුද්ගලයන් අතර අනුපාතය කුමක්දැයි අසයි.",
+   "pointSi": "Tt × Tt මගින් TT : Tt : tt = 1 : 2 : 1 ලැබේ. එබැවින් රෝගීන් (tt) : රෝග වාහකයන් (Tt) : නිරෝගී පුද්ගලයන් (TT) = 1 : 2 : 1 වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -385,6 +391,8 @@
    "q": "5 (C)(ii)(c)",
    "essence": "After crossing two heterozygous round-seeded pea plants, asks for the genotype ratio of the F2 generation.",
    "point": "Crossing two Rr parents gives RR : Rr : rr in the ratio 1 : 2 : 1, the pattern modelled by drawing bead pairs.",
+   "essenceSi": "රවුම් බීජ සහිත විෂමයුග්මක ගෙවතු මෑ ශාක දෙකක් මුහුම් කළ විට ලැබෙන F₂ පරම්පරාවේ ප්‍රවේණිදර්ශ අනුපාතය කුමක්දැයි අසයි.",
+   "pointSi": "Rr දෙමාපියන් දෙදෙනකු මුහුම් කිරීමෙන් RR : Rr : rr = 1 : 2 : 1 අනුපාතය ලැබේ. පබළු යුගල ඇදීමෙන් ආකෘතිගත කරන්නේ ද මෙම රටාවයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -394,6 +402,8 @@
    "q": "8 (A)(iii)(b)",
    "essence": "Asks for the genotypes and phenotypes of the F2 offspring from Mendel's round-wrinkled pea cross.",
    "point": "Selfing Rr gives RR, Rr and rr in a 1 : 2 : 1 ratio, as the bead draws show; RR and Rr are round, rr wrinkled.",
+   "essenceSi": "මෙන්ඩල්ගේ රවුම් හා හැකිළුණු බීජ සහිත මෑ ශාක මුහුමේ F₂ පරම්පරාවේ දුහිතෘ ජීවීන්ගේ ප්‍රවේණිදර්ශ සහ රූපානුදර්ශ ලියන ලෙස අසයි.",
+   "pointSi": "Rr ප්‍රවේණිදර්ශය ඇති F₁ ශාක ස්වපරාගණය කළ විට RR, Rr හා rr ප්‍රවේණිදර්ශ 1 : 2 : 1 අනුපාතයෙන් ලැබේ. RR හා Rr රවුම් බීජ ද, rr හැකිළුණු බීජ ද ඇති කරයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   }
  ]

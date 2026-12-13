@@ -441,6 +441,8 @@
    "q": "2 (B)(i)",
    "essence": "Asks which compound amylase produces when it acts on starch in water.",
    "point": "Amylase breaks starch down into the sugar maltose, which is why the iodine test stops turning blue-black.",
+   "essenceSi": "ජලීය මාධ්‍යයේදී ඇමයිලේස් එන්සයිමය පිෂ්ටය මත ක්‍රියා කිරීමෙන් සෑදෙන සංයෝගය නම් කරන්නට අසයි.",
+   "pointSi": "ඇමයිලේස් පිෂ්ටය මෝල්ටෝස් සීනි බවට බිඳ හෙළයි; එබැවින් කාලයත් සමග අයඩින් පරීක්ෂාවේ නිල්-කළු පැහැය නොලැබී යයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -450,6 +452,8 @@
    "q": "2 (B)(ii)(a)",
    "essence": "Asks why the iodine test still gives a blue colour at 15 minutes in the starch-amylase mixture.",
    "point": "A blue-black colour with iodine means starch is still present; the enzyme has not yet broken all of it down.",
+   "essenceSi": "පිෂ්ට-ඇමයිලේස් මිශ්‍රණයෙන් ගත් බිංදුවකට අයඩින් එක් කළ විට මිනිත්තු 15 දී ද නිල් පැහැය ලැබීමට හේතුව කුමක්දැයි අසයි.",
+   "pointSi": "අයඩින් සමග නිල්-කළු පැහැය ලැබීමෙන් පෙන්වන්නේ තවමත් පිෂ්ටය ඉතිරිව ඇති බවයි; එන්සයිමය එය සම්පූර්ණයෙන් බිඳ හෙළා නැත.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -459,6 +463,8 @@
    "q": "2 (B)(ii)(b)",
    "essence": "Asks why the iodine test gives a yellow-brown colour at 35 minutes.",
    "point": "Iodine stays yellow-brown when no starch is left: amylase has broken down all the starch.",
+   "essenceSi": "මිනිත්තු 35 දී අයඩින් පරීක්ෂාවේ කහ-දුඹුරු පැහැය ලැබීමට හේතුව කුමක්දැයි අසයි.",
+   "pointSi": "පිෂ්ටය ඉතිරිව නොමැති විට අයඩින් කහ-දුඹුරු පැහැයෙන්ම පවතී: ඇමයිලේස් මගින් සියලු පිෂ්ටය බිඳ හෙළා ඇත.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -468,6 +474,8 @@
    "q": "2 (B)(iii)",
    "essence": "Asks why the starch-amylase mixture is kept in a water bath at 37 °C.",
    "point": "37 °C is body temperature, the optimum temperature at which amylase works fastest; a water bath keeps it constant.",
+   "essenceSi": "පිෂ්ට-ඇමයිලේස් මිශ්‍රණය 37 °C උෂ්ණත්වයේ ඇති ජල තාපකයක තබා ගැනීමට හේතුව කුමක්දැයි අසයි.",
+   "pointSi": "37 °C යනු දේහ උෂ්ණත්වයයි; එය ඇමයිලේස් වඩාත් වේගයෙන් ක්‍රියා කරන ප්‍රශස්ත උෂ්ණත්වයයි. ජල තාපකය උෂ්ණත්වය නියතව තබා ගනී.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -477,6 +485,8 @@
    "q": "2 (B)(iv)",
    "essence": "Asks which substance in the experiment takes part in the reaction but is not chemically changed.",
    "point": "Amylase, the enzyme, acts as a catalyst: it speeds up starch breakdown and remains chemically unchanged.",
+   "essenceSi": "පරීක්ෂණයේ ප්‍රතික්‍රියාවට දායක වුව ද අවසානයේ රසායනිකව නොවෙනස්ව පවතින ද්‍රව්‍යය කුමක්දැයි අසයි.",
+   "pointSi": "ඇමයිලේස් එන්සයිමය උත්ප්‍රේරකයක් (catalyst) ලෙස ක්‍රියා කරයි: එය පිෂ්ටය බිඳ හෙළීම වේගවත් කරන අතර රසායනිකව වෙනස් නොවී පවතී.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -486,6 +496,8 @@
    "q": "9",
    "essence": "Asks what catalyses the biochemical reactions that take place inside living organisms.",
    "point": "Enzymes are biological catalysts, as amylase shows by speeding up the breakdown of starch.",
+   "essenceSi": "ජීවීන් තුළ සිදු වන ජෛව රසායනික ප්‍රතික්‍රියා උත්ප්‍රේරණය කරනු ලබන්නේ කුමක් මගින්දැයි අසයි.",
+   "pointSi": "එන්සයිම ජෛව උත්ප්‍රේරක වේ. ඇමයිලේස් එන්සයිමය මගින් පිෂ්ටය බිඳ හෙළීම වේගවත් කිරීමෙන් මෙය පෙන්නුම් කෙරේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -495,6 +507,8 @@
    "q": "5 (A)(ii)(b)",
    "essence": "Asks which enzyme is added to a biscuit in the mouth, where digestion begins, and which nutrient it acts on.",
    "point": "Salivary amylase breaks down starch (carbohydrate), as the iodine test shows when amylase removes starch.",
+   "essenceSi": "ජීරණය ආරම්භ වන මුඛය තුළ දී විස්කෝතුවට එකතු වන එන්සයිමය කුමක්ද, එය ක්‍රියා කරන්නේ කුමන පෝෂකය මතදැයි අසයි.",
+   "pointSi": "ලාලා ඇමයිලේස් පිෂ්ටය (කාබෝහයිඩ්‍රේට) බිඳ හෙළයි; ඇමයිලේස් මගින් පිෂ්ටය ඉවත් වන බව අයඩින් පරීක්ෂාවෙන් පෙනේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   }
  ]

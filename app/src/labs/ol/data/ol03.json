@@ -406,6 +406,8 @@
    "q": "2 (B)(iv)",
    "essence": "Asks which structure is absent from animal cells but present in every plant cell.",
    "point": "Every plant cell has a cell wall, seen clearly in onion peel cells; chloroplasts are not in all plant cells (onion peel has none).",
+   "essenceSi": "ශාක සෛල සියල්ලෙහිම ඇති නමුත් සත්ත්ව සෛලවල දක්නට නොලැබෙන ව්‍යූහය නම් කරන්නට අසයි.",
+   "pointSi": "සෑම ශාක සෛලයකම සෛල බිත්තියක් ඇත; ලූනු අපිචර්ම සෛලවල එය පැහැදිලිව පෙනේ. හරිතලව සියලු ශාක සෛලවල නැත (ලූනු අපිචර්මයේ නැත).",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -415,6 +417,8 @@
    "q": "2 (C)(iii)",
    "essence": "On an electron-microscope diagram of a plant cell, asks which labelled organelle can also be seen with a light microscope.",
    "point": "Under the light microscope a stained plant cell shows its cell wall and a darker round nucleus, as in the onion peel.",
+   "essenceSi": "ඉලෙක්ට්‍රෝන අන්වීක්ෂීය නිරීක්ෂණ මත අඳින ලද ශාක සෛල රූපසටහනක අක්ෂරවලින් දැක්වූ ඉන්ද්‍රියිකා අතුරෙන් ආලෝක අන්වීක්ෂයෙන් ද හඳුනාගත හැකි එක කුමක්දැයි අසයි.",
+   "pointSi": "ආලෝක අන්වීක්ෂයෙන් බලන විට වර්ණ ගැන්වූ ශාක සෛලයක සෛල බිත්තිය හා තද පැහැති වටකුරු න්‍යෂ්ටිය පෙනේ; ලූනු අපිචර්මයේ සෛලවල මෙන්.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -424,6 +428,8 @@
    "q": "4 (B)(iii)",
    "essence": "Asks for the special names of the two lenses of the compound microscope used to observe onion peel cells: the one nearest the peel and the one nearest the eye.",
    "point": "The lens nearest the specimen is the objective lens; the lens you look through is the eyepiece (ocular) lens. The peel is first focused under low power.",
+   "essenceSi": "ලූනු සිවියේ සෛල නිරීක්ෂණයට භාවිත කළ සංයුක්ත අණ්වීක්ෂයේ, සිවියට ආසන්න කාචයේ හා ඇසට ආසන්න කාචයේ විශේෂ නම් මොනවාදැයි අසයි.",
+   "pointSi": "සාම්පලයට ආසන්න කාචය අවනෙත් කාචය වන අතර ඇස තබා බලන කාචය උපනෙත් කාචය වේ. සිවිය මුලින් ම අඩු විශාලන බලය යටතේ නාභිගත කෙරේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   }
  ]

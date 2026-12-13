@@ -357,6 +357,8 @@
    "q": "4 (A)(iii)",
    "essence": "Asks for the unbalanced force on a trolley pulled by a 12 N force against 4 N of friction.",
    "point": "Forces along the same line in opposite directions give a resultant equal to their difference: 12 - 4 = 8 N.",
+   "essenceSi": "12 N බලයකින් අදින ට්‍රොලියක් මත 4 N ඝර්ෂණ බලයක් ක්‍රියා කරන විට ට්‍රොලිය මත ක්‍රියා කරන අසංතුලිත බලය කොපමණදැයි අසයි.",
+   "pointSi": "එකම රේඛාවේ ප්‍රතිවිරුද්ධ දිශාවලට ක්‍රියා කරන බල දෙකක සම්ප්‍රයුක්තය ඒවායේ වෙනසට සමාන වේ: 12 − 4 = 8 N.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -366,6 +368,8 @@
    "q": "37",
    "essence": "Forces of 4 N and 3 N act on an object; asks which statements about the possible maximum, minimum and constant value of the resultant are correct.",
    "point": "Forces in the same direction add (7 N maximum); in opposite directions they subtract (1 N minimum); the resultant is not always 5 N.",
+   "essenceSi": "වස්තුවක් මත 4 N හා 3 N බල දෙකක් යෙදේ. සම්ප්‍රයුක්ත බලයේ උපරිම, අවම හා නියත අගය පිළිබඳ ප්‍රකාශ අතුරින් නිවැරදි ඒවා කුමක්දැයි අසයි.",
+   "pointSi": "එකම දිශාවට ඇති බල එකතු වේ (උපරිමය 7 N); ප්‍රතිවිරුද්ධ දිශාවලට ඇති බල අඩු වේ (අවමය 1 N). සම්ප්‍රයුක්තය සැම විට ම 5 N නොවේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -375,6 +379,8 @@
    "q": "37",
    "essence": "Asks for the value of a force X acting opposite a 15 N force when the body moves with a 10 N resultant in X's direction.",
    "point": "For opposite forces along one line, resultant = difference: X − 15 = 10, so X = 25 N.",
+   "essenceSi": "15 N බලයකට ප්‍රතිවිරුද්ධව X බලයක් ක්‍රියා කරන විට වස්තුව X හි දිශාවට 10 N සම්ප්‍රයුක්ත බලයකින් චලිත වේ නම්, X හි අගය කොපමණදැයි අසයි.",
+   "pointSi": "එක රේඛාවක ප්‍රතිවිරුද්ධ බල දෙකක සම්ප්‍රයුක්තය ඒවායේ වෙනසට සමාන වේ: X − 15 = 10, එබැවින් X = 25 N.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   },
   {
@@ -384,6 +390,8 @@
    "q": "4 (B)(iv)",
    "essence": "Asks for the unbalanced force on a cupboard pushed with 150 N while friction of 135 N acts against it.",
    "point": "Two forces along the same line in opposite directions give a resultant equal to their difference: 150 − 135 = 15 N.",
+   "essenceSi": "අල්මාරියක් 150 N බලයකින් තල්ලු කරන විට ඊට විරුද්ධව 135 N ඝර්ෂණ බලයක් ක්‍රියා කරයි නම්, ඒ මත යෙදෙන අසංතුලිත බලය කොපමණදැයි අසයි.",
+   "pointSi": "එක ම රේඛාවක ප්‍රතිවිරුද්ධ දිශාවලට ක්‍රියා කරන බල දෙකක සම්ප්‍රයුක්තය ඒවායේ වෙනසට සමාන වේ: 150 − 135 = 15 N.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   }
  ]

@@ -442,6 +442,8 @@
    "q": "9 (A)(v)(a)",
    "essence": "Asks at which electrode a larger gas volume is released when acidulated water is electrolysed.",
    "point": "About twice as much gas collects at the cathode as at the anode.",
+   "essenceSi": "අල්පාම්ලිත ජලයේ විද්‍යුත් විච්ඡේදනයේදී ඉලෙක්ට්‍රෝඩ දෙකෙන් වැඩි වායු පරිමාවක් එකතු වන්නේ කුමක් අසලදැයි අසයි.",
+   "pointSi": "ඇනෝඩය අසල එකතු වන වායු පරිමාව මෙන් දෙගුණයක් පමණ කැතෝඩය අසල එකතු වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -451,6 +453,8 @@
    "q": "9 (A)(v)(b)",
    "essence": "Asks which gas is given off at the electrode producing the larger volume.",
    "point": "The cathode gas is hydrogen; it burns with a squeaky pop.",
+   "essenceSi": "වැඩි වායු පරිමාවක් ලැබෙන ඉලෙක්ට්‍රෝඩය අසලින් පිට වන වායුව කුමක්දැයි අසයි.",
+   "pointSi": "කැතෝඩයේ වායුව හයිඩ්‍රජන් වේ; ගිනි දැල්ලක් ළං කළ විට එය 'පොප්' හඬක් සහිතව දැවේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -460,6 +464,8 @@
    "q": "9 (A)(v)(a)",
    "essence": "Asks for the half-reaction at the cathode when copper sulphate solution is electrolysed with carbon electrodes.",
    "point": "Copper is deposited on the cathode: Cu2+ + 2e- -> Cu.",
+   "essenceSi": "කාබන් ඉලෙක්ට්‍රෝඩ යොදා කොපර් සල්ෆේට් ද්‍රාවණය විද්‍යුත් විච්ඡේදනය කරන විට කැතෝඩය මත සිදු වන අර්ධ ප්‍රතික්‍රියාව ලියන්නට අසයි.",
+   "pointSi": "කැතෝඩය මත කොපර් තැන්පත් වේ: Cu²⁺ + 2e⁻ → Cu.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -469,6 +475,8 @@
    "q": "9 (A)(v)(b)",
    "essence": "Asks how the colour of copper sulphate solution changes during electrolysis with carbon electrodes.",
    "point": "As copper ions are deposited on the cathode, the blue colour of the solution slowly fades.",
+   "essenceSi": "කාබන් ඉලෙක්ට්‍රෝඩ යොදා විද්‍යුත් විච්ඡේදනය කරන විට කොපර් සල්ෆේට් ද්‍රාවණයේ වර්ණය වෙනස් වන්නේ කෙසේදැයි අසයි.",
+   "pointSi": "කොපර් අයන කැතෝඩය මත තැන්පත් වන විට ද්‍රාවණයේ නිල් පැහැය ක්‍රමයෙන් අඩු වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -478,6 +486,8 @@
    "q": "9 (A)(v)(a)",
    "essence": "Asks what colour change occurs in aqueous copper(II) sulphate electrolysed with two carbon electrodes.",
    "point": "The blue colour of the copper sulphate solution slowly fades during electrolysis with carbon electrodes.",
+   "essenceSi": "කාබන් ඉලෙක්ට්‍රෝඩ දෙකක් යොදා ජලීය කොපර් සල්ෆේට් ද්‍රාවණය විද්‍යුත් විච්ඡේදනය කරන විට ද්‍රාවණයේ වර්ණයේ සිදු වන වෙනස කුමක්දැයි අසයි.",
+   "pointSi": "කාබන් ඉලෙක්ට්‍රෝඩ සහිත විද්‍යුත් විච්ඡේදනයේ දී කොපර් සල්ෆේට් ද්‍රාවණයේ නිල් පැහැය ක්‍රමයෙන් මැකී යයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -487,6 +497,8 @@
    "q": "9 (A)(v)(b)",
    "essence": "Asks the reason for the colour change of copper(II) sulphate solution during electrolysis with carbon electrodes.",
    "point": "Blue copper(II) ions are removed as copper metal deposited on the cathode, and carbon anodes do not replace them, so the colour fades.",
+   "essenceSi": "කාබන් ඉලෙක්ට්‍රෝඩ සහිත විද්‍යුත් විච්ඡේදනයේ දී ජලීය කොපර් සල්ෆේට් ද්‍රාවණයේ වර්ණය වෙනස් වීමට හේතුව අසයි.",
+   "pointSi": "නිල් පැහැති කොපර්(II) අයන කැතෝඩය මත කොපර් ලෝහය ලෙස තැන්පත් වී ඉවත් වේ. කාබන් ඇනෝඩය ඒවා නැවත නොසපයන බැවින් වර්ණය මැකී යයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -496,6 +508,8 @@
    "q": "9 (A)(iii)",
    "essence": "Asks for the half reaction at the carbon anode during electrolysis of aqueous sodium chloride.",
    "point": "Chloride ions lose electrons at the anode to form chlorine gas: 2Cl⁻ → Cl₂ + 2e⁻.",
+   "essenceSi": "ජලීය සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණය විද්‍යුත් විච්ඡේදනයේ දී කාබන් ඇනෝඩය අසල සිදු වන අර්ධ ප්‍රතික්‍රියාව කුමක්දැයි අසයි.",
+   "pointSi": "ඇනෝඩයේ දී ක්ලෝරයිඩ් අයන ඉලෙක්ට්‍රෝන මුදා හැර ක්ලෝරීන් වායුව සාදයි: 2Cl⁻ → Cl₂ + 2e⁻.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   }
  ]

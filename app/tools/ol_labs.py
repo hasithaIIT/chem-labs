@@ -27,7 +27,7 @@ def past_for(lid):
     path = os.path.join(os.path.dirname(__file__), 'ol_past.json')
     rows = [r for r in (json.load(open(path)) if os.path.exists(path) else []) if r['lab'] == lid]
     key = lambda r: (-r['year'], r['paper'], [int(x) if x.isdigit() else x for x in re.findall(r'\d+|\D+', r['q'])])
-    return [dict(year=r['year'], held=PAPERS[r['year']][1], paper=r['paper'], q=r['q'], essence=r['essence'], point=r['point'],
+    return [dict(year=r['year'], held=PAPERS[r['year']][1], paper=r['paper'], q=r['q'], essence=r['essence'], point=r['point'], essenceSi=r.get('essence_si'), pointSi=r.get('point_si'),
                  url='https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=%d' % PAPERS[r['year']][0]) for r in sorted(rows, key=key)]
 
 SOURCES = {

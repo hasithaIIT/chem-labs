@@ -408,6 +408,8 @@
    "q": "31",
    "essence": "Asks for the mass of glucose needed to make 1 dm3 of 0.1 mol dm-3 glucose solution.",
    "point": "Mass = concentration x volume x molar mass = 0.1 x 1 x 180 = 18 g.",
+   "essenceSi": "0.1 mol dm⁻³ ග්ලූකෝස් ද්‍රාවණ 1 dm³ සාදා ගැනීමට අවශ්‍ය ග්ලූකෝස් ස්කන්ධය කොපමණදැයි අසයි.",
+   "pointSi": "ස්කන්ධය = සාන්ද්‍රණය × පරිමාව × මවුලික ස්කන්ධය = 0.1 × 1 × 180 = 18 g.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -417,6 +419,8 @@
    "q": "11",
    "essence": "Asks for the mass of sodium chloride contained in 100 cm3 of a 1.0 mol dm-3 NaCl solution.",
    "point": "Mass = concentration x volume (dm3) x molar mass: 1.0 x 0.100 x 58.5 = 5.85 g.",
+   "essenceSi": "සාන්ද්‍රණය 1.0 mol dm⁻³ වන සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණ 100 cm³ ක අඩංගු NaCl ස්කන්ධය කොපමණදැයි අසයි.",
+   "pointSi": "ස්කන්ධය = සාන්ද්‍රණය × පරිමාව (dm³) × මවුලික ස්කන්ධය: 1.0 × 0.100 × 58.5 = 5.85 g.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -426,6 +430,8 @@
    "q": "6 (A)(iv)(a)",
    "essence": "Asks for two items of laboratory glassware needed to prepare 500 cm3 of 1.00 mol dm-3 sodium hydroxide solution.",
    "point": "A solution of exact concentration is made by dissolving in a beaker and making up to the mark in a volumetric flask (with a funnel and glass rod).",
+   "essenceSi": "සාන්ද්‍රණය 1.00 mol dm⁻³ වන සෝඩියම් හයිඩ්‍රොක්සයිඩ් ද්‍රාවණ 500 cm³ සකස් කිරීමට අවශ්‍ය විද්‍යාගාර වීදුරු උපකරණ දෙකක් නම් කරන්නට අසයි.",
+   "pointSi": "නිශ්චිත සාන්ද්‍රණයක් සහිත ද්‍රාවණයක් සාදන්නේ බීකරයක දිය කර, පරිමාමිතික ප්ලාස්කුවක සලකුණ දක්වා පිරවීමෙනි (පුනීලයක් හා වීදුරු කූරක් ද සමග).",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -435,6 +441,8 @@
    "q": "6 (A)(iv)(b)",
    "essence": "Asks for the mass of sodium hydroxide needed to make 500 cm3 of 1.00 mol dm-3 solution.",
    "point": "Mass = concentration x volume x molar mass = 1.00 x 0.500 x 40 = 20 g.",
+   "essenceSi": "1.00 mol dm⁻³ ද්‍රාවණ 500 cm³ සෑදීමට අවශ්‍ය සෝඩියම් හයිඩ්‍රොක්සයිඩ් ස්කන්ධය කොපමණදැයි අසයි.",
+   "pointSi": "ස්කන්ධය = සාන්ද්‍රණය × පරිමාව × මවුලික ස්කන්ධය = 1.00 × 0.500 × 40 = 20 g.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -444,6 +452,8 @@
    "q": "6 (A)(iv)(c)",
    "essence": "Asks for two preparation errors that could make the solution slightly less concentrated than 1.00 mol dm-3.",
    "point": "Errors include not transferring all solution and washings into the flask, filling past the mark, or weighing too little solute.",
+   "essenceSi": "සකස් කළ ද්‍රාවණයේ සාන්ද්‍රණය 1.00 mol dm⁻³ ට වඩා මඳක් අඩු වීමට හේතු විය හැකි, සකස් කිරීමේදී සිදු වූ දෝෂ දෙකක් සඳහන් කරන්නට අසයි.",
+   "pointSi": "සියලු ද්‍රාවණය හා සේදුම් ජලය ප්ලාස්කුවට නොදැමීම, සලකුණ ඉක්මවා පිරවීම, හෝ ද්‍රාව්‍යය අඩුවෙන් කිරා ගැනීම එවැනි දෝෂ වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -453,6 +463,8 @@
    "q": "14",
    "essence": "Asks for the mass of glucose needed to make 500 cubic centimetres of a 1.0 mol per cubic decimetre solution, given its relative molecular mass of 180.",
    "point": "Mass = concentration × volume in dm³ × molar mass: 1.0 × 0.500 × 180 = 90 g, the same calculation used to prepare a standard solution.",
+   "essenceSi": "සාපේක්ෂ අණුක ස්කන්ධය 180 වන ග්ලූකෝස් භාවිතයෙන් 1.0 mol dm⁻³ ද්‍රාවණයක් 500 cm³ ක් පිළියෙළ කිරීමට කොපමණ ග්ලූකෝස් ප්‍රමාණයක් (ස්කන්ධයක්) අවශ්‍ය දැයි අසයි.",
+   "pointSi": "ස්කන්ධය = සාන්ද්‍රණය × පරිමාව (dm³) × මවුලික ස්කන්ධය: 1.0 × 0.500 × 180 = 90 g. සම්මත ද්‍රාවණයක් පිළියෙළ කිරීමේ දී ද යොදන්නේ මෙම ගණනය යි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -462,6 +474,8 @@
    "q": "22",
    "essence": "Asks for the molar concentration of a glucose solution given its mass concentration and the molar mass of glucose.",
    "point": "Concentration in mol per dm3 = mass per dm3 divided by molar mass, so 90 g per dm3 of glucose (180) is 0.50 mol per dm3.",
+   "essenceSi": "ග්ලූකෝස් ද්‍රාවණයක ස්කන්ධ-පරිමා සංයුතිය (g dm⁻³) හා ග්ලූකෝස්වල සාපේක්ෂ අණුක ස්කන්ධය දී ඇති විට, එම ද්‍රාවණයේ සාන්ද්‍රණය mol dm⁻³ වලින් කොපමණදැයි අසයි.",
+   "pointSi": "සාන්ද්‍රණය (mol dm⁻³) = dm³ එකක ඇති ස්කන්ධය ÷ මවුලික ස්කන්ධය. එබැවින් 90 g dm⁻³ ග්ලූකෝස් (180) ද්‍රාවණයක සාන්ද්‍රණය 0.50 mol dm⁻³ වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -471,6 +485,8 @@
    "q": "6 (C)(ii)(a)",
    "essence": "Asks for the mass of sodium chloride needed to make 100 cm3 of 1.00 mol dm-3 solution.",
    "point": "Mass = concentration x volume in dm3 x molar mass = 1.00 x 0.100 x 58.5 = 5.85 g.",
+   "essenceSi": "1.00 mol dm⁻³ සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණයක 100 cm³ ක් සාදා ගැනීමට අවශ්‍ය සෝඩියම් ක්ලෝරයිඩ් ස්කන්ධය ගණනය කරන ලෙස අසයි.",
+   "pointSi": "ස්කන්ධය = සාන්ද්‍රණය × පරිමාව (dm³) × මවුලික ස්කන්ධය = 1.00 × 0.100 × 58.5 = 5.85 g.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -480,6 +496,8 @@
    "q": "6 (C)(ii)(b)",
    "essence": "Asks for the steps, in order, to prepare that standard sodium chloride solution in the laboratory.",
    "point": "Weigh the salt, dissolve in a little distilled water, transfer with rinsings to a volumetric flask, then make up to the mark and mix.",
+   "essenceSi": "එම සම්මත සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණය විද්‍යාගාරයේ දී සාදා ගැනීමේ දී අනුගමනය කරන පියවර අනුපිළිවෙළින් ලියන ලෙස අසයි.",
+   "pointSi": "ලවණය කිරා ආසුත ජලය ස්වල්පයක දිය කරනු ලැබේ. බීකරය සේදූ ජලය ද සමඟ එය පරිමාමිතික ප්ලාස්කුවකට මාරු කර, සලකුණ තෙක් ආසුත ජලය එක් කර හොඳින් මිශ්‍ර කෙරේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -489,6 +507,8 @@
    "q": "3 (iii)(a)",
    "essence": "Asks for the number of moles in 1.9 g of magnesium chloride (Mg = 24, Cl = 35.5).",
    "point": "Moles = mass ÷ molar mass; MgCl₂ = 95 g/mol, so 1.9 ÷ 95 = 0.02 mol.",
+   "essenceSi": "මැග්නීසියම් ක්ලෝරයිඩ් 1.9 g ක ඇති මවුල ගණන සොයන ලෙස අසයි (Mg = 24, Cl = 35.5).",
+   "pointSi": "මවුල ගණන = ස්කන්ධය ÷ මවුලික ස්කන්ධය; MgCl₂ හි මවුලික ස්කන්ධය 95 g/mol බැවින් 1.9 ÷ 95 = 0.02 mol.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   },
   {
@@ -498,6 +518,8 @@
    "q": "3 (iii)(b)",
    "essence": "Asks for the concentration of the magnesium chloride solution when 1.9 g gives a total volume of 10 cm³.",
    "point": "Concentration = moles ÷ volume in dm³: 0.02 mol ÷ 0.010 dm³ = 2 mol dm⁻³.",
+   "essenceSi": "මැග්නීසියම් ක්ලෝරයිඩ් 1.9 g ක් දිය කර සෑදූ ද්‍රාවණයේ මුළු පරිමාව 10 cm³ නම්, එහි සාන්ද්‍රණය ගණනය කිරීමට අසයි.",
+   "pointSi": "සාන්ද්‍රණය = මවුල ගණන ÷ dm³ වලින් පරිමාව: 0.02 mol ÷ 0.010 dm³ = 2 mol dm⁻³.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   }
  ]

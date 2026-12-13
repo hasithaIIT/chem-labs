@@ -393,6 +393,8 @@
    "q": "25",
    "essence": "Asks how a bimetallic strip changes shape when heated, given which metal expands more.",
    "point": "Solids expand when heated; in a bimetallic strip the metal that expands more ends up on the outside of the curve.",
+   "essenceSi": "වැඩියෙන් ප්‍රසාරණය වන ලෝහය කුමක්දැයි දී ඇති විට, රත් කළ ද්විලෝහ පටියක හැඩය වෙනස් වන ආකාරය අසයි.",
+   "pointSi": "ඝන ද්‍රව්‍ය රත් කළ විට ප්‍රසාරණය වේ. ද්විලෝහ පටියක වැඩියෙන් ප්‍රසාරණය වන ලෝහය නැමුණු පටියේ වක්‍රයේ පිටත පැත්තට පිහිටයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -402,6 +404,8 @@
    "q": "4 (B)(i)",
    "essence": "Asks what each of two heating set-ups is meant to demonstrate: coloured water in a tube, and air with a water drop.",
    "point": "Set-up A shows that a liquid expands when heated; set-up B shows that a gas (air) expands when heated.",
+   "essenceSi": "වර්ණ කළ ජලය සහිත නළයක් සහ ජල බිංදුවක් සහිත, වාතය අඩංගු නළයක් ලෙස රත් කරන ඇටවුම් දෙකෙන් එක එකක් මගින් ආදර්ශනය කිරීමට අපේක්ෂා කරන්නේ කුමක්දැයි අසයි.",
+   "pointSi": "A ඇටවුමෙන් රත් කළ විට ද්‍රවයක් ප්‍රසාරණය වන බවත්, B ඇටවුමෙන් රත් කළ විට වායුවක් (වාතය) ප්‍රසාරණය වන බවත් පෙන්වයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -411,6 +415,8 @@
    "q": "4 (B)(ii)",
    "essence": "Asks what changes are seen in the narrow glass tubes of the two set-ups when heated for a while.",
    "point": "In A the coloured water level dips slightly, then rises steadily up the tube; in B the water drop is pushed upward as the air expands.",
+   "essenceSi": "ඇටවුම් දෙක ටික වේලාවක් රත් කරන විට ඒවායේ සිහින් වීදුරු නළ තුළ දැකිය හැකි වෙනස්කම් මොනවාදැයි අසයි.",
+   "pointSi": "A හි වර්ණ කළ ජල මට්ටම මුලින් මඳක් පහළ බැස පසුව නළය දිගේ ක්‍රමයෙන් ඉහළ නගී. B හි වාතය ප්‍රසාරණය වන විට ජල බිංදුව ඉහළට තල්ලු වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -420,6 +426,8 @@
    "q": "37",
    "essence": "Asks how the coloured water level in a narrow glass tube fitted to a test tube changes when the test tube is warmed in a water bath.",
    "point": "The level first drops slightly as the glass expands, then rises steadily past the starting mark as the liquid expands more.",
+   "essenceSi": "වීදුරු නළයක් සවි කළ, වර්ණ කළ ජලය සහිත පරීක්ෂා නළයක් ජලය සහිත බඳුනක ගිල්වා රත් කරන විට වීදුරු නළයේ ජල මට්ටම වෙනස් වන ආකාරය කුමක්දැයි අසයි.",
+   "pointSi": "මුලින් වීදුරුව ප්‍රසාරණය වන බැවින් ජල මට්ටම මඳක් පහළ බසී. ඉන්පසු ද්‍රවය වැඩියෙන් ප්‍රසාරණය වන බැවින් එය ක්‍රමයෙන් ඉහළ ගොස් ආරම්භක මට්ටම පසු කරයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -429,6 +437,8 @@
    "q": "25",
    "essence": "Asks which hot and cold water arrangement best separates one glass stuck inside another.",
    "point": "Solids expand when heated and contract when cooled: heat the outer glass with hot water and cool the inner glass with cold water.",
+   "essenceSi": "එක් වීදුරුවක් තුළ සිර වූ තවත් වීදුරුවක් පහසුවෙන් වෙන් කර ගැනීමට උණු හා සිසිල් ජලය යෙදිය යුතු සුදුසු ම ආකාරය කුමක්දැයි අසයි.",
+   "pointSi": "ඝන ද්‍රව්‍ය රත් කළ විට ප්‍රසාරණය වී සිසිල් කළ විට සංකෝචනය වේ: පිටත වීදුරුව උණු ජලයෙන් රත් කර ඇතුළත වීදුරුව සිසිල් ජලයෙන් සිසිල් කළ යුතු ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   },
   {
@@ -438,6 +448,8 @@
    "q": "3 (C)(i)",
    "essence": "Asks what happens to the volume of gas in a balloon when it is moved from room temperature into a refrigerator at 10 °C.",
    "point": "Gases expand when heated and contract when cooled, so the gas volume decreases and the balloon shrinks.",
+   "essenceSi": "වායුවකින් පිරවූ බැලුනයක් කාමර උෂ්ණත්වයේ සිට 10 °C ශීතකරණයකට ගෙන ගිය විට එහි ඇති වායුවේ පරිමාවට කුමක් සිදු වේදැයි අසයි.",
+   "pointSi": "වායු රත් කළ විට ප්‍රසාරණය වන අතර සිසිල් කළ විට සංකෝචනය වේ; එබැවින් වායුවේ පරිමාව අඩු වී බැලුනය හැකිළේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   }
  ]

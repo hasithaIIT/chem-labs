@@ -353,6 +353,8 @@
    "q": "9 (B)(ii)(b)",
    "essence": "Asks for the rule used to find the direction of the force on a current-carrying conductor in a magnetic field.",
    "point": "The force direction depends on both current and field directions (reversing either reverses it); Fleming's left-hand rule gives it.",
+   "essenceSi": "චුම්බක ක්‍ෂේත්‍රයක ඇති, ධාරාවක් ගලන සන්නායකයක් මත ක්‍රියා කරන බලයේ දිශාව සොයා ගැනීමට භාවිත වන නීතිය කුමක්දැයි අසයි.",
+   "pointSi": "බලයේ දිශාව ධාරාවේ දිශාව හා ක්‍ෂේත්‍රයේ දිශාව යන දෙක ම මත රඳා පවතී (එකක් ප්‍රතිවිරුද්ධ කළ විට බලය ද ප්‍රතිවිරුද්ධ වේ); එය ෆ්ලෙමින්ගේ වමත් නීතියෙන් ලැබේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -362,6 +364,8 @@
    "q": "8 (B)(iv)(a)",
    "essence": "With a battery and switch connected across metal rails, asks what is observed when current flows through the rod lying in the magnetic field.",
    "point": "A current-carrying conductor in a magnetic field feels a force, so the rod moves along the rails.",
+   "essenceSi": "චුම්බක ක්ෂේත්‍රයක ඇති ලෝහ පීලි දෙකකට බැටරියක් හා ස්විච්චයක් සම්බන්ධ කර ස්විච්චය වැසූ විට, පීලි මත ඇති සන්නායක දණ්ඩේ දැකිය හැකි නිරීක්ෂණය කුමක්දැයි අසයි.",
+   "pointSi": "චුම්බක ක්ෂේත්‍රයක ඇති, ධාරාවක් ගලන සන්නායකයක් මත බලයක් ක්‍රියා කරන බැවින් දණ්ඩ පීලි දිගේ චලනය වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -371,6 +375,8 @@
    "q": "8 (B)(iv)(b)",
    "essence": "Asks for a device built using the effect of a force on a current-carrying conductor in a magnetic field.",
    "point": "The force on a current-carrying conductor in a magnetic field is the principle of the electric motor.",
+   "essenceSi": "චුම්බක ක්ෂේත්‍රයක ඇති, ධාරාවක් ගලන සන්නායකයක් මත බලයක් ඇති වීම යොදා ගෙන තනා ඇති උපකරණයක් නම් කරන්නට අසයි.",
+   "pointSi": "චුම්බක ක්ෂේත්‍රයක ඇති, ධාරාවක් ගලන සන්නායකයක් මත ඇති වන බලය විද්‍යුත් මෝටරයේ මූලධර්මයයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -380,6 +386,8 @@
    "q": "33",
    "essence": "A current-carrying conductor lies at right angles to a magnetic field; asks the direction of the force on it.",
    "point": "The force is perpendicular to both current and field (Fleming's left-hand rule); reversing current or field reverses the force.",
+   "essenceSi": "චුම්බක ක්ෂේත්‍රයට ලම්බකව තබා ඇති, විද්‍යුත් ධාරාවක් ගෙන යන සන්නායකයක් මත ක්‍රියා කරන බලයේ දිශාව කුමක්දැයි අසයි.",
+   "pointSi": "බලය ධාරාවට හා ක්ෂේත්‍රයට යන දෙකට ම ලම්බක වේ (ෆ්ලෙමින්ගේ වමත් නීතිය). ධාරාව හෝ ක්ෂේත්‍රය ප්‍රතිවිරුද්ධ කළ විට බලයේ දිශාව ද ප්‍රතිවිරුද්ධ වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -389,6 +397,8 @@
    "q": "28",
    "essence": "Asks which device works on the force acting on a current-carrying conductor placed in a magnetic field.",
    "point": "A conductor carrying current in a magnetic field feels a force and moves; this motor effect is the working principle of the direct-current motor.",
+   "essenceSi": "චුම්බක ක්ෂේත්‍රයක තබා ඇති, විද්‍යුත් ධාරාවක් ගෙන යන සන්නායකයක් මත ඇති වන බලය ඇසුරෙන් ක්‍රියා කරන උපකරණය කුමක්දැයි අසයි.",
+   "pointSi": "චුම්බක ක්ෂේත්‍රයක ඇති, ධාරාවක් ගෙන යන සන්නායකයක් මත බලයක් ඇති වී එය චලනය වේ. මෙම මෝටර් ආචරණය සරල ධාරා මෝටරයේ ක්‍රියාකාරී මූලධර්මය යි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   }
  ]

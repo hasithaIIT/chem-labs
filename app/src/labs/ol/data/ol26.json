@@ -435,6 +435,8 @@
    "q": "3",
    "essence": "Asks which of four mixtures with water is a homogeneous mixture.",
    "point": "A homogeneous mixture is the same throughout, like a solution; insoluble solids like clay or flour in water give heterogeneous mixtures.",
+   "essenceSi": "ජලය සමඟ සාදන ලද මිශ්‍රණ හතරක් අතුරෙන් සමජාතීය මිශ්‍රණය කුමක්දැයි අසයි.",
+   "pointSi": "සමජාතීය මිශ්‍රණයක් ද්‍රාවණයක් මෙන් සෑම තැනක ම එක සමාන වේ. මැටි හෝ පිටි වැනි අද්‍රාව්‍ය ඝන ද්‍රව්‍ය ජලය සමඟ විෂමජාතීය මිශ්‍රණ සාදයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -444,6 +446,8 @@
    "q": "4",
    "essence": "Asks which substance, when mixed with water, gives a heterogeneous mixture.",
    "point": "An insoluble solid such as wheat flour or clay does not dissolve, so it stays unevenly spread and settles: a heterogeneous mixture.",
+   "essenceSi": "ජලය සමඟ මිශ්‍ර කළ විට විෂමජාතීය මිශ්‍රණයක් ලබා දෙන ද්‍රව්‍යය කුමක්දැයි අසයි.",
+   "pointSi": "තිරිඟු පිටි හෝ මැටි වැනි අද්‍රාව්‍ය ඝන ද්‍රව්‍යයක් ජලයේ දිය නොවන බැවින් අසමාන ලෙස පැතිර පතුලේ තැන්පත් වේ. එවිට ලැබෙන්නේ විෂමජාතීය මිශ්‍රණයකි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -453,6 +457,8 @@
    "q": "3 (i)(a)",
    "essence": "Asks which test tube (magnesium chloride or sugar in water, sugar or grease in kerosene) gives a solid-liquid heterogeneous mixture after stirring.",
    "point": "Sugar stays almost undissolved in kerosene, giving a heterogeneous mixture; in water it dissolves to form a homogeneous solution.",
+   "essenceSi": "ජලයේ MgCl₂ හෝ සීනි ද, භූමිතෙල්වල සීනි හෝ ග්‍රීස් ද කලතන ලද පරීක්ෂා නළ අතුරෙන් ඝන-ද්‍රව විෂමජාතීය මිශ්‍රණයක් සෑදෙන්නේ කුමන නළයේ දැයි අසයි.",
+   "pointSi": "සීනි භූමිතෙල්වල බොහෝ දුරට දිය නොවී පවතින බැවින් විෂමජාතීය මිශ්‍රණයක් සෑදේ; ජලයේ දී සීනි දිය වී සමජාතීය ද්‍රාවණයක් සාදයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   },
   {
@@ -462,6 +468,8 @@
    "q": "3 (i)(b)",
    "essence": "Asks for the solute and solvent in the tube that forms a heterogeneous mixture.",
    "point": "In the sugar–kerosene tube, sugar is the solute and kerosene is the solvent.",
+   "essenceSi": "විෂමජාතීය මිශ්‍රණයක් සෑදෙන නළයේ ද්‍රාව්‍යය හා ද්‍රාවකය කවරේදැයි අසයි.",
+   "pointSi": "සීනි හා භූමිතෙල් ඇති නළයේ සීනි ද්‍රාව්‍යය වන අතර භූමිතෙල් ද්‍රාවකය වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   },
   {
@@ -471,6 +479,8 @@
    "q": "3 (ii)(b)",
    "essence": "Asks which factor affecting solubility each pair of test tubes shows (water at two temperatures; sugar in water vs kerosene; sugar vs grease in kerosene).",
    "point": "Sugar in water vs kerosene shows the nature of the solvent; different solutes in one solvent show the nature of the solute.",
+   "essenceSi": "එක් එක් පරීක්ෂා නළ යුගලයෙන් පෙන්වන, ද්‍රාව්‍යතාවට බලපාන සාධකය කුමක්දැයි අසයි: උෂ්ණත්ව දෙකක ජලය; ජලයේ හා භූමිතෙල්වල සීනි; භූමිතෙල්වල සීනි හා ග්‍රීස්.",
+   "pointSi": "ජලයේ හා භූමිතෙල්වල සීනි සැසඳීමෙන් ද්‍රාවකයේ ස්වභාවය ද, එක ම ද්‍රාවකයේ වෙනස් ද්‍රාව්‍ය දෙකක් සැසඳීමෙන් ද්‍රාව්‍යයේ ස්වභාවය ද පෙන්වයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   },
   {
@@ -480,6 +490,8 @@
    "q": "8 (A)(i)(a)",
    "essence": "Asks why water is chosen as the solvent to make a magnesium chloride solution.",
    "point": "Solubility depends on the solute and solvent; ionic MgCl₂ dissolves well in polar water but not in non-polar solvents such as kerosene.",
+   "essenceSi": "මැග්නීසියම් ක්ලෝරයිඩ් ද්‍රාවණයක් සෑදීමට ද්‍රාවකය ලෙස ජලය තෝරා ගන්නේ මන්දැයි අසයි.",
+   "pointSi": "ද්‍රාව්‍යතාව ද්‍රාව්‍යයේ හා ද්‍රාවකයේ ස්වභාවය මත රඳා පවතී; අයනික MgCl₂ ධ්‍රැවීය ජලයේ හොඳින් දිය වන නමුත් භූමිතෙල් වැනි නිර්ධ්‍රැවීය ද්‍රාවකවල දිය නොවේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   },
   {
@@ -489,6 +501,8 @@
    "q": "8 (A)(ii)(a)",
    "essence": "Asks for the name of a solution that leaves some undissolved magnesium chloride at the bottom after more solute is added and stirred.",
    "point": "When no more solute dissolves and some stays undissolved, as with the salt in the practical, the solution is saturated.",
+   "essenceSi": "තවත් මැග්නීසියම් ක්ලෝරයිඩ් එකතු කර හොඳින් කලතා තැබූ පසු දිය නොවූ කොටසක් පතුලේ ඉතිරි වන ද්‍රාවණය හඳුන්වන විශේෂ නම කුමක්දැයි අසයි.",
+   "pointSi": "තවත් ද්‍රාව්‍යය දිය කළ නොහැකි වී කොටසක් දිය නොවී ඉතිරි වන විට (ප්‍රායෝගික පරීක්ෂණයේ ලුණු මෙන්) එම ද්‍රාවණය සංතෘප්ත ද්‍රාවණයකි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   }
  ]

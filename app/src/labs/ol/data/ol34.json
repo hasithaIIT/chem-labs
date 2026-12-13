@@ -345,6 +345,8 @@
    "q": "25",
    "essence": "Asks which statements about transverse, longitudinal and electromagnetic waves are correct, including how medium particles vibrate in a transverse wave.",
    "point": "In a transverse wave the particles (ribbon) vibrate at right angles to the direction the wave travels; in a longitudinal wave they vibrate along it.",
+   "essenceSi": "තීර්‍යක් තරංග, අන්වායාම තරංග හා විද්‍යුත්-චුම්බක තරංග පිළිබඳ නිවැරදි ප්‍රකාශ මොනවාදැයි අසයි; තීර්‍යක් තරංගයක දී මාධ්‍යයේ අංශු කම්පනය වන ආකාරය ද එයට ඇතුළත් ය.",
+   "pointSi": "තීර්‍යක් තරංගයක මාධ්‍යයේ අංශු (රිබනය) තරංගය ගමන් කරන දිශාවට ලම්බකව කම්පනය වේ; අන්වායාම තරංගයක අංශු තරංගය ගමන් කරන දිශාව ඔස්සේම කම්පනය වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -354,6 +356,8 @@
    "q": "4 (B)(i)",
    "essence": "Asks which type of wave a water surface wave is, judged by the direction in which the water particles vibrate.",
    "point": "Particles vibrating at right angles to the direction of travel make a transverse wave.",
+   "essenceSi": "ජල අංශු කම්පනය වන දිශාව අනුව, ජල පෘෂ්ඨයක් ඔස්සේ ගමන් කරන තරංගය කුමන තරංග වර්ගයට අයත්දැයි අසයි.",
+   "pointSi": "අංශු තරංගය ගමන් කරන දිශාවට ලම්බකව කම්පනය වන තරංග තීර්‍යක් තරංග වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -363,6 +367,8 @@
    "q": "4 (B)(iii)",
    "essence": "Asks why a light piece of styrofoam on a water surface carrying waves only moves up and down.",
    "point": "In a transverse wave the medium vibrates across the travel direction and is not carried along; a floating cork bobs up and down in place.",
+   "essenceSi": "තරංග ගමන් කරන ජල පෘෂ්ඨයක් මත තැබූ සැහැල්ලු ස්ටයිරොෆෝම් කැබැල්ලක් ඉහළ පහළ පමණක් චලනය වන්නේ ඇයිදැයි අසයි.",
+   "pointSi": "තීර්‍යක් තරංගයක මාධ්‍යයේ අංශු තරංගය ගමන් කරන දිශාවට ලම්බකව කම්පනය වන නමුත් තරංගය සමඟ ඉදිරියට ගමන් නොකරයි; එබැවින් ඉපිලෙන කිරලක් එකම ස්ථානයේ ඉහළ පහළ සෙලවේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -372,6 +378,8 @@
    "q": "9 (B)(iv)(a)",
    "essence": "Asks what type of mechanical wave sound is as it travels through air.",
    "point": "Sound is a longitudinal wave, like the push-pull wave on a slinky.",
+   "essenceSi": "වාතය හරහා ගමන් කරන ධ්වනිය අයත් වන්නේ කුමන යාන්ත්‍රික තරංග වර්ගයට දැයි අසයි.",
+   "pointSi": "ධ්වනිය අන්වායාම තරංගයකි; ස්ලින්කි දුන්නක් තල්ලු කර ඇදීමෙන් ඇති වන තරංගය මෙනි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -381,6 +389,8 @@
    "q": "9 (B)(iv)(b)",
    "essence": "Asks how the air particles behave as the sound wave travels through them.",
    "point": "Particles vibrate back and forth along the direction of travel, forming compressions and rarefactions, and do not move along with the wave.",
+   "essenceSi": "ධ්වනි තරංගය ගමන් කරන විට මාධ්‍යයේ වායු අංශු හැසිරෙන ආකාරය කෙටියෙන් පැහැදිලි කරන ලෙස අසයි.",
+   "pointSi": "අංශු තරංගය ගමන් කරන දිශාව ඔස්සේ ඉදිරියට හා පසුපසට කම්පනය වෙමින් සම්පීඩන හා විරලන සාදයි; ඒවා තරංගය සමඟ ඉදිරියට ගමන් නොකරයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -390,6 +400,8 @@
    "q": "19",
    "essence": "Asks which statement about waves is true, covering transverse and longitudinal waves, wavelength and the need for a medium.",
    "point": "Mechanical waves carry energy without carrying the medium along: the cork bobs up and down but stays in place.",
+   "essenceSi": "තීර්යක් හා අන්වායාම තරංග, තරංග ආයාමය සහ තරංග ප්‍රචාරණයට මාධ්‍යයක අවශ්‍යතාව පිළිබඳ ප්‍රකාශ අතුරෙන් සත්‍ය ප්‍රකාශය කුමක්දැයි අසයි.",
+   "pointSi": "යාන්ත්‍රික තරංග මගින් මාධ්‍යය රැගෙන නොගොස් ශක්තිය සම්ප්‍රේෂණය කෙරේ. ජලය මත ඇති කිරලක් ඉහළ පහළ යන නමුත් එම ස්ථානයේ ම රැඳේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -399,6 +411,8 @@
    "q": "4 (i)",
    "essence": "Asks which of the listed waves travels by compressions and rarefactions.",
    "point": "Longitudinal waves such as sound (and ultrasound) travel as compressions and rarefactions, like the push-pull wave on a slinky.",
+   "essenceSi": "දී ඇති තරංග වර්ග අතුරෙන් සම්පීඩන හා විරලන සහිතව ප්‍රචාරණය වන තරංගයක් කුමක්දැයි අසයි.",
+   "pointSi": "ධ්වනි තරංග (හා අතිධ්වනි තරංග) වැනි අන්වායාම තරංග, ස්ලින්කි දුන්නක ඇති කරන තල්ලු-ඇදීම් තරංගය මෙන්, සම්පීඩන හා විරලන ලෙස ගමන් කරයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   },
   {
@@ -408,6 +422,8 @@
    "q": "1 (iv)",
    "essence": "Asks which type of mechanical wave the small ripples on the sea surface are.",
    "point": "Water surface ripples are transverse waves: the medium (like the cork) moves up and down at right angles to the direction the wave travels.",
+   "essenceSi": "මුහුදු මතුපිට හටගන්නා කුඩා ජල රැළි අයත් වන්නේ කුමන වර්ගයේ යාන්ත්‍රික තරංගවලට දැයි අසයි.",
+   "pointSi": "ජල පෘෂ්ඨයේ රැළි තීර්යක් තරංග වේ: මාධ්‍යය (කිරල කැබැල්ලක් මෙන්) තරංගය ගමන් කරන දිශාවට ලම්බකව ඉහළ පහළ චලනය වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   }
  ]

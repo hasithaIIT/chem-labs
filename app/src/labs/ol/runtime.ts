@@ -39,7 +39,7 @@ export interface ActivityLabData {
   /** Past O/L exam questions this practical prepares for, summarised in our own words (tools/ol_past.json). */
   past?: PastQuestion[];
 }
-export interface PastQuestion { year: number; held: number | null; paper: 'I' | 'II'; q: string; essence: string; point: string; url: string }
+export interface PastQuestion { year: number; held: number | null; paper: 'I' | 'II'; q: string; essence: string; point: string; essenceSi?: string | null; pointSi?: string | null; url: string }
 interface State {
   v: number; scene: string; at: string; mode: 'practice' | 'exam'; intro: boolean; brief: number; review: boolean;
   ppe: Record<string, boolean>; inv: Record<string, boolean>;
@@ -104,7 +104,7 @@ export function mount(root: HTMLElement, data: ActivityLabData, ctx: LabContext)
     const list = data.past ?? [];
     const items = list.map((p) => {
       const y = p.held ? t('past.held', { y: p.year, h: p.held }) : String(p.year);
-      return `<li><b>${esc(t('past.line', { y, p: p.paper, q: p.q }))}</b><p>${esc(p.essence)}</p><details><summary>${t('past.point')}</summary><p>${esc(p.point)}</p></details><a href="${esc(/^https:\/\//.test(p.url) ? p.url : '#')}" target="_blank" rel="noopener noreferrer">${t('past.open')}</a></li>`;
+      return `<li><b>${esc(t('past.line', { y, p: p.paper, q: p.q }))}</b><p>${esc(pick(p.essence, p.essenceSi ?? undefined))}</p><details><summary>${t('past.point')}</summary><p>${esc(pick(p.point, p.pointSi ?? undefined))}</p></details><a href="${esc(/^https:\/\//.test(p.url) ? p.url : '#')}" target="_blank" rel="noopener noreferrer">${t('past.open')}</a></li>`;
     }).join('');
     return `<div class="ov"><div class="card brief past" role="dialog" aria-label="${esc(t('past.title'))}"><p class="brief-head">${t('past.title')}</p><h2>${esc(W.short())}</h2><p>${t('past.note')}</p><ul class="past-list">${items}</ul><div class="row"><button class="btn go" type="button" data-past="close">${t('brief.close')}</button></div></div></div>`;
   }

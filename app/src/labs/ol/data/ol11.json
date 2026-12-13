@@ -540,6 +540,8 @@
    "q": "23",
    "essence": "Uses which metals release hydrogen with dilute acid and which displace others from salt solutions to place three metals in the activity series.",
    "point": "Metals above hydrogen (Mg, Al, Zn, Fe) fizz with dilute acid giving hydrogen; copper gives no bubbles, so a metal that does not react with acid is lowest.",
+   "essenceSi": "තනුක අම්ල සමඟ හයිඩ්‍රජන් පිට කරන ලෝහ මොනවාද, ලවණ ද්‍රාවණවලින් වෙනත් ලෝහ ප්‍රතිස්ථාපනය කරන ලෝහ මොනවාද යන්න අනුව ලෝහ තුනක් සක්‍රියතා ශ්‍රේණියේ පිහිටන අනුපිළිවෙළ අසයි.",
+   "pointSi": "සක්‍රියතා ශ්‍රේණියේ හයිඩ්‍රජන්ට ඉහළින් ඇති ලෝහ (Mg, Al, Zn, Fe) තනුක අම්ල සමඟ බුබුළු නංවමින් හයිඩ්‍රජන් පිට කරයි; කොපර් සමඟ බුබුළු පිට නොවේ. එබැවින් අම්ලය සමඟ ප්‍රතික්‍රියා නොකරන ලෝහය පහළින්ම වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -549,6 +551,8 @@
    "q": "6 (A)(vii)(b)",
    "essence": "Asks for a method to separate the copper from an alloy of copper, magnesium and iron.",
    "point": "Add dilute acid: magnesium and iron react and dissolve, copper does not react, so copper can be filtered off.",
+   "essenceSi": "කොපර්, මැග්නීසියම් හා යකඩ අඩංගු මිශ්‍ර ලෝහ කැබැල්ලකින් කොපර් වෙන් කර ගැනීමට ක්‍රමයක් යෝජනා කරන ලෙස අසයි.",
+   "pointSi": "තනුක අම්ලයක් එක් කළ විට මැග්නීසියම් හා යකඩ ප්‍රතික්‍රියා කර දිය වේ; කොපර් ප්‍රතික්‍රියා නොකරන බැවින් පෙරීමෙන් එය වෙන් කර ගත හැක.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -558,6 +562,8 @@
    "q": "17",
    "essence": "Asks the student to pick the incorrect general statement about the properties and reactions of metals.",
    "point": "Not all metals react with dilute acid: magnesium, aluminium and zinc fizz, iron slowly, but copper gives no hydrogen bubbles.",
+   "essenceSi": "ලෝහවල ගුණ හා ප්‍රතික්‍රියා පිළිබඳ සාමාන්‍ය ප්‍රකාශ අතරින් අසත්‍ය ප්‍රකාශය තෝරා ගැනීමට අසයි.",
+   "pointSi": "සියලු ම ලෝහ තනුක අම්ල සමඟ ප්‍රතික්‍රියා නොකරයි. මැග්නීසියම්, ඇලුමිනියම් හා සින්ක් වායු බුබුළු පිට කරයි; යකඩ සෙමින් ප්‍රතික්‍රියා කරයි; නමුත් තඹ හයිඩ්‍රජන් වායු බුබුළු පිට නොකරයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -567,6 +573,8 @@
    "q": "3 (B)(iii)(a)",
    "essence": "Asks which period 3 element reacts rapidly with cold water.",
    "point": "Sodium reacts vigorously with cold water, darting over the surface with a hissing sound.",
+   "essenceSi": "තුන්වැනි ආවර්තයේ මූලද්‍රව්‍ය අතුරෙන් සිසිල් ජලය සමග ශීඝ්‍රයෙන් ප්‍රතික්‍රියා කරන්නේ කුමක්දැයි අසයි.",
+   "pointSi": "සෝඩියම් සිසිල් ජලය සමග ප්‍රචණ්ඩ ලෙස ප්‍රතික්‍රියා කරමින්, ශබ්දයක් නගමින් ජල පෘෂ්ඨය මත වේගයෙන් ඒ මේ අත දිව යයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -576,6 +584,8 @@
    "q": "3 (B)(iii)(b)",
    "essence": "Asks how to confirm that a basic solution forms after that element reacts with water.",
    "point": "Red litmus paper turns blue in the water after sodium reacts, showing an alkali has formed.",
+   "essenceSi": "එම මූලද්‍රව්‍යය ජලය සමග ප්‍රතික්‍රියා කළ පසු භාස්මික ද්‍රාවණයක් සෑදෙන බව තහවුරු කර ගන්නේ කෙසේදැයි අසයි.",
+   "pointSi": "සෝඩියම් ප්‍රතික්‍රියා කළ ජලයේ රතු ලිට්මස් කඩදාසිය නිල් පැහැ වේ; එයින් භාස්මික ද්‍රාවණයක් (ක්ෂාරයක්) සෑදී ඇති බව පෙන්වයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -585,6 +595,8 @@
    "q": "3 (B)(iv)",
    "essence": "Asks to complete the equation for magnesium reacting with steam.",
    "point": "Magnesium reacts with hot water or steam giving hydrogen gas; with steam the products are magnesium oxide and hydrogen.",
+   "essenceSi": "මැග්නීසියම් ලෝහය හා හුමාලය අතර ප්‍රතික්‍රියාවේ අසම්පූර්ණ සමීකරණය සම්පූර්ණ කරන්නට අසයි.",
+   "pointSi": "මැග්නීසියම් උණු ජලය හෝ හුමාලය සමග ප්‍රතික්‍රියා කර හයිඩ්‍රජන් වායුව දෙයි; හුමාලය සමග ඵල වන්නේ මැග්නීසියම් ඔක්සයිඩ් හා හයිඩ්‍රජන් ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -594,6 +606,8 @@
    "q": "9 (A)(i)",
    "essence": "From how copper and two metals react with water and dilute acid, asks for the three metals in decreasing order of reactivity.",
    "point": "A metal reacting fast with cold water (like sodium) is most reactive, one reacting only with hot water (like magnesium) next, copper least.",
+   "essenceSi": "කොපර් හා තවත් ලෝහ දෙකක් ජලය හා තනුක අම්ලය සමග ප්‍රතික්‍රියා කරන ආකාරය අනුව, එම ලෝහ තුන ප්‍රතික්‍රියතාව අඩු වන අනුපිළිවෙළට ලියන්නට අසයි.",
+   "pointSi": "සිසිල් ජලය සමග වේගයෙන් ප්‍රතික්‍රියා කරන ලෝහය (සෝඩියම් වැනි) වැඩිම ප්‍රතික්‍රියතාවක් දරයි; ඊළඟට උණු ජලය සමග පමණක් ප්‍රතික්‍රියා කරන ලෝහය (මැග්නීසියම් වැනි); කොපර් අඩුම වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -603,6 +617,8 @@
    "q": "9 (A)(iii)(a)",
    "essence": "Asks which of the metals must be stored under paraffin oil or kerosene away from air.",
    "point": "A very reactive metal like sodium, which quickly loses its lustre in air and reacts with water, is stored under kerosene.",
+   "essenceSi": "වාතය හා ස්පර්ශ නොවන ලෙස පැරෆින් තෙල් හෝ භූමිතෙල් යට තබා ගබඩා කළ යුත්තේ කුමන ලෝහයදැයි අසයි.",
+   "pointSi": "වාතයේදී ඉක්මනින් දීප්තිය නැති වන, ජලය සමග ප්‍රතික්‍රියා කරන, සෝඩියම් වැනි ප්‍රතික්‍රියතාව ඉතා වැඩි ලෝහයක් භූමිතෙල් තුළ ගබඩා කෙරේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -612,6 +628,8 @@
    "q": "9 (A)(iv)",
    "essence": "Asks for the balanced equation of a divalent metal (like magnesium) reacting with dilute hydrochloric acid.",
    "point": "Magnesium fizzes in dilute acid giving hydrogen: Mg + 2HCl -> MgCl2 + H2.",
+   "essenceSi": "ද්විසංයුජ ලෝහයක් (මැග්නීසියම් වැනි) තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය සමග ප්‍රතික්‍රියා කිරීමේ තුලිත රසායනික සමීකරණය ලියන්නට අසයි.",
+   "pointSi": "මැග්නීසියම් තනුක අම්ලයේ බුබුළු දමමින් හයිඩ්‍රජන් වායුව නිදහස් කරයි: Mg + 2HCl → MgCl₂ + H₂.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -621,6 +639,8 @@
    "q": "24",
    "essence": "Asks which metal does not react with cold water but does react with hot water.",
    "point": "Magnesium shows no change in cold water but gives gas bubbles in hot water.",
+   "essenceSi": "සිසිල් ජලයේ දී කිසිදු ප්‍රතික්‍රියාවක් නොපෙන්වා, උණු ජලයේ දී පමණක් ප්‍රතික්‍රියා කරන ලෝහය හඳුනා ගන්නා ලෙස අසයි.",
+   "pointSi": "මැග්නීසියම් සිසිල් ජලයේ දී කිසිදු වෙනසක් නොපෙන්වන නමුත් උණු ජලයේ දී වායු බුබුළු පිට කරයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   }
  ]

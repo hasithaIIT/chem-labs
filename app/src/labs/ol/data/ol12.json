@@ -372,6 +372,8 @@
    "q": "23",
    "essence": "Uses displacement results between metals and salt solutions, together with reactions with acid, to order three metals in the activity series.",
    "point": "A more reactive metal displaces a less reactive one from its salt solution; if it cannot, it lies below that metal (copper cannot displace zinc).",
+   "essenceSi": "ලෝහ හා ලවණ ද්‍රාවණ අතර ප්‍රතිස්ථාපන ප්‍රතිඵල ද අම්ල සමඟ ප්‍රතික්‍රියා ද සලකා ලෝහ තුනක් සක්‍රියතා ශ්‍රේණියේ අනුපිළිවෙළට සකසන ලෙස අසයි.",
+   "pointSi": "වඩා සක්‍රිය ලෝහයක් අඩු සක්‍රිය ලෝහයක් එහි ලවණ ද්‍රාවණයෙන් ප්‍රතිස්ථාපනය කරයි; එසේ කළ නොහැකි නම් එය එම ලෝහයට පහළින් පිහිටයි (කොපර්වලට සින්ක් ලවණ ද්‍රාවණයකින් සින්ක් ප්‍රතිස්ථාපනය කළ නොහැක).",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -381,6 +383,8 @@
    "q": "3 (B)(i)(c)",
    "essence": "Asks to identify the red-brown solid formed when a metal is placed in copper sulphate solution.",
    "point": "A more reactive metal displaces copper from copper sulphate solution, depositing red-brown copper while the blue colour fades.",
+   "essenceSi": "ලෝහයක් කොපර් සල්ෆේට් ද්‍රාවණයට දැමූ විට සෑදෙන රතු-දුඹුරු ඝන ද්‍රව්‍යය කුමක්දැයි හඳුනා ගන්නා ලෙස අසයි.",
+   "pointSi": "වඩා සක්‍රිය ලෝහයක් කොපර් සල්ෆේට් ද්‍රාවණයෙන් කොපර් ප්‍රතිස්ථාපනය කරයි; එවිට රතු-දුඹුරු කොපර් තැන්පත් වන අතර ද්‍රාවණයේ නිල් පැහැය මැකී යයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -390,6 +394,8 @@
    "q": "7",
    "essence": "Asks which metal M could displace zinc from zinc sulphate solution in a given equation.",
    "point": "A metal displaces another from its salt solution only if it is more reactive; magnesium is above zinc, copper is not.",
+   "essenceSi": "දී ඇති සමීකරණයට අනුව සින්ක් සල්ෆේට් ද්‍රාවණයෙන් සින්ක් විස්ථාපනය කළ හැකි M ලෝහය කුමක්දැයි අසයි.",
+   "pointSi": "ලෝහයක් වෙනත් ලෝහයක් එහි ලවණ ද්‍රාවණයෙන් විස්ථාපනය කරන්නේ එය වඩා ප්‍රතික්‍රියාශීලී නම් පමණි; ප්‍රතික්‍රියතා ශ්‍රේණියේ මැග්නීසියම් සින්ක්වලට ඉහළින් ද කොපර් පහළින් ද පිහිටයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -399,6 +405,8 @@
    "q": "9 (A)(i)(b)",
    "essence": "Asks what type of reaction occurs when metal L is added to the sulphate of metal M and M is deposited.",
    "point": "A more reactive metal pushing a less reactive one out of its salt solution is a displacement reaction, as with zinc and copper sulphate.",
+   "essenceSi": "M ලෝහයේ සල්ෆේට් ද්‍රාවණයට L ලෝහය එක් කළ විට M අවක්ෂේප වන ප්‍රතික්‍රියාව අයත් රසායනික විපර්යාස වර්ගය කුමක්දැයි අසයි.",
+   "pointSi": "වඩා සක්‍රිය ලෝහයක් අඩු සක්‍රිය ලෝහයක් එහි ලවණ ද්‍රාවණයෙන් ඉවත් කිරීම විස්ථාපන ප්‍රතික්‍රියාවකි; කොපර් සල්ෆේට් සමඟ සින්ක් ප්‍රතික්‍රියාව උදාහරණයකි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -408,6 +416,8 @@
    "q": "9 (A)(i)(c)",
    "essence": "Asks which of the two metals, L or M, is higher in the activity series.",
    "point": "The metal that displaces the other from its salt solution (L) is the more reactive one, as zinc is above copper.",
+   "essenceSi": "L හා M ලෝහ දෙක අතුරෙන් සක්‍රියතා ශ්‍රේණියේ ඉහළින් පිහිටන්නේ කුමක්දැයි අසයි.",
+   "pointSi": "අනෙක් ලෝහය එහි ලවණ ද්‍රාවණයෙන් විස්ථාපනය කරන ලෝහය (L) වඩා සක්‍රිය වේ; සින්ක් කොපර්වලට ඉහළින් පිහිටන්නේ ද මේ නිසා ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -417,6 +427,8 @@
    "q": "28",
    "essence": "Asks which metal X can displace zinc from zinc sulphate solution to form XSO4.",
    "point": "Only a metal above zinc in the activity series displaces it; copper does not displace zinc from zinc sulphate, but magnesium does.",
+   "essenceSi": "සින්ක් සල්ෆේට් ද්‍රාවණයෙන් සින්ක් විස්ථාපනය කර XSO₄ සාදන X ලෝහය කුමක් විය හැකිදැයි අසයි.",
+   "pointSi": "සක්‍රියතා ශ්‍රේණියේ සින්ක්වලට ඉහළින් ඇති ලෝහයකට පමණක් සින්ක් විස්ථාපනය කළ හැකි ය. කොපර් මගින් සින්ක් සල්ෆේට්වලින් සින්ක් විස්ථාපනය නොවන නමුත් මැග්නීසියම් මගින් විස්ථාපනය වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -426,6 +438,8 @@
    "q": "3 (B)(i)(b)",
    "essence": "Asks in which test tube no change is seen; one has copper turnings added to zinc sulphate solution.",
    "point": "Copper is less reactive than zinc, so it cannot displace zinc from zinc sulphate solution: no change is seen.",
+   "essenceSi": "කිසිදු වෙනසක් නිරීක්ෂණය නොවන්නේ කුමන පරීක්ෂා නළයේ දැයි අසයි; එක් නළයක සින්ක් සල්ෆේට් ද්‍රාවණයට කොපර් සුරුංඩු එකතු කර ඇත.",
+   "pointSi": "කොපර්වල සක්‍රියතාව සින්ක්වලට වඩා අඩු බැවින් සින්ක් සල්ෆේට් ද්‍රාවණයෙන් සින්ක් විස්ථාපනය කළ නොහැකි ය; එබැවින් කිසිදු වෙනසක් නොපෙනේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   }
  ]

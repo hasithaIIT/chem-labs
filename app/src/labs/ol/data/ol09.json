@@ -421,6 +421,8 @@
    "q": "6 (A)(i)",
    "essence": "Asks which type of reaction the breakdown of hydrogen peroxide into water and oxygen is.",
    "point": "One substance splitting into simpler substances, like heated potassium permanganate giving off oxygen, is a decomposition reaction.",
+   "essenceSi": "හයිඩ්‍රජන් පෙරොක්සයිඩ් ජලය හා ඔක්සිජන් බවට බිඳී යාම කුමන වර්ගයේ ප්‍රතික්‍රියාවක්දැයි අසයි.",
+   "pointSi": "රත් කළ පොටෑසියම් පර්මැංගනේට් ඔක්සිජන් පිට කරන්නාක් මෙන්, එක් ද්‍රව්‍යයක් සරල ද්‍රව්‍ය කිහිපයකට බිඳී යාම වියෝජන ප්‍රතික්‍රියාවකි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -430,6 +432,8 @@
    "q": "6 (A)(iv)",
    "essence": "Asks which property of the collected gas makes a glowing splint burst into flame.",
    "point": "Oxygen supports combustion, so it relights a glowing splint.",
+   "essenceSi": "පුලිඟු කීරක් දීප්තිමත්ව දැල්වීමට හේතු වන, එක්‍රැස් කළ වායුවේ ගුණය කුමක්දැයි අසයි.",
+   "pointSi": "ඔක්සිජන් දහනයට ආධාර කරන බැවින් පුලිඟු කීරක් නැවත දැල්වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -439,6 +443,8 @@
    "q": "3 (B)(i)",
    "essence": "A metal M burns in oxygen to give a white powder X and reacts with Y to give magnesium chloride and a colourless gas Z; asks to identify M, X, Y and Z.",
    "point": "Magnesium burns with a dazzling white flame leaving white magnesium oxide (X), so M is magnesium.",
+   "essenceSi": "M ලෝහය ඔක්සිජන් වායුවේ රත් කළ විට සුදු පැහැති X කුඩු ලැබෙන අතර Y සමඟ ප්‍රතික්‍රියාවෙන් මැග්නීසියම් ක්ලෝරයිඩ් හා අවර්ණ Z වායුව ලැබේ; M, X, Y හා Z හඳුනා ගන්නා ලෙස අසයි.",
+   "pointSi": "මැග්නීසියම් දීප්තිමත් සුදු දැල්ලකින් දැවී සුදු පැහැති මැග්නීසියම් ඔක්සයිඩ් (X) ඉතිරි කරයි. එබැවින් M යනු මැග්නීසියම් ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -448,6 +454,8 @@
    "q": "3 (A)(iii)",
    "essence": "Asks which gas is produced when a glowing splint held in it relights.",
    "point": "A gas that relights a glowing splint is oxygen.",
+   "essenceSi": "පුළිඟු කීරක් ඇල්ලූ විට එය නැවත දැල්වේ නම්, නිපදවුණු වායුව කුමක්දැයි අසයි.",
+   "pointSi": "පුළිඟු කීරක් නැවත දල්වන වායුව ඔක්සිජන් වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -457,6 +465,8 @@
    "q": "3 (B)(i)",
    "essence": "Asks which of three given compounds can be used to prepare oxygen gas in the laboratory.",
    "point": "Potassium permanganate gives off oxygen when heated, relighting a glowing splint.",
+   "essenceSi": "දී ඇති සංයෝග තුන අතුරෙන් විද්‍යාගාරයේ දී ඔක්සිජන් වායුව නිපදවා ගැනීමට භාවිත කළ හැකි සංයෝගය කුමක්දැයි අසයි.",
+   "pointSi": "පොටෑසියම් පර්මැංගනේට් (KMnO₄) රත් කළ විට ඔක්සිජන් වායුව නිදහස් වන අතර, එම වායුව පුළිඟු කීරක් නැවත දල්වයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -466,6 +476,8 @@
    "q": "3 (B)(ii)",
    "essence": "Asks what type of chemical reaction occurs when oxygen is made by heating that single compound.",
    "point": "Heating potassium permanganate alone breaks it into simpler substances and oxygen: a decomposition reaction.",
+   "essenceSi": "එම සංයෝගය පමණක් රත් කර ඔක්සිජන් නිපදවීමේ දී සිදු වන රසායනික ප්‍රතික්‍රියා වර්ගය කුමක්දැයි අසයි.",
+   "pointSi": "පොටෑසියම් පර්මැංගනේට් පමණක් රත් කළ විට එය සරල ද්‍රව්‍ය හා ඔක්සිජන් බවට බිඳ වැටේ. මෙය වියෝජන ප්‍රතික්‍රියාවකි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -475,6 +487,8 @@
    "q": "3 (B)(iii)",
    "essence": "Asks which piece of apparatus should hold the compound while it is heated to make oxygen.",
    "point": "The crystals are heated in a hard-glass test tube or boiling tube.",
+   "essenceSi": "ඔක්සිජන් නිපදවීම සඳහා සංයෝගය රත් කිරීමේ දී එය බහාලිය යුතු උපකරණය කුමක්දැයි අසයි.",
+   "pointSi": "ස්ඵටික රත් කරනු ලබන්නේ තාපයට ඔරොත්තු දෙන දෘඪ වීදුරු පරීක්ෂා නළයක හෝ කැකෑරුම් නළයක ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   }
  ]

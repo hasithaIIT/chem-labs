@@ -386,6 +386,8 @@
    "q": "8 (B)(i)(b)",
    "essence": "Asks for three features of the image formed when a candle is 20 cm from a convex lens of focal length 15 cm.",
    "point": "Object between one and two focal lengths gives a real, inverted, magnified image beyond 2F, which can be caught on a screen.",
+   "essenceSi": "නාභි දුර 15 cm වූ උත්තල කාචයක සිට 20 cm දුරින් දැල්වෙන ඉටිපන්දමක් තැබූ විට සෑදෙන ප්‍රතිබිම්බයේ ලක්‍ෂණ තුනක් අසයි.",
+   "pointSi": "වස්තුව F හා 2F අතර (නාභි දුර හා එහි දෙගුණය අතර) ඇති විට 2F ට ඔබ්බෙන් තාත්වික, යටිකුරු, විශාලිත ප්‍රතිබිම්බයක් සෑදේ; එය තිරයක් මත ලබා ගත හැක.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -395,6 +397,8 @@
    "q": "8 (B)(ii)(a)",
    "essence": "Asks within what distance from the lens a small insect must be placed to use the convex lens as a magnifying glass.",
    "point": "For a magnifying glass the object must be closer to the lens than its focal length (less than 15 cm here).",
+   "essenceSi": "කුඩා කෘමියෙකු විශාල කර බැලීමට උත්තල කාචය අත් කාචයක් ලෙස යොදන විට, කෘමියා කාචයේ සිට කොපමණ දුරක් ඇතුළත තිබිය යුතුදැයි අසයි.",
+   "pointSi": "අත් කාචයක් ලෙස භාවිත කිරීමට වස්තුව කාචයේ නාභි දුරට වඩා ළඟින් තැබිය යුතු ය (මෙහි 15 cm ට අඩු දුරකින්).",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -404,6 +408,8 @@
    "q": "8 (B)(ii)(b)",
    "essence": "Asks whether the magnified image of the insect seen through the lens can be obtained on a screen.",
    "point": "No; a magnifying glass gives an upright, enlarged virtual image, which cannot be formed on a screen.",
+   "essenceSi": "අත් කාචය තුළින් දකින කෘමියාගේ විශාල වූ ප්‍රතිබිම්බය තිරයක් මත සෑදිය හැකි ද යන්න අසයි.",
+   "pointSi": "නොහැක. අත් කාචයකින් සෑදෙන්නේ උඩුකුරු, විශාලිත, අතාත්වික ප්‍රතිබිම්බයක් වන අතර එය තිරයක් මත සෑදිය නොහැක.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -413,6 +419,8 @@
    "q": "8 (B)(ii)(c)",
    "essence": "Asks for the reason why the magnified image of the insect seen through the convex lens cannot be caught on a screen.",
    "point": "The magnifying-glass image is virtual: the rays only appear to come from it and do not actually meet, so no image forms on a screen.",
+   "essenceSi": "අත් කාචය තුළින් පෙනෙන කෘමියාගේ විශාලිත ප්‍රතිබිම්බය තිරයක් මත නොසෑදෙන්නේ මන්දැයි හේතුව අසයි.",
+   "pointSi": "අත් කාචයෙන් සෑදෙන්නේ අතාත්වික ප්‍රතිබිම්බයකි: කිරණ එම ස්ථානයෙන් පැමිණෙන සේ පෙනුණ ද ඇත්ත වශයෙන්ම එහි එකතු නොවේ. එබැවින් එය තිරයක් මත ලබා ගත නොහැක.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -422,6 +430,8 @@
    "q": "7 (A)(i)(b)",
    "essence": "Asks for two features of the image when an object is between a convex lens and its focus.",
    "point": "Closer than the focal length a convex lens acts as a magnifier: the image is upright, enlarged and virtual, not formed on a screen.",
+   "essenceSi": "උත්තල කාචයක ප්‍රකාශ කේන්ද්‍රය හා නාභිය අතර වස්තුවක් තැබූ විට සෑදෙන ප්‍රතිබිම්බයේ ලක්ෂණ දෙකක් සඳහන් කරන්නට අසයි.",
+   "pointSi": "වස්තුව නාභි දුරට වඩා ළඟින් ඇති විට උත්තල කාචය විශාලකයක් ලෙස ක්‍රියා කරයි: ප්‍රතිබිම්බය උඩුකුරු, විශාල හා අතාත්වික වන අතර තිරයක් මත නොලැබේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -431,6 +441,8 @@
    "q": "7 (A)(ii)(b)",
    "essence": "Asks for two features of the image a concave lens forms wherever the object is placed.",
    "point": "A concave lens always gives an upright, smaller (diminished) virtual image.",
+   "essenceSi": "වස්තුව කොතැනක තැබුව ද අවතල කාචයක් සාදන ප්‍රතිබිම්බයේ ලක්ෂණ දෙකක් සඳහන් කරන්නට අසයි.",
+   "pointSi": "වස්තුව කොතැනක තැබුව ද අවතල කාචයක් සෑම විටම සාදන්නේ වස්තුවට වඩා කුඩා, උඩුකුරු, අතාත්වික ප්‍රතිබිම්බයකි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -440,6 +452,8 @@
    "q": "7 (A)(i)",
    "essence": "A hand lens is used to read small print, burn cotton with sunlight and form an image of a tree on a wall; asks the type of lens.",
    "point": "A hand lens (magnifying glass) is a convex lens.",
+   "essenceSi": "කුඩා අකුරු කියවීමට, හිරු එළියෙන් කපු පුළුන් දැවීමට සහ ගසක ප්‍රතිබිම්බයක් බිත්තියක් මත ලබා ගැනීමට යොදා ගත් අත්කාචයේ කාච වර්ගය කුමක්දැයි අසයි.",
+   "pointSi": "අත්කාචය (විශාලන කාචය) උත්තල කාචයකි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -449,6 +463,8 @@
    "q": "7 (A)(ii)",
    "essence": "Asks between which two points relative to the lens the label must be placed to read small print with the hand lens.",
    "point": "For a magnifying glass the object must be between the lens (optical centre) and its principal focus, giving an enlarged upright image.",
+   "essenceSi": "අත්කාචයෙන් කුඩා අකුරු කියවීමට ලේබලය තැබිය යුත්තේ කාචයට සාපේක්ෂව කුමන ලක්ෂ්‍ය දෙක අතරදැයි අසයි.",
+   "pointSi": "විශාලන කාචයක් ලෙස භාවිතයේ දී වස්තුව කාචය (ප්‍රකාශ කේන්ද්‍රය) හා ප්‍රධාන නාභිය අතර තිබිය යුතු ය. එවිට විශාලිත, උඩුකුරු ප්‍රතිබිම්බයක් ලැබේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -458,6 +474,8 @@
    "q": "7 (A)(v)",
    "essence": "Asks two features of the image of a tree outside formed on a wall inside the house using the convex lens.",
    "point": "A distant object gives a real, inverted, diminished image near the focal point, which can be caught on a screen or wall.",
+   "essenceSi": "උත්තල කාචය භාවිතයෙන් නිවස තුළ බිත්තියක් මත ලබා ගන්නා, එළියේ ඇති ගසක ප්‍රතිබිම්බයේ ලක්ෂණ දෙකක් අසයි.",
+   "pointSi": "දුර ඇති වස්තුවකින් නාභිය ආසන්නයේ තාත්වික, යටිකුරු, කුඩා වූ ප්‍රතිබිම්බයක් සෑදේ. එය තිරයක් හෝ බිත්තියක් මත ලබා ගත හැකි ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -467,6 +485,8 @@
    "q": "7 (A)(iii)",
    "essence": "For a convex lens with marked points at F and 2F, asks two features of the image of an object placed between 2F and F.",
    "point": "An object between one and two focal lengths gives a real, inverted, magnified image formed beyond 2F on the other side.",
+   "essenceSi": "F හා 2F ලක්ෂ්‍ය සලකුණු කළ උත්තල කාචයක 2F හා F අතර තබන වස්තුවකින් සෑදෙන ප්‍රතිබිම්බයේ ලක්ෂණ දෙකක් අසයි.",
+   "pointSi": "F හා 2F අතර තබන වස්තුවකින් කාචයේ අනෙක් පස 2F ට ඔබ්බෙන් තාත්වික, යටිකුරු, විශාලිත ප්‍රතිබිම්බයක් සෑදේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -476,6 +496,8 @@
    "q": "7 (A)(iv)",
    "essence": "Asks the student to describe a simple activity to find the approximate focal length of a convex lens.",
    "point": "Focus a sharp image of a distant object (window or sun) on a screen and measure the lens-to-screen distance; this is the focal length.",
+   "essenceSi": "උත්තල කාචයක නාභි දුර දළ වශයෙන් සොයා ගැනීමට කළ හැකි සරල ක්‍රියාකාරකමක් විස්තර කරන ලෙස අසයි.",
+   "pointSi": "දුර ඇති වස්තුවක (ජනේලයක් හෝ සූර්යයා) පැහැදිලි ප්‍රතිබිම්බයක් තිරයක් මත ලබා ගෙන කාචයේ සිට තිරයට ඇති දුර මනින්න; එය නාභි දුර වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -485,6 +507,8 @@
    "q": "25",
    "essence": "Asks which lens changes one of three given light beam shapes (parallel, converging, diverging) into another.",
    "point": "A convex lens brings a parallel beam to a focus, which is how a distant window is focused to find its focal length.",
+   "essenceSi": "සමාන්තර, අභිසාරී හා අපසාරී ලෙස දී ඇති ආලෝක කදම්බ ආකාර තුනෙන් එකක් තවත් ආකාරයකට පත් කරන කාචය කුමක්දැයි අසයි.",
+   "pointSi": "උත්තල කාචයක් සමාන්තර කදම්බයක් නාභියකට අභිසාරී කරයි. නාභීය දුර සෙවීමට ඈත ජනේලයක ප්‍රතිබිම්බය නාභිගත කරන්නේ මේ ආකාරයට ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -494,6 +518,8 @@
    "q": "26",
    "essence": "Asks where a label with very small print should be placed when reading it through a convex lens.",
    "point": "Used as a magnifying glass, the object must be closer to the lens than its focal point, giving a large upright image.",
+   "essenceSi": "ඉතා කුඩා අකුරු සහිත ලේබලයක් උත්තල කාචයකින් කියවීමේ දී ලේබලය තැබිය යුතු ස්ථානය කුමක්දැයි අසයි.",
+   "pointSi": "විශාලක කාචයක් ලෙස භාවිත කිරීමේ දී වස්තුව කාචය හා එහි නාභිය අතර තැබිය යුතු ය. එවිට විශාල, උඩුකුරු ප්‍රතිබිම්බයක් ලැබේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -503,6 +529,8 @@
    "q": "18",
    "essence": "Asks which device could form an image of a flower pot on a white vertical screen.",
    "point": "Only a real image can be caught on a screen; a convex lens forms one, while plane mirrors, convex mirrors and concave lenses give only virtual images.",
+   "essenceSi": "මල් පෝච්චියක ප්‍රතිබිම්බයක් සුදු පැහැති සිරස් තලයක් මතට ලබා ගැනීමට භාවිත කළ හැකි උපාංගය කුමක්දැයි අසයි.",
+   "pointSi": "තිරයක් මතට ලබා ගත හැක්කේ තාත්වික ප්‍රතිබිම්බයක් පමණි. උත්තල කාචයක් එවැන්නක් සාදයි; තල දර්පණ, උත්තල දර්පණ හා අවතල කාච සාදන්නේ අතාත්වික ප්‍රතිබිම්බ පමණි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   }
  ]

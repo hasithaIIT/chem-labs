@@ -401,6 +401,8 @@
    "q": "7 (B)(ii)(a)",
    "essence": "Asks whether limiting friction between a block and the table is greater with one block or with a second identical block stacked on top.",
    "point": "Limiting friction is greater with two blocks; doubling the weight doubled the force needed to slide the block (2.0 N to 4.0 N).",
+   "essenceSi": "මේස පෘෂ්ඨය හා ලී කුට්ටිය අතර සීමාකාරී ඝර්ෂණ බලය වැඩි වන්නේ එක් කුට්ටියක් පමණක් ඇති විට ද, ඒ මත තවත් සර්වසම කුට්ටියක් තැබූ විට දැයි අසයි.",
+   "pointSi": "කුට්ටි දෙකක් ඇති විට සීමාකාරී ඝර්ෂණ බලය වැඩි ය; බර දෙගුණ වූ විට කුට්ටිය ලිස්සා යාමට අවශ්‍ය බලය ද දෙගුණ වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -410,6 +412,8 @@
    "q": "7 (B)(ii)(b)",
    "essence": "Asks for the reason limiting friction is larger when a second block is placed on top.",
    "point": "The extra weight increases the normal reaction between the surfaces, and limiting friction increases with normal reaction (not with contact area).",
+   "essenceSi": "ලී කුට්ටිය මත තවත් කුට්ටියක් තැබූ විට සීමාකාරී ඝර්ෂණ බලය වැඩි වීමට හේතුව පැහැදිලි කරන ලෙස අසයි.",
+   "pointSi": "අමතර බර නිසා පෘෂ්ඨ අතර අභිලම්බ ප්‍රතික්‍රියාව වැඩි වේ; සීමාකාරී ඝර්ෂණ බලය වැඩි වන්නේ අභිලම්බ ප්‍රතික්‍රියාව සමඟ මිස ස්පර්ශ වර්ගඵලය සමඟ නොවේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -419,6 +423,8 @@
    "q": "32",
    "essence": "Asks how the friction force on a block changes as a horizontal pull is increased from zero.",
    "point": "Friction matches the pull and rises steadily to the limiting value when the block starts to slide; while sliding it falls slightly to a constant value.",
+   "essenceSi": "වස්තුවක් මත යොදන තිරස් බලය ශුන්‍යයේ සිට ක්‍රමයෙන් වැඩි කරන විට එය මත ක්‍රියා කරන ඝර්ෂණ බලය වෙනස් වන ආකාරය අසයි.",
+   "pointSi": "ඝර්ෂණ බලය යොදන බලයට සමානව ක්‍රමයෙන් වැඩි වී වස්තුව ලිස්සන්නට පටන් ගන්නා විට සීමාකාරී අගයට පැමිණේ; ලිස්සන අතරතුර එය සුළු වශයෙන් අඩු වී නියත අගයක් ගනී.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -428,6 +434,8 @@
    "q": "4 (B)(ii)",
    "essence": "A block is pulled with a Newton balance by a force increasing from zero but stays still; asks the name of the friction acting before it moves.",
    "point": "The friction acting while the block stays at rest under the increasing pull is static friction; it rises as the pull rises.",
+   "essenceSi": "නිව්ටන් තරාදියකින් ශුන්‍යයේ සිට ක්‍රමයෙන් වැඩි කරන බලයකින් ඇදියත් නිශ්චලව පවතින ලී කුට්ටියක් මත, චලිතයට පෙර ක්‍රියා කරන ඝර්ෂණ බලයේ නම අසයි.",
+   "pointSi": "වැඩි වන ඇදීම යටතේ කුට්ටිය නිශ්චලව පවතින විට ක්‍රියා කරන්නේ ස්ථිතික ඝර්ෂණ බලයයි; ඇදීම වැඩි වන විට එය ද වැඩි වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -437,6 +445,8 @@
    "q": "4 (B)(iii)(a)",
    "essence": "Asks the name of the maximum friction force acting on the block at the moment it starts to move.",
    "point": "The balance reading at which the block just starts to slide is the limiting frictional force.",
+   "essenceSi": "ලී කුට්ටිය චලනය වීමට පටන් ගන්නා මොහොතේ එය මත ක්‍රියා කරන උපරිම ඝර්ෂණ බලයේ නම අසයි.",
+   "pointSi": "කුට්ටිය ලිස්සා යාමට පටන් ගන්නා මොහොතේ තරාදියේ පාඨාංකය සීමාකාරී ඝර්ෂණ බලය වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -446,6 +456,8 @@
    "q": "4 (B)(iii)(b)",
    "essence": "Asks for two factors on which the size of the limiting friction depends.",
    "point": "Limiting friction depends on the normal reaction (weight pressing the surfaces) and the nature of the surfaces; it does not depend on contact area.",
+   "essenceSi": "සීමාකාරී ඝර්ෂණ බලයේ විශාලත්වය රඳා පවතින සාධක දෙකක් අසයි.",
+   "pointSi": "සීමාකාරී ඝර්ෂණය අභිලම්බ ප්‍රතික්‍රියාව (පෘෂ්ඨ එකට තද කරන බර) හා ස්පර්ශ වන පෘෂ්ඨවල ස්වභාවය මත රඳා පවතී; ස්පර්ශ වර්ගඵලය මත රඳා නොපවතී.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -455,6 +467,8 @@
    "q": "4 (B)(iii)(c)",
    "essence": "Asks for a practical way to change one of the factors that affect limiting friction.",
    "point": "Place extra weights on the block to increase the normal reaction, or slide it over a different surface such as sandpaper.",
+   "essenceSi": "සීමාකාරී ඝර්ෂණයට බලපාන සාධකවලින් එකක් වෙනස් කිරීමට ප්‍රායෝගිකව යොදා ගත හැකි ක්‍රමයක් අසයි.",
+   "pointSi": "අභිලම්බ ප්‍රතික්‍රියාව වැඩි කිරීමට කුට්ටිය මත අමතර බර තබන්න; නැතහොත් වැලි කඩදාසි වැනි වෙනත් පෘෂ්ඨයක් මතින් එය අදින්න.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -464,6 +478,8 @@
    "q": "7 (A)(iii)(a)",
    "essence": "Asks the name of the friction force on the block when the applied pulling force is 3 N, before it slides.",
    "point": "Before the block moves, friction grows to match the pull; this is static friction, below the limiting value.",
+   "essenceSi": "ලී කුට්ටිය ලිස්සා යාමට පෙර, යොදන ඇදීමේ බලය 3 N වන විට එය මත ක්‍රියා කරන ඝර්ෂණ බලය කුමන නමකින් හැඳින්වේදැයි අසයි.",
+   "pointSi": "කුට්ටිය චලනය වීමට පෙර ඝර්ෂණ බලය යොදන බලයට සමාන වන සේ වැඩි වේ. මෙය සීමාකාරී අගයට වඩා අඩු ස්ථිතික ඝර්ෂණ බලයයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -473,6 +489,8 @@
    "q": "7 (A)(iii)(b)",
    "essence": "Asks for the limiting frictional force on the block, read from a graph of friction against applied force.",
    "point": "Limiting friction is the largest friction, where the block starts to slide and the graph levels off: 4 N here.",
+   "essenceSi": "යොදන බලයට එදිරිව ඝර්ෂණ බලය දැක්වෙන ප්‍රස්තාරය ඇසුරෙන්, ලී කුට්ටිය මත ක්‍රියා කරන සීමාකාරී ඝර්ෂණ බලය කොපමණදැයි අසයි.",
+   "pointSi": "සීමාකාරී ඝර්ෂණ බලය යනු කුට්ටිය ලිස්සන්නට පටන් ගන්නා විට ඇති උපරිම ඝර්ෂණ බලයයි; ප්‍රස්තාරය තිරස් වන එම අගය මෙහි 4 N වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -482,6 +500,8 @@
    "q": "7 (A)(iv)",
    "essence": "Asks for two different ways to reduce friction when dragging a large block over a rough surface.",
    "point": "Friction depends on the surfaces: a rougher surface gives more, so smooth the surfaces, lubricate them, or use rollers.",
+   "essenceSi": "විශාල ලී කුට්ටියක් රළු පෘෂ්ඨයක් දිගේ ඇදගෙන යාමේ දී ඝර්ෂණය අඩු කර ගැනීමට යොදා ගත හැකි, එකිනෙකට වෙනස් ක්‍රම දෙකක් අසයි.",
+   "pointSi": "ඝර්ෂණය පෘෂ්ඨ මත රඳා පවතී; රළු පෘෂ්ඨයක ඝර්ෂණය වැඩි ය. එබැවින් පෘෂ්ඨ සුමට කිරීම, ලිහිසි ද්‍රව්‍ය යෙදීම හෝ රෝලර් භාවිතය මගින් ඝර්ෂණය අඩු කළ හැකි ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -491,6 +511,8 @@
    "q": "31",
    "essence": "Asks what the limiting frictional force between two rough surfaces in contact depends on.",
    "point": "Limiting friction depends on the normal reaction (weight) and the nature of the surfaces, not on the area of contact.",
+   "essenceSi": "ස්පර්ශව පවතින රළු පෘෂ්ඨ සහිත වස්තු දෙකක් අතර සීමාකාරී ඝර්ෂණ බලය රඳා පවතින්නේ කුමක් මතදැයි අසයි.",
+   "pointSi": "සීමාකාරී ඝර්ෂණ බලය අභිලම්බ ප්‍රතික්‍රියාව (බර) හා ස්පර්ශ පෘෂ්ඨවල ස්වභාවය මත රඳා පවතී; ස්පර්ශ පෘෂ්ඨවල වර්ගඵලය මත රඳා නොපවතී.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   }
  ]

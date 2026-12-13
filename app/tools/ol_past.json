@@ -5,7 +5,9 @@
   "paper": "II",
   "q": "2 (A)(v)(a)",
   "essence": "Asks what is observed when dry cobalt chloride papers are clipped onto the upper and lower surfaces of a leaf.",
-  "point": "Dry blue cobalt chloride paper turns pink when it absorbs water; the paper on the lower surface turns pink faster."
+  "point": "Dry blue cobalt chloride paper turns pink when it absorbs water; the paper on the lower surface turns pink faster.",
+  "essence_si": "ශාක පත්‍රයක උඩු හා යටි පෘෂ්ඨවලට වියළි කොබෝල්ට් ක්ලෝරයිඩ් කඩදාසි තබා ක්ලිප්වලින් තද කළ විට ලැබෙන නිරීක්ෂණ මොනවාදැයි අසයි.",
+  "point_si": "වියළි නිල් පැහැති කොබෝල්ට් ක්ලෝරයිඩ් කඩදාසිය ජලය අවශෝෂණය කළ විට රෝස පැහැයට හැරේ; පත්‍රයේ යටි පෘෂ්ඨයේ ඇති කඩදාසිය වඩා ඉක්මනින් රෝස පැහැ වේ."
  },
  {
   "lab": "ol02",
@@ -13,7 +15,9 @@
   "paper": "II",
   "q": "2 (B)(i)",
   "essence": "Asks which compound amylase produces when it acts on starch in water.",
-  "point": "Amylase breaks starch down into the sugar maltose, which is why the iodine test stops turning blue-black."
+  "point": "Amylase breaks starch down into the sugar maltose, which is why the iodine test stops turning blue-black.",
+  "essence_si": "ජලීය මාධ්‍යයේදී ඇමයිලේස් එන්සයිමය පිෂ්ටය මත ක්‍රියා කිරීමෙන් සෑදෙන සංයෝගය නම් කරන්නට අසයි.",
+  "point_si": "ඇමයිලේස් පිෂ්ටය මෝල්ටෝස් සීනි බවට බිඳ හෙළයි; එබැවින් කාලයත් සමග අයඩින් පරීක්ෂාවේ නිල්-කළු පැහැය නොලැබී යයි."
  },
  {
   "lab": "ol02",
@@ -21,7 +25,9 @@
   "paper": "II",
   "q": "2 (B)(ii)(a)",
   "essence": "Asks why the iodine test still gives a blue colour at 15 minutes in the starch-amylase mixture.",
-  "point": "A blue-black colour with iodine means starch is still present; the enzyme has not yet broken all of it down."
+  "point": "A blue-black colour with iodine means starch is still present; the enzyme has not yet broken all of it down.",
+  "essence_si": "පිෂ්ට-ඇමයිලේස් මිශ්‍රණයෙන් ගත් බිංදුවකට අයඩින් එක් කළ විට මිනිත්තු 15 දී ද නිල් පැහැය ලැබීමට හේතුව කුමක්දැයි අසයි.",
+  "point_si": "අයඩින් සමග නිල්-කළු පැහැය ලැබීමෙන් පෙන්වන්නේ තවමත් පිෂ්ටය ඉතිරිව ඇති බවයි; එන්සයිමය එය සම්පූර්ණයෙන් බිඳ හෙළා නැත."
  },
  {
   "lab": "ol02",
@@ -29,7 +35,9 @@
   "paper": "II",
   "q": "2 (B)(ii)(b)",
   "essence": "Asks why the iodine test gives a yellow-brown colour at 35 minutes.",
-  "point": "Iodine stays yellow-brown when no starch is left: amylase has broken down all the starch."
+  "point": "Iodine stays yellow-brown when no starch is left: amylase has broken down all the starch.",
+  "essence_si": "මිනිත්තු 35 දී අයඩින් පරීක්ෂාවේ කහ-දුඹුරු පැහැය ලැබීමට හේතුව කුමක්දැයි අසයි.",
+  "point_si": "පිෂ්ටය ඉතිරිව නොමැති විට අයඩින් කහ-දුඹුරු පැහැයෙන්ම පවතී: ඇමයිලේස් මගින් සියලු පිෂ්ටය බිඳ හෙළා ඇත."
  },
  {
   "lab": "ol02",
@@ -37,7 +45,9 @@
   "paper": "II",
   "q": "2 (B)(iii)",
   "essence": "Asks why the starch-amylase mixture is kept in a water bath at 37 °C.",
-  "point": "37 °C is body temperature, the optimum temperature at which amylase works fastest; a water bath keeps it constant."
+  "point": "37 °C is body temperature, the optimum temperature at which amylase works fastest; a water bath keeps it constant.",
+  "essence_si": "පිෂ්ට-ඇමයිලේස් මිශ්‍රණය 37 °C උෂ්ණත්වයේ ඇති ජල තාපකයක තබා ගැනීමට හේතුව කුමක්දැයි අසයි.",
+  "point_si": "37 °C යනු දේහ උෂ්ණත්වයයි; එය ඇමයිලේස් වඩාත් වේගයෙන් ක්‍රියා කරන ප්‍රශස්ත උෂ්ණත්වයයි. ජල තාපකය උෂ්ණත්වය නියතව තබා ගනී."
  },
  {
   "lab": "ol02",
@@ -45,7 +55,9 @@
   "paper": "II",
   "q": "2 (B)(iv)",
   "essence": "Asks which substance in the experiment takes part in the reaction but is not chemically changed.",
-  "point": "Amylase, the enzyme, acts as a catalyst: it speeds up starch breakdown and remains chemically unchanged."
+  "point": "Amylase, the enzyme, acts as a catalyst: it speeds up starch breakdown and remains chemically unchanged.",
+  "essence_si": "පරීක්ෂණයේ ප්‍රතික්‍රියාවට දායක වුව ද අවසානයේ රසායනිකව නොවෙනස්ව පවතින ද්‍රව්‍යය කුමක්දැයි අසයි.",
+  "point_si": "ඇමයිලේස් එන්සයිමය උත්ප්‍රේරකයක් (catalyst) ලෙස ක්‍රියා කරයි: එය පිෂ්ටය බිඳ හෙළීම වේගවත් කරන අතර රසායනිකව වෙනස් නොවී පවතී."
  },
  {
   "lab": "ol02",
@@ -53,7 +65,9 @@
   "paper": "I",
   "q": "9",
   "essence": "Asks what catalyses the biochemical reactions that take place inside living organisms.",
-  "point": "Enzymes are biological catalysts, as amylase shows by speeding up the breakdown of starch."
+  "point": "Enzymes are biological catalysts, as amylase shows by speeding up the breakdown of starch.",
+  "essence_si": "ජීවීන් තුළ සිදු වන ජෛව රසායනික ප්‍රතික්‍රියා උත්ප්‍රේරණය කරනු ලබන්නේ කුමක් මගින්දැයි අසයි.",
+  "point_si": "එන්සයිම ජෛව උත්ප්‍රේරක වේ. ඇමයිලේස් එන්සයිමය මගින් පිෂ්ටය බිඳ හෙළීම වේගවත් කිරීමෙන් මෙය පෙන්නුම් කෙරේ."
  },
  {
   "lab": "ol02",
@@ -61,7 +75,9 @@
   "paper": "II",
   "q": "5 (A)(ii)(b)",
   "essence": "Asks which enzyme is added to a biscuit in the mouth, where digestion begins, and which nutrient it acts on.",
-  "point": "Salivary amylase breaks down starch (carbohydrate), as the iodine test shows when amylase removes starch."
+  "point": "Salivary amylase breaks down starch (carbohydrate), as the iodine test shows when amylase removes starch.",
+  "essence_si": "ජීරණය ආරම්භ වන මුඛය තුළ දී විස්කෝතුවට එකතු වන එන්සයිමය කුමක්ද, එය ක්‍රියා කරන්නේ කුමන පෝෂකය මතදැයි අසයි.",
+  "point_si": "ලාලා ඇමයිලේස් පිෂ්ටය (කාබෝහයිඩ්‍රේට) බිඳ හෙළයි; ඇමයිලේස් මගින් පිෂ්ටය ඉවත් වන බව අයඩින් පරීක්ෂාවෙන් පෙනේ."
  },
  {
   "lab": "ol03",
@@ -69,7 +85,9 @@
   "paper": "II",
   "q": "2 (B)(iv)",
   "essence": "Asks which structure is absent from animal cells but present in every plant cell.",
-  "point": "Every plant cell has a cell wall, seen clearly in onion peel cells; chloroplasts are not in all plant cells (onion peel has none)."
+  "point": "Every plant cell has a cell wall, seen clearly in onion peel cells; chloroplasts are not in all plant cells (onion peel has none).",
+  "essence_si": "ශාක සෛල සියල්ලෙහිම ඇති නමුත් සත්ත්ව සෛලවල දක්නට නොලැබෙන ව්‍යූහය නම් කරන්නට අසයි.",
+  "point_si": "සෑම ශාක සෛලයකම සෛල බිත්තියක් ඇත; ලූනු අපිචර්ම සෛලවල එය පැහැදිලිව පෙනේ. හරිතලව සියලු ශාක සෛලවල නැත (ලූනු අපිචර්මයේ නැත)."
  },
  {
   "lab": "ol03",
@@ -77,7 +95,9 @@
   "paper": "II",
   "q": "2 (C)(iii)",
   "essence": "On an electron-microscope diagram of a plant cell, asks which labelled organelle can also be seen with a light microscope.",
-  "point": "Under the light microscope a stained plant cell shows its cell wall and a darker round nucleus, as in the onion peel."
+  "point": "Under the light microscope a stained plant cell shows its cell wall and a darker round nucleus, as in the onion peel.",
+  "essence_si": "ඉලෙක්ට්‍රෝන අන්වීක්ෂීය නිරීක්ෂණ මත අඳින ලද ශාක සෛල රූපසටහනක අක්ෂරවලින් දැක්වූ ඉන්ද්‍රියිකා අතුරෙන් ආලෝක අන්වීක්ෂයෙන් ද හඳුනාගත හැකි එක කුමක්දැයි අසයි.",
+  "point_si": "ආලෝක අන්වීක්ෂයෙන් බලන විට වර්ණ ගැන්වූ ශාක සෛලයක සෛල බිත්තිය හා තද පැහැති වටකුරු න්‍යෂ්ටිය පෙනේ; ලූනු අපිචර්මයේ සෛලවල මෙන්."
  },
  {
   "lab": "ol03",
@@ -85,7 +105,9 @@
   "paper": "II",
   "q": "4 (B)(iii)",
   "essence": "Asks for the special names of the two lenses of the compound microscope used to observe onion peel cells: the one nearest the peel and the one nearest the eye.",
-  "point": "The lens nearest the specimen is the objective lens; the lens you look through is the eyepiece (ocular) lens. The peel is first focused under low power."
+  "point": "The lens nearest the specimen is the objective lens; the lens you look through is the eyepiece (ocular) lens. The peel is first focused under low power.",
+  "essence_si": "ලූනු සිවියේ සෛල නිරීක්ෂණයට භාවිත කළ සංයුක්ත අණ්වීක්ෂයේ, සිවියට ආසන්න කාචයේ හා ඇසට ආසන්න කාචයේ විශේෂ නම් මොනවාදැයි අසයි.",
+  "point_si": "සාම්පලයට ආසන්න කාචය අවනෙත් කාචය වන අතර ඇස තබා බලන කාචය උපනෙත් කාචය වේ. සිවිය මුලින් ම අඩු විශාලන බලය යටතේ නාභිගත කෙරේ."
  },
  {
   "lab": "ol04",
@@ -93,7 +115,9 @@
   "paper": "II",
   "q": "8 (A)(ii)",
   "essence": "Asks for an artificial vegetative propagation method to get a new plant from a jasmine vine that does not set fruit.",
-  "point": "A stem cutting cut just below a node and planted grows new roots from the node in about two weeks."
+  "point": "A stem cutting cut just below a node and planted grows new roots from the node in about two weeks.",
+  "essence_si": "මල් පිපුණ ද ඵල හට නොගන්නා සමන් පිච්ච වැලකින් අලුත් පැළ ලබා ගැනීමට සුදුසු කෘත්‍රිම වර්ධක ප්‍රචාරණ ක්‍රමයක් කුමක්දැයි අසයි.",
+  "point_si": "පර්වයකට මඳක් පහළින් කපා සිටුවන කඳ කැබැල්ලක පර්වයෙන් සති දෙකක් පමණ ඇතුළත නව මුල් හට ගනී."
  },
  {
   "lab": "ol04",
@@ -101,7 +125,9 @@
   "paper": "II",
   "q": "5 (A)(ii)",
   "essence": "Asks for a common feature that identifies ginger and potato as underground stems.",
-  "point": "They bear buds (the potato's eyes) at nodes, which roots do not have."
+  "point": "They bear buds (the potato's eyes) at nodes, which roots do not have.",
+  "essence_si": "ඉඟුරු හා අර්තාපල් භූගත කඳන් ලෙස හඳුනා ගැනීමට උපකාරී වන පොදු ලක්ෂණයක් කුමක්දැයි අසයි.",
+  "point_si": "ඒවායේ පර්වවල අංකුර (අර්තාපල්වල 'ඇස්') පිහිටයි; මුල්වල එවැනි අංකුර නොමැත."
  },
  {
   "lab": "ol04",
@@ -109,7 +135,9 @@
   "paper": "II",
   "q": "5 (A)(iii)",
   "essence": "Asks by which method of reproduction these underground stems produce new plants.",
-  "point": "Natural vegetative propagation: buds on the stem (potato eyes) sprout into new plants without seeds."
+  "point": "Natural vegetative propagation: buds on the stem (potato eyes) sprout into new plants without seeds.",
+  "essence_si": "ඉඟුරු හා අර්තාපල් භූගත කඳන්වලින් නව ශාක ඇති වන්නේ කුමන ප්‍රජනන ක්‍රමයක් මගින් දැයි අසයි.",
+  "point_si": "ස්වාභාවික වර්ධක ප්‍රචාරණය: කඳේ ඇති අංකුර (අර්තාපල් ඇස්) බීජ නොමැතිව පැළ වී නව ශාක ඇති කරයි."
  },
  {
   "lab": "ol05",
@@ -117,7 +145,9 @@
   "paper": "II",
   "q": "5 (A)(i)",
   "essence": "Asks to name the labelled parts of a longitudinal section of a bisexual flower, including the female parts and the stamens.",
-  "point": "The carpel (pistil) is made of stigma at the top, style and ovary at the base; the stamens around it carry pollen-producing anthers."
+  "point": "The carpel (pistil) is made of stigma at the top, style and ovary at the base; the stamens around it carry pollen-producing anthers.",
+  "essence_si": "දර්ශීය (ද්විලිංගික) පුෂ්පයක දික්කඩක A සිට E දක්වා ලකුණු කළ කොටස් නම් කරන ලෙස අසයි; ඒ අතර පුෂ්පයේ ස්ත්‍රී කොටස් හා කේසර ද වේ.",
+  "point_si": "ජායාංගය (pistil) ඉහළින් ඇති කලංකය, කීලය හා පතුලේ ඇති ඩිම්බකෝෂය යන කොටස්වලින් සමන්විත ය; එය වටා ඇති කේසරවල පරාග නිපදවන පරාගකෝෂ ඇත."
  },
  {
   "lab": "ol05",
@@ -125,7 +155,9 @@
   "paper": "II",
   "q": "5 (B)(ii)(a)",
   "essence": "Asks the student to name the three parts that make up the gynoecium of a flower.",
-  "point": "The carpel (gynoecium) is made of the stigma, the style and the ovary, which holds the ovules."
+  "point": "The carpel (gynoecium) is made of the stigma, the style and the ovary, which holds the ovules.",
+  "essence_si": "පුෂ්පයක ජායාංගය සමන්විත වන කොටස් තුන නම් කරන ලෙස අසයි.",
+  "point_si": "ජායාංගය (gynoecium) කලංකය, කීලය සහ ඩිම්බ අඩංගු ඩිම්බකෝෂය යන කොටස් තුනෙන් සමන්විත වේ."
  },
  {
   "lab": "ol05",
@@ -133,7 +165,9 @@
   "paper": "I",
   "q": "24",
   "essence": "Asks the student to pick, from a labelled longitudinal section of a bisexual flower, one part of the gynoecium and one of the androecium.",
-  "point": "Gynoecium (carpel): stigma, style, ovary with ovules. Androecium: stamens, each with an anther and filament."
+  "point": "Gynoecium (carpel): stigma, style, ovary with ovules. Androecium: stamens, each with an anther and filament.",
+  "essence_si": "ද්විලිංගික පුෂ්පයක නම් කළ දික්කඩ රූප සටහනකින් ජායාංගයට අයත් එක් කොටසක් හා පුමාංගයට අයත් එක් කොටසක් තෝරා ගැනීමට අසයි.",
+  "point_si": "ජායාංගය: කලංකය, කීලය හා ඩිම්බ සහිත ඩිම්බ කෝෂය. පුමාංගය: කේසර; එක් එක් කේසරයේ පරාග කෝෂයක් හා සූත්‍රිකාවක් ඇත."
  },
  {
   "lab": "ol06",
@@ -141,7 +175,9 @@
   "paper": "I",
   "q": "27",
   "essence": "Asks how many different genotypes and phenotypes arise among offspring of a cross between two Tt parents.",
-  "point": "Crossing two hybrids gives three genotypes in a 1 : 2 : 1 ratio (TT, Tt, tt) and two phenotypes when T is dominant."
+  "point": "Crossing two hybrids gives three genotypes in a 1 : 2 : 1 ratio (TT, Tt, tt) and two phenotypes when T is dominant.",
+  "essence_si": "Tt ප්‍රවේණිදර්ශය ඇති ජීවීන් දෙදෙනකු අන්තරාභිජනනය කළ විට, ජනිතයන් අතර ඇති විය හැකි වෙනස් ප්‍රවේණිදර්ශ හා රූපානුදර්ශ කොපමණදැයි අසයි.",
+  "point_si": "Tt වැනි දෙමුහුන් ජීවීන් දෙදෙනකු අන්තරාභිජනනය කළ විට TT, Tt, tt යන ප්‍රවේණිදර්ශ තුන 1 : 2 : 1 අනුපාතයෙන් ද, T ප්‍රමුඛ වන විට රූපානුදර්ශ දෙකක් ද ලැබේ."
  },
  {
   "lab": "ol06",
@@ -149,7 +185,9 @@
   "paper": "II",
   "q": "8 (A)(v)",
   "essence": "Asks the student to explain with a Punnett square why seeds of a round-seeded bean plant grow into mostly round-seeded and some wrinkled-seeded plants.",
-  "point": "A heterozygous parent self-crossed gives genotypes in a 1 : 2 : 1 ratio; with round dominant this gives about 3 round : 1 wrinkled."
+  "point": "A heterozygous parent self-crossed gives genotypes in a 1 : 2 : 1 ratio; with round dominant this gives about 3 round : 1 wrinkled.",
+  "essence_si": "රවුම් බීජ දරන ගෙවතු මෑ ශාකයක බීජවලින් වැවූ ශාක බොහොමයක් රවුම් බීජ ද සෙසු ඒවා හැකිළුණු බීජ ද දරන්නේ ඇයිදැයි පනට් කොටුව ඇසුරෙන් පැහැදිලි කරන්නට අසයි.",
+  "point_si": "විෂමයුග්මජ ශාකයක් ස්වපරාගණය වූ විට ප්‍රවේණි දර්ශ 1 : 2 : 1 අනුපාතයෙන් ලැබේ; රවුම් ලක්ෂණය ප්‍රමුඛ නිසා රවුම් 3 : හැකිළුණු 1 පමණ අනුපාතයක් ලැබේ."
  },
  {
   "lab": "ol06",
@@ -157,7 +195,9 @@
   "paper": "I",
   "q": "10",
   "essence": "Two parents carrying the recessive thalassaemia gene (Tt) have offspring; asks the ratio of patients to healthy carriers to healthy individuals.",
-  "point": "Tt × Tt gives TT : Tt : tt = 1 : 2 : 1, so patients (tt) : carriers (Tt) : healthy (TT) is 1 : 2 : 1."
+  "point": "Tt × Tt gives TT : Tt : tt = 1 : 2 : 1, so patients (tt) : carriers (Tt) : healthy (TT) is 1 : 2 : 1.",
+  "essence_si": "නිලීන තැලසීමියා ජානය දරන (Tt) දෙමාපියන් දෙදෙනකුගේ දරුවන් අතර තැලසීමියා රෝගීන්, නිරෝගී රෝග වාහකයන් හා නිරෝගී පුද්ගලයන් අතර අනුපාතය කුමක්දැයි අසයි.",
+  "point_si": "Tt × Tt මගින් TT : Tt : tt = 1 : 2 : 1 ලැබේ. එබැවින් රෝගීන් (tt) : රෝග වාහකයන් (Tt) : නිරෝගී පුද්ගලයන් (TT) = 1 : 2 : 1 වේ."
  },
  {
   "lab": "ol06",
@@ -165,7 +205,9 @@
   "paper": "II",
   "q": "5 (C)(ii)(c)",
   "essence": "After crossing two heterozygous round-seeded pea plants, asks for the genotype ratio of the F2 generation.",
-  "point": "Crossing two Rr parents gives RR : Rr : rr in the ratio 1 : 2 : 1, the pattern modelled by drawing bead pairs."
+  "point": "Crossing two Rr parents gives RR : Rr : rr in the ratio 1 : 2 : 1, the pattern modelled by drawing bead pairs.",
+  "essence_si": "රවුම් බීජ සහිත විෂමයුග්මක ගෙවතු මෑ ශාක දෙකක් මුහුම් කළ විට ලැබෙන F₂ පරම්පරාවේ ප්‍රවේණිදර්ශ අනුපාතය කුමක්දැයි අසයි.",
+  "point_si": "Rr දෙමාපියන් දෙදෙනකු මුහුම් කිරීමෙන් RR : Rr : rr = 1 : 2 : 1 අනුපාතය ලැබේ. පබළු යුගල ඇදීමෙන් ආකෘතිගත කරන්නේ ද මෙම රටාවයි."
  },
  {
   "lab": "ol06",
@@ -173,7 +215,9 @@
   "paper": "II",
   "q": "8 (A)(iii)(b)",
   "essence": "Asks for the genotypes and phenotypes of the F2 offspring from Mendel's round-wrinkled pea cross.",
-  "point": "Selfing Rr gives RR, Rr and rr in a 1 : 2 : 1 ratio, as the bead draws show; RR and Rr are round, rr wrinkled."
+  "point": "Selfing Rr gives RR, Rr and rr in a 1 : 2 : 1 ratio, as the bead draws show; RR and Rr are round, rr wrinkled.",
+  "essence_si": "මෙන්ඩල්ගේ රවුම් හා හැකිළුණු බීජ සහිත මෑ ශාක මුහුමේ F₂ පරම්පරාවේ දුහිතෘ ජීවීන්ගේ ප්‍රවේණිදර්ශ සහ රූපානුදර්ශ ලියන ලෙස අසයි.",
+  "point_si": "Rr ප්‍රවේණිදර්ශය ඇති F₁ ශාක ස්වපරාගණය කළ විට RR, Rr හා rr ප්‍රවේණිදර්ශ 1 : 2 : 1 අනුපාතයෙන් ලැබේ. RR හා Rr රවුම් බීජ ද, rr හැකිළුණු බීජ ද ඇති කරයි."
  },
  {
   "lab": "ol08",
@@ -181,7 +225,9 @@
   "paper": "I",
   "q": "10",
   "essence": "Asks which statement correctly describes a physical property of ionic compounds.",
-  "point": "Ionic compounds such as sodium chloride have high melting and boiling points; heated beside wax, the salt crystals do not melt while wax melts quickly."
+  "point": "Ionic compounds such as sodium chloride have high melting and boiling points; heated beside wax, the salt crystals do not melt while wax melts quickly.",
+  "essence_si": "අයනික සංයෝගවල භෞතික ගුණයක් නිවැරදිව විස්තර කරන ප්‍රකාශය කුමක්දැයි අසයි.",
+  "point_si": "සෝඩියම් ක්ලෝරයිඩ් වැනි අයනික සංයෝගවල ද්‍රවාංකය හා තාපාංකය ඉහළ ය. ඉටි සමඟ එකට රත් කළ විට ඉටි ඉක්මනින් උණු වුවත් ලුණු ස්ඵටික උණු නොවේ."
  },
  {
   "lab": "ol09",
@@ -189,7 +235,9 @@
   "paper": "II",
   "q": "6 (A)(i)",
   "essence": "Asks which type of reaction the breakdown of hydrogen peroxide into water and oxygen is.",
-  "point": "One substance splitting into simpler substances, like heated potassium permanganate giving off oxygen, is a decomposition reaction."
+  "point": "One substance splitting into simpler substances, like heated potassium permanganate giving off oxygen, is a decomposition reaction.",
+  "essence_si": "හයිඩ්‍රජන් පෙරොක්සයිඩ් ජලය හා ඔක්සිජන් බවට බිඳී යාම කුමන වර්ගයේ ප්‍රතික්‍රියාවක්දැයි අසයි.",
+  "point_si": "රත් කළ පොටෑසියම් පර්මැංගනේට් ඔක්සිජන් පිට කරන්නාක් මෙන්, එක් ද්‍රව්‍යයක් සරල ද්‍රව්‍ය කිහිපයකට බිඳී යාම වියෝජන ප්‍රතික්‍රියාවකි."
  },
  {
   "lab": "ol09",
@@ -197,7 +245,9 @@
   "paper": "II",
   "q": "6 (A)(iv)",
   "essence": "Asks which property of the collected gas makes a glowing splint burst into flame.",
-  "point": "Oxygen supports combustion, so it relights a glowing splint."
+  "point": "Oxygen supports combustion, so it relights a glowing splint.",
+  "essence_si": "පුලිඟු කීරක් දීප්තිමත්ව දැල්වීමට හේතු වන, එක්‍රැස් කළ වායුවේ ගුණය කුමක්දැයි අසයි.",
+  "point_si": "ඔක්සිජන් දහනයට ආධාර කරන බැවින් පුලිඟු කීරක් නැවත දැල්වේ."
  },
  {
   "lab": "ol09",
@@ -205,7 +255,9 @@
   "paper": "II",
   "q": "3 (B)(i)",
   "essence": "A metal M burns in oxygen to give a white powder X and reacts with Y to give magnesium chloride and a colourless gas Z; asks to identify M, X, Y and Z.",
-  "point": "Magnesium burns with a dazzling white flame leaving white magnesium oxide (X), so M is magnesium."
+  "point": "Magnesium burns with a dazzling white flame leaving white magnesium oxide (X), so M is magnesium.",
+  "essence_si": "M ලෝහය ඔක්සිජන් වායුවේ රත් කළ විට සුදු පැහැති X කුඩු ලැබෙන අතර Y සමඟ ප්‍රතික්‍රියාවෙන් මැග්නීසියම් ක්ලෝරයිඩ් හා අවර්ණ Z වායුව ලැබේ; M, X, Y හා Z හඳුනා ගන්නා ලෙස අසයි.",
+  "point_si": "මැග්නීසියම් දීප්තිමත් සුදු දැල්ලකින් දැවී සුදු පැහැති මැග්නීසියම් ඔක්සයිඩ් (X) ඉතිරි කරයි. එබැවින් M යනු මැග්නීසියම් ය."
  },
  {
   "lab": "ol09",
@@ -213,7 +265,9 @@
   "paper": "II",
   "q": "3 (A)(iii)",
   "essence": "Asks which gas is produced when a glowing splint held in it relights.",
-  "point": "A gas that relights a glowing splint is oxygen."
+  "point": "A gas that relights a glowing splint is oxygen.",
+  "essence_si": "පුළිඟු කීරක් ඇල්ලූ විට එය නැවත දැල්වේ නම්, නිපදවුණු වායුව කුමක්දැයි අසයි.",
+  "point_si": "පුළිඟු කීරක් නැවත දල්වන වායුව ඔක්සිජන් වේ."
  },
  {
   "lab": "ol09",
@@ -221,7 +275,9 @@
   "paper": "II",
   "q": "3 (B)(i)",
   "essence": "Asks which of three given compounds can be used to prepare oxygen gas in the laboratory.",
-  "point": "Potassium permanganate gives off oxygen when heated, relighting a glowing splint."
+  "point": "Potassium permanganate gives off oxygen when heated, relighting a glowing splint.",
+  "essence_si": "දී ඇති සංයෝග තුන අතුරෙන් විද්‍යාගාරයේ දී ඔක්සිජන් වායුව නිපදවා ගැනීමට භාවිත කළ හැකි සංයෝගය කුමක්දැයි අසයි.",
+  "point_si": "පොටෑසියම් පර්මැංගනේට් (KMnO₄) රත් කළ විට ඔක්සිජන් වායුව නිදහස් වන අතර, එම වායුව පුළිඟු කීරක් නැවත දල්වයි."
  },
  {
   "lab": "ol09",
@@ -229,7 +285,9 @@
   "paper": "II",
   "q": "3 (B)(ii)",
   "essence": "Asks what type of chemical reaction occurs when oxygen is made by heating that single compound.",
-  "point": "Heating potassium permanganate alone breaks it into simpler substances and oxygen: a decomposition reaction."
+  "point": "Heating potassium permanganate alone breaks it into simpler substances and oxygen: a decomposition reaction.",
+  "essence_si": "එම සංයෝගය පමණක් රත් කර ඔක්සිජන් නිපදවීමේ දී සිදු වන රසායනික ප්‍රතික්‍රියා වර්ගය කුමක්දැයි අසයි.",
+  "point_si": "පොටෑසියම් පර්මැංගනේට් පමණක් රත් කළ විට එය සරල ද්‍රව්‍ය හා ඔක්සිජන් බවට බිඳ වැටේ. මෙය වියෝජන ප්‍රතික්‍රියාවකි."
  },
  {
   "lab": "ol09",
@@ -237,7 +295,9 @@
   "paper": "II",
   "q": "3 (B)(iii)",
   "essence": "Asks which piece of apparatus should hold the compound while it is heated to make oxygen.",
-  "point": "The crystals are heated in a hard-glass test tube or boiling tube."
+  "point": "The crystals are heated in a hard-glass test tube or boiling tube.",
+  "essence_si": "ඔක්සිජන් නිපදවීම සඳහා සංයෝගය රත් කිරීමේ දී එය බහාලිය යුතු උපකරණය කුමක්දැයි අසයි.",
+  "point_si": "ස්ඵටික රත් කරනු ලබන්නේ තාපයට ඔරොත්තු දෙන දෘඪ වීදුරු පරීක්ෂා නළයක හෝ කැකෑරුම් නළයක ය."
  },
  {
   "lab": "ol10",
@@ -245,7 +305,9 @@
   "paper": "I",
   "q": "8",
   "essence": "Asks what type of reaction a metal displacing zinc from zinc sulphate solution is.",
-  "point": "One metal replacing another in a salt solution, like zinc with copper sulphate, is a single displacement reaction."
+  "point": "One metal replacing another in a salt solution, like zinc with copper sulphate, is a single displacement reaction.",
+  "essence_si": "ලෝහයක් සින්ක් සල්ෆේට් ද්‍රාවණයෙන් සින්ක් විස්ථාපනය කිරීම කුමන වර්ගයේ ප්‍රතික්‍රියාවක්දැයි අසයි.",
+  "point_si": "කොපර් සල්ෆේට් ද්‍රාවණය සමග සින්ක් මෙන්, ලවණ ද්‍රාවණයක එක් ලෝහයක් වෙනුවට තවත් ලෝහයක් පැමිණීම ඒක විස්ථාපන ප්‍රතික්‍රියාවකි."
  },
  {
   "lab": "ol10",
@@ -253,7 +315,9 @@
   "paper": "II",
   "q": "3 (B)(i)",
   "essence": "A metal M burns in oxygen to give a white powder X and reacts with Y to give magnesium chloride and a colourless gas Z; asks to identify M, X, Y and Z.",
-  "point": "Magnesium fizzes in dilute hydrochloric acid (Y), giving hydrogen (Z) that burns with a squeaky pop."
+  "point": "Magnesium fizzes in dilute hydrochloric acid (Y), giving hydrogen (Z) that burns with a squeaky pop.",
+  "essence_si": "M ලෝහය ඔක්සිජන් වායුවේ රත් කළ විට සුදු පැහැති X කුඩු ලැබෙන අතර Y සමඟ ප්‍රතික්‍රියාවෙන් මැග්නීසියම් ක්ලෝරයිඩ් හා අවර්ණ Z වායුව ලැබේ; M, X, Y හා Z හඳුනා ගන්නා ලෙස අසයි.",
+  "point_si": "මැග්නීසියම් තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය (Y) සමඟ බුබුළු දමමින් ප්‍රතික්‍රියා කර හයිඩ්‍රජන් (Z) පිට කරයි; එය 'පොප්' හඬක් සහිතව දැවේ."
  },
  {
   "lab": "ol10",
@@ -261,7 +325,9 @@
   "paper": "II",
   "q": "9 (A)(iv)",
   "essence": "Asks which of eight consecutive elements is most suitable for producing a hydrogen sample in the school laboratory.",
-  "point": "Magnesium reacts readily but safely with dilute acid, fizzing and giving hydrogen, which burns with a squeaky pop."
+  "point": "Magnesium reacts readily but safely with dilute acid, fizzing and giving hydrogen, which burns with a squeaky pop.",
+  "essence_si": "ආවර්තිතා වගුවේ අනුයාත මූලද්‍රව්‍ය අටක් අතුරෙන්, පාසල් විද්‍යාගාරයේ දී හයිඩ්‍රජන් වායු සාම්පලයක් නිපදවීමට වඩාත් සුදුසු මූලද්‍රව්‍යය කුමක්දැයි අසයි.",
+  "point_si": "මැග්නීසියම් තනුක අම්ල සමග පහසුවෙන් එහෙත් ආරක්ෂිතව ප්‍රතික්‍රියා කර බුබුළු සහිතව හයිඩ්‍රජන් පිට කරයි; හයිඩ්‍රජන් 'පොප්' හඬක් සහිතව දැවේ."
  },
  {
   "lab": "ol10",
@@ -269,7 +335,9 @@
   "paper": "II",
   "q": "3 (B)(i)(c)",
   "essence": "Asks in which test tube a precipitate forms; one has barium chloride solution added to sodium sulphate solution.",
-  "point": "Barium chloride and a sulphate solution undergo double displacement, forming a white precipitate of barium sulphate at once."
+  "point": "Barium chloride and a sulphate solution undergo double displacement, forming a white precipitate of barium sulphate at once.",
+  "essence_si": "අවක්ෂේපයක් සෑදෙන්නේ කුමන පරීක්ෂා නළයේ දැයි අසයි; එක් නළයක සෝඩියම් සල්ෆේට් ද්‍රාවණයට බේරියම් ක්ලෝරයිඩ් ද්‍රාවණය එකතු කර ඇත.",
+  "point_si": "බේරියම් ක්ලෝරයිඩ් හා සල්ෆේට් ද්‍රාවණයක් අතර ද්විත්ව විස්ථාපන ප්‍රතික්‍රියාවක් සිදු වී, බේරියම් සල්ෆේට්හි සුදු අවක්ෂේපයක් වහාම සෑදේ."
  },
  {
   "lab": "ol11",
@@ -277,7 +345,9 @@
   "paper": "I",
   "q": "23",
   "essence": "Uses which metals release hydrogen with dilute acid and which displace others from salt solutions to place three metals in the activity series.",
-  "point": "Metals above hydrogen (Mg, Al, Zn, Fe) fizz with dilute acid giving hydrogen; copper gives no bubbles, so a metal that does not react with acid is lowest."
+  "point": "Metals above hydrogen (Mg, Al, Zn, Fe) fizz with dilute acid giving hydrogen; copper gives no bubbles, so a metal that does not react with acid is lowest.",
+  "essence_si": "තනුක අම්ල සමඟ හයිඩ්‍රජන් පිට කරන ලෝහ මොනවාද, ලවණ ද්‍රාවණවලින් වෙනත් ලෝහ ප්‍රතිස්ථාපනය කරන ලෝහ මොනවාද යන්න අනුව ලෝහ තුනක් සක්‍රියතා ශ්‍රේණියේ පිහිටන අනුපිළිවෙළ අසයි.",
+  "point_si": "සක්‍රියතා ශ්‍රේණියේ හයිඩ්‍රජන්ට ඉහළින් ඇති ලෝහ (Mg, Al, Zn, Fe) තනුක අම්ල සමඟ බුබුළු නංවමින් හයිඩ්‍රජන් පිට කරයි; කොපර් සමඟ බුබුළු පිට නොවේ. එබැවින් අම්ලය සමඟ ප්‍රතික්‍රියා නොකරන ලෝහය පහළින්ම වේ."
  },
  {
   "lab": "ol11",
@@ -285,7 +355,9 @@
   "paper": "II",
   "q": "6 (A)(vii)(b)",
   "essence": "Asks for a method to separate the copper from an alloy of copper, magnesium and iron.",
-  "point": "Add dilute acid: magnesium and iron react and dissolve, copper does not react, so copper can be filtered off."
+  "point": "Add dilute acid: magnesium and iron react and dissolve, copper does not react, so copper can be filtered off.",
+  "essence_si": "කොපර්, මැග්නීසියම් හා යකඩ අඩංගු මිශ්‍ර ලෝහ කැබැල්ලකින් කොපර් වෙන් කර ගැනීමට ක්‍රමයක් යෝජනා කරන ලෙස අසයි.",
+  "point_si": "තනුක අම්ලයක් එක් කළ විට මැග්නීසියම් හා යකඩ ප්‍රතික්‍රියා කර දිය වේ; කොපර් ප්‍රතික්‍රියා නොකරන බැවින් පෙරීමෙන් එය වෙන් කර ගත හැක."
  },
  {
   "lab": "ol11",
@@ -293,7 +365,9 @@
   "paper": "I",
   "q": "17",
   "essence": "Asks the student to pick the incorrect general statement about the properties and reactions of metals.",
-  "point": "Not all metals react with dilute acid: magnesium, aluminium and zinc fizz, iron slowly, but copper gives no hydrogen bubbles."
+  "point": "Not all metals react with dilute acid: magnesium, aluminium and zinc fizz, iron slowly, but copper gives no hydrogen bubbles.",
+  "essence_si": "ලෝහවල ගුණ හා ප්‍රතික්‍රියා පිළිබඳ සාමාන්‍ය ප්‍රකාශ අතරින් අසත්‍ය ප්‍රකාශය තෝරා ගැනීමට අසයි.",
+  "point_si": "සියලු ම ලෝහ තනුක අම්ල සමඟ ප්‍රතික්‍රියා නොකරයි. මැග්නීසියම්, ඇලුමිනියම් හා සින්ක් වායු බුබුළු පිට කරයි; යකඩ සෙමින් ප්‍රතික්‍රියා කරයි; නමුත් තඹ හයිඩ්‍රජන් වායු බුබුළු පිට නොකරයි."
  },
  {
   "lab": "ol11",
@@ -301,7 +375,9 @@
   "paper": "II",
   "q": "3 (B)(iii)(a)",
   "essence": "Asks which period 3 element reacts rapidly with cold water.",
-  "point": "Sodium reacts vigorously with cold water, darting over the surface with a hissing sound."
+  "point": "Sodium reacts vigorously with cold water, darting over the surface with a hissing sound.",
+  "essence_si": "තුන්වැනි ආවර්තයේ මූලද්‍රව්‍ය අතුරෙන් සිසිල් ජලය සමග ශීඝ්‍රයෙන් ප්‍රතික්‍රියා කරන්නේ කුමක්දැයි අසයි.",
+  "point_si": "සෝඩියම් සිසිල් ජලය සමග ප්‍රචණ්ඩ ලෙස ප්‍රතික්‍රියා කරමින්, ශබ්දයක් නගමින් ජල පෘෂ්ඨය මත වේගයෙන් ඒ මේ අත දිව යයි."
  },
  {
   "lab": "ol11",
@@ -309,7 +385,9 @@
   "paper": "II",
   "q": "3 (B)(iii)(b)",
   "essence": "Asks how to confirm that a basic solution forms after that element reacts with water.",
-  "point": "Red litmus paper turns blue in the water after sodium reacts, showing an alkali has formed."
+  "point": "Red litmus paper turns blue in the water after sodium reacts, showing an alkali has formed.",
+  "essence_si": "එම මූලද්‍රව්‍යය ජලය සමග ප්‍රතික්‍රියා කළ පසු භාස්මික ද්‍රාවණයක් සෑදෙන බව තහවුරු කර ගන්නේ කෙසේදැයි අසයි.",
+  "point_si": "සෝඩියම් ප්‍රතික්‍රියා කළ ජලයේ රතු ලිට්මස් කඩදාසිය නිල් පැහැ වේ; එයින් භාස්මික ද්‍රාවණයක් (ක්ෂාරයක්) සෑදී ඇති බව පෙන්වයි."
  },
  {
   "lab": "ol11",
@@ -317,7 +395,9 @@
   "paper": "II",
   "q": "3 (B)(iv)",
   "essence": "Asks to complete the equation for magnesium reacting with steam.",
-  "point": "Magnesium reacts with hot water or steam giving hydrogen gas; with steam the products are magnesium oxide and hydrogen."
+  "point": "Magnesium reacts with hot water or steam giving hydrogen gas; with steam the products are magnesium oxide and hydrogen.",
+  "essence_si": "මැග්නීසියම් ලෝහය හා හුමාලය අතර ප්‍රතික්‍රියාවේ අසම්පූර්ණ සමීකරණය සම්පූර්ණ කරන්නට අසයි.",
+  "point_si": "මැග්නීසියම් උණු ජලය හෝ හුමාලය සමග ප්‍රතික්‍රියා කර හයිඩ්‍රජන් වායුව දෙයි; හුමාලය සමග ඵල වන්නේ මැග්නීසියම් ඔක්සයිඩ් හා හයිඩ්‍රජන් ය."
  },
  {
   "lab": "ol11",
@@ -325,7 +405,9 @@
   "paper": "II",
   "q": "9 (A)(i)",
   "essence": "From how copper and two metals react with water and dilute acid, asks for the three metals in decreasing order of reactivity.",
-  "point": "A metal reacting fast with cold water (like sodium) is most reactive, one reacting only with hot water (like magnesium) next, copper least."
+  "point": "A metal reacting fast with cold water (like sodium) is most reactive, one reacting only with hot water (like magnesium) next, copper least.",
+  "essence_si": "කොපර් හා තවත් ලෝහ දෙකක් ජලය හා තනුක අම්ලය සමග ප්‍රතික්‍රියා කරන ආකාරය අනුව, එම ලෝහ තුන ප්‍රතික්‍රියතාව අඩු වන අනුපිළිවෙළට ලියන්නට අසයි.",
+  "point_si": "සිසිල් ජලය සමග වේගයෙන් ප්‍රතික්‍රියා කරන ලෝහය (සෝඩියම් වැනි) වැඩිම ප්‍රතික්‍රියතාවක් දරයි; ඊළඟට උණු ජලය සමග පමණක් ප්‍රතික්‍රියා කරන ලෝහය (මැග්නීසියම් වැනි); කොපර් අඩුම වේ."
  },
  {
   "lab": "ol11",
@@ -333,7 +415,9 @@
   "paper": "II",
   "q": "9 (A)(iii)(a)",
   "essence": "Asks which of the metals must be stored under paraffin oil or kerosene away from air.",
-  "point": "A very reactive metal like sodium, which quickly loses its lustre in air and reacts with water, is stored under kerosene."
+  "point": "A very reactive metal like sodium, which quickly loses its lustre in air and reacts with water, is stored under kerosene.",
+  "essence_si": "වාතය හා ස්පර්ශ නොවන ලෙස පැරෆින් තෙල් හෝ භූමිතෙල් යට තබා ගබඩා කළ යුත්තේ කුමන ලෝහයදැයි අසයි.",
+  "point_si": "වාතයේදී ඉක්මනින් දීප්තිය නැති වන, ජලය සමග ප්‍රතික්‍රියා කරන, සෝඩියම් වැනි ප්‍රතික්‍රියතාව ඉතා වැඩි ලෝහයක් භූමිතෙල් තුළ ගබඩා කෙරේ."
  },
  {
   "lab": "ol11",
@@ -341,7 +425,9 @@
   "paper": "II",
   "q": "9 (A)(iv)",
   "essence": "Asks for the balanced equation of a divalent metal (like magnesium) reacting with dilute hydrochloric acid.",
-  "point": "Magnesium fizzes in dilute acid giving hydrogen: Mg + 2HCl -> MgCl2 + H2."
+  "point": "Magnesium fizzes in dilute acid giving hydrogen: Mg + 2HCl -> MgCl2 + H2.",
+  "essence_si": "ද්විසංයුජ ලෝහයක් (මැග්නීසියම් වැනි) තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය සමග ප්‍රතික්‍රියා කිරීමේ තුලිත රසායනික සමීකරණය ලියන්නට අසයි.",
+  "point_si": "මැග්නීසියම් තනුක අම්ලයේ බුබුළු දමමින් හයිඩ්‍රජන් වායුව නිදහස් කරයි: Mg + 2HCl → MgCl₂ + H₂."
  },
  {
   "lab": "ol11",
@@ -349,7 +435,9 @@
   "paper": "I",
   "q": "24",
   "essence": "Asks which metal does not react with cold water but does react with hot water.",
-  "point": "Magnesium shows no change in cold water but gives gas bubbles in hot water."
+  "point": "Magnesium shows no change in cold water but gives gas bubbles in hot water.",
+  "essence_si": "සිසිල් ජලයේ දී කිසිදු ප්‍රතික්‍රියාවක් නොපෙන්වා, උණු ජලයේ දී පමණක් ප්‍රතික්‍රියා කරන ලෝහය හඳුනා ගන්නා ලෙස අසයි.",
+  "point_si": "මැග්නීසියම් සිසිල් ජලයේ දී කිසිදු වෙනසක් නොපෙන්වන නමුත් උණු ජලයේ දී වායු බුබුළු පිට කරයි."
  },
  {
   "lab": "ol12",
@@ -357,7 +445,9 @@
   "paper": "I",
   "q": "23",
   "essence": "Uses displacement results between metals and salt solutions, together with reactions with acid, to order three metals in the activity series.",
-  "point": "A more reactive metal displaces a less reactive one from its salt solution; if it cannot, it lies below that metal (copper cannot displace zinc)."
+  "point": "A more reactive metal displaces a less reactive one from its salt solution; if it cannot, it lies below that metal (copper cannot displace zinc).",
+  "essence_si": "ලෝහ හා ලවණ ද්‍රාවණ අතර ප්‍රතිස්ථාපන ප්‍රතිඵල ද අම්ල සමඟ ප්‍රතික්‍රියා ද සලකා ලෝහ තුනක් සක්‍රියතා ශ්‍රේණියේ අනුපිළිවෙළට සකසන ලෙස අසයි.",
+  "point_si": "වඩා සක්‍රිය ලෝහයක් අඩු සක්‍රිය ලෝහයක් එහි ලවණ ද්‍රාවණයෙන් ප්‍රතිස්ථාපනය කරයි; එසේ කළ නොහැකි නම් එය එම ලෝහයට පහළින් පිහිටයි (කොපර්වලට සින්ක් ලවණ ද්‍රාවණයකින් සින්ක් ප්‍රතිස්ථාපනය කළ නොහැක)."
  },
  {
   "lab": "ol12",
@@ -365,7 +455,9 @@
   "paper": "II",
   "q": "3 (B)(i)(c)",
   "essence": "Asks to identify the red-brown solid formed when a metal is placed in copper sulphate solution.",
-  "point": "A more reactive metal displaces copper from copper sulphate solution, depositing red-brown copper while the blue colour fades."
+  "point": "A more reactive metal displaces copper from copper sulphate solution, depositing red-brown copper while the blue colour fades.",
+  "essence_si": "ලෝහයක් කොපර් සල්ෆේට් ද්‍රාවණයට දැමූ විට සෑදෙන රතු-දුඹුරු ඝන ද්‍රව්‍යය කුමක්දැයි හඳුනා ගන්නා ලෙස අසයි.",
+  "point_si": "වඩා සක්‍රිය ලෝහයක් කොපර් සල්ෆේට් ද්‍රාවණයෙන් කොපර් ප්‍රතිස්ථාපනය කරයි; එවිට රතු-දුඹුරු කොපර් තැන්පත් වන අතර ද්‍රාවණයේ නිල් පැහැය මැකී යයි."
  },
  {
   "lab": "ol12",
@@ -373,7 +465,9 @@
   "paper": "I",
   "q": "7",
   "essence": "Asks which metal M could displace zinc from zinc sulphate solution in a given equation.",
-  "point": "A metal displaces another from its salt solution only if it is more reactive; magnesium is above zinc, copper is not."
+  "point": "A metal displaces another from its salt solution only if it is more reactive; magnesium is above zinc, copper is not.",
+  "essence_si": "දී ඇති සමීකරණයට අනුව සින්ක් සල්ෆේට් ද්‍රාවණයෙන් සින්ක් විස්ථාපනය කළ හැකි M ලෝහය කුමක්දැයි අසයි.",
+  "point_si": "ලෝහයක් වෙනත් ලෝහයක් එහි ලවණ ද්‍රාවණයෙන් විස්ථාපනය කරන්නේ එය වඩා ප්‍රතික්‍රියාශීලී නම් පමණි; ප්‍රතික්‍රියතා ශ්‍රේණියේ මැග්නීසියම් සින්ක්වලට ඉහළින් ද කොපර් පහළින් ද පිහිටයි."
  },
  {
   "lab": "ol12",
@@ -381,7 +475,9 @@
   "paper": "II",
   "q": "9 (A)(i)(b)",
   "essence": "Asks what type of reaction occurs when metal L is added to the sulphate of metal M and M is deposited.",
-  "point": "A more reactive metal pushing a less reactive one out of its salt solution is a displacement reaction, as with zinc and copper sulphate."
+  "point": "A more reactive metal pushing a less reactive one out of its salt solution is a displacement reaction, as with zinc and copper sulphate.",
+  "essence_si": "M ලෝහයේ සල්ෆේට් ද්‍රාවණයට L ලෝහය එක් කළ විට M අවක්ෂේප වන ප්‍රතික්‍රියාව අයත් රසායනික විපර්යාස වර්ගය කුමක්දැයි අසයි.",
+  "point_si": "වඩා සක්‍රිය ලෝහයක් අඩු සක්‍රිය ලෝහයක් එහි ලවණ ද්‍රාවණයෙන් ඉවත් කිරීම විස්ථාපන ප්‍රතික්‍රියාවකි; කොපර් සල්ෆේට් සමඟ සින්ක් ප්‍රතික්‍රියාව උදාහරණයකි."
  },
  {
   "lab": "ol12",
@@ -389,7 +485,9 @@
   "paper": "II",
   "q": "9 (A)(i)(c)",
   "essence": "Asks which of the two metals, L or M, is higher in the activity series.",
-  "point": "The metal that displaces the other from its salt solution (L) is the more reactive one, as zinc is above copper."
+  "point": "The metal that displaces the other from its salt solution (L) is the more reactive one, as zinc is above copper.",
+  "essence_si": "L හා M ලෝහ දෙක අතුරෙන් සක්‍රියතා ශ්‍රේණියේ ඉහළින් පිහිටන්නේ කුමක්දැයි අසයි.",
+  "point_si": "අනෙක් ලෝහය එහි ලවණ ද්‍රාවණයෙන් විස්ථාපනය කරන ලෝහය (L) වඩා සක්‍රිය වේ; සින්ක් කොපර්වලට ඉහළින් පිහිටන්නේ ද මේ නිසා ය."
  },
  {
   "lab": "ol12",
@@ -397,7 +495,9 @@
   "paper": "I",
   "q": "28",
   "essence": "Asks which metal X can displace zinc from zinc sulphate solution to form XSO4.",
-  "point": "Only a metal above zinc in the activity series displaces it; copper does not displace zinc from zinc sulphate, but magnesium does."
+  "point": "Only a metal above zinc in the activity series displaces it; copper does not displace zinc from zinc sulphate, but magnesium does.",
+  "essence_si": "සින්ක් සල්ෆේට් ද්‍රාවණයෙන් සින්ක් විස්ථාපනය කර XSO₄ සාදන X ලෝහය කුමක් විය හැකිදැයි අසයි.",
+  "point_si": "සක්‍රියතා ශ්‍රේණියේ සින්ක්වලට ඉහළින් ඇති ලෝහයකට පමණක් සින්ක් විස්ථාපනය කළ හැකි ය. කොපර් මගින් සින්ක් සල්ෆේට්වලින් සින්ක් විස්ථාපනය නොවන නමුත් මැග්නීසියම් මගින් විස්ථාපනය වේ."
  },
  {
   "lab": "ol12",
@@ -405,7 +505,9 @@
   "paper": "II",
   "q": "3 (B)(i)(b)",
   "essence": "Asks in which test tube no change is seen; one has copper turnings added to zinc sulphate solution.",
-  "point": "Copper is less reactive than zinc, so it cannot displace zinc from zinc sulphate solution: no change is seen."
+  "point": "Copper is less reactive than zinc, so it cannot displace zinc from zinc sulphate solution: no change is seen.",
+  "essence_si": "කිසිදු වෙනසක් නිරීක්ෂණය නොවන්නේ කුමන පරීක්ෂා නළයේ දැයි අසයි; එක් නළයක සින්ක් සල්ෆේට් ද්‍රාවණයට කොපර් සුරුංඩු එකතු කර ඇත.",
+  "point_si": "කොපර්වල සක්‍රියතාව සින්ක්වලට වඩා අඩු බැවින් සින්ක් සල්ෆේට් ද්‍රාවණයෙන් සින්ක් විස්ථාපනය කළ නොහැකි ය; එබැවින් කිසිදු වෙනසක් නොපෙනේ."
  },
  {
   "lab": "ol13",
@@ -413,7 +515,9 @@
   "paper": "II",
   "q": "3 (B)(ii)",
   "essence": "Asks how the colourless gas released when the metal reacts with hydrochloric acid is identified experimentally.",
-  "point": "The gas is hydrogen: bring a lighted splint to it and it burns with a squeaky pop."
+  "point": "The gas is hydrogen: bring a lighted splint to it and it burns with a squeaky pop.",
+  "essence_si": "ලෝහය හයිඩ්‍රොක්ලෝරික් අම්ලය සමඟ ප්‍රතික්‍රියා කළ විට පිට වන අවර්ණ වායුව පරීක්‍ෂණාත්මකව හඳුනා ගන්නේ කෙසේදැයි අසයි.",
+  "point_si": "එම වායුව හයිඩ්‍රජන් ය. දැල්වෙන හීරයක් ළං කළ විට එය 'පොප්' හඬක් සහිතව දැවේ."
  },
  {
   "lab": "ol13",
@@ -421,7 +525,9 @@
   "paper": "I",
   "q": "20",
   "essence": "Asks the student to identify a laboratory gas from a short description of its flammability, density and solubility in water.",
-  "point": "Hydrogen burns with a squeaky pop and, being only slightly soluble in water, is collected over water in the laboratory."
+  "point": "Hydrogen burns with a squeaky pop and, being only slightly soluble in water, is collected over water in the laboratory.",
+  "essence_si": "දහනය වීමේ හැකියාව, ඝනත්වය හා ජලයේ ද්‍රාව්‍යතාව පිළිබඳ කෙටි විස්තරයක් ඇසුරෙන් විද්‍යාගාරයේ නිපදවන වායුවක් හඳුනා ගැනීමට අසයි.",
+  "point_si": "හයිඩ්‍රජන් \"පොප්\" හඬක් සහිතව දැවේ. එය ජලයේ ඉතා මඳ වශයෙන් ද්‍රාව්‍ය බැවින් විද්‍යාගාරයේ දී ජලයේ යටිකුරු විස්ථාපනයෙන් එක්‍රැස් කරයි."
  },
  {
   "lab": "ol13",
@@ -429,7 +535,9 @@
   "paper": "II",
   "q": "6 (B)(i)",
   "essence": "For a gas set-up with thistle funnel, flask and water trough, asks what change stops the gas escaping through the thistle funnel.",
-  "point": "The bottom of the thistle funnel must dip below the liquid in the flask, so gas leaves only through the delivery tube."
+  "point": "The bottom of the thistle funnel must dip below the liquid in the flask, so gas leaves only through the delivery tube.",
+  "essence_si": "තිසල් පුනීලය, කේතු ප්ලාස්කුව හා ජල බඳුනක් සහිත වායු ඇටවුමක, සෑදෙන වායුව තිසල් පුනීලය දිගේ ඉවතට නොයන ලෙස ඇටවුමේ කළ යුතු වෙනස කුමක්දැයි අසයි.",
+  "point_si": "තිසල් පුනීලයේ පහළ කෙළවර ප්ලාස්කුවේ ද්‍රවයේ ගිලී තිබිය යුතු ය; එවිට වායුව පිට වන්නේ විසර්ජක නළය හරහා පමණි."
  },
  {
   "lab": "ol13",
@@ -437,7 +545,9 @@
   "paper": "II",
   "q": "6 (D)(i)",
   "essence": "Shows a student's apparatus for making hydrogen from zinc and dilute hydrochloric acid and asks for two mistakes in it.",
-  "point": "The thistle funnel must dip below the acid so gas cannot escape, and hydrogen should be collected over water (or in an inverted jar), not in an upright jar."
+  "point": "The thistle funnel must dip below the acid so gas cannot escape, and hydrogen should be collected over water (or in an inverted jar), not in an upright jar.",
+  "essence_si": "සින්ක් හා තනුක හයිඩ්‍රොක්ලෝරික් අම්ලයෙන් හයිඩ්‍රජන් වායුව පිළියෙළ කිරීමට ශිෂ්‍යයකු සකස් කළ උපකරණ ඇටවුමක් දී, එහි ඇති දෝෂ දෙකක් සඳහන් කරන ලෙස අසයි.",
+  "point_si": "වායුව පිට නොවන සේ තිසල් පුනීලයේ කෙළවර අම්ලයේ ගිලී තිබිය යුතු ය. හයිඩ්‍රජන් එකතු කළ යුත්තේ ජලයේ යටිකුරු විස්ථාපනයෙන් (හෝ යටිකුරු කළ වායු සරාවකට) මිස උඩුකුරු සරාවකට නොවේ."
  },
  {
   "lab": "ol13",
@@ -445,7 +555,9 @@
   "paper": "II",
   "q": "6 (D)(iii)",
   "essence": "Asks for a test, with its observation, to confirm that the gas produced is hydrogen.",
-  "point": "Bring a lighted splint to the gas: it burns with a squeaky pop, showing hydrogen."
+  "point": "Bring a lighted splint to the gas: it burns with a squeaky pop, showing hydrogen.",
+  "essence_si": "නිපදවූ වායුව හයිඩ්‍රජන් බව තහවුරු කිරීමට පරීක්ෂාවක් හා එහි නිරීක්ෂණය අසයි.",
+  "point_si": "දැල්වෙන ගිනිකූරක් වායුව අසලට ගෙන ගිය විට එය 'පොප්' හඬක් සහිතව දැවේ. මෙයින් වායුව හයිඩ්‍රජන් බව පෙන්වයි."
  },
  {
   "lab": "ol13",
@@ -453,7 +565,9 @@
   "paper": "II",
   "q": "3 (A)(iv)",
   "essence": "Asks which metal reacts with dilute acid to give hydrogen and leave zinc chloride solution.",
-  "point": "Hydrogen is prepared from zinc and dilute hydrochloric acid, leaving zinc chloride in solution."
+  "point": "Hydrogen is prepared from zinc and dilute hydrochloric acid, leaving zinc chloride in solution.",
+  "essence_si": "තනුක අම්ලයක් සමඟ ප්‍රතික්‍රියා කර හයිඩ්‍රජන් ලබා දී සින්ක් ක්ලෝරයිඩ් ද්‍රාවණය ඉතිරි කරන ලෝහය කුමක්දැයි අසයි.",
+  "point_si": "හයිඩ්‍රජන් පිළියෙල කරනු ලබන්නේ සින්ක් හා තනුක හයිඩ්‍රොක්ලෝරික් අම්ලයෙනි; ද්‍රාවණයේ සින්ක් ක්ලෝරයිඩ් ඉතිරි වේ."
  },
  {
   "lab": "ol13",
@@ -461,7 +575,9 @@
   "paper": "II",
   "q": "3 (A)(v)",
   "essence": "Asks which dilute acid is added to the metal to prepare hydrogen and leave zinc chloride.",
-  "point": "Dilute hydrochloric acid is added to zinc through the thistle funnel; the chloride shows the acid was hydrochloric."
+  "point": "Dilute hydrochloric acid is added to zinc through the thistle funnel; the chloride shows the acid was hydrochloric.",
+  "essence_si": "හයිඩ්‍රජන් පිළියෙල කිරීමට ලෝහයට එක් කරන, සින්ක් ක්ලෝරයිඩ් ඉතිරි කරන තනුක අම්ලය කුමක්දැයි අසයි.",
+  "point_si": "තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය තිසල් පුනීලය හරහා සින්ක්වලට එක් කෙරේ. ක්ලෝරයිඩ් සෑදීමෙන් අම්ලය හයිඩ්‍රොක්ලෝරික් අම්ලය බව පෙනේ."
  },
  {
   "lab": "ol13",
@@ -469,7 +585,9 @@
   "paper": "II",
   "q": "3 (A)(vi)",
   "essence": "Asks what is observed when a lighted splint is held to the hydrogen gas.",
-  "point": "Hydrogen burns with a squeaky pop when a lighted splint is brought near."
+  "point": "Hydrogen burns with a squeaky pop when a lighted splint is brought near.",
+  "essence_si": "හයිඩ්‍රජන් වායුවට දැල්වෙන ඉරටුවක් ඇල්ලූ විට ලැබෙන නිරීක්ෂණය කුමක්දැයි අසයි.",
+  "point_si": "දැල්වෙන ඉරටුවක් ළං කළ විට හයිඩ්‍රජන් 'පොප්' හඬක් සහිතව දැවේ."
  },
  {
   "lab": "ol13",
@@ -477,7 +595,9 @@
   "paper": "II",
   "q": "3 (B)(iv)",
   "essence": "Asks the name of the laboratory method used to collect the oxygen produced.",
-  "point": "A gas that is not very soluble is collected over water, by downward displacement of water, as with hydrogen in this practical."
+  "point": "A gas that is not very soluble is collected over water, by downward displacement of water, as with hydrogen in this practical.",
+  "essence_si": "නිපදවෙන ඔක්සිජන් වායුව එක්රැස් කිරීමට විද්‍යාගාරයේ දී භාවිත කරන ක්‍රමය කුමන නමකින් හැඳින්වේදැයි අසයි.",
+  "point_si": "ජලයේ එතරම් ද්‍රාව්‍ය නොවන වායුවක් ජලයේ යටිකුරු විස්ථාපනය මගින් එක්රැස් කෙරේ; මෙම ප්‍රායෝගික පරීක්ෂණයේ හයිඩ්‍රජන් එක්රැස් කරන්නේ ද මෙලෙස ය."
  },
  {
   "lab": "ol13",
@@ -485,7 +605,9 @@
   "paper": "I",
   "q": "14",
   "essence": "Asks which method is used to collect oxygen gas in experiments in the school laboratory.",
-  "point": "Gases that are only slightly soluble in water, such as hydrogen and oxygen, are collected over water by downward displacement of water."
+  "point": "Gases that are only slightly soluble in water, such as hydrogen and oxygen, are collected over water by downward displacement of water.",
+  "essence_si": "පාසල් විද්‍යාගාරයේ කරන පරීක්ෂණවල දී ඔක්සිජන් වායුව එක්රැස් කර ගන්නා ක්‍රමය කුමක්දැයි අසයි.",
+  "point_si": "හයිඩ්‍රජන් හා ඔක්සිජන් වැනි, ජලයේ ඉතා අල්ප වශයෙන් ද්‍රාව්‍ය වායු ජලයේ යටිකුරු විස්ථාපනයෙන් එක්රැස් කරනු ලැබේ."
  },
  {
   "lab": "ol13",
@@ -493,7 +615,9 @@
   "paper": "II",
   "q": "3 (B)(i)(a)",
   "essence": "Asks in which of four test tubes gas bubbles can clearly be seen; one has zinc added to dilute hydrochloric acid.",
-  "point": "Zinc reacts with dilute hydrochloric acid and fizzes steadily, giving off hydrogen gas bubbles."
+  "point": "Zinc reacts with dilute hydrochloric acid and fizzes steadily, giving off hydrogen gas bubbles.",
+  "essence_si": "පරීක්ෂා නළ හතරක් අතුරෙන් වායු බුබුළු පැහැදිලිව දැකිය හැක්කේ කුමන නළයේ දැයි අසයි; එක් නළයක තනුක හයිඩ්‍රොක්ලෝරික් අම්ලයට සින්ක් කැබලි එකතු කර ඇත.",
+  "point_si": "සින්ක් තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය සමග ප්‍රතික්‍රියා කර, හයිඩ්‍රජන් වායු බුබුළු නොකඩවා පිට කරයි."
  },
  {
   "lab": "ol13",
@@ -501,7 +625,9 @@
   "paper": "II",
   "q": "3 (B)(ii)",
   "essence": "Asks for the balanced chemical equation for zinc reacting with dilute hydrochloric acid in tube B.",
-  "point": "Zn + 2HCl → ZnCl₂ + H₂; zinc and dilute hydrochloric acid give zinc chloride and hydrogen gas."
+  "point": "Zn + 2HCl → ZnCl₂ + H₂; zinc and dilute hydrochloric acid give zinc chloride and hydrogen gas.",
+  "essence_si": "B නළයේ සින්ක් තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය සමග දක්වන ප්‍රතික්‍රියාවට අදාළ තුලිත රසායනික සමීකරණය ලිවීමට අසයි.",
+  "point_si": "Zn + 2HCl → ZnCl₂ + H₂; සින්ක් හා තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය ප්‍රතික්‍රියා කර සින්ක් ක්ලෝරයිඩ් හා හයිඩ්‍රජන් වායුව සාදයි."
  },
  {
   "lab": "ol14",
@@ -509,7 +635,9 @@
   "paper": "I",
   "q": "37",
   "essence": "Asks which graph shows how the mass of a zinc plate reacting in hydrochloric acid changes with time when more acid is added partway through.",
-  "point": "Reaction rate falls as the acid gets used up and rises again when fresh acid raises the concentration; higher acid concentration gives a faster reaction."
+  "point": "Reaction rate falls as the acid gets used up and rises again when fresh acid raises the concentration; higher acid concentration gives a faster reaction.",
+  "essence_si": "දුනු තරාදියක එල්ලා හයිඩ්‍රොක්ලෝරික් අම්ලයේ ගිල්වූ සින්ක් තහඩුවක් ප්‍රතික්‍රියා කරන අතරතුර තවත් අම්ලය එක් කළ විට, දුනු තරාදි පාඨාංකය (ස්කන්ධය) කාලය සමඟ වෙනස් වන ආකාරය දක්වන ප්‍රස්තාරය කුමක්දැයි අසයි.",
+  "point_si": "අම්ලය වැය වන විට ප්‍රතික්‍රියා ශීඝ්‍රතාව අඩු වේ; නැවුම් අම්ලය එක් කළ විට සාන්ද්‍රණය ඉහළ යන බැවින් ශීඝ්‍රතාව නැවත වැඩි වේ. අම්ල සාන්ද්‍රණය වැඩි වූ විට ප්‍රතික්‍රියාව වේගවත් වේ."
  },
  {
   "lab": "ol14",
@@ -517,7 +645,9 @@
   "paper": "II",
   "q": "6 (A)(i)",
   "essence": "Asks the advantage of finely powdering the ore, limestone and coke mixture before heating in the blast furnace.",
-  "point": "Powdering increases the surface area of the reactants, so the reaction happens faster (powder reacts faster than chips)."
+  "point": "Powdering increases the surface area of the reactants, so the reaction happens faster (powder reacts faster than chips).",
+  "essence_si": "ධාරා ඌෂ්මකයේ රත් කිරීමට පෙර හීමටයිට්, හුණුගල් හා කෝක් මිශ්‍රණය සියුම්ව කුඩු කිරීමෙන් ලැබෙන වාසිය කුමක්දැයි අසයි.",
+  "point_si": "කුඩු කිරීමෙන් ප්‍රතික්‍රියකවල පෘෂ්ඨ වර්ගඵලය වැඩි වන බැවින් ප්‍රතික්‍රියාව වේගවත් වේ (කැබලිවලට වඩා කුඩු වේගයෙන් ප්‍රතික්‍රියා කරයි)."
  },
  {
   "lab": "ol14",
@@ -525,7 +655,9 @@
   "paper": "I",
   "q": "32",
   "essence": "Asks the student to judge two statements about how a catalyst affects a reaction and whether the catalyst itself is changed by the end.",
-  "point": "Manganese dioxide makes gas form much faster, and its mass is unchanged at the end: a catalyst speeds a reaction without being used up."
+  "point": "Manganese dioxide makes gas form much faster, and its mass is unchanged at the end: a catalyst speeds a reaction without being used up.",
+  "essence_si": "උත්ප්‍රේරකයක් ප්‍රතික්‍රියාවකට බලපාන ආකාරය හා ප්‍රතික්‍රියාව අවසානයේ උත්ප්‍රේරකයේ රසායනික සංයුතිය වෙනස් වන්නේ ද යන්න පිළිබඳ ප්‍රකාශ දෙකක සත්‍යතාව විනිශ්චය කිරීමට අසයි.",
+  "point_si": "මැංගනීස් ඩයොක්සයිඩ් නිසා වායුව ඉතා ශීඝ්‍රයෙන් සෑදෙන අතර අවසානයේ එහි ස්කන්ධය වෙනස් නොවේ. උත්ප්‍රේරකය (catalyst) වැය නොවී ප්‍රතික්‍රියාවේ ශීඝ්‍රතාව වැඩි කරයි."
  },
  {
   "lab": "ol14",
@@ -533,7 +665,9 @@
   "paper": "II",
   "q": "6 (A)(ii)",
   "essence": "Asks for the role of manganese dioxide in the decomposition of hydrogen peroxide.",
-  "point": "Manganese dioxide is a catalyst: it makes oxygen form much faster and is not used up."
+  "point": "Manganese dioxide is a catalyst: it makes oxygen form much faster and is not used up.",
+  "essence_si": "හයිඩ්‍රජන් පෙරොක්සයිඩ් වියෝජනයේ දී මැංගනීස් ඩයොක්සයිඩ්වල (MnO₂) කාර්‍යභාරය කුමක්දැයි අසයි.",
+  "point_si": "මැංගනීස් ඩයොක්සයිඩ් උත්ප්‍රේරකයකි: එය ඔක්සිජන් ඉතා ශීඝ්‍රයෙන් සෑදීමට සලස්වන අතර ප්‍රතික්‍රියාවේ දී වැය නොවේ."
  },
  {
   "lab": "ol14",
@@ -541,7 +675,9 @@
   "paper": "II",
   "q": "6 (A)(iii)(c)",
   "essence": "Asks why the volume of gas produced in each time interval falls as the reaction goes on.",
-  "point": "Rate depends on concentration; as hydrogen peroxide is used up its concentration falls, so gas forms more slowly."
+  "point": "Rate depends on concentration; as hydrogen peroxide is used up its concentration falls, so gas forms more slowly.",
+  "essence_si": "ප්‍රතික්‍රියාව ඉදිරියට යත් ම එක් එක් කාල ප්‍රාන්තරයේ දී නිපදවෙන වායු පරිමාව අඩු වන්නේ ඇයිදැයි අසයි.",
+  "point_si": "ප්‍රතික්‍රියා ශීඝ්‍රතාව සාන්ද්‍රණය මත රඳා පවතී. හයිඩ්‍රජන් පෙරොක්සයිඩ් වැය වන විට එහි සාන්ද්‍රණය අඩු වන බැවින් වායුව සෑදෙන ශීඝ්‍රතාව අඩු වේ."
  },
  {
   "lab": "ol14",
@@ -549,7 +685,9 @@
   "paper": "II",
   "q": "6 (B)(iv)",
   "essence": "Asks why calcium carbonate powder gives the needed gas volume sooner than the same mass of chips.",
-  "point": "Powder has a larger surface area than chips, so it reacts faster with the acid and gas bubbles form faster."
+  "point": "Powder has a larger surface area than chips, so it reacts faster with the acid and gas bubbles form faster.",
+  "essence_si": "එම ස්කන්ධයම ඇති කැල්සියම් කාබනේට් කැබලිවලට වඩා කුඩු භාවිත කළ විට අවශ්‍ය වායු පරිමාව අඩු කාලයකදී ලැබෙන්නේ ඇයිදැයි අසයි.",
+  "point_si": "කැබලිවලට වඩා කුඩුවල පෘෂ්ඨ වර්ගඵලය වැඩි බැවින් එය අම්ලය සමග වේගයෙන් ප්‍රතික්‍රියා කර වායු බුබුළු ඉක්මනින් සාදයි."
  },
  {
   "lab": "ol14",
@@ -557,7 +695,9 @@
   "paper": "I",
   "q": "27",
   "essence": "Judges two statements: rising temperature increases reaction rate, and rising temperature increases the kinetic energy of reactant particles.",
-  "point": "Heating speeds up a reaction, as the heated permanganate tube decolourises sooner; the particles move faster with more kinetic energy, so both statements are true."
+  "point": "Heating speeds up a reaction, as the heated permanganate tube decolourises sooner; the particles move faster with more kinetic energy, so both statements are true.",
+  "essence_si": "උෂ්ණත්වය වැඩි වන විට ප්‍රතික්‍රියා ශීඝ්‍රතාව වැඩි වන බව හා ප්‍රතික්‍රියක අංශුවල චාලක ශක්තිය වැඩි වන බව යන ප්‍රකාශ දෙක සත්‍ය ද අසත්‍ය දැයි විනිශ්චය කරන්නට අසයි.",
+  "point_si": "රත් කළ විට ප්‍රතික්‍රියාව වේගවත් වේ; රත් කළ පොටෑසියම් පර්මැංගනේට් නළය ඉක්මනින් අවර්ණ වේ. අංශු වැඩි චාලක ශක්තියකින් වේගයෙන් චලනය වන බැවින් ප්‍රකාශ දෙකම සත්‍ය වේ."
  },
  {
   "lab": "ol14",
@@ -565,7 +705,9 @@
   "paper": "I",
   "q": "30",
   "essence": "Asks what conclusion follows from iron wool burning at once when heated while an iron nail only glows red-hot.",
-  "point": "Rate depends on the physical state of the reactant: a larger surface area (wool, powder) reacts faster than a lump (nail, chips)."
+  "point": "Rate depends on the physical state of the reactant: a larger surface area (wool, powder) reacts faster than a lump (nail, chips).",
+  "essence_si": "රත් කළ විට යකඩ කෙඳි ක්ෂණිකව දහනය වන නමුත් යකඩ ඇණයක් ගිනියම් වීම පමණක් සිදු වීමෙන් එළඹිය හැකි නිගමනය කුමක්දැයි අසයි.",
+  "point_si": "ප්‍රතික්‍රියාවක ශීඝ්‍රතාව ප්‍රතික්‍රියකයේ භෞතික ස්වභාවය මත රඳා පවතී: පෘෂ්ඨ වර්ගඵලය වැඩි කෙඳි හෝ කුඩු, ඇණයකට හෝ කැබලිවලට වඩා වේගයෙන් ප්‍රතික්‍රියා කරයි."
  },
  {
   "lab": "ol14",
@@ -573,7 +715,9 @@
   "paper": "I",
   "q": "31",
   "essence": "Asks which combination of zinc form and hydrochloric acid strength gives off hydrogen fastest at room temperature.",
-  "point": "Larger surface area (powder) and higher acid concentration both increase the rate, so zinc powder with concentrated acid is fastest."
+  "point": "Larger surface area (powder) and higher acid concentration both increase the rate, so zinc powder with concentrated acid is fastest.",
+  "essence_si": "කාමර උෂ්ණත්වයේ දී සින්ක්හි ආකාරය හා හයිඩ්‍රොක්ලෝරික් අම්ලයේ සාන්ද්‍රණය අනුව, වැඩි ම ශීඝ්‍රතාවකින් හයිඩ්‍රජන් මුක්ත කරන සංයෝජනය කුමක්දැයි අසයි.",
+  "point_si": "පෘෂ්ඨ වර්ගඵලය වැඩි වීම (කුඩු) හා අම්ල සාන්ද්‍රණය වැඩි වීම යන දෙකෙන් ම ශීඝ්‍රතාව වැඩි වේ. එබැවින් සින්ක් කුඩු හා සාන්ද්‍ර අම්ලය සමඟ ප්‍රතික්‍රියාව වේගවත් ම වේ."
  },
  {
   "lab": "ol14",
@@ -581,7 +725,9 @@
   "paper": "II",
   "q": "6 (D)(ii)",
   "essence": "Asks for two ways to increase the rate of the reaction between zinc and dilute hydrochloric acid in the flask.",
-  "point": "Rate increases with powdered zinc (larger surface area), more concentrated acid, warming, or adding a catalyst."
+  "point": "Rate increases with powdered zinc (larger surface area), more concentrated acid, warming, or adding a catalyst.",
+  "essence_si": "කේතු ප්ලාස්කුව තුළ සින්ක් හා තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය අතර ප්‍රතික්‍රියාවේ ශීඝ්‍රතාව වැඩි කිරීමට ගත හැකි ක්‍රියාමාර්ග දෙකක් අසයි.",
+  "point_si": "සින්ක් කුඩු භාවිතය (පෘෂ්ඨ වර්ගඵලය වැඩි වීම), වඩා සාන්ද්‍ර අම්ලය යෙදීම, රත් කිරීම හෝ උත්ප්‍රේරකයක් එක් කිරීම මගින් ප්‍රතික්‍රියා ශීඝ්‍රතාව වැඩි වේ."
  },
  {
   "lab": "ol14",
@@ -589,7 +735,9 @@
   "paper": "I",
   "q": "10",
   "essence": "Asks which statements about catalysts are true, including whether they are used up in a reaction.",
-  "point": "Manganese dioxide speeds up the reaction but has the same mass at the end: a catalyst is not used up, so a little is enough."
+  "point": "Manganese dioxide speeds up the reaction but has the same mass at the end: a catalyst is not used up, so a little is enough.",
+  "essence_si": "උත්ප්‍රේරක ප්‍රතික්‍රියාවේ දී වැය වේද යන්න ඇතුළුව, උත්ප්‍රේරක පිළිබඳ ප්‍රකාශ අතුරෙන් සත්‍ය ඒවා මොනවාදැයි අසයි.",
+  "point_si": "මැංගනීස් ඩයොක්සයිඩ් ප්‍රතික්‍රියාව වේගවත් කළ ද අවසානයේ එහි ස්කන්ධය වෙනස් නොවේ. උත්ප්‍රේරකයක් වැය නොවන බැවින් අල්ප ප්‍රමාණයක් ප්‍රමාණවත් වේ."
  },
  {
   "lab": "ol14",
@@ -597,7 +745,9 @@
   "paper": "II",
   "q": "3 (A)(i)",
   "essence": "Asks which liquid is dripped onto manganese dioxide to prepare oxygen in the laboratory.",
-  "point": "Hydrogen peroxide solution is added; manganese dioxide catalyses its breakdown into water and oxygen, making bubbles form much faster."
+  "point": "Hydrogen peroxide solution is added; manganese dioxide catalyses its breakdown into water and oxygen, making bubbles form much faster.",
+  "essence_si": "විද්‍යාගාරයේ දී ඔක්සිජන් නිපදවීමට මැංගනීස් ඩයොක්සයිඩ් මතට බිංදු වශයෙන් හෙළන ද්‍රවය කුමක්දැයි අසයි.",
+  "point_si": "හයිඩ්‍රජන් පෙරොක්සයිඩ් ද්‍රාවණය එක් කෙරේ. මැංගනීස් ඩයොක්සයිඩ් එය ජලය හා ඔක්සිජන් බවට වියෝජනය වීම උත්ප්‍රේරණය කරන බැවින් බුබුලු ඉතා වේගයෙන් ඇති වේ."
  },
  {
   "lab": "ol14",
@@ -605,7 +755,9 @@
   "paper": "II",
   "q": "3 (A)(ii)",
   "essence": "Asks what remains, besides water, after hydrogen peroxide is dripped onto manganese dioxide to make oxygen.",
-  "point": "Manganese dioxide is a catalyst: it is left unchanged, with the same mass, at the end of the reaction."
+  "point": "Manganese dioxide is a catalyst: it is left unchanged, with the same mass, at the end of the reaction.",
+  "essence_si": "හයිඩ්‍රජන් පෙරොක්සයිඩ් මැංගනීස් ඩයොක්සයිඩ් මතට හෙළා ඔක්සිජන් සෑදූ පසු, ජලයට අමතරව ප්‍රතික්‍රියා මිශ්‍රණයේ ඉතිරි වන ද්‍රව්‍යය කුමක්දැයි අසයි.",
+  "point_si": "මැංගනීස් ඩයොක්සයිඩ් උත්ප්‍රේරකයකි; ප්‍රතික්‍රියාව අවසානයේ එය වෙනස් නොවී, එම ස්කන්ධයෙන් ම ඉතිරි වේ."
  },
  {
   "lab": "ol14",
@@ -613,7 +765,9 @@
   "paper": "II",
   "q": "7 (iv)(a)",
   "essence": "Asks which of three magnesium and hydrochloric acid set-ups, differing in piece size and acid concentration, reacts fastest.",
-  "point": "Rate increases with greater surface area (smaller pieces) and higher acid concentration, so the set-up with small pieces in 0.2 mol dm⁻³ acid is fastest."
+  "point": "Rate increases with greater surface area (smaller pieces) and higher acid concentration, so the set-up with small pieces in 0.2 mol dm⁻³ acid is fastest.",
+  "essence_si": "කැබලිවල ප්‍රමාණය හා අම්ලයේ සාන්ද්‍රණය වෙනස් වන මැග්නීසියම් හා හයිඩ්‍රොක්ලෝරික් අම්ල ඇටවුම් තුනෙන් වැඩි ම ශීඝ්‍රතාවෙන් ප්‍රතික්‍රියා කරන්නේ කුමක්දැයි අසයි.",
+  "point_si": "පෘෂ්ඨ වර්ගඵලය (කුඩා කැබලි) හා අම්ල සාන්ද්‍රණය වැඩි වන විට ශීඝ්‍රතාව වැඩි වේ; එබැවින් 0.2 mol dm⁻³ අම්ලයේ කුඩා කැබලි ඇති ඇටවුම වේගවත් ම වේ."
  },
  {
   "lab": "ol14",
@@ -621,7 +775,9 @@
   "paper": "II",
   "q": "7 (iv)(b)(I)",
   "essence": "Asks which rate factor is tested by comparing set-ups that differ only in the size of the magnesium pieces.",
-  "point": "Surface area: smaller pieces expose more surface, so gas forms faster."
+  "point": "Surface area: smaller pieces expose more surface, so gas forms faster.",
+  "essence_si": "මැග්නීසියම් කැබලිවල ප්‍රමාණය පමණක් වෙනස් වන ඇටවුම් දෙක සැසඳීමෙන් පරීක්ෂා කෙරෙන්නේ ප්‍රතික්‍රියා ශීඝ්‍රතාවට බලපාන කුමන සාධකයදැයි අසයි.",
+  "point_si": "පෘෂ්ඨ වර්ගඵලය: කුඩා කැබලිවල නිරාවරණය වන පෘෂ්ඨය වැඩි බැවින් වායුව වේගයෙන් සෑදේ."
  },
  {
   "lab": "ol14",
@@ -629,7 +785,9 @@
   "paper": "II",
   "q": "7 (iv)(b)(II)",
   "essence": "Asks which rate factor is tested by comparing set-ups that differ only in acid concentration.",
-  "point": "Concentration: the more concentrated acid gives gas bubbles faster."
+  "point": "Concentration: the more concentrated acid gives gas bubbles faster.",
+  "essence_si": "අම්ලයේ සාන්ද්‍රණය පමණක් වෙනස් වන ඇටවුම් දෙක සැසඳීමෙන් පරීක්ෂා කෙරෙන්නේ ප්‍රතික්‍රියා ශීඝ්‍රතාවට බලපාන කුමන සාධකයදැයි අසයි.",
+  "point_si": "සාන්ද්‍රණය: වඩා සාන්ද්‍ර අම්ලය වායු බුබුළු වඩා වේගයෙන් ලබා දෙයි."
  },
  {
   "lab": "ol14",
@@ -637,7 +795,9 @@
   "paper": "II",
   "q": "7 (iv)(d)",
   "essence": "Asks how to identify the fastest reaction if the gas produced cannot be collected.",
-  "point": "Watch the bubbling and time how long the magnesium takes to disappear; the fastest reaction fizzes most and the metal disappears soonest."
+  "point": "Watch the bubbling and time how long the magnesium takes to disappear; the fastest reaction fizzes most and the metal disappears soonest.",
+  "essence_si": "ප්‍රතික්‍රියාවේ දී පිට වන වායුව එක්රැස් කළ නොහැකි අවස්ථාවක, වේගවත් ම ප්‍රතික්‍රියාව සිදු වන ඇටවුම හඳුනා ගත හැකි ආකාරය කුමක්දැයි අසයි.",
+  "point_si": "බුබුළු පිට වීම නිරීක්ෂණය කර මැග්නීසියම් අතුරුදහන් වීමට ගත වන කාලය මැනිය යුතු ය; වේගවත් ම ප්‍රතික්‍රියාවේ වැඩි ම බුබුළු පිට වන අතර ලෝහය ඉක්මනින් ම අතුරුදහන් වේ."
  },
  {
   "lab": "ol15",
@@ -645,7 +805,9 @@
   "paper": "I",
   "q": "38",
   "essence": "Asks which statement about a moving object is true, using a table of displacement against time.",
-  "point": "Read displacement-time data: average velocity is total displacement divided by total time, here 18 m in 6 s, 3 m/s."
+  "point": "Read displacement-time data: average velocity is total displacement divided by total time, here 18 m in 6 s, 3 m/s.",
+  "essence_si": "කාලය සමඟ විස්ථාපනය දැක්වෙන වගුවක් ඇසුරෙන්, සරල රේඛීයව චලනය වන වස්තුවක් පිළිබඳ සත්‍ය ප්‍රකාශය කුමක්දැයි අසයි.",
+  "point_si": "විස්ථාපන-කාල දත්ත අනුව මධ්‍යක ප්‍රවේගය = මුළු විස්ථාපනය ÷ මුළු කාලය. මෙහි 18 m ÷ 6 s = 3 m s⁻¹ වේ."
  },
  {
   "lab": "ol15",
@@ -653,7 +815,9 @@
   "paper": "I",
   "q": "38",
   "essence": "Asks which statement about a child's straight-line motion, given as a table of displacement against time, is false.",
-  "point": "On displacement–time data, equal displacement increases per second mean uniform velocity; unchanged displacement means the body is at rest."
+  "point": "On displacement–time data, equal displacement increases per second mean uniform velocity; unchanged displacement means the body is at rest.",
+  "essence_si": "ළමයකුගේ සරල රේඛීය චලිතයේ විස්ථාපනය හා කාලය දැක්වෙන වගුවක් ඇසුරෙන්, එම චලිතය පිළිබඳ අසත්‍ය ප්‍රකාශය කුමක්දැයි අසයි.",
+  "point_si": "විස්ථාපන-කාල දත්තවල සෑම තත්පරයක දී ම විස්ථාපනය සමාන ප්‍රමාණයකින් වැඩි වේ නම් ප්‍රවේගය ඒකාකාර වේ; විස්ථාපනය වෙනස් නොවේ නම් වස්තුව නිශ්චලව පවතී."
  },
  {
   "lab": "ol16",
@@ -661,7 +825,9 @@
   "paper": "II",
   "q": "4 (A)(i)",
   "essence": "A trolley on a table is pulled by masses over two pulleys in three situations; asks to state its type of motion in each and the Newton's law describing it.",
-  "point": "A net forward pull gives uniform acceleration and a net backward pull uniform deceleration (second law); with no net force the trolley moves at uniform velocity (first law)."
+  "point": "A net forward pull gives uniform acceleration and a net backward pull uniform deceleration (second law); with no net force the trolley moves at uniform velocity (first law).",
+  "essence_si": "මේසයක් මත ඇති ට්‍රොලියක් කප්පි දෙකක් හරහා එල්ලෙන ස්කන්ධ මගින් ඇදෙන අවස්ථා තුනක් දී, එක් එක් අවස්ථාවේ චලිත ස්වභාවය හා එය විස්තර කරන නිව්ටන් නියමය අසයි.",
+  "point_si": "ඉදිරියට සම්ප්‍රයුක්ත බලයක් ඇති විට ඒකාකාර ත්වරණය ද පසුපසට සම්ප්‍රයුක්ත බලයක් ඇති විට ඒකාකාර මන්දනය ද ඇති වේ (දෙවන නියමය). සම්ප්‍රයුක්ත බලයක් නැති විට ඒකාකාර ප්‍රවේගයෙන් ගමන් කරයි (පළමු නියමය)."
  },
  {
   "lab": "ol16",
@@ -669,7 +835,9 @@
   "paper": "II",
   "q": "7 (A)(v)",
   "essence": "Asks for the acceleration of a 200 kg block when an unbalanced force of 100 N acts on it.",
-  "point": "Acceleration is proportional to force and inversely to mass: a = F/m = 100 / 200 = 0.5 m/s2."
+  "point": "Acceleration is proportional to force and inversely to mass: a = F/m = 100 / 200 = 0.5 m/s2.",
+  "essence_si": "200 kg ස්කන්ධයක් ඇති ලී කුට්ටියක් මත 100 N අසංතුලිත බලයක් ක්‍රියා කරන විට එහි ත්වරණය ගණනය කරන ලෙස අසයි.",
+  "point_si": "ත්වරණය බලයට අනුලෝමව හා ස්කන්ධයට ප්‍රතිලෝමව සමානුපාතික වේ: a = F/m = 100 ÷ 200 = 0.5 m s⁻²."
  },
  {
   "lab": "ol17",
@@ -677,7 +845,9 @@
   "paper": "II",
   "q": "7 (B)(ii)(a)",
   "essence": "Asks whether limiting friction between a block and the table is greater with one block or with a second identical block stacked on top.",
-  "point": "Limiting friction is greater with two blocks; doubling the weight doubled the force needed to slide the block (2.0 N to 4.0 N)."
+  "point": "Limiting friction is greater with two blocks; doubling the weight doubled the force needed to slide the block (2.0 N to 4.0 N).",
+  "essence_si": "මේස පෘෂ්ඨය හා ලී කුට්ටිය අතර සීමාකාරී ඝර්ෂණ බලය වැඩි වන්නේ එක් කුට්ටියක් පමණක් ඇති විට ද, ඒ මත තවත් සර්වසම කුට්ටියක් තැබූ විට දැයි අසයි.",
+  "point_si": "කුට්ටි දෙකක් ඇති විට සීමාකාරී ඝර්ෂණ බලය වැඩි ය; බර දෙගුණ වූ විට කුට්ටිය ලිස්සා යාමට අවශ්‍ය බලය ද දෙගුණ වේ."
  },
  {
   "lab": "ol17",
@@ -685,7 +855,9 @@
   "paper": "II",
   "q": "7 (B)(ii)(b)",
   "essence": "Asks for the reason limiting friction is larger when a second block is placed on top.",
-  "point": "The extra weight increases the normal reaction between the surfaces, and limiting friction increases with normal reaction (not with contact area)."
+  "point": "The extra weight increases the normal reaction between the surfaces, and limiting friction increases with normal reaction (not with contact area).",
+  "essence_si": "ලී කුට්ටිය මත තවත් කුට්ටියක් තැබූ විට සීමාකාරී ඝර්ෂණ බලය වැඩි වීමට හේතුව පැහැදිලි කරන ලෙස අසයි.",
+  "point_si": "අමතර බර නිසා පෘෂ්ඨ අතර අභිලම්බ ප්‍රතික්‍රියාව වැඩි වේ; සීමාකාරී ඝර්ෂණ බලය වැඩි වන්නේ අභිලම්බ ප්‍රතික්‍රියාව සමඟ මිස ස්පර්ශ වර්ගඵලය සමඟ නොවේ."
  },
  {
   "lab": "ol17",
@@ -693,7 +865,9 @@
   "paper": "I",
   "q": "32",
   "essence": "Asks how the friction force on a block changes as a horizontal pull is increased from zero.",
-  "point": "Friction matches the pull and rises steadily to the limiting value when the block starts to slide; while sliding it falls slightly to a constant value."
+  "point": "Friction matches the pull and rises steadily to the limiting value when the block starts to slide; while sliding it falls slightly to a constant value.",
+  "essence_si": "වස්තුවක් මත යොදන තිරස් බලය ශුන්‍යයේ සිට ක්‍රමයෙන් වැඩි කරන විට එය මත ක්‍රියා කරන ඝර්ෂණ බලය වෙනස් වන ආකාරය අසයි.",
+  "point_si": "ඝර්ෂණ බලය යොදන බලයට සමානව ක්‍රමයෙන් වැඩි වී වස්තුව ලිස්සන්නට පටන් ගන්නා විට සීමාකාරී අගයට පැමිණේ; ලිස්සන අතරතුර එය සුළු වශයෙන් අඩු වී නියත අගයක් ගනී."
  },
  {
   "lab": "ol17",
@@ -701,7 +875,9 @@
   "paper": "II",
   "q": "4 (B)(ii)",
   "essence": "A block is pulled with a Newton balance by a force increasing from zero but stays still; asks the name of the friction acting before it moves.",
-  "point": "The friction acting while the block stays at rest under the increasing pull is static friction; it rises as the pull rises."
+  "point": "The friction acting while the block stays at rest under the increasing pull is static friction; it rises as the pull rises.",
+  "essence_si": "නිව්ටන් තරාදියකින් ශුන්‍යයේ සිට ක්‍රමයෙන් වැඩි කරන බලයකින් ඇදියත් නිශ්චලව පවතින ලී කුට්ටියක් මත, චලිතයට පෙර ක්‍රියා කරන ඝර්ෂණ බලයේ නම අසයි.",
+  "point_si": "වැඩි වන ඇදීම යටතේ කුට්ටිය නිශ්චලව පවතින විට ක්‍රියා කරන්නේ ස්ථිතික ඝර්ෂණ බලයයි; ඇදීම වැඩි වන විට එය ද වැඩි වේ."
  },
  {
   "lab": "ol17",
@@ -709,7 +885,9 @@
   "paper": "II",
   "q": "4 (B)(iii)(a)",
   "essence": "Asks the name of the maximum friction force acting on the block at the moment it starts to move.",
-  "point": "The balance reading at which the block just starts to slide is the limiting frictional force."
+  "point": "The balance reading at which the block just starts to slide is the limiting frictional force.",
+  "essence_si": "ලී කුට්ටිය චලනය වීමට පටන් ගන්නා මොහොතේ එය මත ක්‍රියා කරන උපරිම ඝර්ෂණ බලයේ නම අසයි.",
+  "point_si": "කුට්ටිය ලිස්සා යාමට පටන් ගන්නා මොහොතේ තරාදියේ පාඨාංකය සීමාකාරී ඝර්ෂණ බලය වේ."
  },
  {
   "lab": "ol17",
@@ -717,7 +895,9 @@
   "paper": "II",
   "q": "4 (B)(iii)(b)",
   "essence": "Asks for two factors on which the size of the limiting friction depends.",
-  "point": "Limiting friction depends on the normal reaction (weight pressing the surfaces) and the nature of the surfaces; it does not depend on contact area."
+  "point": "Limiting friction depends on the normal reaction (weight pressing the surfaces) and the nature of the surfaces; it does not depend on contact area.",
+  "essence_si": "සීමාකාරී ඝර්ෂණ බලයේ විශාලත්වය රඳා පවතින සාධක දෙකක් අසයි.",
+  "point_si": "සීමාකාරී ඝර්ෂණය අභිලම්බ ප්‍රතික්‍රියාව (පෘෂ්ඨ එකට තද කරන බර) හා ස්පර්ශ වන පෘෂ්ඨවල ස්වභාවය මත රඳා පවතී; ස්පර්ශ වර්ගඵලය මත රඳා නොපවතී."
  },
  {
   "lab": "ol17",
@@ -725,7 +905,9 @@
   "paper": "II",
   "q": "4 (B)(iii)(c)",
   "essence": "Asks for a practical way to change one of the factors that affect limiting friction.",
-  "point": "Place extra weights on the block to increase the normal reaction, or slide it over a different surface such as sandpaper."
+  "point": "Place extra weights on the block to increase the normal reaction, or slide it over a different surface such as sandpaper.",
+  "essence_si": "සීමාකාරී ඝර්ෂණයට බලපාන සාධකවලින් එකක් වෙනස් කිරීමට ප්‍රායෝගිකව යොදා ගත හැකි ක්‍රමයක් අසයි.",
+  "point_si": "අභිලම්බ ප්‍රතික්‍රියාව වැඩි කිරීමට කුට්ටිය මත අමතර බර තබන්න; නැතහොත් වැලි කඩදාසි වැනි වෙනත් පෘෂ්ඨයක් මතින් එය අදින්න."
  },
  {
   "lab": "ol17",
@@ -733,7 +915,9 @@
   "paper": "II",
   "q": "7 (A)(iii)(a)",
   "essence": "Asks the name of the friction force on the block when the applied pulling force is 3 N, before it slides.",
-  "point": "Before the block moves, friction grows to match the pull; this is static friction, below the limiting value."
+  "point": "Before the block moves, friction grows to match the pull; this is static friction, below the limiting value.",
+  "essence_si": "ලී කුට්ටිය ලිස්සා යාමට පෙර, යොදන ඇදීමේ බලය 3 N වන විට එය මත ක්‍රියා කරන ඝර්ෂණ බලය කුමන නමකින් හැඳින්වේදැයි අසයි.",
+  "point_si": "කුට්ටිය චලනය වීමට පෙර ඝර්ෂණ බලය යොදන බලයට සමාන වන සේ වැඩි වේ. මෙය සීමාකාරී අගයට වඩා අඩු ස්ථිතික ඝර්ෂණ බලයයි."
  },
  {
   "lab": "ol17",
@@ -741,7 +925,9 @@
   "paper": "II",
   "q": "7 (A)(iii)(b)",
   "essence": "Asks for the limiting frictional force on the block, read from a graph of friction against applied force.",
-  "point": "Limiting friction is the largest friction, where the block starts to slide and the graph levels off: 4 N here."
+  "point": "Limiting friction is the largest friction, where the block starts to slide and the graph levels off: 4 N here.",
+  "essence_si": "යොදන බලයට එදිරිව ඝර්ෂණ බලය දැක්වෙන ප්‍රස්තාරය ඇසුරෙන්, ලී කුට්ටිය මත ක්‍රියා කරන සීමාකාරී ඝර්ෂණ බලය කොපමණදැයි අසයි.",
+  "point_si": "සීමාකාරී ඝර්ෂණ බලය යනු කුට්ටිය ලිස්සන්නට පටන් ගන්නා විට ඇති උපරිම ඝර්ෂණ බලයයි; ප්‍රස්තාරය තිරස් වන එම අගය මෙහි 4 N වේ."
  },
  {
   "lab": "ol17",
@@ -749,7 +935,9 @@
   "paper": "II",
   "q": "7 (A)(iv)",
   "essence": "Asks for two different ways to reduce friction when dragging a large block over a rough surface.",
-  "point": "Friction depends on the surfaces: a rougher surface gives more, so smooth the surfaces, lubricate them, or use rollers."
+  "point": "Friction depends on the surfaces: a rougher surface gives more, so smooth the surfaces, lubricate them, or use rollers.",
+  "essence_si": "විශාල ලී කුට්ටියක් රළු පෘෂ්ඨයක් දිගේ ඇදගෙන යාමේ දී ඝර්ෂණය අඩු කර ගැනීමට යොදා ගත හැකි, එකිනෙකට වෙනස් ක්‍රම දෙකක් අසයි.",
+  "point_si": "ඝර්ෂණය පෘෂ්ඨ මත රඳා පවතී; රළු පෘෂ්ඨයක ඝර්ෂණය වැඩි ය. එබැවින් පෘෂ්ඨ සුමට කිරීම, ලිහිසි ද්‍රව්‍ය යෙදීම හෝ රෝලර් භාවිතය මගින් ඝර්ෂණය අඩු කළ හැකි ය."
  },
  {
   "lab": "ol17",
@@ -757,7 +945,9 @@
   "paper": "I",
   "q": "31",
   "essence": "Asks what the limiting frictional force between two rough surfaces in contact depends on.",
-  "point": "Limiting friction depends on the normal reaction (weight) and the nature of the surfaces, not on the area of contact."
+  "point": "Limiting friction depends on the normal reaction (weight) and the nature of the surfaces, not on the area of contact.",
+  "essence_si": "ස්පර්ශව පවතින රළු පෘෂ්ඨ සහිත වස්තු දෙකක් අතර සීමාකාරී ඝර්ෂණ බලය රඳා පවතින්නේ කුමක් මතදැයි අසයි.",
+  "point_si": "සීමාකාරී ඝර්ෂණ බලය අභිලම්බ ප්‍රතික්‍රියාව (බර) හා ස්පර්ශ පෘෂ්ඨවල ස්වභාවය මත රඳා පවතී; ස්පර්ශ පෘෂ්ඨවල වර්ගඵලය මත රඳා නොපවතී."
  },
  {
   "lab": "ol18",
@@ -765,7 +955,9 @@
   "paper": "II",
   "q": "4 (A)(iii)",
   "essence": "Asks for the unbalanced force on a trolley pulled by a 12 N force against 4 N of friction.",
-  "point": "Forces along the same line in opposite directions give a resultant equal to their difference: 12 - 4 = 8 N."
+  "point": "Forces along the same line in opposite directions give a resultant equal to their difference: 12 - 4 = 8 N.",
+  "essence_si": "12 N බලයකින් අදින ට්‍රොලියක් මත 4 N ඝර්ෂණ බලයක් ක්‍රියා කරන විට ට්‍රොලිය මත ක්‍රියා කරන අසංතුලිත බලය කොපමණදැයි අසයි.",
+  "point_si": "එකම රේඛාවේ ප්‍රතිවිරුද්ධ දිශාවලට ක්‍රියා කරන බල දෙකක සම්ප්‍රයුක්තය ඒවායේ වෙනසට සමාන වේ: 12 − 4 = 8 N."
  },
  {
   "lab": "ol18",
@@ -773,7 +965,9 @@
   "paper": "I",
   "q": "37",
   "essence": "Forces of 4 N and 3 N act on an object; asks which statements about the possible maximum, minimum and constant value of the resultant are correct.",
-  "point": "Forces in the same direction add (7 N maximum); in opposite directions they subtract (1 N minimum); the resultant is not always 5 N."
+  "point": "Forces in the same direction add (7 N maximum); in opposite directions they subtract (1 N minimum); the resultant is not always 5 N.",
+  "essence_si": "වස්තුවක් මත 4 N හා 3 N බල දෙකක් යෙදේ. සම්ප්‍රයුක්ත බලයේ උපරිම, අවම හා නියත අගය පිළිබඳ ප්‍රකාශ අතුරින් නිවැරදි ඒවා කුමක්දැයි අසයි.",
+  "point_si": "එකම දිශාවට ඇති බල එකතු වේ (උපරිමය 7 N); ප්‍රතිවිරුද්ධ දිශාවලට ඇති බල අඩු වේ (අවමය 1 N). සම්ප්‍රයුක්තය සැම විට ම 5 N නොවේ."
  },
  {
   "lab": "ol18",
@@ -781,7 +975,9 @@
   "paper": "I",
   "q": "37",
   "essence": "Asks for the value of a force X acting opposite a 15 N force when the body moves with a 10 N resultant in X's direction.",
-  "point": "For opposite forces along one line, resultant = difference: X − 15 = 10, so X = 25 N."
+  "point": "For opposite forces along one line, resultant = difference: X − 15 = 10, so X = 25 N.",
+  "essence_si": "15 N බලයකට ප්‍රතිවිරුද්ධව X බලයක් ක්‍රියා කරන විට වස්තුව X හි දිශාවට 10 N සම්ප්‍රයුක්ත බලයකින් චලිත වේ නම්, X හි අගය කොපමණදැයි අසයි.",
+  "point_si": "එක රේඛාවක ප්‍රතිවිරුද්ධ බල දෙකක සම්ප්‍රයුක්තය ඒවායේ වෙනසට සමාන වේ: X − 15 = 10, එබැවින් X = 25 N."
  },
  {
   "lab": "ol18",
@@ -789,7 +985,9 @@
   "paper": "II",
   "q": "4 (B)(iv)",
   "essence": "Asks for the unbalanced force on a cupboard pushed with 150 N while friction of 135 N acts against it.",
-  "point": "Two forces along the same line in opposite directions give a resultant equal to their difference: 150 − 135 = 15 N."
+  "point": "Two forces along the same line in opposite directions give a resultant equal to their difference: 150 − 135 = 15 N.",
+  "essence_si": "අල්මාරියක් 150 N බලයකින් තල්ලු කරන විට ඊට විරුද්ධව 135 N ඝර්ෂණ බලයක් ක්‍රියා කරයි නම්, ඒ මත යෙදෙන අසංතුලිත බලය කොපමණදැයි අසයි.",
+  "point_si": "එක ම රේඛාවක ප්‍රතිවිරුද්ධ දිශාවලට ක්‍රියා කරන බල දෙකක සම්ප්‍රයුක්තය ඒවායේ වෙනසට සමාන වේ: 150 − 135 = 15 N."
  },
  {
   "lab": "ol19",
@@ -797,7 +995,9 @@
   "paper": "I",
   "q": "35",
   "essence": "Asks for the size and direction of the resultant turning effect of two forces acting on a pivoted rectangular plate.",
-  "point": "Moment = force × perpendicular distance from the pivot; a force whose line of action passes through the pivot has no turning effect, so only the other force contributes."
+  "point": "Moment = force × perpendicular distance from the pivot; a force whose line of action passes through the pivot has no turning effect, so only the other force contributes.",
+  "essence_si": "O ලක්‍ෂ්‍යයෙන් විවර්තනය කළ සෘජුකෝණාස්‍රාකාර තහඩුවක් මත ක්‍රියා කරන බල දෙකක සම්ප්‍රයුක්ත බල ඝූර්ණයේ විශාලත්වය හා දිශාව සොයන ලෙස අසයි.",
+  "point_si": "බල ඝූර්ණය = බලය × විවර්තන ලක්‍ෂ්‍යයේ සිට ලම්බ දුර. ක්‍රියා රේඛාව විවර්තන ලක්‍ෂ්‍යය හරහා යන බලයකට භ්‍රමණ ආචරණයක් නැති බැවින් අනෙක් බලය පමණක් ඝූර්ණයට දායක වේ."
  },
  {
   "lab": "ol19",
@@ -805,7 +1005,9 @@
   "paper": "I",
   "q": "18",
   "essence": "Asks the advantage of using the handle fixed on a door when opening or closing it.",
-  "point": "Turning effect depends on force and distance from the pivot; a handle far from the hinge gives the needed moment with less force."
+  "point": "Turning effect depends on force and distance from the pivot; a handle far from the hinge gives the needed moment with less force.",
+  "essence_si": "දොර ඇරීමේදී හා වැසීමේදී එයට සවි කළ හැඬලයෙන් අල්ලා බලය යෙදීමේ වාසිය කුමක්දැයි අසයි.",
+  "point_si": "භ්‍රමණ ආචරණය බලය හා භ්‍රමණ ලක්ෂ්‍යයේ සිට දුර මත රඳා පවතී; අසව්වෙන් ඈතින් ඇති හැඬලය නිසා අවශ්‍ය ඝූර්ණය අඩු බලයකින් ලැබේ."
  },
  {
   "lab": "ol19",
@@ -813,7 +1015,9 @@
   "paper": "I",
   "q": "29",
   "essence": "Asks at which point on a cylindrical concrete ring a force should be applied so it can be rolled up a step with the least force.",
-  "point": "Turning effect = force x perpendicular distance from the pivot; applying the force farthest from the pivot (step edge) needs the least force."
+  "point": "Turning effect = force x perpendicular distance from the pivot; applying the force farthest from the pivot (step edge) needs the least force.",
+  "essence_si": "පඩිපෙළක තබා ඇති සිලින්ඩරාකාර කොන්ක්‍රීට් වළල්ලක් අඩුම බලයක් යොදා ඉහළ පඩියට පෙරළීමට බලය යෙදිය යුතු ස්ථානය කුමක්දැයි අසයි.",
+  "point_si": "ඝූර්ණය = බලය × භ්‍රමණ ලක්ෂ්‍යයේ සිට ලම්බ දුර. භ්‍රමණ ලක්ෂ්‍යයේ (පඩියේ දාරයේ) සිට වැඩිම දුරින් බලය යෙදූ විට අවශ්‍ය වන්නේ අඩුම බලයයි."
  },
  {
   "lab": "ol19",
@@ -821,7 +1025,9 @@
   "paper": "II",
   "q": "4 (B)(iii)(a)",
   "essence": "Asks for the moment of a 50 kg mass about the pivot of a platform scale, using its distance from the pivot.",
-  "point": "Moment = force x perpendicular distance from the pivot: 500 N x 0.05 m = 25 N m."
+  "point": "Moment = force x perpendicular distance from the pivot: 500 N x 0.05 m = 25 N m.",
+  "essence_si": "බිම් තරාදියක O ලක්ෂ්‍යය වටා 50 kg ස්කන්ධය ඇති කරන ඝූර්ණය, එයට O සිට ඇති දුර ඇසුරෙන් සොයන්නට අසයි.",
+  "point_si": "ඝූර්ණය = බලය × භ්‍රමණ ලක්ෂ්‍යයේ සිට ලම්බ දුර: 500 N × 0.05 m = 25 N m."
  },
  {
   "lab": "ol19",
@@ -829,7 +1035,9 @@
   "paper": "II",
   "q": "4 (B)(iii)(b)",
   "essence": "Asks for an expression, in terms of the hanging mass m, for the moment of the weight about the pivot of a platform scale, using its distance from the pivot.",
-  "point": "Moment = force x perpendicular distance from the pivot: weight 10m newtons x 1.00 m = 10m N m."
+  "point": "Moment = force x perpendicular distance from the pivot: weight 10m newtons x 1.00 m = 10m N m.",
+  "essence_si": "බිම් තරාදියේ එල්ලා ඇති, ස්කන්ධය m වන පඩිය O ලක්ෂ්‍යය වටා ඇති කරන ඝූර්ණය සඳහා m ඇසුරෙන් ප්‍රකාශනයක් ලියන්නට අසයි.",
+  "point_si": "ඝූර්ණය = බලය × භ්‍රමණ ලක්ෂ්‍යයේ සිට ලම්බ දුර: බර 10m N × 1.00 m = 10m N m."
  },
  {
   "lab": "ol19",
@@ -837,7 +1045,9 @@
   "paper": "II",
   "q": "4 (B)(iii)(c)",
   "essence": "Asks for the mass m of the hanging weight that balances the scale, using equal clockwise and anticlockwise moments.",
-  "point": "At balance, anticlockwise moment = clockwise moment: 500 N x 0.05 m = (m x 10) x 1.00 m, so m = 2.5 kg."
+  "point": "At balance, anticlockwise moment = clockwise moment: 500 N x 0.05 m = (m x 10) x 1.00 m, so m = 2.5 kg.",
+  "essence_si": "වාමාවර්ත හා දක්ෂිණාවර්ත ඝූර්ණ සමාන වන බව යොදා, තරාදිය සංතුලනය කරන පඩියේ m ස්කන්ධය සොයන්නට අසයි.",
+  "point_si": "සංතුලිතව ඇති විට වාමාවර්ත ඝූර්ණය = දක්ෂිණාවර්ත ඝූර්ණය: 500 N × 0.05 m = (m × 10) × 1.00 m, එබැවින් m = 2.5 kg."
  },
  {
   "lab": "ol19",
@@ -845,7 +1055,9 @@
   "paper": "II",
   "q": "4 (B)(v)",
   "essence": "For the statue resting on two balances 2 m apart, asks for the moment about one end produced by the 150 N reaction at the other end.",
-  "point": "Moment = force × perpendicular distance from the pivot: 150 N × 2 m = 300 N m, the same calculation used to balance weights on the metre rule."
+  "point": "Moment = force × perpendicular distance from the pivot: 150 N × 2 m = 300 N m, the same calculation used to balance weights on the metre rule.",
+  "essence_si": "එකිනෙකට 2 m දුරින් ඇති තුලා දෙකක් මත තබා ඇති ප්‍රතිමාවේ එක් කෙළවරක් වටා, අනෙක් කෙළවරේ ඇති 150 N ප්‍රතික්‍රියාවෙන් ඇති වන ඝූර්ණය කොපමණදැයි අසයි.",
+  "point_si": "ඝූර්ණය = බලය × භ්‍රමණ ලක්ෂ්‍යයේ සිට ලම්බ දුර: 150 N × 2 m = 300 N m. මීටර කෝදුව මත බර තුලනය කිරීමේ දී ද යොදන්නේ මෙම ගණනය ම ය."
  },
  {
   "lab": "ol19",
@@ -853,7 +1065,9 @@
   "paper": "II",
   "q": "4 (B)(vi)",
   "essence": "A statue rests on two balances reading 250 N and 150 N, 2 m apart; asks for the distance from one end to its centre of gravity using moments.",
-  "point": "At balance, clockwise moment equals anticlockwise moment: 400 N × d = 150 N × 2 m, so d = 0.75 m (moment = force × distance from pivot)."
+  "point": "At balance, clockwise moment equals anticlockwise moment: 400 N × d = 150 N × 2 m, so d = 0.75 m (moment = force × distance from pivot).",
+  "essence_si": "පිළිවෙළින් 250 N හා 150 N පාඨාංක දෙන, 2 m දුරින් ඇති තුලා දෙකක් මත ප්‍රතිමාවක් තබා ඇත. ඝූර්ණ ඇසුරෙන් එක් කෙළවරක සිට එහි ගුරුත්ව කේන්ද්‍රයට ඇති දුර සොයන ලෙස අසයි.",
+  "point_si": "සමතුලිතතාවේ දී දක්ෂිණාවර්ත ඝූර්ණය වාමාවර්ත ඝූර්ණයට සමාන වේ: 400 N × d = 150 N × 2 m, එබැවින් d = 0.75 m (ඝූර්ණය = බලය × දුර)."
  },
  {
   "lab": "ol19",
@@ -861,7 +1075,9 @@
   "paper": "II",
   "q": "7 (B)(i)(a)",
   "essence": "Asks for the moment of a 10 N force applied at the end of a 30 cm spanner, in SI units.",
-  "point": "Moment = force x perpendicular distance from the pivot = 10 N x 0.30 m = 3 N m."
+  "point": "Moment = force x perpendicular distance from the pivot = 10 N x 0.30 m = 3 N m.",
+  "essence_si": "30 cm දිග ස්පැනරයක කෙළවරට යොදන 10 N බලයක ඝූර්ණය SI ඒකකවලින් ගණනය කරන ලෙස අසයි.",
+  "point_si": "බල ඝූර්ණය = බලය × භ්‍රමණ අක්ෂයේ සිට බලයේ ක්‍රියා රේඛාවට ලම්බ දුර = 10 N × 0.30 m = 3 N m."
  },
  {
   "lab": "ol19",
@@ -869,7 +1085,9 @@
   "paper": "II",
   "q": "7 (B)(ii)",
   "essence": "Asks how to increase the turning effect on the spanner using the same 10 N force.",
-  "point": "The turning effect depends on force and distance from the pivot, so apply the force further from the bolt (a longer handle)."
+  "point": "The turning effect depends on force and distance from the pivot, so apply the force further from the bolt (a longer handle).",
+  "essence_si": "එම ස්පැනරය හා එම 10 N බලය ම යොදා බල ඝූර්ණය වැඩි කර ගත හැකි ක්‍රමයක් යෝජනා කරන ලෙස අසයි.",
+  "point_si": "බල ඝූර්ණය බලය හා භ්‍රමණ අක්ෂයේ සිට ලම්බ දුර මත රඳා පවතී. එබැවින් මිට දිගු කරන උපක්‍රමයක් යොදා, බලය බෝල්ට් ඇණයෙන් වඩා ඈතින් යෙදිය යුතු ය."
  },
  {
   "lab": "ol19",
@@ -877,7 +1095,9 @@
   "paper": "II",
   "q": "8 (B)(ii)(b)",
   "essence": "Asks for the moments on a see-saw where two 25 kg children sit 1.5 m either side of the pivot.",
-  "point": "Moment = force × distance from pivot: 250 N × 1.5 m = 375 N m on each side; equal opposite moments balance the see-saw."
+  "point": "Moment = force × distance from pivot: 250 N × 1.5 m = 375 N m on each side; equal opposite moments balance the see-saw.",
+  "essence_si": "භ්‍රමණ ලක්ෂ්‍යයේ සිට දෙපසින් 1.5 m බැගින් ඈතින් වාඩි වී සිටින 25 kg ළමයින් දෙදෙනකු සහිත සීසෝවක ක්‍රියා කරන ඝූර්ණ සොයන ලෙස අසයි.",
+  "point_si": "ඝූර්ණය = බලය × භ්‍රමණ ලක්ෂ්‍යයේ සිට දුර: එක් එක් පැත්තේ 250 N × 1.5 m = 375 N m; සමාන හා ප්‍රතිවිරුද්ධ ඝූර්ණ නිසා සීසෝව සමතුලිත වේ."
  },
  {
   "lab": "ol19",
@@ -885,7 +1105,9 @@
   "paper": "II",
   "q": "4 (A)(i)",
   "essence": "True/false: a door opens most easily when a perpendicular force is applied very close to the hinge.",
-  "point": "False: turning effect = force × distance from the pivot, so a force far from the hinge has the greatest turning effect."
+  "point": "False: turning effect = force × distance from the pivot, so a force far from the hinge has the greatest turning effect.",
+  "essence_si": "දොරේ අසව්වට ඉතා ළඟින්, දොරට ලම්බව බලය යෙදූ විට දොර වඩාත් පහසුවෙන් විවෘත වේ යන ප්‍රකාශය නිවැරදි ද වැරදි ද යන්න අසයි.",
+  "point_si": "වැරදි ය: භ්‍රමණ ආචරණය (ඝූර්ණය) = බලය × භ්‍රමණ ලක්ෂ්‍යයේ සිට දුර. එබැවින් අසව්වෙන් ඈතින් යොදන බලයක භ්‍රමණ ආචරණය උපරිම වේ."
  },
  {
   "lab": "ol20",
@@ -893,7 +1115,9 @@
   "paper": "I",
   "q": "26",
   "essence": "Asks what condition must be met for a solid object to float in a liquid.",
-  "point": "Upthrust equals the weight of liquid displaced; for a floating object this upthrust balances its whole weight."
+  "point": "Upthrust equals the weight of liquid displaced; for a floating object this upthrust balances its whole weight.",
+  "essence_si": "ඝන වස්තුවක් ද්‍රවයක ඉපිලීමට සපුරාලිය යුතු කොන්දේසිය කුමක්දැයි අසයි.",
+  "point_si": "උඩුකුරු තෙරපුම විස්ථාපිත ද්‍රවයේ බරට සමාන වේ. ඉපිලෙන වස්තුවක දී මෙම උඩුකුරු තෙරපුම වස්තුවේ මුළු බර ම තුලනය කරයි."
  },
  {
   "lab": "ol20",
@@ -901,7 +1125,9 @@
   "paper": "II",
   "q": "9 (B)(i)",
   "essence": "Asks the student to state Archimedes' principle.",
-  "point": "An object partly or fully immersed in a fluid feels an upthrust equal to the weight of fluid it displaces."
+  "point": "An object partly or fully immersed in a fluid feels an upthrust equal to the weight of fluid it displaces.",
+  "essence_si": "ආකිමිඩීස් මූලධර්මය ප්‍රකාශ කරන්නට අසයි.",
+  "point_si": "තරලයක කොටසක් හෝ සම්පූර්ණයෙන් ගිලී ඇති වස්තුවක් මත, එයින් විස්ථාපනය වූ තරලයේ බරට සමාන උඩුකුරු තෙරපුමක් ක්‍රියා කරයි."
  },
  {
   "lab": "ol20",
@@ -909,7 +1135,9 @@
   "paper": "II",
   "q": "9 (B)(ii)(a)",
   "essence": "Asks which force makes a rubber ball released from the bottom of still water rise to the surface.",
-  "point": "Upthrust from the water acts upward on the ball and is greater than its weight."
+  "point": "Upthrust from the water acts upward on the ball and is greater than its weight.",
+  "essence_si": "නිසල ජලාශයක පතුලේ සිට නිදහස් කළ රබර් බෝලයක් ජලය මතුපිටට එන්නේ එය මත කුමන බලයක් ක්‍රියා කිරීම නිසාදැයි අසයි.",
+  "point_si": "ජලයේ උඩුකුරු තෙරපුම බෝලය මත ඉහළට ක්‍රියා කරන අතර එය බෝලයේ බරට වඩා වැඩි ය."
  },
  {
   "lab": "ol20",
@@ -917,7 +1145,9 @@
   "paper": "II",
   "q": "9 (B)(ii)(b)",
   "essence": "Asks for two factors on which the size of the upthrust depends.",
-  "point": "Upthrust depends on the volume of the object immersed (more when fully submerged) and on the density of the liquid."
+  "point": "Upthrust depends on the volume of the object immersed (more when fully submerged) and on the density of the liquid.",
+  "essence_si": "උඩුකුරු තෙරපුමේ විශාලත්වය රඳා පවතින සාධක දෙකක් සඳහන් කරන්නට අසයි.",
+  "point_si": "උඩුකුරු තෙරපුම වස්තුවේ ගිලී ඇති පරිමාව (සම්පූර්ණයෙන් ගිලුණු විට වැඩි ය) හා ද්‍රවයේ ඝනත්වය මත රඳා පවතී."
  },
  {
   "lab": "ol20",
@@ -925,7 +1155,9 @@
   "paper": "II",
   "q": "8 (B)(iii)(b)",
   "essence": "In a tank's float valve, asks what extra force acts on the float once rising water starts to submerge it.",
-  "point": "A body immersed in water experiences an upward upthrust equal to the weight of water displaced."
+  "point": "A body immersed in water experiences an upward upthrust equal to the weight of water displaced.",
+  "essence_si": "ජල ටැංකියක ලීවර සැකසුමේ බෝයාව ඉහළ යන ජලයෙන් වැසීමට පටන් ගත් පසු එය මත ක්‍රියා කරන අමතර බලය කුමක්දැයි අසයි.",
+  "point_si": "ජලයේ ගිලී ඇති වස්තුවක් මත, විස්ථාපනය වූ ජලයේ බරට සමාන උඩුකුරු තෙරපුමක් ක්‍රියා කරයි."
  },
  {
   "lab": "ol21",
@@ -933,7 +1165,9 @@
   "paper": "I",
   "q": "24",
   "essence": "Asks why a small diver-like object in a sealed water bottle sinks when the bottle is squeezed.",
-  "point": "An object sinks when its weight is greater than the upthrust; squeezing compresses the trapped air, less water is displaced, so upthrust falls below the weight."
+  "point": "An object sinks when its weight is greater than the upthrust; squeezing compresses the trapped air, less water is displaced, so upthrust falls below the weight.",
+  "essence_si": "ජලය පිරවූ, මූඩිය තදින් වසා ඇති ප්ලාස්ටික් බෝතලයක් තුළ ගිලී ඉපිලෙන කුඩා සැකැස්මක් (Cartesian diver) බෝතලය තෙරපූ විට පහළට ගිලෙන්නේ ඇයිදැයි අසයි.",
+  "point_si": "වස්තුවක බර උඩුකුරු තෙරපුමට වඩා වැඩි වූ විට එය ගිලේ. බෝතලය තෙරපූ විට සිරවී ඇති වාතය සම්පීඩනය වී විස්ථාපනය වන ජල පරිමාව අඩු වේ; එවිට උඩුකුරු තෙරපුම බරට වඩා අඩු වේ."
  },
  {
   "lab": "ol21",
@@ -941,7 +1175,9 @@
   "paper": "I",
   "q": "26",
   "essence": "Asks what condition must be met for a solid object to float in a liquid.",
-  "point": "A floating object's weight equals the upthrust, so its weight (and mass) equals that of the liquid it displaces; the balance reads zero."
+  "point": "A floating object's weight equals the upthrust, so its weight (and mass) equals that of the liquid it displaces; the balance reads zero.",
+  "essence_si": "ඝන වස්තුවක් ද්‍රවයක ඉපිලීමට සපුරාලිය යුතු කොන්දේසිය කුමක්දැයි අසයි.",
+  "point_si": "ඉපිලෙන වස්තුවක බර උඩුකුරු තෙරපුමට සමාන වේ. එබැවින් එහි බර (හා ස්කන්ධය) විස්ථාපිත ද්‍රවයේ බරට (හා ස්කන්ධයට) සමාන ය; දුනු තරාදියේ පාඨාංකය ශුන්‍ය වේ."
  },
  {
   "lab": "ol21",
@@ -949,7 +1185,9 @@
   "paper": "II",
   "q": "9 (B)(iii)(a)",
   "essence": "Asks the student to explain, in terms of the forces on it, why a device with an air chamber and a partly filled water tank floats fully submerged in water.",
-  "point": "A floating object's weight equals the upthrust on it, so its apparent weight is zero, like an object that floats fully submerged."
+  "point": "A floating object's weight equals the upthrust on it, so its apparent weight is zero, like an object that floats fully submerged.",
+  "essence_si": "වායු කුටීරයක් හා අර්ධ වශයෙන් ජලය පිරවූ ටැංකියක් සහිත උපකරණයක් ජලය තුළ සම්පූර්ණයෙන් ගිලී ඉපිලී සිටින්නේ ඇයිදැයි, එය මත ක්‍රියා කරන බල ඇසුරෙන් පැහැදිලි කරන්නට අසයි.",
+  "point_si": "ඉපිලෙන වස්තුවක බර එය මත ක්‍රියා කරන උඩුකුරු තෙරපුමට සමාන බැවින් එහි දෘශ්‍ය බර ශුන්‍ය වේ; සම්පූර්ණයෙන් ගිලී ඉපිලෙන වස්තුවකට ද මෙය අදාළ වේ."
  },
  {
   "lab": "ol21",
@@ -957,7 +1195,9 @@
   "paper": "II",
   "q": "9 (B)(iii)(b)",
   "essence": "Asks what happens to the floating device if more water is let into its tank.",
-  "point": "Adding water increases its weight; once weight exceeds the maximum upthrust, the device sinks."
+  "point": "Adding water increases its weight; once weight exceeds the maximum upthrust, the device sinks.",
+  "essence_si": "ටැංකියට තවත් ජලය පුරවා ගත් විට ජලය තුළ උපකරණයේ පිහිටීම කෙසේ වෙනස් වේදැයි අසයි.",
+  "point_si": "ජලය එක් කිරීමෙන් උපකරණයේ බර වැඩි වේ; බර උපරිම උඩුකුරු තෙරපුම ඉක්මවූ විට උපකරණය ගිලී යයි."
  },
  {
   "lab": "ol21",
@@ -965,7 +1205,9 @@
   "paper": "II",
   "q": "9 (B)(iii)(c)",
   "essence": "Asks for the force-based reason for that change in position of the device.",
-  "point": "An object sinks when its weight is greater than the upthrust on it when fully submerged, as with object C."
+  "point": "An object sinks when its weight is greater than the upthrust on it when fully submerged, as with object C.",
+  "essence_si": "ටැංකියට ජලය එක් කළ විට උපකරණයේ පිහිටීම වෙනස් වීමට හේතුව, එය මත ක්‍රියා කරන බල අනුව පැහැදිලි කරන්නට අසයි.",
+  "point_si": "සම්පූර්ණයෙන් ගිලී ඇති විට එය මත ක්‍රියා කරන උඩුකුරු තෙරපුමට වඩා වස්තුවේ බර වැඩි නම් එය ගිලී යයි; C වස්තුව මෙනි."
  },
  {
   "lab": "ol21",
@@ -973,7 +1215,9 @@
   "paper": "I",
   "q": "27",
   "essence": "Asks what happens to an object when the largest upthrust water can exert on it is less than its weight.",
-  "point": "If the maximum upthrust is smaller than the weight, the object sinks completely, like object C in the sinking and floating practical."
+  "point": "If the maximum upthrust is smaller than the weight, the object sinks completely, like object C in the sinking and floating practical.",
+  "essence_si": "ජලය මගින් වස්තුවක් මත යෙදිය හැකි උපරිම උඩුකුරු තෙරපුම එහි බරට වඩා අඩු වූ විට වස්තුවට කුමක් සිදු වේදැයි අසයි.",
+  "point_si": "උපරිම උඩුකුරු තෙරපුම බරට වඩා අඩු නම් වස්තුව සම්පූර්ණයෙන් ම ජලයේ ගිලේ. ගිලීම හා පාවීම පිළිබඳ ප්‍රායෝගික පරීක්ෂණයේ C වස්තුව මෙන් ය."
  },
  {
   "lab": "ol21",
@@ -981,7 +1225,9 @@
   "paper": "I",
   "q": "12",
   "essence": "Asks which statement is true for a wooden block floating partly submerged in a liquid.",
-  "point": "For a floating object the upthrust equals its whole weight (the balance reads zero)."
+  "point": "For a floating object the upthrust equals its whole weight (the balance reads zero).",
+  "essence_si": "කොටසක් ද්‍රවයක ගිලී පාවෙන ලී කුට්ටියක් සම්බන්ධයෙන් සත්‍ය ප්‍රකාශය කුමක්දැයි අසයි.",
+  "point_si": "පාවෙන වස්තුවක් මත ක්‍රියා කරන උඩුකුරු තෙරපුම එහි මුළු බරට සමාන වේ (දුනු තරාදියේ පාඨාංකය ශුන්‍ය වේ)."
  },
  {
   "lab": "ol21",
@@ -989,7 +1235,9 @@
   "paper": "I",
   "q": "27",
   "essence": "Asks for the upthrust on a swan of known mass floating at rest on a pond.",
-  "point": "For a floating object the upthrust equals its weight (the balance reads zero), so 1.3 kg gives 13 N."
+  "point": "For a floating object the upthrust equals its weight (the balance reads zero), so 1.3 kg gives 13 N.",
+  "essence_si": "ස්කන්ධය දී ඇති හංසයෙකු පොකුණක නිශ්චල ජලය මත පාවෙමින් සිටින විට ජලය මගින් ඌ මත ඇති කරන උඩුකුරු තෙරපුම කොපමණදැයි අසයි.",
+  "point_si": "පාවෙන වස්තුවක් මත උඩුකුරු තෙරපුම එහි බරට සමාන වේ (දුනු තරාදියේ පාඨාංකය ශුන්‍ය වේ). එබැවින් 1.3 kg ස්කන්ධයක් සඳහා උඩුකුරු තෙරපුම 13 N වේ."
  },
  {
   "lab": "ol21",
@@ -997,7 +1245,9 @@
   "paper": "II",
   "q": "1 (v)(a)",
   "essence": "Asks for the upthrust on a floating ship of mass 75 000 kg, using g = 10 m/s².",
-  "point": "A floating object's upthrust equals its weight (apparent weight is zero), so upthrust = 75 000 × 10 = 750 000 N."
+  "point": "A floating object's upthrust equals its weight (apparent weight is zero), so upthrust = 75 000 × 10 = 750 000 N.",
+  "essence_si": "ස්කන්ධය 75 000 kg වන නැවක් නිසල ජලය මත පාවෙන විට ඒ මත ක්‍රියා කරන උඩුකුරු තෙරපුම, g = 10 m/s² ලෙස ගෙන සොයන ලෙස අසයි.",
+  "point_si": "පාවෙන වස්තුවක් මත උඩුකුරු තෙරපුම එහි බරට සමාන වේ (දෘශ්‍ය බර ශුන්‍ය වේ). එබැවින් උඩුකුරු තෙරපුම = 75 000 × 10 = 750 000 N."
  },
  {
   "lab": "ol21",
@@ -1005,7 +1255,9 @@
   "paper": "II",
   "q": "1 (v)(b)",
   "essence": "Asks why a small piece of iron sinks in water while a ship made of iron floats.",
-  "point": "An object floats when the upthrust can equal its weight; the hollow ship displaces enough water for upthrust to match its weight, the small solid piece cannot."
+  "point": "An object floats when the upthrust can equal its weight; the hollow ship displaces enough water for upthrust to match its weight, the small solid piece cannot.",
+  "essence_si": "කුඩා යකඩ කැබැල්ලක් ජලයේ ගිලෙන නමුත් යකඩවලින් ම සෑදූ නැවක් මුහුදේ පාවෙන්නේ මන්දැයි අසයි.",
+  "point_si": "උඩුකුරු තෙරපුම බරට සමාන විය හැකි නම් වස්තුවක් පාවේ. කුහර සහිත නැව බරට සමාන උඩුකුරු තෙරපුමක් ලැබීමට තරම් ජලය විස්ථාපනය කරයි; කුඩා ඝන යකඩ කැබැල්ලට එය නොහැකි ය."
  },
  {
   "lab": "ol22",
@@ -1013,7 +1265,9 @@
   "paper": "I",
   "q": "12",
   "essence": "Asks which statement about the resistance of a metal conductor is wrong, including whether it depends on the potential difference across it.",
-  "point": "V/I stays constant (0.6/0.12 = 1.8/0.36 = 3.0/0.60 = 5 ohms) as voltage changes, so resistance does not depend on the applied potential difference."
+  "point": "V/I stays constant (0.6/0.12 = 1.8/0.36 = 3.0/0.60 = 5 ohms) as voltage changes, so resistance does not depend on the applied potential difference.",
+  "essence_si": "ලෝහ සන්නායකයක ප්‍රතිරෝධය පිළිබඳ වැරදි ප්‍රකාශය කුමක්දැයි අසයි; ප්‍රතිරෝධය එය හරහා ඇති විභව අන්තරය මත රඳා පවතී ද යන්න ද එයට ඇතුළත් ය.",
+  "point_si": "විභව අන්තරය වෙනස් කළ ද V/I නියතව පවතී (0.6/0.12 = 1.8/0.36 = 3.0/0.60 = 5 Ω). එබැවින් ප්‍රතිරෝධය යොදන විභව අන්තරය මත රඳා නොපවතී."
  },
  {
   "lab": "ol22",
@@ -1021,7 +1275,9 @@
   "paper": "II",
   "q": "4 (A)(i)",
   "essence": "Asks to name the pictured instruments (ammeter, voltmeter, switch) used to measure the current through and voltage across a bulb.",
-  "point": "The circuit uses an ammeter to measure current, a voltmeter to measure potential difference, and a switch (key) to open and close the circuit."
+  "point": "The circuit uses an ammeter to measure current, a voltmeter to measure potential difference, and a switch (key) to open and close the circuit.",
+  "essence_si": "බල්බයක් හරහා විභව අන්තරය හා ඒ තුළින් ගලන ධාරාව මැනීමට භාවිත කරන, රූපයේ දැක්වෙන උපකරණ (ඇමීටරය, වෝල්ට්මීටරය, ස්විච්චිය) නම් කරන ලෙස අසයි.",
+  "point_si": "පරිපථයේ ධාරාව මැනීමට ඇමීටරය ද, විභව අන්තරය මැනීමට වෝල්ට්මීටරය ද, පරිපථය විවෘත හා සංවෘත කිරීමට ස්විච්චිය ද යොදා ගනී."
  },
  {
   "lab": "ol22",
@@ -1029,7 +1285,9 @@
   "paper": "II",
   "q": "4 (A)(ii)",
   "essence": "Asks to complete a circuit diagram with standard symbols, placing the ammeter, voltmeter and switch correctly around a bulb.",
-  "point": "Ammeter and switch go in series in the main circuit; the voltmeter is connected across (in parallel with) the component."
+  "point": "Ammeter and switch go in series in the main circuit; the voltmeter is connected across (in parallel with) the component.",
+  "essence_si": "සම්මත පරිපථ සංකේත භාවිත කරමින් ඇමීටරය, වෝල්ට්මීටරය හා ස්විච්චිය බල්බය සහිත අසම්පූර්ණ පරිපථ සටහනේ නිවැරදි ස්ථානවලට සම්බන්ධ කර එය සම්පූර්ණ කරන ලෙස අසයි.",
+  "point_si": "ඇමීටරය හා ස්විච්චිය ප්‍රධාන පරිපථයට ශ්‍රේණිගතව සම්බන්ධ කෙරේ; වෝල්ට්මීටරය උපාංගය හරහා (සමාන්තරගතව) සම්බන්ධ කෙරේ."
  },
  {
   "lab": "ol22",
@@ -1037,7 +1295,9 @@
   "paper": "II",
   "q": "4 (A)(iii)",
   "essence": "Asks how the ammeter and the voltmeter are each connected in the circuit.",
-  "point": "The ammeter is connected in series; the voltmeter is connected in parallel across the component being tested."
+  "point": "The ammeter is connected in series; the voltmeter is connected in parallel across the component being tested.",
+  "essence_si": "පරිපථයේ ඇමීටරය හා වෝල්ට්මීටරය වෙන වෙනම සම්බන්ධ කරන ආකාරය කුමක්දැයි අසයි.",
+  "point_si": "ඇමීටරය ශ්‍රේණිගතව ද, වෝල්ට්මීටරය පරීක්‍ෂා කරන උපාංගය හරහා සමාන්තරගතව ද සම්බන්ධ කෙරේ."
  },
  {
   "lab": "ol22",
@@ -1045,7 +1305,9 @@
   "paper": "II",
   "q": "4 (A)(iv)",
   "essence": "Asks what extra component must be added to the circuit to vary the brightness of the bulb.",
-  "point": "A rheostat (variable resistor) in series changes the current, and so the brightness, as it does for the nichrome coil."
+  "point": "A rheostat (variable resistor) in series changes the current, and so the brightness, as it does for the nichrome coil.",
+  "essence_si": "බල්බය දැල්වෙන දීප්තිය වෙනස් කළ හැකි වන සේ පරිපථයට එක් කළ යුතු අමතර උපාංගය කුමක්දැයි අසයි.",
+  "point_si": "ශ්‍රේණිගතව සම්බන්ධ කරන ධාරා නියාමකයක් (rheostat) මගින් පරිපථයේ ධාරාව වෙනස් කළ හැකි අතර එමගින් බල්බයේ දීප්තිය ද වෙනස් වේ."
  },
  {
   "lab": "ol22",
@@ -1053,7 +1315,9 @@
   "paper": "II",
   "q": "4 (A)(i)",
   "essence": "In a circuit to study voltage and current through a nichrome coil, asks the name for the way the four dry cells are connected.",
-  "point": "The cells are joined end to end, positive to negative, which is a series connection giving a larger total voltage."
+  "point": "The cells are joined end to end, positive to negative, which is a series connection giving a larger total voltage.",
+  "essence_si": "නික්‍රෝම් කම්බි දඟරයක් හරහා විභව අන්තරය සහ ධාරාව අතර සම්බන්ධතාව පරීක්ෂා කරන පරිපථයේ වියළි කෝෂ හතර සම්බන්ධ කර ඇති ආකාරය හඳුන්වන නම කුමක්දැයි අසයි.",
+  "point_si": "එක් කෝෂයක ධන අග්‍රය ඊළඟ කෝෂයේ සෘණ අග්‍රයට සම්බන්ධ කරමින් කෝෂ පෙළට යා කර ඇත. මෙය ශ්‍රේණිගත සම්බන්ධයක් වන අතර එමගින් වැඩි මුළු වෝල්ටීයතාවක් ලැබේ."
  },
  {
   "lab": "ol22",
@@ -1061,7 +1325,9 @@
   "paper": "II",
   "q": "4 (A)(ii)",
   "essence": "Asks the student to draw the standard symbol of the instrument that must be connected in the gap of the incomplete voltage-current circuit.",
-  "point": "An ammeter (circle with A) is connected in series with the nichrome coil to measure the current; the voltmeter is already across the coil."
+  "point": "An ammeter (circle with A) is connected in series with the nichrome coil to measure the current; the voltmeter is already across the coil.",
+  "essence_si": "වෝල්ටීයතාව-ධාරාව පරිපථයේ හිස්ව ඇති අග්‍ර දෙක අතරට සම්බන්ධ කළ යුතු උපකරණයේ සම්මත සංකේතය අඳින ලෙස අසයි.",
+  "point_si": "ධාරාව මැනීම සඳහා නික්‍රෝම් දඟරය සමඟ ශ්‍රේණිගතව ඇමීටරයක් (A අකුර සහිත වෘත්තය) සම්බන්ධ කෙරේ. වෝල්ට්මීටරය දැනටමත් දඟරය හරහා සම්බන්ධ කර ඇත."
  },
  {
   "lab": "ol22",
@@ -1069,7 +1335,9 @@
   "paper": "II",
   "q": "4 (A)(iii)",
   "essence": "Asks why a rheostat is included in the voltage-current circuit.",
-  "point": "The rheostat changes the current through the coil, giving several pairs of voltmeter and ammeter readings."
+  "point": "The rheostat changes the current through the coil, giving several pairs of voltmeter and ammeter readings.",
+  "essence_si": "වෝල්ටීයතාව-ධාරාව පරිපථයට ධාරා නියාමකයක් සම්බන්ධ කර ඇත්තේ ඇයිදැයි අසයි.",
+  "point_si": "ධාරා නියාමකය මගින් දඟරය හරහා ගලන ධාරාව වෙනස් කළ හැකි බැවින් වෝල්ට්මීටර හා ඇමීටර පාඨාංක යුගල කිහිපයක් ලබා ගත හැකි ය."
  },
  {
   "lab": "ol22",
@@ -1077,7 +1345,9 @@
   "paper": "II",
   "q": "4 (A)(iv)",
   "essence": "Asks what could happen if the switch were left closed for a long time in the voltage-current experiment.",
-  "point": "The coil heats up, so its resistance and readings change, and the cells run down; the switch should be closed only while taking readings."
+  "point": "The coil heats up, so its resistance and readings change, and the cells run down; the switch should be closed only while taking readings.",
+  "essence_si": "වෝල්ටීයතාව-ධාරාව පරීක්ෂණයේ දී ස්විච්චය දිගු වේලාවක් සංවෘත කර තැබුවහොත් ඇති විය හැකි තත්ත්වයක් කුමක්දැයි අසයි.",
+  "point_si": "දඟරය රත් වී එහි ප්‍රතිරෝධය හා පාඨාංක වෙනස් වන අතර කෝෂ ද ඉක්මනින් ක්ෂය වේ. එබැවින් ස්විච්චය සංවෘත කළ යුත්තේ පාඨාංක ගන්නා අවස්ථාවේ පමණි."
  },
  {
   "lab": "ol22",
@@ -1085,7 +1355,9 @@
   "paper": "II",
   "q": "4 (A)(v)",
   "essence": "Shows a straight-line graph of voltage against current for the coil and asks what physical quantity its gradient represents.",
-  "point": "V ÷ I is constant for the coil, so the gradient of the V against I graph is the resistance of the nichrome coil."
+  "point": "V ÷ I is constant for the coil, so the gradient of the V against I graph is the resistance of the nichrome coil.",
+  "essence_si": "දඟරය සඳහා V සිරස් අක්ෂයේ ද I තිරස් අක්ෂයේ ද ඇති සරල රේඛීය ප්‍රස්තාරයක් දී, එහි අනුක්‍රමණයෙන් නිරූපණය වන භෞතික රාශිය කුමක්දැයි අසයි.",
+  "point_si": "දඟරය සඳහා V ÷ I නියත වේ. එබැවින් V-I ප්‍රස්තාරයේ අනුක්‍රමණය නික්‍රෝම් දඟරයේ ප්‍රතිරෝධය යි."
  },
  {
   "lab": "ol22",
@@ -1093,7 +1365,9 @@
   "paper": "I",
   "q": "35",
   "essence": "Asks which statements about a car bulb marked 12 V, 0.5 A are true, involving current, power and resistance.",
-  "point": "Resistance is voltage divided by current (V = IR): 12 V / 0.5 A = 24 ohms."
+  "point": "Resistance is voltage divided by current (V = IR): 12 V / 0.5 A = 24 ohms.",
+  "essence_si": "12 V, 0.5 A ලෙස සලකුණු කළ මෝටර් රථ බල්බයක ධාරාව, ක්ෂමතාව හා ප්‍රතිරෝධය පිළිබඳ ප්‍රකාශ අතුරෙන් නිවැරදි ඒවා මොනවාදැයි අසයි.",
+  "point_si": "ප්‍රතිරෝධය = වෝල්ටීයතාව ÷ ධාරාව (V = IR): 12 V ÷ 0.5 A = 24 Ω."
  },
  {
   "lab": "ol22",
@@ -1101,7 +1375,9 @@
   "paper": "II",
   "q": "4 (B)(v)(a)",
   "essence": "Asks the student to draw, with standard symbols, the circuit used to verify Ohm's law.",
-  "point": "Cell, switch, rheostat, ammeter in series with the resistance coil, and a voltmeter connected in parallel across the coil."
+  "point": "Cell, switch, rheostat, ammeter in series with the resistance coil, and a voltmeter connected in parallel across the coil.",
+  "essence_si": "ඕම් නියමයේ සත්‍යතාව පරීක්ෂා කිරීමට භාවිත කරන පරිපථය සම්මත සංකේත යොදා ඇඳ දැක්වීමට අසයි.",
+  "point_si": "කෝෂය, ස්විච්චය, ධාරා නියාමකය (rheostat) හා ඇමීටරය ප්‍රතිරෝධ දඟරය සමග ශ්‍රේණිගතව ද, වෝල්ට්මීටරය දඟරය හරහා සමාන්තරගතව ද සම්බන්ධ කෙරේ."
  },
  {
   "lab": "ol22",
@@ -1109,7 +1385,9 @@
   "paper": "II",
   "q": "4 (B)(v)(b)",
   "essence": "Asks why the switch should be opened for a while after each reading when verifying Ohm's law.",
-  "point": "Current heats the coil, and a rise in temperature changes its resistance; opening the switch lets it cool so resistance stays constant."
+  "point": "Current heats the coil, and a rise in temperature changes its resistance; opening the switch lets it cool so resistance stays constant.",
+  "essence_si": "ඕම් නියමය පරීක්ෂා කිරීමේ දී එක් පාඨාංකයක් ගත් පසු ස්විච්චය ටික වේලාවක් විවෘත කර තැබිය යුත්තේ මන්දැයි අසයි.",
+  "point_si": "ධාරාව නිසා දඟරය රත් වන අතර උෂ්ණත්වය ඉහළ යාමෙන් එහි ප්‍රතිරෝධය වෙනස් වේ. ස්විච්චය විවෘත කිරීමෙන් දඟරය සිසිල් වී ප්‍රතිරෝධය නියතව පවතී."
  },
  {
   "lab": "ol23",
@@ -1117,7 +1395,9 @@
   "paper": "I",
   "q": "12",
   "essence": "Asks the student to pick the incorrect statement about the factors that the resistance of a metal conductor depends on.",
-  "point": "Resistance increases with length and decreases with thickness (cross-sectional area) and depends on material; it does not depend on the voltage applied."
+  "point": "Resistance increases with length and decreases with thickness (cross-sectional area) and depends on material; it does not depend on the voltage applied.",
+  "essence_si": "ලෝහ සන්නායකයක ප්‍රතිරෝධය රඳා පවතින සාධක පිළිබඳ ප්‍රකාශ අතරින් වැරදි ප්‍රකාශය තෝරා ගන්නා ලෙස අසයි.",
+  "point_si": "ප්‍රතිරෝධය සන්නායකයේ දිග සමඟ වැඩි වන අතර හරස්කඩ වර්ගඵලය (ඝනකම) වැඩි වන විට අඩු වේ; එය ද්‍රව්‍යය මත ද රඳා පවතී. නමුත් යොදන විභව අන්තරය මත රඳා නොපවතී."
  },
  {
   "lab": "ol23",
@@ -1125,7 +1405,9 @@
   "paper": "I",
   "q": "22",
   "essence": "Asks which of several statements about what the resistance of a conductor depends on are correct.",
-  "point": "Resistance depends on the wire's length, thickness and material, not on the voltage or current; a longer wire gives a smaller current, so resistance increases with length."
+  "point": "Resistance depends on the wire's length, thickness and material, not on the voltage or current; a longer wire gives a smaller current, so resistance increases with length.",
+  "essence_si": "සන්නායකයක ප්‍රතිරෝධය රඳා පවතින සාධක පිළිබඳ ප්‍රකාශ කිහිපයක් අතරින් සත්‍ය ඒවා මොනවාදැයි අසයි.",
+  "point_si": "ප්‍රතිරෝධය කම්බියේ දිග, ඝනකම හා ද්‍රව්‍යය මත රඳා පවතී; විභව අන්තරය හෝ ධාරාව මත නොවේ. දිගු කම්බියකින් ලැබෙන ධාරාව කුඩා බැවින් දිග වැඩි වන විට ප්‍රතිරෝධය වැඩි වේ."
  },
  {
   "lab": "ol23",
@@ -1133,7 +1415,9 @@
   "paper": "I",
   "q": "34",
   "essence": "Asks the order of increasing bulb brightness for thin-long, thick-short and thin-short wires of the same metal.",
-  "point": "Resistance increases with length and decreases with thickness; thin long wire gives least current, then thin short, then thick short most."
+  "point": "Resistance increases with length and decreases with thickness; thin long wire gives least current, then thin short, then thick short most.",
+  "essence_si": "එකම ලෝහයෙන් සෑදූ සිහින් දිග, මහත කෙටි හා සිහින් කෙටි කම්බි සම්බන්ධ කළ විට බල්බයේ දීප්තිය වැඩි වන අනුපිළිවෙළ අසයි.",
+  "point_si": "කම්බියේ දිග වැඩි වන විට ප්‍රතිරෝධය වැඩි වන අතර මහත වැඩි වන විට අඩු වේ; සිහින් දිග කම්බියෙන් අඩුම ධාරාව, ඊළඟට සිහින් කෙටි, මහත කෙටි කම්බියෙන් වැඩිම ධාරාව ගලයි."
  },
  {
   "lab": "ol24",
@@ -1141,7 +1425,9 @@
   "paper": "II",
   "q": "2 (B)(i)",
   "essence": "Asks what is observed some time after setting up a water plant under a funnel and test tube in sunlight.",
-  "point": "Gas bubbles rise from the plant and collect in the test tube, pushing the water level down."
+  "point": "Gas bubbles rise from the plant and collect in the test tube, pushing the water level down.",
+  "essence_si": "ජලය සහිත බීකරයක පුනීලයකින් වසා, ඒ මත ජලය පිරවූ පරීක්‍ෂා නළයක් යටිකුරු කර ඇති හයිඩ්‍රිල්ලා ශාක ඇටවුම හිරු එළියේ ටික වේලාවක් තැබූ පසු දැකිය හැකි වෙනස කුමක්දැයි අසයි.",
+  "point_si": "ශාකයෙන් වායු බුබුළු නිකුත් වී පරීක්‍ෂා නළයේ ඉහළට ගොස් එක්රැස් වන අතර, එමගින් නළයේ ජල මට්ටම පහළට තල්ලු වේ."
  },
  {
   "lab": "ol24",
@@ -1149,7 +1435,9 @@
   "paper": "II",
   "q": "2 (B)(ii)",
   "essence": "Asks which test should be done on the collected gas to reach a conclusion.",
-  "point": "Insert a glowing splint into the collected gas; it relights, showing the gas is oxygen."
+  "point": "Insert a glowing splint into the collected gas; it relights, showing the gas is oxygen.",
+  "essence_si": "පරීක්‍ෂා නළයේ එක්රැස් වූ වායුව කුමක්දැයි තහවුරු කර ගැනීමට කළ යුතු පරීක්‍ෂාව කුමක්දැයි අසයි.",
+  "point_si": "එක්රැස් කළ වායුවට ගිනි පුපුරු සහිත හීරයක් (glowing splint) ඇතුළු කළ විට එය නැවත දැල්වේ; එමගින් වායුව ඔක්සිජන් බව තහවුරු වේ."
  },
  {
   "lab": "ol24",
@@ -1157,7 +1445,9 @@
   "paper": "II",
   "q": "2 (B)(iii)",
   "essence": "Asks what conclusion can be drawn from the photosynthesis gas-collection experiment.",
-  "point": "Oxygen is produced (given off) by green plants during photosynthesis."
+  "point": "Oxygen is produced (given off) by green plants during photosynthesis.",
+  "essence_si": "ප්‍රභාසංශ්ලේෂණයේ දී පිට වන වායුව එක්රැස් කරන මෙම පරීක්‍ෂණයෙන් එළඹිය හැකි නිගමනය කුමක්දැයි අසයි.",
+  "point_si": "ප්‍රභාසංශ්ලේෂණයේ දී හරිත ශාක ඔක්සිජන් නිපදවා පිට කරයි."
  },
  {
   "lab": "ol24",
@@ -1165,7 +1455,9 @@
   "paper": "II",
   "q": "2 (A)(i)",
   "essence": "Asks for the chemical used to detect starch when a variegated leaf is tested.",
-  "point": "Iodine solution is added to the decolourised leaf; starch-containing parts turn blue-black."
+  "point": "Iodine solution is added to the decolourised leaf; starch-containing parts turn blue-black.",
+  "essence_si": "සුදු පැහැති හා කොළ පැහැති ප්‍රදේශ සහිත පත්‍රයක පිෂ්ටය හඳුනා ගැනීමට යොදන රසායන ද්‍රව්‍යය කුමක්දැයි අසයි.",
+  "point_si": "අවර්ණ කළ පත්‍රයට අයඩින් ද්‍රාවණය එක් කරයි; පිෂ්ටය ඇති කොටස් නිල්-කළු පැහැයට හැරේ."
  },
  {
   "lab": "ol24",
@@ -1173,7 +1465,9 @@
   "paper": "II",
   "q": "2 (A)(i)(a)",
   "essence": "Asks why the leaf is boiled in water in the first step of a starch test.",
-  "point": "Boiling in water kills the cells and softens the leaf (it goes limp), letting alcohol and iodine get in."
+  "point": "Boiling in water kills the cells and softens the leaf (it goes limp), letting alcohol and iodine get in.",
+  "essence_si": "පිෂ්ටය සඳහා පරීක්ෂාවේ පළමු පියවරේදී ශාක පත්‍රය ජලයේ තම්බන්නේ ඇයිදැයි අසයි.",
+  "point_si": "ජලයේ තැම්බීමෙන් සෛල මිය ගොස් පත්‍රය මෘදු වේ (ලිහිල් වේ); එවිට මද්‍යසාරය හා අයඩින් පත්‍රය තුළට ඇතුළු විය හැක."
  },
  {
   "lab": "ol24",
@@ -1181,7 +1475,9 @@
   "paper": "II",
   "q": "2 (A)(i)(b)",
   "essence": "Asks why the leaf is then boiled in alcohol in the second step.",
-  "point": "Hot alcohol removes the chlorophyll, leaving the leaf pale so the iodine colour change can be seen."
+  "point": "Hot alcohol removes the chlorophyll, leaving the leaf pale so the iodine colour change can be seen.",
+  "essence_si": "දෙවන පියවරේදී ශාක පත්‍රය මද්‍යසාරයේ තම්බන්නේ ඇයිදැයි අසයි.",
+  "point_si": "උණු මද්‍යසාරය හරිතප්‍රද ඉවත් කරයි; පත්‍රය සුදුමැලි වන බැවින් අයඩින් සමග සිදු වන වර්ණ වෙනස පැහැදිලිව දැකිය හැක."
  },
  {
   "lab": "ol24",
@@ -1189,7 +1485,9 @@
   "paper": "II",
   "q": "2 (A)(i)(c)",
   "essence": "Asks why a water bath is used to heat the alcohol in the second step.",
-  "point": "Alcohol is flammable, so it is heated indirectly in a hot water bath, never over a naked flame."
+  "point": "Alcohol is flammable, so it is heated indirectly in a hot water bath, never over a naked flame.",
+  "essence_si": "දෙවන පියවරේදී මද්‍යසාරය රත් කිරීමට ජලතාපකයක් භාවිත කරන්නේ ඇයිදැයි අසයි.",
+  "point_si": "මද්‍යසාරය පහසුවෙන් ගිනි ගන්නා බැවින් එය කිසි විටෙක සෘජුව දැල්ලෙන් රත් නොකර, උණු ජලතාපකයක් තුළ වක්‍රව රත් කෙරේ."
  },
  {
   "lab": "ol24",
@@ -1197,7 +1495,9 @@
   "paper": "II",
   "q": "2 (A)(ii)",
   "essence": "Asks what colour change is seen in the alcohol in the boiling tube during the second step.",
-  "point": "The colourless alcohol turns green as chlorophyll dissolves out of the leaf."
+  "point": "The colourless alcohol turns green as chlorophyll dissolves out of the leaf.",
+  "essence_si": "පත්‍රය මද්‍යසාරයේ තැම්බීමේදී කැකෑරුම් නළයේ ඇති මද්‍යසාරයේ පැහැය වෙනස් වන ආකාරය අසයි.",
+  "point_si": "පත්‍රයෙන් හරිතප්‍රද දිය වී එන විට අවර්ණ මද්‍යසාරය කොළ පැහැ වේ."
  },
  {
   "lab": "ol24",
@@ -1205,7 +1505,9 @@
   "paper": "II",
   "q": "2 (C)(i)",
   "essence": "Hydrilla under an inverted funnel and test tube is placed in sunlight; asks which gas collects in the test tube.",
-  "point": "Oxygen, produced by photosynthesis, collects in the test tube."
+  "point": "Oxygen, produced by photosynthesis, collects in the test tube.",
+  "essence_si": "යටිකුරු කළ වීදුරු පුනීලයක් හා පරීක්ෂා නළයක් යට ඇති හයිඩ්‍රිල්ලා ශාක හිරු එළියේ තැබූ විට පරීක්ෂා නළය තුළ එකතු වන වායුව කුමක්දැයි අසයි.",
+  "point_si": "ප්‍රභාසංශ්ලේෂණයෙන් නිපදවෙන ඔක්සිජන් පරීක්ෂා නළයේ එකතු වේ."
  },
  {
   "lab": "ol24",
@@ -1213,7 +1515,9 @@
   "paper": "II",
   "q": "2 (C)(ii)",
   "essence": "Asks for a test to identify the gas collected from the water plant and the observation expected.",
-  "point": "Insert a glowing splint into the gas: it relights, showing oxygen."
+  "point": "Insert a glowing splint into the gas: it relights, showing oxygen.",
+  "essence_si": "ජලජ ශාකයෙන් එකතු කළ වායුව හඳුනා ගැනීමට පරීක්ෂාවක් හා අපේක්ෂිත නිරීක්ෂණය අසයි.",
+  "point_si": "ගිනි පුපුරු සහිත ගිනිකූරක් වායුවට ඇතුළු කළ විට එය නැවත දැල්වේ. මෙයින් වායුව ඔක්සිජන් බව පෙන්වයි."
  },
  {
   "lab": "ol24",
@@ -1221,7 +1525,9 @@
   "paper": "II",
   "q": "8 (A)(ii)(a)",
   "essence": "Asks which gas is mainly present in the bubbles released by submerged pond plants on a sunny day.",
-  "point": "The bubbles from submerged plants in light are mainly oxygen, shown by a glowing splint relighting."
+  "point": "The bubbles from submerged plants in light are mainly oxygen, shown by a glowing splint relighting.",
+  "essence_si": "හොඳින් හිරු පායා ඇති දිනක පොකුණක ජලයේ නිමග්නව වැඩෙන ශාකවලින් පිට වන වායු බුබුළුවල ප්‍රධාන වශයෙන් අඩංගු වායුව කුමක්දැයි අසයි.",
+  "point_si": "ආලෝකයේ ඇති නිමග්න ශාකවලින් පිට වන බුබුළු ප්‍රධාන වශයෙන් ඔක්සිජන් ය. ගිනි පුපුරු සහිත ගිනිකූරක් නැවත දැල්වීමෙන් එය පෙන්විය හැකි ය."
  },
  {
   "lab": "ol24",
@@ -1229,7 +1535,9 @@
   "paper": "II",
   "q": "8 (A)(ii)(b)",
   "essence": "Asks which process produces the gas bubbles released by submerged aquatic plants.",
-  "point": "The oxygen is given off by photosynthesis in the green plant in light."
+  "point": "The oxygen is given off by photosynthesis in the green plant in light.",
+  "essence_si": "ජලයේ නිමග්නව වැඩෙන ජලජ ශාකවලින් පිට වන වායු බුබුළු නිපදවෙන ක්‍රියාවලිය කුමක්දැයි අසයි.",
+  "point_si": "එම ඔක්සිජන් පිට වන්නේ ආලෝකයේ දී හරිත ශාකයේ සිදු වන ප්‍රභාසංශ්ලේෂණය මගිනි."
  },
  {
   "lab": "ol24",
@@ -1237,7 +1545,9 @@
   "paper": "II",
   "q": "2 (B)(i)",
   "essence": "Asks the student to draw the set-up, using a beaker, boiling tube, funnel, Hydrilla and water, to show oxygen is produced in photosynthesis.",
-  "point": "An inverted funnel covers the Hydrilla in a beaker of water, with a water-filled boiling tube upside down over the funnel stem to collect the gas."
+  "point": "An inverted funnel covers the Hydrilla in a beaker of water, with a water-filled boiling tube upside down over the funnel stem to collect the gas.",
+  "essence_si": "බීකරයක්, කැකෑරුම් නළයක්, වීදුරු පුනීලයක්, හයිඩ්‍රිල්ලා ශාකයක් හා ජලය යොදා, ප්‍රභාසංශ්ලේෂණයේ දී ඔක්සිජන් නිපදවෙන බව පෙන්වන ඇටවුමේ දළ සටහනක් අඳින ලෙස අසයි.",
+  "point_si": "ජලය සහිත බීකරයක ඇති හයිඩ්‍රිල්ලා ශාකය යටිකුරු කළ පුනීලයකින් වසා, ජලයෙන් පිරවූ කැකෑරුම් නළයක් පුනීලයේ කඳ මතට යටිකුරු කර තබනු ලැබේ; නිපදවෙන වායුව එහි එක්රැස් වේ."
  },
  {
   "lab": "ol24",
@@ -1245,7 +1555,9 @@
   "paper": "II",
   "q": "2 (B)(ii)",
   "essence": "Asks what is observed when the Hydrilla set-up is kept in sunlight.",
-  "point": "Gas bubbles rise from the plant and collect at the top of the tube, pushing the water level down."
+  "point": "Gas bubbles rise from the plant and collect at the top of the tube, pushing the water level down.",
+  "essence_si": "හයිඩ්‍රිල්ලා ඇටවුම හිරු එළියට නිරාවරණය වන පරිදි තැබූ විට ලැබෙන නිරීක්ෂණය කුමක්දැයි අසයි.",
+  "point_si": "ශාකයෙන් වායු බුබුලු නිකුත් වී නළයේ ඉහළට ගොස් එක්රැස් වන අතර, එමගින් නළයේ ජල මට්ටම පහළට තල්ලු වේ."
  },
  {
   "lab": "ol24",
@@ -1253,7 +1565,9 @@
   "paper": "II",
   "q": "2 (B)(iii)",
   "essence": "Asks how to confirm that the gas collected from the water plant is oxygen.",
-  "point": "Insert a glowing splint into the gas; it relights, showing the gas is oxygen."
+  "point": "Insert a glowing splint into the gas; it relights, showing the gas is oxygen.",
+  "essence_si": "ජලජ ශාකයෙන් එක්රැස් කළ වායුව ඔක්සිජන් බව තහවුරු කරන්නේ කෙසේදැයි අසයි.",
+  "point_si": "පුළිඟු කීරක් වායුව තුළට ඇතුළු කළ විට එය නැවත දැල්වේ. එයින් වායුව ඔක්සිජන් බව තහවුරු වේ."
  },
  {
   "lab": "ol25",
@@ -1261,7 +1575,9 @@
   "paper": "II",
   "q": "2 (B)(iv)",
   "essence": "Asks why adding soda water to the beaker makes the gas collect faster in the photosynthesis set-up.",
-  "point": "Soda water supplies dissolved carbon dioxide, a raw material needed for photosynthesis, so the rate of photosynthesis and oxygen production increases."
+  "point": "Soda water supplies dissolved carbon dioxide, a raw material needed for photosynthesis, so the rate of photosynthesis and oxygen production increases.",
+  "essence_si": "ප්‍රභාසංශ්ලේෂණ ඇටවුමේ බීකරයේ ජලයට සෝඩා වතුර ස්වල්පයක් එක් කළ විට වායුව වේගයෙන් එක්රැස් වන්නේ ඇයිදැයි අසයි.",
+  "point_si": "සෝඩා වතුරෙහි ද්‍රාවිත කාබන් ඩයොක්සයිඩ් ඇත; එය ප්‍රභාසංශ්ලේෂණයට අවශ්‍ය අමුද්‍රව්‍යයකි. එබැවින් ප්‍රභාසංශ්ලේෂණ ශීඝ්‍රතාව හා ඔක්සිජන් නිපදවීම වැඩි වේ."
  },
  {
   "lab": "ol25",
@@ -1269,7 +1585,9 @@
   "paper": "II",
   "q": "2 (A)(ii)",
   "essence": "Asks what is observed in the green and the white regions of a variegated leaf after the iodine test.",
-  "point": "Green parts turn blue-black (starch present); white parts show no change and stay the yellow-brown colour of iodine."
+  "point": "Green parts turn blue-black (starch present); white parts show no change and stay the yellow-brown colour of iodine.",
+  "essence_si": "අයඩින් පරීක්‍ෂාවෙන් පසු, සුදු හා කොළ පැහැති ප්‍රදේශ සහිත පත්‍රයක කොළ පැහැති හා සුදු පැහැති ප්‍රදේශවල දක්නට ලැබෙන නිරීක්‍ෂණ මොනවාදැයි අසයි.",
+  "point_si": "කොළ පැහැති කොටස් නිල්-කළු පැහැයට හැරේ (පිෂ්ටය ඇත). සුදු පැහැති කොටස්වල වෙනසක් නොවී අයඩින්වල කහ-දුඹුරු පැහැයෙන් ම පවතී."
  },
  {
   "lab": "ol25",
@@ -1277,7 +1595,9 @@
   "paper": "II",
   "q": "2 (A)(iii)",
   "essence": "Asks what conclusion follows from the different starch-test results in the green and white parts of a variegated leaf.",
-  "point": "Only the green parts made starch, so chlorophyll is needed for photosynthesis."
+  "point": "Only the green parts made starch, so chlorophyll is needed for photosynthesis.",
+  "essence_si": "සුදු හා කොළ පැහැති ප්‍රදේශ සහිත පත්‍රයේ ප්‍රදේශ දෙකෙහි පිෂ්ට පරීක්‍ෂා ප්‍රතිඵල වෙනස් වීම අනුව එළඹිය හැකි නිගමනය කුමක්දැයි අසයි.",
+  "point_si": "පිෂ්ටය නිපදවූයේ කොළ පැහැති කොටස් පමණි. එබැවින් ප්‍රභාසංශ්ලේෂණයට හරිතප්‍රදය (chlorophyll) අවශ්‍ය වේ."
  },
  {
   "lab": "ol25",
@@ -1285,7 +1605,9 @@
   "paper": "I",
   "q": "29",
   "essence": "Asks which photosynthesis factor is tested by a set-up with two leaves in polythene bags, one over aqueous KOH.",
-  "point": "Potassium hydroxide absorbs carbon dioxide, so the set-up tests whether carbon dioxide is needed for photosynthesis."
+  "point": "Potassium hydroxide absorbs carbon dioxide, so the set-up tests whether carbon dioxide is needed for photosynthesis.",
+  "essence_si": "ශාක පත්‍ර දෙකක් පොලිතීන් බෑගවල බහා, එකක් ජලීය KOH ද්‍රාවණයක් සමග තබා ඇති ඇටවුමෙන් ප්‍රභාසංශ්ලේෂණයට කුමන සාධකයේ අවශ්‍යතාව පරීක්ෂා කෙරේදැයි අසයි.",
+  "point_si": "පොටෑසියම් හයිඩ්‍රොක්සයිඩ් කාබන් ඩයොක්සයිඩ් අවශෝෂණය කරයි; එබැවින් මෙම ඇටවුමෙන් ප්‍රභාසංශ්ලේෂණයට කාබන් ඩයොක්සයිඩ් අවශ්‍ය දැයි පරීක්ෂා කෙරේ."
  },
  {
   "lab": "ol25",
@@ -1293,7 +1615,9 @@
   "paper": "I",
   "q": "30",
   "essence": "Asks what substance X is in the control bag of the carbon dioxide set-up.",
-  "point": "The control leaf's bag holds a liquid that does not absorb carbon dioxide, such as water, so only CO2 differs."
+  "point": "The control leaf's bag holds a liquid that does not absorb carbon dioxide, such as water, so only CO2 differs.",
+  "essence_si": "කාබන් ඩයොක්සයිඩ් ඇටවුමේ පාලක බෑගයේ ඇති X ද්‍රව්‍යය කුමක්දැයි අසයි.",
+  "point_si": "පාලක පත්‍රයේ බෑගයේ ඇත්තේ ජලය වැනි, කාබන් ඩයොක්සයිඩ් අවශෝෂණය නොකරන ද්‍රවයකි; එවිට වෙනස් වන්නේ CO₂ පමණි."
  },
  {
   "lab": "ol25",
@@ -1301,7 +1625,9 @@
   "paper": "II",
   "q": "5 (B)(iii)",
   "essence": "Asks whether the student agrees that a simple lab experiment cannot show water is essential for photosynthesis, with a reason.",
-  "point": "Agree: CO2, light and chlorophyll can each be removed from a leaf, but water cannot be removed without the leaf dying, so it cannot be tested this way."
+  "point": "Agree: CO2, light and chlorophyll can each be removed from a leaf, but water cannot be removed without the leaf dying, so it cannot be tested this way.",
+  "essence_si": "ප්‍රභාසංශ්ලේෂණයට ජලය අත්‍යවශ්‍ය බව සරල විද්‍යාගාර පරීක්ෂණයකින් පෙන්විය නොහැකි ය යන අදහසට එකඟ වන්නේ දැයි හේතුවක් සහිතව අසයි.",
+  "point_si": "එකඟ වේ: CO₂, ආලෝකය හා හරිතප්‍රද පත්‍රයකින් වෙන වෙනම ඉවත් කළ හැකි නමුත් පත්‍රය මිය නොයා ජලය ඉවත් කළ නොහැකි බැවින් මේ ආකාරයෙන් එය පරීක්ෂා කළ නොහැක."
  },
  {
   "lab": "ol25",
@@ -1309,7 +1635,9 @@
   "paper": "II",
   "q": "2 (C)(iii)(a)",
   "essence": "Asks how bubbling from the water plant would compare if water saturated with carbon dioxide replaced ordinary water.",
-  "point": "Carbon dioxide is a raw material of photosynthesis, so more CO₂ gives faster photosynthesis and more oxygen bubbles."
+  "point": "Carbon dioxide is a raw material of photosynthesis, so more CO₂ gives faster photosynthesis and more oxygen bubbles.",
+  "essence_si": "සාමාන්‍ය ජලය වෙනුවට කාබන් ඩයොක්සයිඩ් වායුවෙන් සන්තෘප්ත කළ ජලය යෙදූ විට ජලජ ශාකයෙන් වායු බුබුළු පිට වීම කෙසේ වෙනස් වේදැයි අසයි.",
+  "point_si": "කාබන් ඩයොක්සයිඩ් ප්‍රභාසංශ්ලේෂණයේ අමුද්‍රව්‍යයකි. එබැවින් CO₂ වැඩි වන විට ප්‍රභාසංශ්ලේෂණය වේගවත් වී ඔක්සිජන් බුබුළු වැඩි ප්‍රමාණයක් පිට වේ."
  },
  {
   "lab": "ol25",
@@ -1317,7 +1645,9 @@
   "paper": "II",
   "q": "2 (B)(i)",
   "essence": "A leaf partly covered by black and clear glass strips is starch-tested; asks which factor needed for photosynthesis the set-up investigates.",
-  "point": "Covering part of a leaf with an opaque cover tests whether light is needed for photosynthesis."
+  "point": "Covering part of a leaf with an opaque cover tests whether light is needed for photosynthesis.",
+  "essence_si": "පත්‍රයක කොටසක් කළු වීදුරු තහඩුවලින් ද තවත් කොටසක් අවර්ණ වීදුරු තහඩුවලින් ද වසා පිෂ්ට පරීක්ෂාව කරන ඇටවුමකින් ප්‍රභාසංශ්ලේෂණයට අවශ්‍ය කුමන සාධකය පරීක්ෂා කෙරේදැයි අසයි.",
+  "point_si": "පත්‍රයේ කොටසක් ආලෝකය විනිවිද නොයන ආවරණයකින් වැසීමෙන් පරීක්ෂා කරන්නේ ප්‍රභාසංශ්ලේෂණයට ආලෝකය අවශ්‍ය දැයි යන්නයි."
  },
  {
   "lab": "ol25",
@@ -1325,7 +1655,9 @@
   "paper": "II",
   "q": "2 (B)(ii)",
   "essence": "Asks why the plant was kept in darkness for 48 hours before the experiment.",
-  "point": "Keeping the plant in the dark destarches it, so any starch found later must have been made during the experiment."
+  "point": "Keeping the plant in the dark destarches it, so any starch found later must have been made during the experiment.",
+  "essence_si": "පරීක්ෂණයට පෙර ශාකය පැය 48 ක් අඳුරේ තැබුවේ ඇයිදැයි අසයි.",
+  "point_si": "ශාකය අඳුරේ තැබීමෙන් පත්‍රවල ඇති පිෂ්ටය ඉවත් වේ. එබැවින් පසුව හමු වන ඕනෑම පිෂ්ටයක් පරීක්ෂණය අතරතුර නිපදවූවක් විය යුතු ය."
  },
  {
   "lab": "ol25",
@@ -1333,7 +1665,9 @@
   "paper": "II",
   "q": "2 (B)(iii)",
   "essence": "Asks the colour seen after the iodine starch test in the part under black glass, under clear glass, and in the part exposed directly to light.",
-  "point": "Parts that received light turn blue-black with iodine (starch made); the part kept dark stays the yellow-brown colour of iodine (no starch)."
+  "point": "Parts that received light turn blue-black with iodine (starch made); the part kept dark stays the yellow-brown colour of iodine (no starch).",
+  "essence_si": "පිෂ්ට පරීක්ෂාවෙන් පසු කළු වීදුරුවලින් වැසූ කොටසේ, අවර්ණ වීදුරුවලින් වැසූ කොටසේ සහ ආලෝකයට සෘජුව නිරාවරණය වූ කොටසේ දැකිය හැකි වර්ණ මොනවාදැයි අසයි.",
+  "point_si": "ආලෝකය ලැබුණු කොටස් අයඩින් සමඟ නිල්-කළු පැහැ ගනී (පිෂ්ටය සෑදී ඇත). අඳුරේ තිබූ කොටස අයඩින්හි කහ-දුඹුරු පැහැයෙන් ම පවතී (පිෂ්ටය නැත)."
  },
  {
   "lab": "ol25",
@@ -1341,7 +1675,9 @@
   "paper": "I",
   "q": "19",
   "essence": "Asks how a variegated leaf, partly covered with black paper and left in sunlight, looks after a starch test.",
-  "point": "Only green parts that received light turn blue-black; white parts and the covered part give no starch colour."
+  "point": "Only green parts that received light turn blue-black; white parts and the covered part give no starch colour.",
+  "essence_si": "සුදු හා කොළ පැහැයෙන් යුත් පත්‍රයක කොටසක් කළු කඩදාසියකින් වසා හිරු එළියේ තැබූ පසු, පිෂ්ටය සඳහා පරීක්ෂා කළ විට එය දිස් වන ආකාරය කුමක්දැයි අසයි.",
+  "point_si": "ආලෝකය ලැබුණු කොළ පැහැති කොටස් පමණක් නිල්-කළු පැහැ වේ. සුදු කොටස් හා වසා තැබූ කොටස පිෂ්ටය සඳහා වර්ණයක් නොදක්වයි."
  },
  {
   "lab": "ol25",
@@ -1349,7 +1685,9 @@
   "paper": "II",
   "q": "2 (C)(i)",
   "essence": "Asks for the aim of an experiment where a potted plant is kept in light under a glass jar containing aqueous KOH.",
-  "point": "KOH absorbs carbon dioxide, so the set-up tests whether carbon dioxide is needed for photosynthesis (starch production)."
+  "point": "KOH absorbs carbon dioxide, so the set-up tests whether carbon dioxide is needed for photosynthesis (starch production).",
+  "essence_si": "ජලීය KOH ද්‍රාවණයක් සහිත වීදුරු භාජනයකින් වසා ආලෝකයේ තැබූ පැළයක් යොදා කරන පරීක්ෂණයේ අරමුණ කුමක්දැයි අසයි.",
+  "point_si": "KOH මගින් කාබන් ඩයොක්සයිඩ් අවශෝෂණය කරන බැවින්, ප්‍රභාසංශ්ලේෂණයට (පිෂ්ටය නිපදවීමට) කාබන් ඩයොක්සයිඩ් අවශ්‍ය දැයි මෙම ඇටවුමෙන් පරීක්ෂා කෙරේ."
  },
  {
   "lab": "ol25",
@@ -1357,7 +1695,9 @@
   "paper": "II",
   "q": "2 (C)(ii)",
   "essence": "Asks the student to draw and label a suitable control set-up for the KOH photosynthesis experiment.",
-  "point": "The control is identical but with water (not KOH) in the dish, so carbon dioxide stays available and the leaves make starch."
+  "point": "The control is identical but with water (not KOH) in the dish, so carbon dioxide stays available and the leaves make starch.",
+  "essence_si": "KOH යොදා කරන ප්‍රභාසංශ්ලේෂණ පරීක්ෂණයට සුදුසු පාලක ඇටවුමක, කොටස් නම් කළ රූපසටහනක් අඳින ලෙස අසයි.",
+  "point_si": "පාලක ඇටවුම සර්වසම වන නමුත් බඳුනේ KOH වෙනුවට ජලය ඇත. එවිට කාබන් ඩයොක්සයිඩ් ලැබෙන බැවින් පත්‍රවල පිෂ්ටය නිපදවේ."
  },
  {
   "lab": "ol26",
@@ -1365,7 +1705,9 @@
   "paper": "I",
   "q": "3",
   "essence": "Asks which of four mixtures with water is a homogeneous mixture.",
-  "point": "A homogeneous mixture is the same throughout, like a solution; insoluble solids like clay or flour in water give heterogeneous mixtures."
+  "point": "A homogeneous mixture is the same throughout, like a solution; insoluble solids like clay or flour in water give heterogeneous mixtures.",
+  "essence_si": "ජලය සමඟ සාදන ලද මිශ්‍රණ හතරක් අතුරෙන් සමජාතීය මිශ්‍රණය කුමක්දැයි අසයි.",
+  "point_si": "සමජාතීය මිශ්‍රණයක් ද්‍රාවණයක් මෙන් සෑම තැනක ම එක සමාන වේ. මැටි හෝ පිටි වැනි අද්‍රාව්‍ය ඝන ද්‍රව්‍ය ජලය සමඟ විෂමජාතීය මිශ්‍රණ සාදයි."
  },
  {
   "lab": "ol26",
@@ -1373,7 +1715,9 @@
   "paper": "I",
   "q": "4",
   "essence": "Asks which substance, when mixed with water, gives a heterogeneous mixture.",
-  "point": "An insoluble solid such as wheat flour or clay does not dissolve, so it stays unevenly spread and settles: a heterogeneous mixture."
+  "point": "An insoluble solid such as wheat flour or clay does not dissolve, so it stays unevenly spread and settles: a heterogeneous mixture.",
+  "essence_si": "ජලය සමඟ මිශ්‍ර කළ විට විෂමජාතීය මිශ්‍රණයක් ලබා දෙන ද්‍රව්‍යය කුමක්දැයි අසයි.",
+  "point_si": "තිරිඟු පිටි හෝ මැටි වැනි අද්‍රාව්‍ය ඝන ද්‍රව්‍යයක් ජලයේ දිය නොවන බැවින් අසමාන ලෙස පැතිර පතුලේ තැන්පත් වේ. එවිට ලැබෙන්නේ විෂමජාතීය මිශ්‍රණයකි."
  },
  {
   "lab": "ol26",
@@ -1381,7 +1725,9 @@
   "paper": "II",
   "q": "3 (i)(a)",
   "essence": "Asks which test tube (magnesium chloride or sugar in water, sugar or grease in kerosene) gives a solid-liquid heterogeneous mixture after stirring.",
-  "point": "Sugar stays almost undissolved in kerosene, giving a heterogeneous mixture; in water it dissolves to form a homogeneous solution."
+  "point": "Sugar stays almost undissolved in kerosene, giving a heterogeneous mixture; in water it dissolves to form a homogeneous solution.",
+  "essence_si": "ජලයේ MgCl₂ හෝ සීනි ද, භූමිතෙල්වල සීනි හෝ ග්‍රීස් ද කලතන ලද පරීක්ෂා නළ අතුරෙන් ඝන-ද්‍රව විෂමජාතීය මිශ්‍රණයක් සෑදෙන්නේ කුමන නළයේ දැයි අසයි.",
+  "point_si": "සීනි භූමිතෙල්වල බොහෝ දුරට දිය නොවී පවතින බැවින් විෂමජාතීය මිශ්‍රණයක් සෑදේ; ජලයේ දී සීනි දිය වී සමජාතීය ද්‍රාවණයක් සාදයි."
  },
  {
   "lab": "ol26",
@@ -1389,7 +1735,9 @@
   "paper": "II",
   "q": "3 (i)(b)",
   "essence": "Asks for the solute and solvent in the tube that forms a heterogeneous mixture.",
-  "point": "In the sugar–kerosene tube, sugar is the solute and kerosene is the solvent."
+  "point": "In the sugar–kerosene tube, sugar is the solute and kerosene is the solvent.",
+  "essence_si": "විෂමජාතීය මිශ්‍රණයක් සෑදෙන නළයේ ද්‍රාව්‍යය හා ද්‍රාවකය කවරේදැයි අසයි.",
+  "point_si": "සීනි හා භූමිතෙල් ඇති නළයේ සීනි ද්‍රාව්‍යය වන අතර භූමිතෙල් ද්‍රාවකය වේ."
  },
  {
   "lab": "ol26",
@@ -1397,7 +1745,9 @@
   "paper": "II",
   "q": "3 (ii)(b)",
   "essence": "Asks which factor affecting solubility each pair of test tubes shows (water at two temperatures; sugar in water vs kerosene; sugar vs grease in kerosene).",
-  "point": "Sugar in water vs kerosene shows the nature of the solvent; different solutes in one solvent show the nature of the solute."
+  "point": "Sugar in water vs kerosene shows the nature of the solvent; different solutes in one solvent show the nature of the solute.",
+  "essence_si": "එක් එක් පරීක්ෂා නළ යුගලයෙන් පෙන්වන, ද්‍රාව්‍යතාවට බලපාන සාධකය කුමක්දැයි අසයි: උෂ්ණත්ව දෙකක ජලය; ජලයේ හා භූමිතෙල්වල සීනි; භූමිතෙල්වල සීනි හා ග්‍රීස්.",
+  "point_si": "ජලයේ හා භූමිතෙල්වල සීනි සැසඳීමෙන් ද්‍රාවකයේ ස්වභාවය ද, එක ම ද්‍රාවකයේ වෙනස් ද්‍රාව්‍ය දෙකක් සැසඳීමෙන් ද්‍රාව්‍යයේ ස්වභාවය ද පෙන්වයි."
  },
  {
   "lab": "ol26",
@@ -1405,7 +1755,9 @@
   "paper": "II",
   "q": "8 (A)(i)(a)",
   "essence": "Asks why water is chosen as the solvent to make a magnesium chloride solution.",
-  "point": "Solubility depends on the solute and solvent; ionic MgCl₂ dissolves well in polar water but not in non-polar solvents such as kerosene."
+  "point": "Solubility depends on the solute and solvent; ionic MgCl₂ dissolves well in polar water but not in non-polar solvents such as kerosene.",
+  "essence_si": "මැග්නීසියම් ක්ලෝරයිඩ් ද්‍රාවණයක් සෑදීමට ද්‍රාවකය ලෙස ජලය තෝරා ගන්නේ මන්දැයි අසයි.",
+  "point_si": "ද්‍රාව්‍යතාව ද්‍රාව්‍යයේ හා ද්‍රාවකයේ ස්වභාවය මත රඳා පවතී; අයනික MgCl₂ ධ්‍රැවීය ජලයේ හොඳින් දිය වන නමුත් භූමිතෙල් වැනි නිර්ධ්‍රැවීය ද්‍රාවකවල දිය නොවේ."
  },
  {
   "lab": "ol26",
@@ -1413,7 +1765,9 @@
   "paper": "II",
   "q": "8 (A)(ii)(a)",
   "essence": "Asks for the name of a solution that leaves some undissolved magnesium chloride at the bottom after more solute is added and stirred.",
-  "point": "When no more solute dissolves and some stays undissolved, as with the salt in the practical, the solution is saturated."
+  "point": "When no more solute dissolves and some stays undissolved, as with the salt in the practical, the solution is saturated.",
+  "essence_si": "තවත් මැග්නීසියම් ක්ලෝරයිඩ් එකතු කර හොඳින් කලතා තැබූ පසු දිය නොවූ කොටසක් පතුලේ ඉතිරි වන ද්‍රාවණය හඳුන්වන විශේෂ නම කුමක්දැයි අසයි.",
+  "point_si": "තවත් ද්‍රාව්‍යය දිය කළ නොහැකි වී කොටසක් දිය නොවී ඉතිරි වන විට (ප්‍රායෝගික පරීක්ෂණයේ ලුණු මෙන්) එම ද්‍රාවණය සංතෘප්ත ද්‍රාවණයකි."
  },
  {
   "lab": "ol27",
@@ -1421,7 +1775,9 @@
   "paper": "I",
   "q": "31",
   "essence": "Asks for the mass of glucose needed to make 1 dm3 of 0.1 mol dm-3 glucose solution.",
-  "point": "Mass = concentration x volume x molar mass = 0.1 x 1 x 180 = 18 g."
+  "point": "Mass = concentration x volume x molar mass = 0.1 x 1 x 180 = 18 g.",
+  "essence_si": "0.1 mol dm⁻³ ග්ලූකෝස් ද්‍රාවණ 1 dm³ සාදා ගැනීමට අවශ්‍ය ග්ලූකෝස් ස්කන්ධය කොපමණදැයි අසයි.",
+  "point_si": "ස්කන්ධය = සාන්ද්‍රණය × පරිමාව × මවුලික ස්කන්ධය = 0.1 × 1 × 180 = 18 g."
  },
  {
   "lab": "ol27",
@@ -1429,7 +1785,9 @@
   "paper": "I",
   "q": "11",
   "essence": "Asks for the mass of sodium chloride contained in 100 cm3 of a 1.0 mol dm-3 NaCl solution.",
-  "point": "Mass = concentration x volume (dm3) x molar mass: 1.0 x 0.100 x 58.5 = 5.85 g."
+  "point": "Mass = concentration x volume (dm3) x molar mass: 1.0 x 0.100 x 58.5 = 5.85 g.",
+  "essence_si": "සාන්ද්‍රණය 1.0 mol dm⁻³ වන සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණ 100 cm³ ක අඩංගු NaCl ස්කන්ධය කොපමණදැයි අසයි.",
+  "point_si": "ස්කන්ධය = සාන්ද්‍රණය × පරිමාව (dm³) × මවුලික ස්කන්ධය: 1.0 × 0.100 × 58.5 = 5.85 g."
  },
  {
   "lab": "ol27",
@@ -1437,7 +1795,9 @@
   "paper": "II",
   "q": "6 (A)(iv)(a)",
   "essence": "Asks for two items of laboratory glassware needed to prepare 500 cm3 of 1.00 mol dm-3 sodium hydroxide solution.",
-  "point": "A solution of exact concentration is made by dissolving in a beaker and making up to the mark in a volumetric flask (with a funnel and glass rod)."
+  "point": "A solution of exact concentration is made by dissolving in a beaker and making up to the mark in a volumetric flask (with a funnel and glass rod).",
+  "essence_si": "සාන්ද්‍රණය 1.00 mol dm⁻³ වන සෝඩියම් හයිඩ්‍රොක්සයිඩ් ද්‍රාවණ 500 cm³ සකස් කිරීමට අවශ්‍ය විද්‍යාගාර වීදුරු උපකරණ දෙකක් නම් කරන්නට අසයි.",
+  "point_si": "නිශ්චිත සාන්ද්‍රණයක් සහිත ද්‍රාවණයක් සාදන්නේ බීකරයක දිය කර, පරිමාමිතික ප්ලාස්කුවක සලකුණ දක්වා පිරවීමෙනි (පුනීලයක් හා වීදුරු කූරක් ද සමග)."
  },
  {
   "lab": "ol27",
@@ -1445,7 +1805,9 @@
   "paper": "II",
   "q": "6 (A)(iv)(b)",
   "essence": "Asks for the mass of sodium hydroxide needed to make 500 cm3 of 1.00 mol dm-3 solution.",
-  "point": "Mass = concentration x volume x molar mass = 1.00 x 0.500 x 40 = 20 g."
+  "point": "Mass = concentration x volume x molar mass = 1.00 x 0.500 x 40 = 20 g.",
+  "essence_si": "1.00 mol dm⁻³ ද්‍රාවණ 500 cm³ සෑදීමට අවශ්‍ය සෝඩියම් හයිඩ්‍රොක්සයිඩ් ස්කන්ධය කොපමණදැයි අසයි.",
+  "point_si": "ස්කන්ධය = සාන්ද්‍රණය × පරිමාව × මවුලික ස්කන්ධය = 1.00 × 0.500 × 40 = 20 g."
  },
  {
   "lab": "ol27",
@@ -1453,7 +1815,9 @@
   "paper": "II",
   "q": "6 (A)(iv)(c)",
   "essence": "Asks for two preparation errors that could make the solution slightly less concentrated than 1.00 mol dm-3.",
-  "point": "Errors include not transferring all solution and washings into the flask, filling past the mark, or weighing too little solute."
+  "point": "Errors include not transferring all solution and washings into the flask, filling past the mark, or weighing too little solute.",
+  "essence_si": "සකස් කළ ද්‍රාවණයේ සාන්ද්‍රණය 1.00 mol dm⁻³ ට වඩා මඳක් අඩු වීමට හේතු විය හැකි, සකස් කිරීමේදී සිදු වූ දෝෂ දෙකක් සඳහන් කරන්නට අසයි.",
+  "point_si": "සියලු ද්‍රාවණය හා සේදුම් ජලය ප්ලාස්කුවට නොදැමීම, සලකුණ ඉක්මවා පිරවීම, හෝ ද්‍රාව්‍යය අඩුවෙන් කිරා ගැනීම එවැනි දෝෂ වේ."
  },
  {
   "lab": "ol27",
@@ -1461,7 +1825,9 @@
   "paper": "I",
   "q": "14",
   "essence": "Asks for the mass of glucose needed to make 500 cubic centimetres of a 1.0 mol per cubic decimetre solution, given its relative molecular mass of 180.",
-  "point": "Mass = concentration × volume in dm³ × molar mass: 1.0 × 0.500 × 180 = 90 g, the same calculation used to prepare a standard solution."
+  "point": "Mass = concentration × volume in dm³ × molar mass: 1.0 × 0.500 × 180 = 90 g, the same calculation used to prepare a standard solution.",
+  "essence_si": "සාපේක්ෂ අණුක ස්කන්ධය 180 වන ග්ලූකෝස් භාවිතයෙන් 1.0 mol dm⁻³ ද්‍රාවණයක් 500 cm³ ක් පිළියෙළ කිරීමට කොපමණ ග්ලූකෝස් ප්‍රමාණයක් (ස්කන්ධයක්) අවශ්‍ය දැයි අසයි.",
+  "point_si": "ස්කන්ධය = සාන්ද්‍රණය × පරිමාව (dm³) × මවුලික ස්කන්ධය: 1.0 × 0.500 × 180 = 90 g. සම්මත ද්‍රාවණයක් පිළියෙළ කිරීමේ දී ද යොදන්නේ මෙම ගණනය යි."
  },
  {
   "lab": "ol27",
@@ -1469,7 +1835,9 @@
   "paper": "I",
   "q": "22",
   "essence": "Asks for the molar concentration of a glucose solution given its mass concentration and the molar mass of glucose.",
-  "point": "Concentration in mol per dm3 = mass per dm3 divided by molar mass, so 90 g per dm3 of glucose (180) is 0.50 mol per dm3."
+  "point": "Concentration in mol per dm3 = mass per dm3 divided by molar mass, so 90 g per dm3 of glucose (180) is 0.50 mol per dm3.",
+  "essence_si": "ග්ලූකෝස් ද්‍රාවණයක ස්කන්ධ-පරිමා සංයුතිය (g dm⁻³) හා ග්ලූකෝස්වල සාපේක්ෂ අණුක ස්කන්ධය දී ඇති විට, එම ද්‍රාවණයේ සාන්ද්‍රණය mol dm⁻³ වලින් කොපමණදැයි අසයි.",
+  "point_si": "සාන්ද්‍රණය (mol dm⁻³) = dm³ එකක ඇති ස්කන්ධය ÷ මවුලික ස්කන්ධය. එබැවින් 90 g dm⁻³ ග්ලූකෝස් (180) ද්‍රාවණයක සාන්ද්‍රණය 0.50 mol dm⁻³ වේ."
  },
  {
   "lab": "ol27",
@@ -1477,7 +1845,9 @@
   "paper": "II",
   "q": "6 (C)(ii)(a)",
   "essence": "Asks for the mass of sodium chloride needed to make 100 cm3 of 1.00 mol dm-3 solution.",
-  "point": "Mass = concentration x volume in dm3 x molar mass = 1.00 x 0.100 x 58.5 = 5.85 g."
+  "point": "Mass = concentration x volume in dm3 x molar mass = 1.00 x 0.100 x 58.5 = 5.85 g.",
+  "essence_si": "1.00 mol dm⁻³ සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණයක 100 cm³ ක් සාදා ගැනීමට අවශ්‍ය සෝඩියම් ක්ලෝරයිඩ් ස්කන්ධය ගණනය කරන ලෙස අසයි.",
+  "point_si": "ස්කන්ධය = සාන්ද්‍රණය × පරිමාව (dm³) × මවුලික ස්කන්ධය = 1.00 × 0.100 × 58.5 = 5.85 g."
  },
  {
   "lab": "ol27",
@@ -1485,7 +1855,9 @@
   "paper": "II",
   "q": "6 (C)(ii)(b)",
   "essence": "Asks for the steps, in order, to prepare that standard sodium chloride solution in the laboratory.",
-  "point": "Weigh the salt, dissolve in a little distilled water, transfer with rinsings to a volumetric flask, then make up to the mark and mix."
+  "point": "Weigh the salt, dissolve in a little distilled water, transfer with rinsings to a volumetric flask, then make up to the mark and mix.",
+  "essence_si": "එම සම්මත සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණය විද්‍යාගාරයේ දී සාදා ගැනීමේ දී අනුගමනය කරන පියවර අනුපිළිවෙළින් ලියන ලෙස අසයි.",
+  "point_si": "ලවණය කිරා ආසුත ජලය ස්වල්පයක දිය කරනු ලැබේ. බීකරය සේදූ ජලය ද සමඟ එය පරිමාමිතික ප්ලාස්කුවකට මාරු කර, සලකුණ තෙක් ආසුත ජලය එක් කර හොඳින් මිශ්‍ර කෙරේ."
  },
  {
   "lab": "ol27",
@@ -1493,7 +1865,9 @@
   "paper": "II",
   "q": "3 (iii)(a)",
   "essence": "Asks for the number of moles in 1.9 g of magnesium chloride (Mg = 24, Cl = 35.5).",
-  "point": "Moles = mass ÷ molar mass; MgCl₂ = 95 g/mol, so 1.9 ÷ 95 = 0.02 mol."
+  "point": "Moles = mass ÷ molar mass; MgCl₂ = 95 g/mol, so 1.9 ÷ 95 = 0.02 mol.",
+  "essence_si": "මැග්නීසියම් ක්ලෝරයිඩ් 1.9 g ක ඇති මවුල ගණන සොයන ලෙස අසයි (Mg = 24, Cl = 35.5).",
+  "point_si": "මවුල ගණන = ස්කන්ධය ÷ මවුලික ස්කන්ධය; MgCl₂ හි මවුලික ස්කන්ධය 95 g/mol බැවින් 1.9 ÷ 95 = 0.02 mol."
  },
  {
   "lab": "ol27",
@@ -1501,7 +1875,9 @@
   "paper": "II",
   "q": "3 (iii)(b)",
   "essence": "Asks for the concentration of the magnesium chloride solution when 1.9 g gives a total volume of 10 cm³.",
-  "point": "Concentration = moles ÷ volume in dm³: 0.02 mol ÷ 0.010 dm³ = 2 mol dm⁻³."
+  "point": "Concentration = moles ÷ volume in dm³: 0.02 mol ÷ 0.010 dm³ = 2 mol dm⁻³.",
+  "essence_si": "මැග්නීසියම් ක්ලෝරයිඩ් 1.9 g ක් දිය කර සෑදූ ද්‍රාවණයේ මුළු පරිමාව 10 cm³ නම්, එහි සාන්ද්‍රණය ගණනය කිරීමට අසයි.",
+  "point_si": "සාන්ද්‍රණය = මවුල ගණන ÷ dm³ වලින් පරිමාව: 0.02 mol ÷ 0.010 dm³ = 2 mol dm⁻³."
  },
  {
   "lab": "ol28",
@@ -1509,7 +1885,9 @@
   "paper": "II",
   "q": "9 (A)(i)(a)",
   "essence": "Asks which apparatus set-up is used to obtain pure salt crystals from a salt and sand mixture.",
-  "point": "Dissolve in water, filter off the sand as residue, then evaporate the filtrate to leave the salt."
+  "point": "Dissolve in water, filter off the sand as residue, then evaporate the filtrate to leave the salt.",
+  "essence_si": "වැලි මිශ්‍ර වූ ලුණුවලින් පිරිසිදු ලුණු ස්ඵටික වෙන් කර ගැනීමට, රූපවල දැක්වෙන උපකරණ කට්ටල අතරින් සුදුසු එක කුමක්දැයි අසයි.",
+  "point_si": "මිශ්‍රණය ජලයේ දිය කර පෙරීමෙන් වැලි ශේෂය ලෙස ඉවත් කර, පෙරනය වාෂ්ප කිරීමෙන් ලුණු ලබා ගනී."
  },
  {
   "lab": "ol28",
@@ -1517,7 +1895,9 @@
   "paper": "II",
   "q": "9 (A)(i)(b)",
   "essence": "Asks which apparatus set-up is used to separate and identify the dyes in a food colouring.",
-  "point": "Paper chromatography separates a coloured mixture into separate bands of different colours."
+  "point": "Paper chromatography separates a coloured mixture into separate bands of different colours.",
+  "essence_si": "ආහාරයකට යොදන වර්ණකයක අඩංගු විවිධ වර්ණක වෙන් කර හඳුනා ගැනීමට, රූපවල දැක්වෙන උපකරණ කට්ටල අතරින් සුදුසු එක කුමක්දැයි අසයි.",
+  "point_si": "කඩදාසි වර්ණලේඛ ශිල්පය (paper chromatography) මගින් වර්ණ මිශ්‍රණයක් විවිධ වර්ණවලින් යුත් වෙනම පටිවලට වෙන් කරයි."
  },
  {
   "lab": "ol28",
@@ -1525,7 +1905,9 @@
   "paper": "II",
   "q": "9 (A)(i)(e)",
   "essence": "Asks which apparatus set-up is used to separate the components of leaf pigments (chlorophyll extract).",
-  "point": "Paper chromatography of the green leaf extract separates it into bands of different colours."
+  "point": "Paper chromatography of the green leaf extract separates it into bands of different colours.",
+  "essence_si": "කොළවලින් ලබා ගත් හරිතප්‍රද (chlorophyll) නිස්සාරකයේ ඇති සංඝටක වෙන් කිරීමට, රූපවල දැක්වෙන උපකරණ කට්ටල අතරින් සුදුසු එක කුමක්දැයි අසයි.",
+  "point_si": "හරිත කොළ නිස්සාරකය කඩදාසි වර්ණලේඛ ශිල්පයට ලක් කළ විට එය විවිධ වර්ණවලින් යුත් පටිවලට වෙන් වේ."
  },
  {
   "lab": "ol28",
@@ -1533,7 +1915,9 @@
   "paper": "II",
   "q": "1 (B)(vi)",
   "essence": "Asks the student to suggest a method for separating microplastic particles from a sample of urea fertiliser.",
-  "point": "Dissolve the soluble urea in water and filter; insoluble particles stay on the filter paper as residue while the solution passes through."
+  "point": "Dissolve the soluble urea in water and filter; insoluble particles stay on the filter paper as residue while the solution passes through.",
+  "essence_si": "යූරියා පොහොර නියැදියක ඇති ක්‍ෂුද්‍ර ප්ලාස්ටික් අංශු වෙන් කර ගැනීමට ක්‍රමයක් යෝජනා කිරීමට අසයි.",
+  "point_si": "නියැදිය ජලයේ දිය කර පෙරිය යුතු ය. යූරියා ද්‍රාවණය පෙරහන හරහා ගලා යන අතර අද්‍රාව්‍ය අංශු පෙරහන් කඩදාසිය මත අවශේෂය ලෙස රැඳේ."
  },
  {
   "lab": "ol28",
@@ -1541,7 +1925,9 @@
   "paper": "II",
   "q": "3 (A)(i)",
   "essence": "Asks the student to identify which distillation method (simple, fractional or steam) each of three apparatus set-ups shows.",
-  "point": "Simple distillation heats the mixture in a flask and condenses the vapour in a condenser, with no fractionating column or steam inlet."
+  "point": "Simple distillation heats the mixture in a flask and condenses the vapour in a condenser, with no fractionating column or steam inlet.",
+  "essence_si": "දී ඇති ඇටවුම් තුනෙන් එක එකක් පෙන්වන්නේ සරල, භාගික හෝ හුමාල ආසවනය අතරින් කුමන ආසවන ක්‍රමයදැයි හඳුනා ගැනීමට අසයි.",
+  "point_si": "සරල ආසවනයේ දී මිශ්‍රණය ප්ලාස්කුවක රත් කර වාෂ්පය සංඝනකයක දී ඝනීභවනය කරයි; එහි ආසවන කුලුනක් හෝ හුමාලය ඇතුළු කරන නළයක් නැත."
  },
  {
   "lab": "ol28",
@@ -1549,7 +1935,9 @@
   "paper": "II",
   "q": "3 (A)(ii)",
   "essence": "Asks for the name of the labelled apparatus with water flowing in and out, used in all three distillation set-ups.",
-  "point": "The vapour is cooled in a (Liebig) condenser, from which pure distilled water drips."
+  "point": "The vapour is cooled in a (Liebig) condenser, from which pure distilled water drips.",
+  "essence_si": "ආසවන ඇටවුම් තුනෙහි ම ඇති, ජලය ඇතුළු වී පිට වන, X ලෙස නම් කළ උපකරණය කුමක්දැයි අසයි.",
+  "point_si": "වාෂ්පය (ලීබිග්) සංඝනකය තුළ දී සිසිල් වන අතර එයින් පිරිසිදු ආසුත ජලය බිංදු ලෙස වැටේ."
  },
  {
   "lab": "ol28",
@@ -1557,7 +1945,9 @@
   "paper": "II",
   "q": "3 (A)(iii)(c)",
   "essence": "Asks which distillation method is most suitable for obtaining salt-free pure water from sea water.",
-  "point": "Simple distillation: the water boils off and condenses as pure water, while the dissolved salts stay behind in the flask."
+  "point": "Simple distillation: the water boils off and condenses as pure water, while the dissolved salts stay behind in the flask.",
+  "essence_si": "මුහුදු ජලයෙන් ලුණු නොමැති පිරිසිදු ජලය වෙන් කර ගැනීමට වඩාත් ගැළපෙන ආසවන ක්‍රමය කුමක්දැයි අසයි.",
+  "point_si": "සරල ආසවනය: ජලය නැටීමෙන් වාෂ්ප වී, ඝනීභවනය වී පිරිසිදු ජලය ලෙස එක්‍රැස් වන අතර ද්‍රාවිත ලවණ ප්ලාස්කුවේ ම ඉතිරි වේ."
  },
  {
   "lab": "ol28",
@@ -1565,7 +1955,9 @@
   "paper": "II",
   "q": "9 (A)(ii)",
   "essence": "Asks for two separation techniques used to extract common salt from sea water.",
-  "point": "Salt is separated from its solution by evaporation of the water (and crystallisation), leaving white salt behind."
+  "point": "Salt is separated from its solution by evaporation of the water (and crystallisation), leaving white salt behind.",
+  "essence_si": "මුහුදු ජලයෙන් සාමාන්‍ය ලුණු නිස්සාරණයට යොදා ගන්නා වෙන් කිරීමේ ක්‍රම ශිල්ප දෙකක් නම් කරන්නට අසයි.",
+  "point_si": "ජලය වාෂ්පීකරණයෙන් (හා ස්ඵටිකීකරණයෙන්) ලුණු එහි ද්‍රාවණයෙන් වෙන් වන අතර සුදු ලුණු ඉතිරි වේ."
  },
  {
   "lab": "ol28",
@@ -1573,7 +1965,9 @@
   "paper": "II",
   "q": "9 (A)(iv)",
   "essence": "Asks for a labelled diagram of a school lab set-up to obtain drinking water from sea water by simple distillation.",
-  "point": "Distillation: heat the salt water in a flask, vapour condenses in a water-cooled condenser, pure water collects; salts stay in the flask."
+  "point": "Distillation: heat the salt water in a flask, vapour condenses in a water-cooled condenser, pure water collects; salts stay in the flask.",
+  "essence_si": "මුහුදු ජලය සරල ආසවනය කර පානීය ජලය ලබා ගන්නා අයුරු පාසල් විද්‍යාගාරයේ පෙන්වීමට යොදන උපකරණ ඇටවුම, කොටස් නම් කරමින් රූපසටහනකින් දක්වන්නට අසයි.",
+  "point_si": "ආසවනයේදී ප්ලාස්කුවේ ලුණු ජලය රත් කෙරේ; වාෂ්පය ජලයෙන් සිසිල් කරන සංඝනකයක (condenser) ඝනීභවනය වී පිරිසිදු ජලය එකතු වේ; ලවණ ප්ලාස්කුවේ ඉතිරි වේ."
  },
  {
   "lab": "ol28",
@@ -1581,7 +1975,9 @@
   "paper": "I",
   "q": "29",
   "essence": "Asks which statement about the uses of common separation techniques in industry and the laboratory is incorrect.",
-  "point": "Paper chromatography separates coloured, dissolved components such as leaf pigments into bands; volatile liquid mixtures are separated by distillation, not chromatography."
+  "point": "Paper chromatography separates coloured, dissolved components such as leaf pigments into bands; volatile liquid mixtures are separated by distillation, not chromatography.",
+  "essence_si": "කර්මාන්තවල සහ විද්‍යාගාරයේ දී භාවිත වන පොදු වෙන් කිරීමේ ශිල්පීය ක්‍රමවල ප්‍රයෝජන පිළිබඳ ප්‍රකාශ අතුරින් අසත්‍ය ප්‍රකාශය කුමක්දැයි අසයි.",
+  "point_si": "කඩදාසි වර්ණලේඛ ශිල්පය මගින් පත්‍ර වර්ණක වැනි, ද්‍රාවණය වී ඇති වර්ණවත් සංඝටක පටි ලෙස වෙන් කෙරේ. වාෂ්පශීලී ද්‍රව මිශ්‍රණ වෙන් කරන්නේ ආසවනයෙනි; වර්ණලේඛ ශිල්පයෙන් නොවේ."
  },
  {
   "lab": "ol28",
@@ -1589,7 +1985,9 @@
   "paper": "II",
   "q": "6 (C)(iii)",
   "essence": "Asks for a technique to turn vinegar (about 5% acetic acid, boiling point 118 °C) into a solution of about 10% acetic acid.",
-  "point": "Water boils off first, so evaporation or distillation removes water and leaves a more concentrated acetic acid solution."
+  "point": "Water boils off first, so evaporation or distillation removes water and leaves a more concentrated acetic acid solution.",
+  "essence_si": "ස්කන්ධය අනුව 5% ක් පමණ ඇසිටික් අම්ලය ඇති විනාකිරි, 10% ක් පමණ වන සේ සාන්ද්‍ර කර ගැනීමට යොදා ගත හැකි ශිල්පීය ක්‍රමය කුමක්දැයි අසයි. ඇසිටික් අම්ලයේ තාපාංකය 118 °C ලෙස දී ඇත.",
+  "point_si": "ජලයේ තාපාංකය ඇසිටික් අම්ලයේ තාපාංකයට වඩා අඩු බැවින් ජලය මුලින් වාෂ්ප වී ඉවත් වේ. එබැවින් වාෂ්පීකරණයෙන් හෝ ආසවනයෙන් ජලය ඉවත් කළ විට වඩා සාන්ද්‍ර ඇසිටික් අම්ල ද්‍රාවණයක් ඉතිරි වේ."
  },
  {
   "lab": "ol28",
@@ -1597,7 +1995,9 @@
   "paper": "II",
   "q": "6 (C)(iii)",
   "essence": "Asks which separation technique is best for identifying three pigments added to a food, the pigments being soluble in ethanol.",
-  "point": "Paper chromatography separates a coloured mixture into separate bands, as the green leaf extract separates."
+  "point": "Paper chromatography separates a coloured mixture into separate bands, as the green leaf extract separates.",
+  "essence_si": "එතනෝල්වල ද්‍රාව්‍ය, ආහාරයකට එක් කළ වර්ණක තුනක් හඳුනා ගැනීමට වඩාත් සුදුසු වෙන් කිරීමේ ශිල්පීය ක්‍රමය කුමක්දැයි අසයි.",
+  "point_si": "කඩදාසි වර්ණලේඛ ශිල්පය මගින් වර්ණ මිශ්‍රණයක් වෙන් වෙන් පටි ලෙස වෙන් කෙරේ; කොළ පත්‍ර සාරය වෙන් වන්නේ ද මෙලෙස ය."
  },
  {
   "lab": "ol28",
@@ -1605,7 +2005,9 @@
   "paper": "II",
   "q": "6 (C)(i)",
   "essence": "Asks for the separation methods used in three cases, including obtaining distilled water from well water.",
-  "point": "Distillation gives pure water from well water: water boils off and condenses, while dissolved salts stay in the flask."
+  "point": "Distillation gives pure water from well water: water boils off and condenses, while dissolved salts stay in the flask.",
+  "essence_si": "ළිං ජලයෙන් ආසුත ජලය ලබා ගැනීම ඇතුළු අවස්ථා තුනක දී මිශ්‍රණවල සංඝටක වෙන් කිරීමට භාවිත කරන ක්‍රම මොනවාදැයි අසයි.",
+  "point_si": "ආසවනය මගින් ළිං ජලයෙන් පිරිසිදු ජලය ලැබේ: ජලය නටා වාෂ්ප වී නැවත ඝනීභවනය වන අතර, දියවී ඇති ලවණ ප්ලාස්කුවේ ම ඉතිරි වේ."
  },
  {
   "lab": "ol28",
@@ -1613,7 +2015,9 @@
   "paper": "I",
   "q": "26",
   "essence": "Asks which statements about steam, fractional and simple distillation uses (cinnamon oil, petrol, distilled water from well water) are correct.",
-  "point": "Simple distillation of well water gives pure distilled water; dissolved salts remain in the flask."
+  "point": "Simple distillation of well water gives pure distilled water; dissolved salts remain in the flask.",
+  "essence_si": "කුරුඳු තෙල්, පෙට්‍රල් හා ළිං ජලයෙන් ආසූත ජලය ලබා ගැනීමට හුමාල, භාගික හා සරල ආසවනය යොදා ගැනීම පිළිබඳ ප්‍රකාශවලින් සත්‍ය ඒවා කවරේදැයි අසයි.",
+  "point_si": "ළිං ජලය සරල ආසවනයට ලක් කළ විට සංශුද්ධ ආසූත ජලය ලැබේ; දිය වී ඇති ලවණ ප්ලාස්කුවේ ඉතිරි වේ."
  },
  {
   "lab": "ol28",
@@ -1621,7 +2025,9 @@
   "paper": "II",
   "q": "6 (iii)",
   "essence": "Asks for the two separation techniques used to produce salt from seawater.",
-  "point": "Evaporation of the water, then crystallisation, leaves solid salt behind."
+  "point": "Evaporation of the water, then crystallisation, leaves solid salt behind.",
+  "essence_si": "මුහුදු ජලයෙන් ලුණු නිෂ්පාදනය කිරීමේ දී භාවිත වන වෙන් කිරීමේ ක්‍රම ශිල්ප දෙක කවරේදැයි අසයි.",
+  "point_si": "ජලය වාෂ්පීකරණය කර, ඉන්පසු ස්ඵටිකීකරණය මගින් ඝන ලුණු ලබා ගැනේ."
  },
  {
   "lab": "ol29",
@@ -1629,7 +2035,9 @@
   "paper": "II",
   "q": "9 (A)(i)",
   "essence": "Asks why the temperature rises when hydrochloric acid and sodium hydroxide solutions are mixed in a polystyrene cup.",
-  "point": "Neutralisation is exothermic: heat is given out, so the temperature in the cup rises."
+  "point": "Neutralisation is exothermic: heat is given out, so the temperature in the cup rises.",
+  "essence_si": "පොලිස්ටයිරීන් කෝප්පයක දී හයිඩ්‍රොක්ලෝරික් අම්ල හා සෝඩියම් හයිඩ්‍රොක්සයිඩ් ද්‍රාවණ මිශ්‍ර කළ විට උෂ්ණත්වය ඉහළ යන්නේ ඇයිදැයි අසයි.",
+  "point_si": "උදාසීනීකරණය තාපදායක ප්‍රතික්‍රියාවකි: තාපය පිට වන බැවින් කෝප්පය තුළ උෂ්ණත්වය ඉහළ යයි."
  },
  {
   "lab": "ol29",
@@ -1637,7 +2045,9 @@
   "paper": "II",
   "q": "9 (A)(ii)",
   "essence": "Asks what change to the polystyrene-cup set-up, and to the reactant concentrations, would make the neutralisation mixture reach a higher maximum temperature.",
-  "point": "Cover the cup with an insulating lid to cut heat loss; more concentrated acid and alkali give out more heat in the same volume, so the temperature rises further."
+  "point": "Cover the cup with an insulating lid to cut heat loss; more concentrated acid and alkali give out more heat in the same volume, so the temperature rises further.",
+  "essence_si": "උදාසීනීකරණ මිශ්‍රණය වඩා ඉහළ උපරිම උෂ්ණත්වයකට ළඟා වීමට පොලිස්ටයිරීන් කෝප්ප ඇටවුමේ හා ප්‍රතික්‍රියකවල සාන්ද්‍රණයේ කළ යුතු වෙනස්කම් මොනවාදැයි අසයි.",
+  "point_si": "තාප හානිය අඩු කිරීමට කෝප්පය තාප පරිවාරක පියනකින් වැසිය යුතු ය. වඩා සාන්ද්‍ර අම්ලය හා භස්මය එම පරිමාවෙන් ම වැඩි තාපයක් පිට කරන බැවින් උෂ්ණත්වය තවත් ඉහළ යයි."
  },
  {
   "lab": "ol29",
@@ -1645,7 +2055,9 @@
   "paper": "II",
   "q": "9 (A)(iii)",
   "essence": "Asks whether using solid sodium hydroxide (same moles) instead of solution would give the same maximum temperature, and why.",
-  "point": "No: dissolving solid sodium hydroxide itself gives out heat (temperature rises on dissolving), so the final temperature would be higher."
+  "point": "No: dissolving solid sodium hydroxide itself gives out heat (temperature rises on dissolving), so the final temperature would be higher.",
+  "essence_si": "ද්‍රාවණය වෙනුවට සමාන මවුල ප්‍රමාණයක් ඇති ඝන සෝඩියම් හයිඩ්‍රොක්සයිඩ් යෙදුවහොත් එම උපරිම උෂ්ණත්වය ම ලැබේද යන්න හා ඊට හේතුව අසයි.",
+  "point_si": "නැත. ඝන සෝඩියම් හයිඩ්‍රොක්සයිඩ් ජලයේ දිය වීමේ දී ම තාපය පිට කරන (උෂ්ණත්වය ඉහළ යන) බැවින් අවසාන උෂ්ණත්වය වඩා ඉහළ වේ."
  },
  {
   "lab": "ol29",
@@ -1653,7 +2065,9 @@
   "paper": "I",
   "q": "32",
   "essence": "Asks what type of reaction takes place between a strong acid and a strong base.",
-  "point": "It is a neutralisation that gives out heat (exothermic); the temperature of the mixture rises."
+  "point": "It is a neutralisation that gives out heat (exothermic); the temperature of the mixture rises.",
+  "essence_si": "ප්‍රබල අම්ලයක් හා ප්‍රබල භස්මයක් අතර සිදු වන්නේ කුමන වර්ගයේ ප්‍රතික්‍රියාවක්දැයි අසයි.",
+  "point_si": "එය තාපය පිට කරන (තාපදායක) උදාසීනීකරණ ප්‍රතික්‍රියාවකි; මිශ්‍රණයේ උෂ්ණත්වය ඉහළ යයි."
  },
  {
   "lab": "ol29",
@@ -1661,7 +2075,9 @@
   "paper": "II",
   "q": "6 (B)(iv)(a)",
   "essence": "Shows an apparatus for measuring the heat change of an acid-base reaction and asks what feature reduces heat loss.",
-  "point": "The reaction is done in a heat-insulating container such as a polystyrene cup, which reduces heat loss to the surroundings."
+  "point": "The reaction is done in a heat-insulating container such as a polystyrene cup, which reduces heat loss to the surroundings.",
+  "essence_si": "අම්ල-භස්ම ප්‍රතික්‍රියාවක තාප විපර්යාසය නිර්ණය කිරීමේ ඇටවුමක් දී, එහි තාප හානිය අඩු කිරීමට යොදා ඇති උපක්‍රමය කුමක්දැයි අසයි.",
+  "point_si": "ප්‍රතික්‍රියාව සිදු කරන්නේ පොලිස්ටයිරීන් කෝප්පයක් වැනි තාප පරිවාරක බඳුනක ය. එමගින් වටපිටාවට සිදු වන තාප හානිය අඩු වේ."
  },
  {
   "lab": "ol29",
@@ -1669,7 +2085,9 @@
   "paper": "II",
   "q": "6 (B)(iv)(b)",
   "essence": "Asks for a further step to reduce heat loss from the insulated reaction container.",
-  "point": "Cover the cup with a lid (with holes for the thermometer and stirrer) and work quickly to cut heat loss."
+  "point": "Cover the cup with a lid (with holes for the thermometer and stirrer) and work quickly to cut heat loss.",
+  "essence_si": "තාප පරිවාරක බඳුනෙන් සිදු වන තාප හානිය තවදුරටත් අඩු කිරීමට ගත හැකි ක්‍රියාමාර්ගයක් අසයි.",
+  "point_si": "උෂ්ණත්වමානයට හා වීදුරු කූරට සිදුරු සහිත පියනකින් බඳුන වසා, පරීක්ෂණය ඉක්මනින් සිදු කිරීමෙන් තාප හානිය අඩු කළ හැකි ය."
  },
  {
   "lab": "ol29",
@@ -1677,7 +2095,9 @@
   "paper": "II",
   "q": "6 (B)(v)(a)",
   "essence": "Equal volumes of acid and base are mixed in the insulated cup; asks which readings are needed to find the temperature change.",
-  "point": "Record the initial temperature of the acid and base solutions and the highest temperature reached after mixing; the difference is the temperature rise."
+  "point": "Record the initial temperature of the acid and base solutions and the highest temperature reached after mixing; the difference is the temperature rise.",
+  "essence_si": "සමාන පරිමා ඇති අම්ල හා භස්ම ද්‍රාවණ තාප පරිවාරක බඳුනේ මිශ්‍ර කරයි; උෂ්ණත්ව වෙනස නිර්ණය කිරීමට ලබා ගත යුතු පාඨාංක මොනවාදැයි අසයි.",
+  "point_si": "අම්ල හා භස්ම ද්‍රාවණවල ආරම්භක උෂ්ණත්වය ද මිශ්‍ර කිරීමෙන් පසු ළඟා වන උපරිම උෂ්ණත්වය ද සටහන් කරන්න. එම වෙනස උෂ්ණත්ව වැඩි වීම යි."
  },
  {
   "lab": "ol29",
@@ -1685,7 +2105,9 @@
   "paper": "II",
   "q": "6 (A)(iv)(b)",
   "essence": "Asks for an observation made when sodium hydroxide reacts with hydrochloric acid.",
-  "point": "Neutralisation is exothermic: the mixture and container get warmer and the thermometer reading rises."
+  "point": "Neutralisation is exothermic: the mixture and container get warmer and the thermometer reading rises.",
+  "essence_si": "සෝඩියම් හයිඩ්‍රොක්සයිඩ් හා හයිඩ්‍රොක්ලෝරික් අම්ලය අතර ප්‍රතික්‍රියාවේ දී ලැබෙන නිරීක්ෂණයක් කුමක්දැයි අසයි.",
+  "point_si": "උදාසීනීකරණය තාපදායක ප්‍රතික්‍රියාවකි. මිශ්‍රණය හා බඳුන උණුසුම් වන අතර උෂ්ණත්වමාන පාඨාංකය ඉහළ යයි."
  },
  {
   "lab": "ol29",
@@ -1693,7 +2115,9 @@
   "paper": "II",
   "q": "9 (A)(ii)(b)",
   "essence": "Asks to calculate the heat change when NaOH and HCl solutions are mixed in an insulated vessel and the temperature rises 5 degrees C.",
-  "point": "Heat released = mass of solution x specific heat capacity x temperature rise (200 g of solution, 4200 J/kg/degree C, 5 degrees C = 4200 J)."
+  "point": "Heat released = mass of solution x specific heat capacity x temperature rise (200 g of solution, 4200 J/kg/degree C, 5 degrees C = 4200 J).",
+  "essence_si": "තාප පරිවරණය කළ බඳුනක NaOH හා HCl ද්‍රාවණ මිශ්‍ර කළ විට උෂ්ණත්වය 5 °C කින් ඉහළ ගියේ නම්, සිදු වූ තාප විපර්යාසය ගණනය කරන ලෙස අසයි.",
+  "point_si": "මුදා හැරෙන තාපය = ද්‍රාවණයේ ස්කන්ධය × විශිෂ්ට තාප ධාරිතාව × උෂ්ණත්ව වැඩිවීම = 0.200 kg × 4200 J kg⁻¹ °C⁻¹ × 5 °C = 4200 J."
  },
  {
   "lab": "ol29",
@@ -1701,7 +2125,9 @@
   "paper": "II",
   "q": "9 (A)(iii)",
   "essence": "Asks for two assumptions made when finding the heat change of the NaOH and HCl reaction.",
-  "point": "Assume no heat is lost to the surroundings or taken by the cup, and that the solution has the density and specific heat capacity of water."
+  "point": "Assume no heat is lost to the surroundings or taken by the cup, and that the solution has the density and specific heat capacity of water.",
+  "essence_si": "NaOH හා HCl අතර ප්‍රතික්‍රියාවේ තාප විපර්යාසය නිර්ණය කිරීමේ දී සිදු කළ උපකල්පන දෙකක් ලියන ලෙස අසයි.",
+  "point_si": "පරිසරයට හෝ බඳුනට තාපය හානි නොවන බවත්, ද්‍රාවණයේ ඝනත්වය හා විශිෂ්ට තාප ධාරිතාව ජලයේ අගයන්ට සමාන බවත් උපකල්පනය කෙරේ."
  },
  {
   "lab": "ol29",
@@ -1709,7 +2135,9 @@
   "paper": "I",
   "q": "22",
   "essence": "Asks which energy-level diagram matches the reaction of solid sodium hydroxide with dilute hydrochloric acid, which gives out heat.",
-  "point": "Neutralisation of NaOH by HCl is exothermic (temperature rises), so the products lie at a lower energy level than the reactants."
+  "point": "Neutralisation of NaOH by HCl is exothermic (temperature rises), so the products lie at a lower energy level than the reactants.",
+  "essence_si": "ඝන සෝඩියම් හයිඩ්‍රොක්සයිඩ් තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය සමග ප්‍රතික්‍රියා කර තාපය නිදහස් කරයි. මෙම ප්‍රතික්‍රියාවට ගැළපෙන ශක්ති සටහන කුමක්දැයි අසයි.",
+  "point_si": "NaOH හා HCl අතර උදාසීනීකරණය තාපදායක (exothermic) ප්‍රතික්‍රියාවකි; උෂ්ණත්වය ඉහළ යයි. එබැවින් ඵලවල ශක්ති මට්ටම ප්‍රතික්‍රියකවල ශක්ති මට්ටමට වඩා පහළින් පිහිටයි."
  },
  {
   "lab": "ol31",
@@ -1717,7 +2145,9 @@
   "paper": "II",
   "q": "9 (A)(v)(a)",
   "essence": "Asks at which electrode a larger gas volume is released when acidulated water is electrolysed.",
-  "point": "About twice as much gas collects at the cathode as at the anode."
+  "point": "About twice as much gas collects at the cathode as at the anode.",
+  "essence_si": "අල්පාම්ලිත ජලයේ විද්‍යුත් විච්ඡේදනයේදී ඉලෙක්ට්‍රෝඩ දෙකෙන් වැඩි වායු පරිමාවක් එකතු වන්නේ කුමක් අසලදැයි අසයි.",
+  "point_si": "ඇනෝඩය අසල එකතු වන වායු පරිමාව මෙන් දෙගුණයක් පමණ කැතෝඩය අසල එකතු වේ."
  },
  {
   "lab": "ol31",
@@ -1725,7 +2155,9 @@
   "paper": "II",
   "q": "9 (A)(v)(b)",
   "essence": "Asks which gas is given off at the electrode producing the larger volume.",
-  "point": "The cathode gas is hydrogen; it burns with a squeaky pop."
+  "point": "The cathode gas is hydrogen; it burns with a squeaky pop.",
+  "essence_si": "වැඩි වායු පරිමාවක් ලැබෙන ඉලෙක්ට්‍රෝඩය අසලින් පිට වන වායුව කුමක්දැයි අසයි.",
+  "point_si": "කැතෝඩයේ වායුව හයිඩ්‍රජන් වේ; ගිනි දැල්ලක් ළං කළ විට එය 'පොප්' හඬක් සහිතව දැවේ."
  },
  {
   "lab": "ol31",
@@ -1733,7 +2165,9 @@
   "paper": "II",
   "q": "9 (A)(v)(a)",
   "essence": "Asks for the half-reaction at the cathode when copper sulphate solution is electrolysed with carbon electrodes.",
-  "point": "Copper is deposited on the cathode: Cu2+ + 2e- -> Cu."
+  "point": "Copper is deposited on the cathode: Cu2+ + 2e- -> Cu.",
+  "essence_si": "කාබන් ඉලෙක්ට්‍රෝඩ යොදා කොපර් සල්ෆේට් ද්‍රාවණය විද්‍යුත් විච්ඡේදනය කරන විට කැතෝඩය මත සිදු වන අර්ධ ප්‍රතික්‍රියාව ලියන්නට අසයි.",
+  "point_si": "කැතෝඩය මත කොපර් තැන්පත් වේ: Cu²⁺ + 2e⁻ → Cu."
  },
  {
   "lab": "ol31",
@@ -1741,7 +2175,9 @@
   "paper": "II",
   "q": "9 (A)(v)(b)",
   "essence": "Asks how the colour of copper sulphate solution changes during electrolysis with carbon electrodes.",
-  "point": "As copper ions are deposited on the cathode, the blue colour of the solution slowly fades."
+  "point": "As copper ions are deposited on the cathode, the blue colour of the solution slowly fades.",
+  "essence_si": "කාබන් ඉලෙක්ට්‍රෝඩ යොදා විද්‍යුත් විච්ඡේදනය කරන විට කොපර් සල්ෆේට් ද්‍රාවණයේ වර්ණය වෙනස් වන්නේ කෙසේදැයි අසයි.",
+  "point_si": "කොපර් අයන කැතෝඩය මත තැන්පත් වන විට ද්‍රාවණයේ නිල් පැහැය ක්‍රමයෙන් අඩු වේ."
  },
  {
   "lab": "ol31",
@@ -1749,7 +2185,9 @@
   "paper": "II",
   "q": "9 (A)(v)(a)",
   "essence": "Asks what colour change occurs in aqueous copper(II) sulphate electrolysed with two carbon electrodes.",
-  "point": "The blue colour of the copper sulphate solution slowly fades during electrolysis with carbon electrodes."
+  "point": "The blue colour of the copper sulphate solution slowly fades during electrolysis with carbon electrodes.",
+  "essence_si": "කාබන් ඉලෙක්ට්‍රෝඩ දෙකක් යොදා ජලීය කොපර් සල්ෆේට් ද්‍රාවණය විද්‍යුත් විච්ඡේදනය කරන විට ද්‍රාවණයේ වර්ණයේ සිදු වන වෙනස කුමක්දැයි අසයි.",
+  "point_si": "කාබන් ඉලෙක්ට්‍රෝඩ සහිත විද්‍යුත් විච්ඡේදනයේ දී කොපර් සල්ෆේට් ද්‍රාවණයේ නිල් පැහැය ක්‍රමයෙන් මැකී යයි."
  },
  {
   "lab": "ol31",
@@ -1757,7 +2195,9 @@
   "paper": "II",
   "q": "9 (A)(v)(b)",
   "essence": "Asks the reason for the colour change of copper(II) sulphate solution during electrolysis with carbon electrodes.",
-  "point": "Blue copper(II) ions are removed as copper metal deposited on the cathode, and carbon anodes do not replace them, so the colour fades."
+  "point": "Blue copper(II) ions are removed as copper metal deposited on the cathode, and carbon anodes do not replace them, so the colour fades.",
+  "essence_si": "කාබන් ඉලෙක්ට්‍රෝඩ සහිත විද්‍යුත් විච්ඡේදනයේ දී ජලීය කොපර් සල්ෆේට් ද්‍රාවණයේ වර්ණය වෙනස් වීමට හේතුව අසයි.",
+  "point_si": "නිල් පැහැති කොපර්(II) අයන කැතෝඩය මත කොපර් ලෝහය ලෙස තැන්පත් වී ඉවත් වේ. කාබන් ඇනෝඩය ඒවා නැවත නොසපයන බැවින් වර්ණය මැකී යයි."
  },
  {
   "lab": "ol31",
@@ -1765,7 +2205,9 @@
   "paper": "II",
   "q": "9 (A)(iii)",
   "essence": "Asks for the half reaction at the carbon anode during electrolysis of aqueous sodium chloride.",
-  "point": "Chloride ions lose electrons at the anode to form chlorine gas: 2Cl⁻ → Cl₂ + 2e⁻."
+  "point": "Chloride ions lose electrons at the anode to form chlorine gas: 2Cl⁻ → Cl₂ + 2e⁻.",
+  "essence_si": "ජලීය සෝඩියම් ක්ලෝරයිඩ් ද්‍රාවණය විද්‍යුත් විච්ඡේදනයේ දී කාබන් ඇනෝඩය අසල සිදු වන අර්ධ ප්‍රතික්‍රියාව කුමක්දැයි අසයි.",
+  "point_si": "ඇනෝඩයේ දී ක්ලෝරයිඩ් අයන ඉලෙක්ට්‍රෝන මුදා හැර ක්ලෝරීන් වායුව සාදයි: 2Cl⁻ → Cl₂ + 2e⁻."
  },
  {
   "lab": "ol32",
@@ -1773,7 +2215,9 @@
   "paper": "I",
   "q": "34",
   "essence": "Asks which statement about electroplating a metal onto iron is incorrect.",
-  "point": "The iron object is the cathode, the electrolyte is a solution of a salt of the plating metal, and direct current is used; a highly concentrated electrolyte is not required."
+  "point": "The iron object is the cathode, the electrolyte is a solution of a salt of the plating metal, and direct current is used; a highly concentrated electrolyte is not required.",
+  "essence_si": "යකඩ මත ලෝහයක් විද්‍යුත් ලෝහාලේපනය කිරීම පිළිබඳ ප්‍රකාශ අතුරෙන් වැරදි ප්‍රකාශය කුමක්දැයි අසයි.",
+  "point_si": "යකඩ භාණ්ඩය කැතෝඩය වේ; විද්‍යුත් විච්ඡේද්‍යය ආලේප කරන ලෝහයේ ලවණයක ද්‍රාවණයකි; සරල ධාරාව භාවිත වේ. ඉහළ සාන්ද්‍රණයක් සහිත විද්‍යුත් විච්ඡේද්‍යයක් අවශ්‍ය නොවේ."
  },
  {
   "lab": "ol33",
@@ -1781,7 +2225,9 @@
   "paper": "II",
   "q": "6 (B)(i)",
   "essence": "Asks for the factors that are essential for iron to corrode (rust).",
-  "point": "Both water and oxygen (air) are needed; a nail without either does not rust."
+  "point": "Both water and oxygen (air) are needed; a nail without either does not rust.",
+  "essence_si": "යකඩ විඛාදනයට (මල බැඳීමට) අත්‍යවශ්‍ය සාධක මොනවාදැයි අසයි.",
+  "point_si": "ජලය හා ඔක්සිජන් (වාතය) යන දෙක ම අවශ්‍ය වේ; ඉන් එකක් හෝ නොමැති විට ඇණය මල නොබැඳේ."
  },
  {
   "lab": "ol33",
@@ -1789,7 +2235,9 @@
   "paper": "II",
   "q": "6 (B)(iv)",
   "essence": "Asks what advantage is gained by adding sodium chloride to the gel used in the iron-corrosion experiment.",
-  "point": "Salt speeds up rusting; the nail in salt water rusts more."
+  "point": "Salt speeds up rusting; the nail in salt water rusts more.",
+  "essence_si": "යකඩ විඛාදන පරීක්‍ෂණයේ දී භාවිත කරන ජෙලි මාධ්‍යයට සෝඩියම් ක්ලෝරයිඩ් එක් කිරීමෙන් ලැබෙන වාසිය කුමක්දැයි අසයි.",
+  "point_si": "ලුණු මල බැඳීම වේගවත් කරයි; ලුණු ජලයේ ඇති ඇණය වැඩියෙන් මල බැඳේ."
  },
  {
   "lab": "ol33",
@@ -1797,7 +2245,9 @@
   "paper": "II",
   "q": "9 (A)(ii)(c)",
   "essence": "Asks why sodium chloride is added to the jelly medium in an experiment on the corrosion of iron.",
-  "point": "Salt speeds up rusting (it makes the medium conduct), so results appear sooner; a nail in salt water rusts more."
+  "point": "Salt speeds up rusting (it makes the medium conduct), so results appear sooner; a nail in salt water rusts more.",
+  "essence_si": "යකඩ විඛාදනය පිළිබඳ පරීක්ෂණයක දී ජෙලි මාධ්‍යයට සෝඩියම් ක්ලෝරයිඩ් එක් කරන්නේ ඇයිදැයි අසයි.",
+  "point_si": "සෝඩියම් ක්ලෝරයිඩ් නිසා මාධ්‍යය විද්‍යුතය සන්නයනය කරන බැවින් යකඩ මල බැඳීම වේගවත් වී ප්‍රතිඵල ඉක්මනින් ලැබේ; ලුණු ජලයේ ඇති ඇණයක් වැඩියෙන් මල බැඳේ."
  },
  {
   "lab": "ol34",
@@ -1805,7 +2255,9 @@
   "paper": "I",
   "q": "25",
   "essence": "Asks which statements about transverse, longitudinal and electromagnetic waves are correct, including how medium particles vibrate in a transverse wave.",
-  "point": "In a transverse wave the particles (ribbon) vibrate at right angles to the direction the wave travels; in a longitudinal wave they vibrate along it."
+  "point": "In a transverse wave the particles (ribbon) vibrate at right angles to the direction the wave travels; in a longitudinal wave they vibrate along it.",
+  "essence_si": "තීර්‍යක් තරංග, අන්වායාම තරංග හා විද්‍යුත්-චුම්බක තරංග පිළිබඳ නිවැරදි ප්‍රකාශ මොනවාදැයි අසයි; තීර්‍යක් තරංගයක දී මාධ්‍යයේ අංශු කම්පනය වන ආකාරය ද එයට ඇතුළත් ය.",
+  "point_si": "තීර්‍යක් තරංගයක මාධ්‍යයේ අංශු (රිබනය) තරංගය ගමන් කරන දිශාවට ලම්බකව කම්පනය වේ; අන්වායාම තරංගයක අංශු තරංගය ගමන් කරන දිශාව ඔස්සේම කම්පනය වේ."
  },
  {
   "lab": "ol34",
@@ -1813,7 +2265,9 @@
   "paper": "II",
   "q": "4 (B)(i)",
   "essence": "Asks which type of wave a water surface wave is, judged by the direction in which the water particles vibrate.",
-  "point": "Particles vibrating at right angles to the direction of travel make a transverse wave."
+  "point": "Particles vibrating at right angles to the direction of travel make a transverse wave.",
+  "essence_si": "ජල අංශු කම්පනය වන දිශාව අනුව, ජල පෘෂ්ඨයක් ඔස්සේ ගමන් කරන තරංගය කුමන තරංග වර්ගයට අයත්දැයි අසයි.",
+  "point_si": "අංශු තරංගය ගමන් කරන දිශාවට ලම්බකව කම්පනය වන තරංග තීර්‍යක් තරංග වේ."
  },
  {
   "lab": "ol34",
@@ -1821,7 +2275,9 @@
   "paper": "II",
   "q": "4 (B)(iii)",
   "essence": "Asks why a light piece of styrofoam on a water surface carrying waves only moves up and down.",
-  "point": "In a transverse wave the medium vibrates across the travel direction and is not carried along; a floating cork bobs up and down in place."
+  "point": "In a transverse wave the medium vibrates across the travel direction and is not carried along; a floating cork bobs up and down in place.",
+  "essence_si": "තරංග ගමන් කරන ජල පෘෂ්ඨයක් මත තැබූ සැහැල්ලු ස්ටයිරොෆෝම් කැබැල්ලක් ඉහළ පහළ පමණක් චලනය වන්නේ ඇයිදැයි අසයි.",
+  "point_si": "තීර්‍යක් තරංගයක මාධ්‍යයේ අංශු තරංගය ගමන් කරන දිශාවට ලම්බකව කම්පනය වන නමුත් තරංගය සමඟ ඉදිරියට ගමන් නොකරයි; එබැවින් ඉපිලෙන කිරලක් එකම ස්ථානයේ ඉහළ පහළ සෙලවේ."
  },
  {
   "lab": "ol34",
@@ -1829,7 +2285,9 @@
   "paper": "II",
   "q": "9 (B)(iv)(a)",
   "essence": "Asks what type of mechanical wave sound is as it travels through air.",
-  "point": "Sound is a longitudinal wave, like the push-pull wave on a slinky."
+  "point": "Sound is a longitudinal wave, like the push-pull wave on a slinky.",
+  "essence_si": "වාතය හරහා ගමන් කරන ධ්වනිය අයත් වන්නේ කුමන යාන්ත්‍රික තරංග වර්ගයට දැයි අසයි.",
+  "point_si": "ධ්වනිය අන්වායාම තරංගයකි; ස්ලින්කි දුන්නක් තල්ලු කර ඇදීමෙන් ඇති වන තරංගය මෙනි."
  },
  {
   "lab": "ol34",
@@ -1837,7 +2295,9 @@
   "paper": "II",
   "q": "9 (B)(iv)(b)",
   "essence": "Asks how the air particles behave as the sound wave travels through them.",
-  "point": "Particles vibrate back and forth along the direction of travel, forming compressions and rarefactions, and do not move along with the wave."
+  "point": "Particles vibrate back and forth along the direction of travel, forming compressions and rarefactions, and do not move along with the wave.",
+  "essence_si": "ධ්වනි තරංගය ගමන් කරන විට මාධ්‍යයේ වායු අංශු හැසිරෙන ආකාරය කෙටියෙන් පැහැදිලි කරන ලෙස අසයි.",
+  "point_si": "අංශු තරංගය ගමන් කරන දිශාව ඔස්සේ ඉදිරියට හා පසුපසට කම්පනය වෙමින් සම්පීඩන හා විරලන සාදයි; ඒවා තරංගය සමඟ ඉදිරියට ගමන් නොකරයි."
  },
  {
   "lab": "ol34",
@@ -1845,7 +2305,9 @@
   "paper": "I",
   "q": "19",
   "essence": "Asks which statement about waves is true, covering transverse and longitudinal waves, wavelength and the need for a medium.",
-  "point": "Mechanical waves carry energy without carrying the medium along: the cork bobs up and down but stays in place."
+  "point": "Mechanical waves carry energy without carrying the medium along: the cork bobs up and down but stays in place.",
+  "essence_si": "තීර්යක් හා අන්වායාම තරංග, තරංග ආයාමය සහ තරංග ප්‍රචාරණයට මාධ්‍යයක අවශ්‍යතාව පිළිබඳ ප්‍රකාශ අතුරෙන් සත්‍ය ප්‍රකාශය කුමක්දැයි අසයි.",
+  "point_si": "යාන්ත්‍රික තරංග මගින් මාධ්‍යය රැගෙන නොගොස් ශක්තිය සම්ප්‍රේෂණය කෙරේ. ජලය මත ඇති කිරලක් ඉහළ පහළ යන නමුත් එම ස්ථානයේ ම රැඳේ."
  },
  {
   "lab": "ol34",
@@ -1853,7 +2315,9 @@
   "paper": "II",
   "q": "4 (i)",
   "essence": "Asks which of the listed waves travels by compressions and rarefactions.",
-  "point": "Longitudinal waves such as sound (and ultrasound) travel as compressions and rarefactions, like the push-pull wave on a slinky."
+  "point": "Longitudinal waves such as sound (and ultrasound) travel as compressions and rarefactions, like the push-pull wave on a slinky.",
+  "essence_si": "දී ඇති තරංග වර්ග අතුරෙන් සම්පීඩන හා විරලන සහිතව ප්‍රචාරණය වන තරංගයක් කුමක්දැයි අසයි.",
+  "point_si": "ධ්වනි තරංග (හා අතිධ්වනි තරංග) වැනි අන්වායාම තරංග, ස්ලින්කි දුන්නක ඇති කරන තල්ලු-ඇදීම් තරංගය මෙන්, සම්පීඩන හා විරලන ලෙස ගමන් කරයි."
  },
  {
   "lab": "ol34",
@@ -1861,7 +2325,9 @@
   "paper": "II",
   "q": "1 (iv)",
   "essence": "Asks which type of mechanical wave the small ripples on the sea surface are.",
-  "point": "Water surface ripples are transverse waves: the medium (like the cork) moves up and down at right angles to the direction the wave travels."
+  "point": "Water surface ripples are transverse waves: the medium (like the cork) moves up and down at right angles to the direction the wave travels.",
+  "essence_si": "මුහුදු මතුපිට හටගන්නා කුඩා ජල රැළි අයත් වන්නේ කුමන වර්ගයේ යාන්ත්‍රික තරංගවලට දැයි අසයි.",
+  "point_si": "ජල පෘෂ්ඨයේ රැළි තීර්යක් තරංග වේ: මාධ්‍යය (කිරල කැබැල්ලක් මෙන්) තරංගය ගමන් කරන දිශාවට ලම්බකව ඉහළ පහළ චලනය වේ."
  },
  {
   "lab": "ol35",
@@ -1869,7 +2335,9 @@
   "paper": "I",
   "q": "14",
   "essence": "Asks for the nature of the image of a real object that a convex mirror always forms.",
-  "point": "A convex mirror always gives a small, upright (virtual) image, smaller than the object, wherever the object is placed."
+  "point": "A convex mirror always gives a small, upright (virtual) image, smaller than the object, wherever the object is placed.",
+  "essence_si": "තාත්වික වස්තුවක් සඳහා උත්තල දර්පණයක් සෑම විටම සාදන ප්‍රතිබිම්බයේ ස්වභාවය කුමක්දැයි අසයි.",
+  "point_si": "වස්තුව කොතැනක තැබුව ද උත්තල දර්පණයක් සෑම විටම සාදන්නේ වස්තුවට වඩා කුඩා, උඩුකුරු, අතාත්වික ප්‍රතිබිම්බයකි."
  },
  {
   "lab": "ol35",
@@ -1877,7 +2345,9 @@
   "paper": "II",
   "q": "7 (A)(iv)",
   "essence": "Asks which type of mirror could replace the hand lens to burn cotton wool using sunlight.",
-  "point": "A concave mirror converges parallel rays from a distant source to its focus, so it can concentrate sunlight like a convex lens."
+  "point": "A concave mirror converges parallel rays from a distant source to its focus, so it can concentrate sunlight like a convex lens.",
+  "essence_si": "හිරු එළියෙන් කපු පුළුන් දැවීමට අත්කාචය වෙනුවට යොදා ගත හැකි දර්පණ වර්ගය කුමක්දැයි අසයි.",
+  "point_si": "අවතල දර්පණයක් දුර ප්‍රභවයකින් එන සමාන්තර කිරණ එහි නාභියට අභිසාරී කරයි. එබැවින් උත්තල කාචයක් මෙන් හිරු එළිය එක් ලක්ෂ්‍යයකට එක් රැස් කළ හැකි ය."
  },
  {
   "lab": "ol35",
@@ -1885,7 +2355,9 @@
   "paper": "II",
   "q": "7 (v)(a)",
   "essence": "Asks which type of curved mirror is used as a vehicle side mirror.",
-  "point": "A convex mirror is used; it always gives a small, upright image."
+  "point": "A convex mirror is used; it always gives a small, upright image.",
+  "essence_si": "වාහනවල පැති කණ්ණාඩි සඳහා භාවිත කරන වක්‍ර දර්පණ වර්ගය කුමක්දැයි අසයි.",
+  "point_si": "උත්තල දර්පණයක් භාවිත කෙරේ; එය සැම විට ම කුඩා, උඩුකුරු ප්‍රතිබිම්බයක් සාදයි."
  },
  {
   "lab": "ol35",
@@ -1893,7 +2365,9 @@
   "paper": "II",
   "q": "7 (v)(b)",
   "essence": "Asks how watching the side mirrors helps a driver avoid accidents.",
-  "point": "A convex mirror always forms a small, upright image, so it shows a wide field of view behind and beside the vehicle."
+  "point": "A convex mirror always forms a small, upright image, so it shows a wide field of view behind and beside the vehicle.",
+  "essence_si": "පැති කණ්ණාඩි කෙරෙහි අවධානය යොමු කිරීම රියදුරෙකුට රිය අනතුරු වළක්වා ගැනීමට උපකාරී වන්නේ කෙසේදැයි අසයි.",
+  "point_si": "උත්තල දර්පණය සැම විට ම කුඩා, උඩුකුරු ප්‍රතිබිම්බයක් සාදන බැවින්, වාහනයේ පිටුපස හා පැතිවල පුළුල් දර්ශන ක්ෂේත්‍රයක් පෙන්වයි."
  },
  {
   "lab": "ol35",
@@ -1901,7 +2375,9 @@
   "paper": "I",
   "q": "19",
   "essence": "Asks the object distance from a mirror of focal length 30 cm when its real image is the same size as the object.",
-  "point": "A concave mirror forms a real, inverted, same-size image when the object is at the centre of curvature, 2f = 60 cm."
+  "point": "A concave mirror forms a real, inverted, same-size image when the object is at the centre of curvature, 2f = 60 cm.",
+  "essence_si": "නාභීය දුර 30 cm වන දර්පණයක් වස්තුවට සමාන ප්‍රමාණයේ තාත්ත්වික ප්‍රතිබිම්බයක් සාදයි නම්, දර්පණයේ සිට වස්තුවට ඇති දුර කොපමණදැයි අසයි.",
+  "point_si": "වස්තුව වක්‍රතා කේන්ද්‍රයේ, එනම් 2f = 60 cm දුරින් ඇති විට, අවතල දර්පණය තාත්ත්වික, යටිකුරු හා වස්තුවට සමාන ප්‍රමාණයේ ප්‍රතිබිම්බයක් සාදයි."
  },
  {
   "lab": "ol35",
@@ -1909,7 +2385,9 @@
   "paper": "II",
   "q": "9 (B)(i)(a)",
   "essence": "Asks in which situation (dentist, surgeon, microscope, spectator) a concave mirror is used.",
-  "point": "A dentist holds a concave mirror close to the teeth, inside its focal length, to see a magnified upright image."
+  "point": "A dentist holds a concave mirror close to the teeth, inside its focal length, to see a magnified upright image.",
+  "essence_si": "ප්‍රකාශ අවයව හෝ උපකරණ භාවිත කරන අවස්ථා හතරක් අතුරෙන් අවතල දර්පණයක් යොදා ගන්නේ කුමන අවස්ථාවේදැයි අසයි.",
+  "point_si": "දන්ත වෛද්‍යවරයා අවතල දර්පණය දත්වලට ආසන්නව, එනම් නාභීය දුරට වඩා ළඟින් තබා, දත්වල විශාලිත හා උඩුකුරු ප්‍රතිබිම්බයක් දකියි."
  },
  {
   "lab": "ol35",
@@ -1917,7 +2395,9 @@
   "paper": "II",
   "q": "9 (B)(i)(b)",
   "essence": "Asks for a ray diagram showing image formation by the concave mirror in the dentist's use.",
-  "point": "With the object closer than the focal length, a concave mirror forms an enlarged, upright, virtual image behind the mirror."
+  "point": "With the object closer than the focal length, a concave mirror forms an enlarged, upright, virtual image behind the mirror.",
+  "essence_si": "දන්ත වෛද්‍යවරයා භාවිත කරන අවස්ථාවේ දී අවතල දර්පණය මගින් ප්‍රතිබිම්බය සෑදෙන අයුරු කිරණ සටහනකින් දැක්වීමට අසයි.",
+  "point_si": "වස්තුව නාභීය දුරට වඩා ළඟින් ඇති විට අවතල දර්පණය, දර්පණයට පිටුපසින් විශාලිත, උඩුකුරු, අතාත්ත්වික ප්‍රතිබිම්බයක් සාදයි."
  },
  {
   "lab": "ol36",
@@ -1925,7 +2405,9 @@
   "paper": "II",
   "q": "8 (B)(i)(b)",
   "essence": "Asks for three features of the image formed when a candle is 20 cm from a convex lens of focal length 15 cm.",
-  "point": "Object between one and two focal lengths gives a real, inverted, magnified image beyond 2F, which can be caught on a screen."
+  "point": "Object between one and two focal lengths gives a real, inverted, magnified image beyond 2F, which can be caught on a screen.",
+  "essence_si": "නාභි දුර 15 cm වූ උත්තල කාචයක සිට 20 cm දුරින් දැල්වෙන ඉටිපන්දමක් තැබූ විට සෑදෙන ප්‍රතිබිම්බයේ ලක්‍ෂණ තුනක් අසයි.",
+  "point_si": "වස්තුව F හා 2F අතර (නාභි දුර හා එහි දෙගුණය අතර) ඇති විට 2F ට ඔබ්බෙන් තාත්වික, යටිකුරු, විශාලිත ප්‍රතිබිම්බයක් සෑදේ; එය තිරයක් මත ලබා ගත හැක."
  },
  {
   "lab": "ol36",
@@ -1933,7 +2415,9 @@
   "paper": "II",
   "q": "8 (B)(ii)(a)",
   "essence": "Asks within what distance from the lens a small insect must be placed to use the convex lens as a magnifying glass.",
-  "point": "For a magnifying glass the object must be closer to the lens than its focal length (less than 15 cm here)."
+  "point": "For a magnifying glass the object must be closer to the lens than its focal length (less than 15 cm here).",
+  "essence_si": "කුඩා කෘමියෙකු විශාල කර බැලීමට උත්තල කාචය අත් කාචයක් ලෙස යොදන විට, කෘමියා කාචයේ සිට කොපමණ දුරක් ඇතුළත තිබිය යුතුදැයි අසයි.",
+  "point_si": "අත් කාචයක් ලෙස භාවිත කිරීමට වස්තුව කාචයේ නාභි දුරට වඩා ළඟින් තැබිය යුතු ය (මෙහි 15 cm ට අඩු දුරකින්)."
  },
  {
   "lab": "ol36",
@@ -1941,7 +2425,9 @@
   "paper": "II",
   "q": "8 (B)(ii)(b)",
   "essence": "Asks whether the magnified image of the insect seen through the lens can be obtained on a screen.",
-  "point": "No; a magnifying glass gives an upright, enlarged virtual image, which cannot be formed on a screen."
+  "point": "No; a magnifying glass gives an upright, enlarged virtual image, which cannot be formed on a screen.",
+  "essence_si": "අත් කාචය තුළින් දකින කෘමියාගේ විශාල වූ ප්‍රතිබිම්බය තිරයක් මත සෑදිය හැකි ද යන්න අසයි.",
+  "point_si": "නොහැක. අත් කාචයකින් සෑදෙන්නේ උඩුකුරු, විශාලිත, අතාත්වික ප්‍රතිබිම්බයක් වන අතර එය තිරයක් මත සෑදිය නොහැක."
  },
  {
   "lab": "ol36",
@@ -1949,7 +2435,9 @@
   "paper": "II",
   "q": "8 (B)(ii)(c)",
   "essence": "Asks for the reason why the magnified image of the insect seen through the convex lens cannot be caught on a screen.",
-  "point": "The magnifying-glass image is virtual: the rays only appear to come from it and do not actually meet, so no image forms on a screen."
+  "point": "The magnifying-glass image is virtual: the rays only appear to come from it and do not actually meet, so no image forms on a screen.",
+  "essence_si": "අත් කාචය තුළින් පෙනෙන කෘමියාගේ විශාලිත ප්‍රතිබිම්බය තිරයක් මත නොසෑදෙන්නේ මන්දැයි හේතුව අසයි.",
+  "point_si": "අත් කාචයෙන් සෑදෙන්නේ අතාත්වික ප්‍රතිබිම්බයකි: කිරණ එම ස්ථානයෙන් පැමිණෙන සේ පෙනුණ ද ඇත්ත වශයෙන්ම එහි එකතු නොවේ. එබැවින් එය තිරයක් මත ලබා ගත නොහැක."
  },
  {
   "lab": "ol36",
@@ -1957,7 +2445,9 @@
   "paper": "II",
   "q": "7 (A)(i)(b)",
   "essence": "Asks for two features of the image when an object is between a convex lens and its focus.",
-  "point": "Closer than the focal length a convex lens acts as a magnifier: the image is upright, enlarged and virtual, not formed on a screen."
+  "point": "Closer than the focal length a convex lens acts as a magnifier: the image is upright, enlarged and virtual, not formed on a screen.",
+  "essence_si": "උත්තල කාචයක ප්‍රකාශ කේන්ද්‍රය හා නාභිය අතර වස්තුවක් තැබූ විට සෑදෙන ප්‍රතිබිම්බයේ ලක්ෂණ දෙකක් සඳහන් කරන්නට අසයි.",
+  "point_si": "වස්තුව නාභි දුරට වඩා ළඟින් ඇති විට උත්තල කාචය විශාලකයක් ලෙස ක්‍රියා කරයි: ප්‍රතිබිම්බය උඩුකුරු, විශාල හා අතාත්වික වන අතර තිරයක් මත නොලැබේ."
  },
  {
   "lab": "ol36",
@@ -1965,7 +2455,9 @@
   "paper": "II",
   "q": "7 (A)(ii)(b)",
   "essence": "Asks for two features of the image a concave lens forms wherever the object is placed.",
-  "point": "A concave lens always gives an upright, smaller (diminished) virtual image."
+  "point": "A concave lens always gives an upright, smaller (diminished) virtual image.",
+  "essence_si": "වස්තුව කොතැනක තැබුව ද අවතල කාචයක් සාදන ප්‍රතිබිම්බයේ ලක්ෂණ දෙකක් සඳහන් කරන්නට අසයි.",
+  "point_si": "වස්තුව කොතැනක තැබුව ද අවතල කාචයක් සෑම විටම සාදන්නේ වස්තුවට වඩා කුඩා, උඩුකුරු, අතාත්වික ප්‍රතිබිම්බයකි."
  },
  {
   "lab": "ol36",
@@ -1973,7 +2465,9 @@
   "paper": "II",
   "q": "7 (A)(i)",
   "essence": "A hand lens is used to read small print, burn cotton with sunlight and form an image of a tree on a wall; asks the type of lens.",
-  "point": "A hand lens (magnifying glass) is a convex lens."
+  "point": "A hand lens (magnifying glass) is a convex lens.",
+  "essence_si": "කුඩා අකුරු කියවීමට, හිරු එළියෙන් කපු පුළුන් දැවීමට සහ ගසක ප්‍රතිබිම්බයක් බිත්තියක් මත ලබා ගැනීමට යොදා ගත් අත්කාචයේ කාච වර්ගය කුමක්දැයි අසයි.",
+  "point_si": "අත්කාචය (විශාලන කාචය) උත්තල කාචයකි."
  },
  {
   "lab": "ol36",
@@ -1981,7 +2475,9 @@
   "paper": "II",
   "q": "7 (A)(ii)",
   "essence": "Asks between which two points relative to the lens the label must be placed to read small print with the hand lens.",
-  "point": "For a magnifying glass the object must be between the lens (optical centre) and its principal focus, giving an enlarged upright image."
+  "point": "For a magnifying glass the object must be between the lens (optical centre) and its principal focus, giving an enlarged upright image.",
+  "essence_si": "අත්කාචයෙන් කුඩා අකුරු කියවීමට ලේබලය තැබිය යුත්තේ කාචයට සාපේක්ෂව කුමන ලක්ෂ්‍ය දෙක අතරදැයි අසයි.",
+  "point_si": "විශාලන කාචයක් ලෙස භාවිතයේ දී වස්තුව කාචය (ප්‍රකාශ කේන්ද්‍රය) හා ප්‍රධාන නාභිය අතර තිබිය යුතු ය. එවිට විශාලිත, උඩුකුරු ප්‍රතිබිම්බයක් ලැබේ."
  },
  {
   "lab": "ol36",
@@ -1989,7 +2485,9 @@
   "paper": "II",
   "q": "7 (A)(v)",
   "essence": "Asks two features of the image of a tree outside formed on a wall inside the house using the convex lens.",
-  "point": "A distant object gives a real, inverted, diminished image near the focal point, which can be caught on a screen or wall."
+  "point": "A distant object gives a real, inverted, diminished image near the focal point, which can be caught on a screen or wall.",
+  "essence_si": "උත්තල කාචය භාවිතයෙන් නිවස තුළ බිත්තියක් මත ලබා ගන්නා, එළියේ ඇති ගසක ප්‍රතිබිම්බයේ ලක්ෂණ දෙකක් අසයි.",
+  "point_si": "දුර ඇති වස්තුවකින් නාභිය ආසන්නයේ තාත්වික, යටිකුරු, කුඩා වූ ප්‍රතිබිම්බයක් සෑදේ. එය තිරයක් හෝ බිත්තියක් මත ලබා ගත හැකි ය."
  },
  {
   "lab": "ol36",
@@ -1997,7 +2495,9 @@
   "paper": "II",
   "q": "7 (A)(iii)",
   "essence": "For a convex lens with marked points at F and 2F, asks two features of the image of an object placed between 2F and F.",
-  "point": "An object between one and two focal lengths gives a real, inverted, magnified image formed beyond 2F on the other side."
+  "point": "An object between one and two focal lengths gives a real, inverted, magnified image formed beyond 2F on the other side.",
+  "essence_si": "F හා 2F ලක්ෂ්‍ය සලකුණු කළ උත්තල කාචයක 2F හා F අතර තබන වස්තුවකින් සෑදෙන ප්‍රතිබිම්බයේ ලක්ෂණ දෙකක් අසයි.",
+  "point_si": "F හා 2F අතර තබන වස්තුවකින් කාචයේ අනෙක් පස 2F ට ඔබ්බෙන් තාත්වික, යටිකුරු, විශාලිත ප්‍රතිබිම්බයක් සෑදේ."
  },
  {
   "lab": "ol36",
@@ -2005,7 +2505,9 @@
   "paper": "II",
   "q": "7 (A)(iv)",
   "essence": "Asks the student to describe a simple activity to find the approximate focal length of a convex lens.",
-  "point": "Focus a sharp image of a distant object (window or sun) on a screen and measure the lens-to-screen distance; this is the focal length."
+  "point": "Focus a sharp image of a distant object (window or sun) on a screen and measure the lens-to-screen distance; this is the focal length.",
+  "essence_si": "උත්තල කාචයක නාභි දුර දළ වශයෙන් සොයා ගැනීමට කළ හැකි සරල ක්‍රියාකාරකමක් විස්තර කරන ලෙස අසයි.",
+  "point_si": "දුර ඇති වස්තුවක (ජනේලයක් හෝ සූර්යයා) පැහැදිලි ප්‍රතිබිම්බයක් තිරයක් මත ලබා ගෙන කාචයේ සිට තිරයට ඇති දුර මනින්න; එය නාභි දුර වේ."
  },
  {
   "lab": "ol36",
@@ -2013,7 +2515,9 @@
   "paper": "I",
   "q": "25",
   "essence": "Asks which lens changes one of three given light beam shapes (parallel, converging, diverging) into another.",
-  "point": "A convex lens brings a parallel beam to a focus, which is how a distant window is focused to find its focal length."
+  "point": "A convex lens brings a parallel beam to a focus, which is how a distant window is focused to find its focal length.",
+  "essence_si": "සමාන්තර, අභිසාරී හා අපසාරී ලෙස දී ඇති ආලෝක කදම්බ ආකාර තුනෙන් එකක් තවත් ආකාරයකට පත් කරන කාචය කුමක්දැයි අසයි.",
+  "point_si": "උත්තල කාචයක් සමාන්තර කදම්බයක් නාභියකට අභිසාරී කරයි. නාභීය දුර සෙවීමට ඈත ජනේලයක ප්‍රතිබිම්බය නාභිගත කරන්නේ මේ ආකාරයට ය."
  },
  {
   "lab": "ol36",
@@ -2021,7 +2525,9 @@
   "paper": "I",
   "q": "26",
   "essence": "Asks where a label with very small print should be placed when reading it through a convex lens.",
-  "point": "Used as a magnifying glass, the object must be closer to the lens than its focal point, giving a large upright image."
+  "point": "Used as a magnifying glass, the object must be closer to the lens than its focal point, giving a large upright image.",
+  "essence_si": "ඉතා කුඩා අකුරු සහිත ලේබලයක් උත්තල කාචයකින් කියවීමේ දී ලේබලය තැබිය යුතු ස්ථානය කුමක්දැයි අසයි.",
+  "point_si": "විශාලක කාචයක් ලෙස භාවිත කිරීමේ දී වස්තුව කාචය හා එහි නාභිය අතර තැබිය යුතු ය. එවිට විශාල, උඩුකුරු ප්‍රතිබිම්බයක් ලැබේ."
  },
  {
   "lab": "ol36",
@@ -2029,7 +2535,9 @@
   "paper": "I",
   "q": "18",
   "essence": "Asks which device could form an image of a flower pot on a white vertical screen.",
-  "point": "Only a real image can be caught on a screen; a convex lens forms one, while plane mirrors, convex mirrors and concave lenses give only virtual images."
+  "point": "Only a real image can be caught on a screen; a convex lens forms one, while plane mirrors, convex mirrors and concave lenses give only virtual images.",
+  "essence_si": "මල් පෝච්චියක ප්‍රතිබිම්බයක් සුදු පැහැති සිරස් තලයක් මතට ලබා ගැනීමට භාවිත කළ හැකි උපාංගය කුමක්දැයි අසයි.",
+  "point_si": "තිරයක් මතට ලබා ගත හැක්කේ තාත්වික ප්‍රතිබිම්බයක් පමණි. උත්තල කාචයක් එවැන්නක් සාදයි; තල දර්පණ, උත්තල දර්පණ හා අවතල කාච සාදන්නේ අතාත්වික ප්‍රතිබිම්බ පමණි."
  },
  {
   "lab": "ol37",
@@ -2037,7 +2545,9 @@
   "paper": "I",
   "q": "25",
   "essence": "Asks how a bimetallic strip changes shape when heated, given which metal expands more.",
-  "point": "Solids expand when heated; in a bimetallic strip the metal that expands more ends up on the outside of the curve."
+  "point": "Solids expand when heated; in a bimetallic strip the metal that expands more ends up on the outside of the curve.",
+  "essence_si": "වැඩියෙන් ප්‍රසාරණය වන ලෝහය කුමක්දැයි දී ඇති විට, රත් කළ ද්විලෝහ පටියක හැඩය වෙනස් වන ආකාරය අසයි.",
+  "point_si": "ඝන ද්‍රව්‍ය රත් කළ විට ප්‍රසාරණය වේ. ද්විලෝහ පටියක වැඩියෙන් ප්‍රසාරණය වන ලෝහය නැමුණු පටියේ වක්‍රයේ පිටත පැත්තට පිහිටයි."
  },
  {
   "lab": "ol37",
@@ -2045,7 +2555,9 @@
   "paper": "II",
   "q": "4 (B)(i)",
   "essence": "Asks what each of two heating set-ups is meant to demonstrate: coloured water in a tube, and air with a water drop.",
-  "point": "Set-up A shows that a liquid expands when heated; set-up B shows that a gas (air) expands when heated."
+  "point": "Set-up A shows that a liquid expands when heated; set-up B shows that a gas (air) expands when heated.",
+  "essence_si": "වර්ණ කළ ජලය සහිත නළයක් සහ ජල බිංදුවක් සහිත, වාතය අඩංගු නළයක් ලෙස රත් කරන ඇටවුම් දෙකෙන් එක එකක් මගින් ආදර්ශනය කිරීමට අපේක්ෂා කරන්නේ කුමක්දැයි අසයි.",
+  "point_si": "A ඇටවුමෙන් රත් කළ විට ද්‍රවයක් ප්‍රසාරණය වන බවත්, B ඇටවුමෙන් රත් කළ විට වායුවක් (වාතය) ප්‍රසාරණය වන බවත් පෙන්වයි."
  },
  {
   "lab": "ol37",
@@ -2053,7 +2565,9 @@
   "paper": "II",
   "q": "4 (B)(ii)",
   "essence": "Asks what changes are seen in the narrow glass tubes of the two set-ups when heated for a while.",
-  "point": "In A the coloured water level dips slightly, then rises steadily up the tube; in B the water drop is pushed upward as the air expands."
+  "point": "In A the coloured water level dips slightly, then rises steadily up the tube; in B the water drop is pushed upward as the air expands.",
+  "essence_si": "ඇටවුම් දෙක ටික වේලාවක් රත් කරන විට ඒවායේ සිහින් වීදුරු නළ තුළ දැකිය හැකි වෙනස්කම් මොනවාදැයි අසයි.",
+  "point_si": "A හි වර්ණ කළ ජල මට්ටම මුලින් මඳක් පහළ බැස පසුව නළය දිගේ ක්‍රමයෙන් ඉහළ නගී. B හි වාතය ප්‍රසාරණය වන විට ජල බිංදුව ඉහළට තල්ලු වේ."
  },
  {
   "lab": "ol37",
@@ -2061,7 +2575,9 @@
   "paper": "I",
   "q": "37",
   "essence": "Asks how the coloured water level in a narrow glass tube fitted to a test tube changes when the test tube is warmed in a water bath.",
-  "point": "The level first drops slightly as the glass expands, then rises steadily past the starting mark as the liquid expands more."
+  "point": "The level first drops slightly as the glass expands, then rises steadily past the starting mark as the liquid expands more.",
+  "essence_si": "වීදුරු නළයක් සවි කළ, වර්ණ කළ ජලය සහිත පරීක්ෂා නළයක් ජලය සහිත බඳුනක ගිල්වා රත් කරන විට වීදුරු නළයේ ජල මට්ටම වෙනස් වන ආකාරය කුමක්දැයි අසයි.",
+  "point_si": "මුලින් වීදුරුව ප්‍රසාරණය වන බැවින් ජල මට්ටම මඳක් පහළ බසී. ඉන්පසු ද්‍රවය වැඩියෙන් ප්‍රසාරණය වන බැවින් එය ක්‍රමයෙන් ඉහළ ගොස් ආරම්භක මට්ටම පසු කරයි."
  },
  {
   "lab": "ol37",
@@ -2069,7 +2585,9 @@
   "paper": "I",
   "q": "25",
   "essence": "Asks which hot and cold water arrangement best separates one glass stuck inside another.",
-  "point": "Solids expand when heated and contract when cooled: heat the outer glass with hot water and cool the inner glass with cold water."
+  "point": "Solids expand when heated and contract when cooled: heat the outer glass with hot water and cool the inner glass with cold water.",
+  "essence_si": "එක් වීදුරුවක් තුළ සිර වූ තවත් වීදුරුවක් පහසුවෙන් වෙන් කර ගැනීමට උණු හා සිසිල් ජලය යෙදිය යුතු සුදුසු ම ආකාරය කුමක්දැයි අසයි.",
+  "point_si": "ඝන ද්‍රව්‍ය රත් කළ විට ප්‍රසාරණය වී සිසිල් කළ විට සංකෝචනය වේ: පිටත වීදුරුව උණු ජලයෙන් රත් කර ඇතුළත වීදුරුව සිසිල් ජලයෙන් සිසිල් කළ යුතු ය."
  },
  {
   "lab": "ol37",
@@ -2077,7 +2595,9 @@
   "paper": "II",
   "q": "3 (C)(i)",
   "essence": "Asks what happens to the volume of gas in a balloon when it is moved from room temperature into a refrigerator at 10 °C.",
-  "point": "Gases expand when heated and contract when cooled, so the gas volume decreases and the balloon shrinks."
+  "point": "Gases expand when heated and contract when cooled, so the gas volume decreases and the balloon shrinks.",
+  "essence_si": "වායුවකින් පිරවූ බැලුනයක් කාමර උෂ්ණත්වයේ සිට 10 °C ශීතකරණයකට ගෙන ගිය විට එහි ඇති වායුවේ පරිමාවට කුමක් සිදු වේදැයි අසයි.",
+  "point_si": "වායු රත් කළ විට ප්‍රසාරණය වන අතර සිසිල් කළ විට සංකෝචනය වේ; එබැවින් වායුවේ පරිමාව අඩු වී බැලුනය හැකිළේ."
  },
  {
   "lab": "ol38",
@@ -2085,7 +2605,9 @@
   "paper": "II",
   "q": "9 (B)(ii)(b)",
   "essence": "Asks for the rule used to find the direction of the force on a current-carrying conductor in a magnetic field.",
-  "point": "The force direction depends on both current and field directions (reversing either reverses it); Fleming's left-hand rule gives it."
+  "point": "The force direction depends on both current and field directions (reversing either reverses it); Fleming's left-hand rule gives it.",
+  "essence_si": "චුම්බක ක්‍ෂේත්‍රයක ඇති, ධාරාවක් ගලන සන්නායකයක් මත ක්‍රියා කරන බලයේ දිශාව සොයා ගැනීමට භාවිත වන නීතිය කුමක්දැයි අසයි.",
+  "point_si": "බලයේ දිශාව ධාරාවේ දිශාව හා ක්‍ෂේත්‍රයේ දිශාව යන දෙක ම මත රඳා පවතී (එකක් ප්‍රතිවිරුද්ධ කළ විට බලය ද ප්‍රතිවිරුද්ධ වේ); එය ෆ්ලෙමින්ගේ වමත් නීතියෙන් ලැබේ."
  },
  {
   "lab": "ol38",
@@ -2093,7 +2615,9 @@
   "paper": "II",
   "q": "8 (B)(iv)(a)",
   "essence": "With a battery and switch connected across metal rails, asks what is observed when current flows through the rod lying in the magnetic field.",
-  "point": "A current-carrying conductor in a magnetic field feels a force, so the rod moves along the rails."
+  "point": "A current-carrying conductor in a magnetic field feels a force, so the rod moves along the rails.",
+  "essence_si": "චුම්බක ක්ෂේත්‍රයක ඇති ලෝහ පීලි දෙකකට බැටරියක් හා ස්විච්චයක් සම්බන්ධ කර ස්විච්චය වැසූ විට, පීලි මත ඇති සන්නායක දණ්ඩේ දැකිය හැකි නිරීක්ෂණය කුමක්දැයි අසයි.",
+  "point_si": "චුම්බක ක්ෂේත්‍රයක ඇති, ධාරාවක් ගලන සන්නායකයක් මත බලයක් ක්‍රියා කරන බැවින් දණ්ඩ පීලි දිගේ චලනය වේ."
  },
  {
   "lab": "ol38",
@@ -2101,7 +2625,9 @@
   "paper": "II",
   "q": "8 (B)(iv)(b)",
   "essence": "Asks for a device built using the effect of a force on a current-carrying conductor in a magnetic field.",
-  "point": "The force on a current-carrying conductor in a magnetic field is the principle of the electric motor."
+  "point": "The force on a current-carrying conductor in a magnetic field is the principle of the electric motor.",
+  "essence_si": "චුම්බක ක්ෂේත්‍රයක ඇති, ධාරාවක් ගලන සන්නායකයක් මත බලයක් ඇති වීම යොදා ගෙන තනා ඇති උපකරණයක් නම් කරන්නට අසයි.",
+  "point_si": "චුම්බක ක්ෂේත්‍රයක ඇති, ධාරාවක් ගලන සන්නායකයක් මත ඇති වන බලය විද්‍යුත් මෝටරයේ මූලධර්මයයි."
  },
  {
   "lab": "ol38",
@@ -2109,7 +2635,9 @@
   "paper": "I",
   "q": "33",
   "essence": "A current-carrying conductor lies at right angles to a magnetic field; asks the direction of the force on it.",
-  "point": "The force is perpendicular to both current and field (Fleming's left-hand rule); reversing current or field reverses the force."
+  "point": "The force is perpendicular to both current and field (Fleming's left-hand rule); reversing current or field reverses the force.",
+  "essence_si": "චුම්බක ක්ෂේත්‍රයට ලම්බකව තබා ඇති, විද්‍යුත් ධාරාවක් ගෙන යන සන්නායකයක් මත ක්‍රියා කරන බලයේ දිශාව කුමක්දැයි අසයි.",
+  "point_si": "බලය ධාරාවට හා ක්ෂේත්‍රයට යන දෙකට ම ලම්බක වේ (ෆ්ලෙමින්ගේ වමත් නීතිය). ධාරාව හෝ ක්ෂේත්‍රය ප්‍රතිවිරුද්ධ කළ විට බලයේ දිශාව ද ප්‍රතිවිරුද්ධ වේ."
  },
  {
   "lab": "ol38",
@@ -2117,6 +2645,8 @@
   "paper": "I",
   "q": "28",
   "essence": "Asks which device works on the force acting on a current-carrying conductor placed in a magnetic field.",
-  "point": "A conductor carrying current in a magnetic field feels a force and moves; this motor effect is the working principle of the direct-current motor."
+  "point": "A conductor carrying current in a magnetic field feels a force and moves; this motor effect is the working principle of the direct-current motor.",
+  "essence_si": "චුම්බක ක්ෂේත්‍රයක තබා ඇති, විද්‍යුත් ධාරාවක් ගෙන යන සන්නායකයක් මත ඇති වන බලය ඇසුරෙන් ක්‍රියා කරන උපකරණය කුමක්දැයි අසයි.",
+  "point_si": "චුම්බක ක්ෂේත්‍රයක ඇති, ධාරාවක් ගෙන යන සන්නායකයක් මත බලයක් ඇති වී එය චලනය වේ. මෙම මෝටර් ආචරණය සරල ධාරා මෝටරයේ ක්‍රියාකාරී මූලධර්මය යි."
  }
 ]

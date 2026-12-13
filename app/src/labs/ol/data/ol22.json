@@ -413,6 +413,8 @@
    "q": "12",
    "essence": "Asks which statement about the resistance of a metal conductor is wrong, including whether it depends on the potential difference across it.",
    "point": "V/I stays constant (0.6/0.12 = 1.8/0.36 = 3.0/0.60 = 5 ohms) as voltage changes, so resistance does not depend on the applied potential difference.",
+   "essenceSi": "ලෝහ සන්නායකයක ප්‍රතිරෝධය පිළිබඳ වැරදි ප්‍රකාශය කුමක්දැයි අසයි; ප්‍රතිරෝධය එය හරහා ඇති විභව අන්තරය මත රඳා පවතී ද යන්න ද එයට ඇතුළත් ය.",
+   "pointSi": "විභව අන්තරය වෙනස් කළ ද V/I නියතව පවතී (0.6/0.12 = 1.8/0.36 = 3.0/0.60 = 5 Ω). එබැවින් ප්‍රතිරෝධය යොදන විභව අන්තරය මත රඳා නොපවතී.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -422,6 +424,8 @@
    "q": "4 (A)(i)",
    "essence": "Asks to name the pictured instruments (ammeter, voltmeter, switch) used to measure the current through and voltage across a bulb.",
    "point": "The circuit uses an ammeter to measure current, a voltmeter to measure potential difference, and a switch (key) to open and close the circuit.",
+   "essenceSi": "බල්බයක් හරහා විභව අන්තරය හා ඒ තුළින් ගලන ධාරාව මැනීමට භාවිත කරන, රූපයේ දැක්වෙන උපකරණ (ඇමීටරය, වෝල්ට්මීටරය, ස්විච්චිය) නම් කරන ලෙස අසයි.",
+   "pointSi": "පරිපථයේ ධාරාව මැනීමට ඇමීටරය ද, විභව අන්තරය මැනීමට වෝල්ට්මීටරය ද, පරිපථය විවෘත හා සංවෘත කිරීමට ස්විච්චිය ද යොදා ගනී.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -431,6 +435,8 @@
    "q": "4 (A)(ii)",
    "essence": "Asks to complete a circuit diagram with standard symbols, placing the ammeter, voltmeter and switch correctly around a bulb.",
    "point": "Ammeter and switch go in series in the main circuit; the voltmeter is connected across (in parallel with) the component.",
+   "essenceSi": "සම්මත පරිපථ සංකේත භාවිත කරමින් ඇමීටරය, වෝල්ට්මීටරය හා ස්විච්චිය බල්බය සහිත අසම්පූර්ණ පරිපථ සටහනේ නිවැරදි ස්ථානවලට සම්බන්ධ කර එය සම්පූර්ණ කරන ලෙස අසයි.",
+   "pointSi": "ඇමීටරය හා ස්විච්චිය ප්‍රධාන පරිපථයට ශ්‍රේණිගතව සම්බන්ධ කෙරේ; වෝල්ට්මීටරය උපාංගය හරහා (සමාන්තරගතව) සම්බන්ධ කෙරේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -440,6 +446,8 @@
    "q": "4 (A)(iii)",
    "essence": "Asks how the ammeter and the voltmeter are each connected in the circuit.",
    "point": "The ammeter is connected in series; the voltmeter is connected in parallel across the component being tested.",
+   "essenceSi": "පරිපථයේ ඇමීටරය හා වෝල්ට්මීටරය වෙන වෙනම සම්බන්ධ කරන ආකාරය කුමක්දැයි අසයි.",
+   "pointSi": "ඇමීටරය ශ්‍රේණිගතව ද, වෝල්ට්මීටරය පරීක්‍ෂා කරන උපාංගය හරහා සමාන්තරගතව ද සම්බන්ධ කෙරේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -449,6 +457,8 @@
    "q": "4 (A)(iv)",
    "essence": "Asks what extra component must be added to the circuit to vary the brightness of the bulb.",
    "point": "A rheostat (variable resistor) in series changes the current, and so the brightness, as it does for the nichrome coil.",
+   "essenceSi": "බල්බය දැල්වෙන දීප්තිය වෙනස් කළ හැකි වන සේ පරිපථයට එක් කළ යුතු අමතර උපාංගය කුමක්දැයි අසයි.",
+   "pointSi": "ශ්‍රේණිගතව සම්බන්ධ කරන ධාරා නියාමකයක් (rheostat) මගින් පරිපථයේ ධාරාව වෙනස් කළ හැකි අතර එමගින් බල්බයේ දීප්තිය ද වෙනස් වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -458,6 +468,8 @@
    "q": "4 (A)(i)",
    "essence": "In a circuit to study voltage and current through a nichrome coil, asks the name for the way the four dry cells are connected.",
    "point": "The cells are joined end to end, positive to negative, which is a series connection giving a larger total voltage.",
+   "essenceSi": "නික්‍රෝම් කම්බි දඟරයක් හරහා විභව අන්තරය සහ ධාරාව අතර සම්බන්ධතාව පරීක්ෂා කරන පරිපථයේ වියළි කෝෂ හතර සම්බන්ධ කර ඇති ආකාරය හඳුන්වන නම කුමක්දැයි අසයි.",
+   "pointSi": "එක් කෝෂයක ධන අග්‍රය ඊළඟ කෝෂයේ සෘණ අග්‍රයට සම්බන්ධ කරමින් කෝෂ පෙළට යා කර ඇත. මෙය ශ්‍රේණිගත සම්බන්ධයක් වන අතර එමගින් වැඩි මුළු වෝල්ටීයතාවක් ලැබේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -467,6 +479,8 @@
    "q": "4 (A)(ii)",
    "essence": "Asks the student to draw the standard symbol of the instrument that must be connected in the gap of the incomplete voltage-current circuit.",
    "point": "An ammeter (circle with A) is connected in series with the nichrome coil to measure the current; the voltmeter is already across the coil.",
+   "essenceSi": "වෝල්ටීයතාව-ධාරාව පරිපථයේ හිස්ව ඇති අග්‍ර දෙක අතරට සම්බන්ධ කළ යුතු උපකරණයේ සම්මත සංකේතය අඳින ලෙස අසයි.",
+   "pointSi": "ධාරාව මැනීම සඳහා නික්‍රෝම් දඟරය සමඟ ශ්‍රේණිගතව ඇමීටරයක් (A අකුර සහිත වෘත්තය) සම්බන්ධ කෙරේ. වෝල්ට්මීටරය දැනටමත් දඟරය හරහා සම්බන්ධ කර ඇත.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -476,6 +490,8 @@
    "q": "4 (A)(iii)",
    "essence": "Asks why a rheostat is included in the voltage-current circuit.",
    "point": "The rheostat changes the current through the coil, giving several pairs of voltmeter and ammeter readings.",
+   "essenceSi": "වෝල්ටීයතාව-ධාරාව පරිපථයට ධාරා නියාමකයක් සම්බන්ධ කර ඇත්තේ ඇයිදැයි අසයි.",
+   "pointSi": "ධාරා නියාමකය මගින් දඟරය හරහා ගලන ධාරාව වෙනස් කළ හැකි බැවින් වෝල්ට්මීටර හා ඇමීටර පාඨාංක යුගල කිහිපයක් ලබා ගත හැකි ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -485,6 +501,8 @@
    "q": "4 (A)(iv)",
    "essence": "Asks what could happen if the switch were left closed for a long time in the voltage-current experiment.",
    "point": "The coil heats up, so its resistance and readings change, and the cells run down; the switch should be closed only while taking readings.",
+   "essenceSi": "වෝල්ටීයතාව-ධාරාව පරීක්ෂණයේ දී ස්විච්චය දිගු වේලාවක් සංවෘත කර තැබුවහොත් ඇති විය හැකි තත්ත්වයක් කුමක්දැයි අසයි.",
+   "pointSi": "දඟරය රත් වී එහි ප්‍රතිරෝධය හා පාඨාංක වෙනස් වන අතර කෝෂ ද ඉක්මනින් ක්ෂය වේ. එබැවින් ස්විච්චය සංවෘත කළ යුත්තේ පාඨාංක ගන්නා අවස්ථාවේ පමණි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -494,6 +512,8 @@
    "q": "4 (A)(v)",
    "essence": "Shows a straight-line graph of voltage against current for the coil and asks what physical quantity its gradient represents.",
    "point": "V ÷ I is constant for the coil, so the gradient of the V against I graph is the resistance of the nichrome coil.",
+   "essenceSi": "දඟරය සඳහා V සිරස් අක්ෂයේ ද I තිරස් අක්ෂයේ ද ඇති සරල රේඛීය ප්‍රස්තාරයක් දී, එහි අනුක්‍රමණයෙන් නිරූපණය වන භෞතික රාශිය කුමක්දැයි අසයි.",
+   "pointSi": "දඟරය සඳහා V ÷ I නියත වේ. එබැවින් V-I ප්‍රස්තාරයේ අනුක්‍රමණය නික්‍රෝම් දඟරයේ ප්‍රතිරෝධය යි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -503,6 +523,8 @@
    "q": "35",
    "essence": "Asks which statements about a car bulb marked 12 V, 0.5 A are true, involving current, power and resistance.",
    "point": "Resistance is voltage divided by current (V = IR): 12 V / 0.5 A = 24 ohms.",
+   "essenceSi": "12 V, 0.5 A ලෙස සලකුණු කළ මෝටර් රථ බල්බයක ධාරාව, ක්ෂමතාව හා ප්‍රතිරෝධය පිළිබඳ ප්‍රකාශ අතුරෙන් නිවැරදි ඒවා මොනවාදැයි අසයි.",
+   "pointSi": "ප්‍රතිරෝධය = වෝල්ටීයතාව ÷ ධාරාව (V = IR): 12 V ÷ 0.5 A = 24 Ω.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -512,6 +534,8 @@
    "q": "4 (B)(v)(a)",
    "essence": "Asks the student to draw, with standard symbols, the circuit used to verify Ohm's law.",
    "point": "Cell, switch, rheostat, ammeter in series with the resistance coil, and a voltmeter connected in parallel across the coil.",
+   "essenceSi": "ඕම් නියමයේ සත්‍යතාව පරීක්ෂා කිරීමට භාවිත කරන පරිපථය සම්මත සංකේත යොදා ඇඳ දැක්වීමට අසයි.",
+   "pointSi": "කෝෂය, ස්විච්චය, ධාරා නියාමකය (rheostat) හා ඇමීටරය ප්‍රතිරෝධ දඟරය සමග ශ්‍රේණිගතව ද, වෝල්ට්මීටරය දඟරය හරහා සමාන්තරගතව ද සම්බන්ධ කෙරේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   },
   {
@@ -521,6 +545,8 @@
    "q": "4 (B)(v)(b)",
    "essence": "Asks why the switch should be opened for a while after each reading when verifying Ohm's law.",
    "point": "Current heats the coil, and a rise in temperature changes its resistance; opening the switch lets it cool so resistance stays constant.",
+   "essenceSi": "ඕම් නියමය පරීක්ෂා කිරීමේ දී එක් පාඨාංකයක් ගත් පසු ස්විච්චය ටික වේලාවක් විවෘත කර තැබිය යුත්තේ මන්දැයි අසයි.",
+   "pointSi": "ධාරාව නිසා දඟරය රත් වන අතර උෂ්ණත්වය ඉහළ යාමෙන් එහි ප්‍රතිරෝධය වෙනස් වේ. ස්විච්චය විවෘත කිරීමෙන් දඟරය සිසිල් වී ප්‍රතිරෝධය නියතව පවතී.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   }
  ]

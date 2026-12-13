@@ -404,6 +404,8 @@
    "q": "4 (A)(i)",
    "essence": "A trolley on a table is pulled by masses over two pulleys in three situations; asks to state its type of motion in each and the Newton's law describing it.",
    "point": "A net forward pull gives uniform acceleration and a net backward pull uniform deceleration (second law); with no net force the trolley moves at uniform velocity (first law).",
+   "essenceSi": "මේසයක් මත ඇති ට්‍රොලියක් කප්පි දෙකක් හරහා එල්ලෙන ස්කන්ධ මගින් ඇදෙන අවස්ථා තුනක් දී, එක් එක් අවස්ථාවේ චලිත ස්වභාවය හා එය විස්තර කරන නිව්ටන් නියමය අසයි.",
+   "pointSi": "ඉදිරියට සම්ප්‍රයුක්ත බලයක් ඇති විට ඒකාකාර ත්වරණය ද පසුපසට සම්ප්‍රයුක්ත බලයක් ඇති විට ඒකාකාර මන්දනය ද ඇති වේ (දෙවන නියමය). සම්ප්‍රයුක්ත බලයක් නැති විට ඒකාකාර ප්‍රවේගයෙන් ගමන් කරයි (පළමු නියමය).",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -413,6 +415,8 @@
    "q": "7 (A)(v)",
    "essence": "Asks for the acceleration of a 200 kg block when an unbalanced force of 100 N acts on it.",
    "point": "Acceleration is proportional to force and inversely to mass: a = F/m = 100 / 200 = 0.5 m/s2.",
+   "essenceSi": "200 kg ස්කන්ධයක් ඇති ලී කුට්ටියක් මත 100 N අසංතුලිත බලයක් ක්‍රියා කරන විට එහි ත්වරණය ගණනය කරන ලෙස අසයි.",
+   "pointSi": "ත්වරණය බලයට අනුලෝමව හා ස්කන්ධයට ප්‍රතිලෝමව සමානුපාතික වේ: a = F/m = 100 ÷ 200 = 0.5 m s⁻².",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   }
  ]

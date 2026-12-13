@@ -470,6 +470,8 @@
    "q": "9 (A)(i)(a)",
    "essence": "Asks which apparatus set-up is used to obtain pure salt crystals from a salt and sand mixture.",
    "point": "Dissolve in water, filter off the sand as residue, then evaporate the filtrate to leave the salt.",
+   "essenceSi": "වැලි මිශ්‍ර වූ ලුණුවලින් පිරිසිදු ලුණු ස්ඵටික වෙන් කර ගැනීමට, රූපවල දැක්වෙන උපකරණ කට්ටල අතරින් සුදුසු එක කුමක්දැයි අසයි.",
+   "pointSi": "මිශ්‍රණය ජලයේ දිය කර පෙරීමෙන් වැලි ශේෂය ලෙස ඉවත් කර, පෙරනය වාෂ්ප කිරීමෙන් ලුණු ලබා ගනී.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -479,6 +481,8 @@
    "q": "9 (A)(i)(b)",
    "essence": "Asks which apparatus set-up is used to separate and identify the dyes in a food colouring.",
    "point": "Paper chromatography separates a coloured mixture into separate bands of different colours.",
+   "essenceSi": "ආහාරයකට යොදන වර්ණකයක අඩංගු විවිධ වර්ණක වෙන් කර හඳුනා ගැනීමට, රූපවල දැක්වෙන උපකරණ කට්ටල අතරින් සුදුසු එක කුමක්දැයි අසයි.",
+   "pointSi": "කඩදාසි වර්ණලේඛ ශිල්පය (paper chromatography) මගින් වර්ණ මිශ්‍රණයක් විවිධ වර්ණවලින් යුත් වෙනම පටිවලට වෙන් කරයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -488,6 +492,8 @@
    "q": "9 (A)(i)(e)",
    "essence": "Asks which apparatus set-up is used to separate the components of leaf pigments (chlorophyll extract).",
    "point": "Paper chromatography of the green leaf extract separates it into bands of different colours.",
+   "essenceSi": "කොළවලින් ලබා ගත් හරිතප්‍රද (chlorophyll) නිස්සාරකයේ ඇති සංඝටක වෙන් කිරීමට, රූපවල දැක්වෙන උපකරණ කට්ටල අතරින් සුදුසු එක කුමක්දැයි අසයි.",
+   "pointSi": "හරිත කොළ නිස්සාරකය කඩදාසි වර්ණලේඛ ශිල්පයට ලක් කළ විට එය විවිධ වර්ණවලින් යුත් පටිවලට වෙන් වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -497,6 +503,8 @@
    "q": "1 (B)(vi)",
    "essence": "Asks the student to suggest a method for separating microplastic particles from a sample of urea fertiliser.",
    "point": "Dissolve the soluble urea in water and filter; insoluble particles stay on the filter paper as residue while the solution passes through.",
+   "essenceSi": "යූරියා පොහොර නියැදියක ඇති ක්‍ෂුද්‍ර ප්ලාස්ටික් අංශු වෙන් කර ගැනීමට ක්‍රමයක් යෝජනා කිරීමට අසයි.",
+   "pointSi": "නියැදිය ජලයේ දිය කර පෙරිය යුතු ය. යූරියා ද්‍රාවණය පෙරහන හරහා ගලා යන අතර අද්‍රාව්‍ය අංශු පෙරහන් කඩදාසිය මත අවශේෂය ලෙස රැඳේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -506,6 +514,8 @@
    "q": "3 (A)(i)",
    "essence": "Asks the student to identify which distillation method (simple, fractional or steam) each of three apparatus set-ups shows.",
    "point": "Simple distillation heats the mixture in a flask and condenses the vapour in a condenser, with no fractionating column or steam inlet.",
+   "essenceSi": "දී ඇති ඇටවුම් තුනෙන් එක එකක් පෙන්වන්නේ සරල, භාගික හෝ හුමාල ආසවනය අතරින් කුමන ආසවන ක්‍රමයදැයි හඳුනා ගැනීමට අසයි.",
+   "pointSi": "සරල ආසවනයේ දී මිශ්‍රණය ප්ලාස්කුවක රත් කර වාෂ්පය සංඝනකයක දී ඝනීභවනය කරයි; එහි ආසවන කුලුනක් හෝ හුමාලය ඇතුළු කරන නළයක් නැත.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -515,6 +525,8 @@
    "q": "3 (A)(ii)",
    "essence": "Asks for the name of the labelled apparatus with water flowing in and out, used in all three distillation set-ups.",
    "point": "The vapour is cooled in a (Liebig) condenser, from which pure distilled water drips.",
+   "essenceSi": "ආසවන ඇටවුම් තුනෙහි ම ඇති, ජලය ඇතුළු වී පිට වන, X ලෙස නම් කළ උපකරණය කුමක්දැයි අසයි.",
+   "pointSi": "වාෂ්පය (ලීබිග්) සංඝනකය තුළ දී සිසිල් වන අතර එයින් පිරිසිදු ආසුත ජලය බිංදු ලෙස වැටේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -524,6 +536,8 @@
    "q": "3 (A)(iii)(c)",
    "essence": "Asks which distillation method is most suitable for obtaining salt-free pure water from sea water.",
    "point": "Simple distillation: the water boils off and condenses as pure water, while the dissolved salts stay behind in the flask.",
+   "essenceSi": "මුහුදු ජලයෙන් ලුණු නොමැති පිරිසිදු ජලය වෙන් කර ගැනීමට වඩාත් ගැළපෙන ආසවන ක්‍රමය කුමක්දැයි අසයි.",
+   "pointSi": "සරල ආසවනය: ජලය නැටීමෙන් වාෂ්ප වී, ඝනීභවනය වී පිරිසිදු ජලය ලෙස එක්‍රැස් වන අතර ද්‍රාවිත ලවණ ප්ලාස්කුවේ ම ඉතිරි වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -533,6 +547,8 @@
    "q": "9 (A)(ii)",
    "essence": "Asks for two separation techniques used to extract common salt from sea water.",
    "point": "Salt is separated from its solution by evaporation of the water (and crystallisation), leaving white salt behind.",
+   "essenceSi": "මුහුදු ජලයෙන් සාමාන්‍ය ලුණු නිස්සාරණයට යොදා ගන්නා වෙන් කිරීමේ ක්‍රම ශිල්ප දෙකක් නම් කරන්නට අසයි.",
+   "pointSi": "ජලය වාෂ්පීකරණයෙන් (හා ස්ඵටිකීකරණයෙන්) ලුණු එහි ද්‍රාවණයෙන් වෙන් වන අතර සුදු ලුණු ඉතිරි වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -542,6 +558,8 @@
    "q": "9 (A)(iv)",
    "essence": "Asks for a labelled diagram of a school lab set-up to obtain drinking water from sea water by simple distillation.",
    "point": "Distillation: heat the salt water in a flask, vapour condenses in a water-cooled condenser, pure water collects; salts stay in the flask.",
+   "essenceSi": "මුහුදු ජලය සරල ආසවනය කර පානීය ජලය ලබා ගන්නා අයුරු පාසල් විද්‍යාගාරයේ පෙන්වීමට යොදන උපකරණ ඇටවුම, කොටස් නම් කරමින් රූපසටහනකින් දක්වන්නට අසයි.",
+   "pointSi": "ආසවනයේදී ප්ලාස්කුවේ ලුණු ජලය රත් කෙරේ; වාෂ්පය ජලයෙන් සිසිල් කරන සංඝනකයක (condenser) ඝනීභවනය වී පිරිසිදු ජලය එකතු වේ; ලවණ ප්ලාස්කුවේ ඉතිරි වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -551,6 +569,8 @@
    "q": "29",
    "essence": "Asks which statement about the uses of common separation techniques in industry and the laboratory is incorrect.",
    "point": "Paper chromatography separates coloured, dissolved components such as leaf pigments into bands; volatile liquid mixtures are separated by distillation, not chromatography.",
+   "essenceSi": "කර්මාන්තවල සහ විද්‍යාගාරයේ දී භාවිත වන පොදු වෙන් කිරීමේ ශිල්පීය ක්‍රමවල ප්‍රයෝජන පිළිබඳ ප්‍රකාශ අතුරින් අසත්‍ය ප්‍රකාශය කුමක්දැයි අසයි.",
+   "pointSi": "කඩදාසි වර්ණලේඛ ශිල්පය මගින් පත්‍ර වර්ණක වැනි, ද්‍රාවණය වී ඇති වර්ණවත් සංඝටක පටි ලෙස වෙන් කෙරේ. වාෂ්පශීලී ද්‍රව මිශ්‍රණ වෙන් කරන්නේ ආසවනයෙනි; වර්ණලේඛ ශිල්පයෙන් නොවේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -560,6 +580,8 @@
    "q": "6 (C)(iii)",
    "essence": "Asks for a technique to turn vinegar (about 5% acetic acid, boiling point 118 °C) into a solution of about 10% acetic acid.",
    "point": "Water boils off first, so evaporation or distillation removes water and leaves a more concentrated acetic acid solution.",
+   "essenceSi": "ස්කන්ධය අනුව 5% ක් පමණ ඇසිටික් අම්ලය ඇති විනාකිරි, 10% ක් පමණ වන සේ සාන්ද්‍ර කර ගැනීමට යොදා ගත හැකි ශිල්පීය ක්‍රමය කුමක්දැයි අසයි. ඇසිටික් අම්ලයේ තාපාංකය 118 °C ලෙස දී ඇත.",
+   "pointSi": "ජලයේ තාපාංකය ඇසිටික් අම්ලයේ තාපාංකයට වඩා අඩු බැවින් ජලය මුලින් වාෂ්ප වී ඉවත් වේ. එබැවින් වාෂ්පීකරණයෙන් හෝ ආසවනයෙන් ජලය ඉවත් කළ විට වඩා සාන්ද්‍ර ඇසිටික් අම්ල ද්‍රාවණයක් ඉතිරි වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -569,6 +591,8 @@
    "q": "6 (C)(iii)",
    "essence": "Asks which separation technique is best for identifying three pigments added to a food, the pigments being soluble in ethanol.",
    "point": "Paper chromatography separates a coloured mixture into separate bands, as the green leaf extract separates.",
+   "essenceSi": "එතනෝල්වල ද්‍රාව්‍ය, ආහාරයකට එක් කළ වර්ණක තුනක් හඳුනා ගැනීමට වඩාත් සුදුසු වෙන් කිරීමේ ශිල්පීය ක්‍රමය කුමක්දැයි අසයි.",
+   "pointSi": "කඩදාසි වර්ණලේඛ ශිල්පය මගින් වර්ණ මිශ්‍රණයක් වෙන් වෙන් පටි ලෙස වෙන් කෙරේ; කොළ පත්‍ර සාරය වෙන් වන්නේ ද මෙලෙස ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -578,6 +602,8 @@
    "q": "6 (C)(i)",
    "essence": "Asks for the separation methods used in three cases, including obtaining distilled water from well water.",
    "point": "Distillation gives pure water from well water: water boils off and condenses, while dissolved salts stay in the flask.",
+   "essenceSi": "ළිං ජලයෙන් ආසුත ජලය ලබා ගැනීම ඇතුළු අවස්ථා තුනක දී මිශ්‍රණවල සංඝටක වෙන් කිරීමට භාවිත කරන ක්‍රම මොනවාදැයි අසයි.",
+   "pointSi": "ආසවනය මගින් ළිං ජලයෙන් පිරිසිදු ජලය ලැබේ: ජලය නටා වාෂ්ප වී නැවත ඝනීභවනය වන අතර, දියවී ඇති ලවණ ප්ලාස්කුවේ ම ඉතිරි වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -587,6 +613,8 @@
    "q": "26",
    "essence": "Asks which statements about steam, fractional and simple distillation uses (cinnamon oil, petrol, distilled water from well water) are correct.",
    "point": "Simple distillation of well water gives pure distilled water; dissolved salts remain in the flask.",
+   "essenceSi": "කුරුඳු තෙල්, පෙට්‍රල් හා ළිං ජලයෙන් ආසූත ජලය ලබා ගැනීමට හුමාල, භාගික හා සරල ආසවනය යොදා ගැනීම පිළිබඳ ප්‍රකාශවලින් සත්‍ය ඒවා කවරේදැයි අසයි.",
+   "pointSi": "ළිං ජලය සරල ආසවනයට ලක් කළ විට සංශුද්ධ ආසූත ජලය ලැබේ; දිය වී ඇති ලවණ ප්ලාස්කුවේ ඉතිරි වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   },
   {
@@ -596,6 +624,8 @@
    "q": "6 (iii)",
    "essence": "Asks for the two separation techniques used to produce salt from seawater.",
    "point": "Evaporation of the water, then crystallisation, leaves solid salt behind.",
+   "essenceSi": "මුහුදු ජලයෙන් ලුණු නිෂ්පාදනය කිරීමේ දී භාවිත වන වෙන් කිරීමේ ක්‍රම ශිල්ප දෙක කවරේදැයි අසයි.",
+   "pointSi": "ජලය වාෂ්පීකරණය කර, ඉන්පසු ස්ඵටිකීකරණය මගින් ඝන ලුණු ලබා ගැනේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   }
  ]

@@ -558,6 +558,8 @@
    "q": "37",
    "essence": "Asks which graph shows how the mass of a zinc plate reacting in hydrochloric acid changes with time when more acid is added partway through.",
    "point": "Reaction rate falls as the acid gets used up and rises again when fresh acid raises the concentration; higher acid concentration gives a faster reaction.",
+   "essenceSi": "දුනු තරාදියක එල්ලා හයිඩ්‍රොක්ලෝරික් අම්ලයේ ගිල්වූ සින්ක් තහඩුවක් ප්‍රතික්‍රියා කරන අතරතුර තවත් අම්ලය එක් කළ විට, දුනු තරාදි පාඨාංකය (ස්කන්ධය) කාලය සමඟ වෙනස් වන ආකාරය දක්වන ප්‍රස්තාරය කුමක්දැයි අසයි.",
+   "pointSi": "අම්ලය වැය වන විට ප්‍රතික්‍රියා ශීඝ්‍රතාව අඩු වේ; නැවුම් අම්ලය එක් කළ විට සාන්ද්‍රණය ඉහළ යන බැවින් ශීඝ්‍රතාව නැවත වැඩි වේ. අම්ල සාන්ද්‍රණය වැඩි වූ විට ප්‍රතික්‍රියාව වේගවත් වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -567,6 +569,8 @@
    "q": "6 (A)(i)",
    "essence": "Asks the advantage of finely powdering the ore, limestone and coke mixture before heating in the blast furnace.",
    "point": "Powdering increases the surface area of the reactants, so the reaction happens faster (powder reacts faster than chips).",
+   "essenceSi": "ධාරා ඌෂ්මකයේ රත් කිරීමට පෙර හීමටයිට්, හුණුගල් හා කෝක් මිශ්‍රණය සියුම්ව කුඩු කිරීමෙන් ලැබෙන වාසිය කුමක්දැයි අසයි.",
+   "pointSi": "කුඩු කිරීමෙන් ප්‍රතික්‍රියකවල පෘෂ්ඨ වර්ගඵලය වැඩි වන බැවින් ප්‍රතික්‍රියාව වේගවත් වේ (කැබලිවලට වඩා කුඩු වේගයෙන් ප්‍රතික්‍රියා කරයි).",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -576,6 +580,8 @@
    "q": "32",
    "essence": "Asks the student to judge two statements about how a catalyst affects a reaction and whether the catalyst itself is changed by the end.",
    "point": "Manganese dioxide makes gas form much faster, and its mass is unchanged at the end: a catalyst speeds a reaction without being used up.",
+   "essenceSi": "උත්ප්‍රේරකයක් ප්‍රතික්‍රියාවකට බලපාන ආකාරය හා ප්‍රතික්‍රියාව අවසානයේ උත්ප්‍රේරකයේ රසායනික සංයුතිය වෙනස් වන්නේ ද යන්න පිළිබඳ ප්‍රකාශ දෙකක සත්‍යතාව විනිශ්චය කිරීමට අසයි.",
+   "pointSi": "මැංගනීස් ඩයොක්සයිඩ් නිසා වායුව ඉතා ශීඝ්‍රයෙන් සෑදෙන අතර අවසානයේ එහි ස්කන්ධය වෙනස් නොවේ. උත්ප්‍රේරකය (catalyst) වැය නොවී ප්‍රතික්‍රියාවේ ශීඝ්‍රතාව වැඩි කරයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -585,6 +591,8 @@
    "q": "6 (A)(ii)",
    "essence": "Asks for the role of manganese dioxide in the decomposition of hydrogen peroxide.",
    "point": "Manganese dioxide is a catalyst: it makes oxygen form much faster and is not used up.",
+   "essenceSi": "හයිඩ්‍රජන් පෙරොක්සයිඩ් වියෝජනයේ දී මැංගනීස් ඩයොක්සයිඩ්වල (MnO₂) කාර්‍යභාරය කුමක්දැයි අසයි.",
+   "pointSi": "මැංගනීස් ඩයොක්සයිඩ් උත්ප්‍රේරකයකි: එය ඔක්සිජන් ඉතා ශීඝ්‍රයෙන් සෑදීමට සලස්වන අතර ප්‍රතික්‍රියාවේ දී වැය නොවේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -594,6 +602,8 @@
    "q": "6 (A)(iii)(c)",
    "essence": "Asks why the volume of gas produced in each time interval falls as the reaction goes on.",
    "point": "Rate depends on concentration; as hydrogen peroxide is used up its concentration falls, so gas forms more slowly.",
+   "essenceSi": "ප්‍රතික්‍රියාව ඉදිරියට යත් ම එක් එක් කාල ප්‍රාන්තරයේ දී නිපදවෙන වායු පරිමාව අඩු වන්නේ ඇයිදැයි අසයි.",
+   "pointSi": "ප්‍රතික්‍රියා ශීඝ්‍රතාව සාන්ද්‍රණය මත රඳා පවතී. හයිඩ්‍රජන් පෙරොක්සයිඩ් වැය වන විට එහි සාන්ද්‍රණය අඩු වන බැවින් වායුව සෑදෙන ශීඝ්‍රතාව අඩු වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -603,6 +613,8 @@
    "q": "6 (B)(iv)",
    "essence": "Asks why calcium carbonate powder gives the needed gas volume sooner than the same mass of chips.",
    "point": "Powder has a larger surface area than chips, so it reacts faster with the acid and gas bubbles form faster.",
+   "essenceSi": "එම ස්කන්ධයම ඇති කැල්සියම් කාබනේට් කැබලිවලට වඩා කුඩු භාවිත කළ විට අවශ්‍ය වායු පරිමාව අඩු කාලයකදී ලැබෙන්නේ ඇයිදැයි අසයි.",
+   "pointSi": "කැබලිවලට වඩා කුඩුවල පෘෂ්ඨ වර්ගඵලය වැඩි බැවින් එය අම්ලය සමග වේගයෙන් ප්‍රතික්‍රියා කර වායු බුබුළු ඉක්මනින් සාදයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -612,6 +624,8 @@
    "q": "27",
    "essence": "Judges two statements: rising temperature increases reaction rate, and rising temperature increases the kinetic energy of reactant particles.",
    "point": "Heating speeds up a reaction, as the heated permanganate tube decolourises sooner; the particles move faster with more kinetic energy, so both statements are true.",
+   "essenceSi": "උෂ්ණත්වය වැඩි වන විට ප්‍රතික්‍රියා ශීඝ්‍රතාව වැඩි වන බව හා ප්‍රතික්‍රියක අංශුවල චාලක ශක්තිය වැඩි වන බව යන ප්‍රකාශ දෙක සත්‍ය ද අසත්‍ය දැයි විනිශ්චය කරන්නට අසයි.",
+   "pointSi": "රත් කළ විට ප්‍රතික්‍රියාව වේගවත් වේ; රත් කළ පොටෑසියම් පර්මැංගනේට් නළය ඉක්මනින් අවර්ණ වේ. අංශු වැඩි චාලක ශක්තියකින් වේගයෙන් චලනය වන බැවින් ප්‍රකාශ දෙකම සත්‍ය වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -621,6 +635,8 @@
    "q": "30",
    "essence": "Asks what conclusion follows from iron wool burning at once when heated while an iron nail only glows red-hot.",
    "point": "Rate depends on the physical state of the reactant: a larger surface area (wool, powder) reacts faster than a lump (nail, chips).",
+   "essenceSi": "රත් කළ විට යකඩ කෙඳි ක්ෂණිකව දහනය වන නමුත් යකඩ ඇණයක් ගිනියම් වීම පමණක් සිදු වීමෙන් එළඹිය හැකි නිගමනය කුමක්දැයි අසයි.",
+   "pointSi": "ප්‍රතික්‍රියාවක ශීඝ්‍රතාව ප්‍රතික්‍රියකයේ භෞතික ස්වභාවය මත රඳා පවතී: පෘෂ්ඨ වර්ගඵලය වැඩි කෙඳි හෝ කුඩු, ඇණයකට හෝ කැබලිවලට වඩා වේගයෙන් ප්‍රතික්‍රියා කරයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -630,6 +646,8 @@
    "q": "31",
    "essence": "Asks which combination of zinc form and hydrochloric acid strength gives off hydrogen fastest at room temperature.",
    "point": "Larger surface area (powder) and higher acid concentration both increase the rate, so zinc powder with concentrated acid is fastest.",
+   "essenceSi": "කාමර උෂ්ණත්වයේ දී සින්ක්හි ආකාරය හා හයිඩ්‍රොක්ලෝරික් අම්ලයේ සාන්ද්‍රණය අනුව, වැඩි ම ශීඝ්‍රතාවකින් හයිඩ්‍රජන් මුක්ත කරන සංයෝජනය කුමක්දැයි අසයි.",
+   "pointSi": "පෘෂ්ඨ වර්ගඵලය වැඩි වීම (කුඩු) හා අම්ල සාන්ද්‍රණය වැඩි වීම යන දෙකෙන් ම ශීඝ්‍රතාව වැඩි වේ. එබැවින් සින්ක් කුඩු හා සාන්ද්‍ර අම්ලය සමඟ ප්‍රතික්‍රියාව වේගවත් ම වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -639,6 +657,8 @@
    "q": "6 (D)(ii)",
    "essence": "Asks for two ways to increase the rate of the reaction between zinc and dilute hydrochloric acid in the flask.",
    "point": "Rate increases with powdered zinc (larger surface area), more concentrated acid, warming, or adding a catalyst.",
+   "essenceSi": "කේතු ප්ලාස්කුව තුළ සින්ක් හා තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය අතර ප්‍රතික්‍රියාවේ ශීඝ්‍රතාව වැඩි කිරීමට ගත හැකි ක්‍රියාමාර්ග දෙකක් අසයි.",
+   "pointSi": "සින්ක් කුඩු භාවිතය (පෘෂ්ඨ වර්ගඵලය වැඩි වීම), වඩා සාන්ද්‍ර අම්ලය යෙදීම, රත් කිරීම හෝ උත්ප්‍රේරකයක් එක් කිරීම මගින් ප්‍රතික්‍රියා ශීඝ්‍රතාව වැඩි වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -648,6 +668,8 @@
    "q": "10",
    "essence": "Asks which statements about catalysts are true, including whether they are used up in a reaction.",
    "point": "Manganese dioxide speeds up the reaction but has the same mass at the end: a catalyst is not used up, so a little is enough.",
+   "essenceSi": "උත්ප්‍රේරක ප්‍රතික්‍රියාවේ දී වැය වේද යන්න ඇතුළුව, උත්ප්‍රේරක පිළිබඳ ප්‍රකාශ අතුරෙන් සත්‍ය ඒවා මොනවාදැයි අසයි.",
+   "pointSi": "මැංගනීස් ඩයොක්සයිඩ් ප්‍රතික්‍රියාව වේගවත් කළ ද අවසානයේ එහි ස්කන්ධය වෙනස් නොවේ. උත්ප්‍රේරකයක් වැය නොවන බැවින් අල්ප ප්‍රමාණයක් ප්‍රමාණවත් වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -657,6 +679,8 @@
    "q": "3 (A)(i)",
    "essence": "Asks which liquid is dripped onto manganese dioxide to prepare oxygen in the laboratory.",
    "point": "Hydrogen peroxide solution is added; manganese dioxide catalyses its breakdown into water and oxygen, making bubbles form much faster.",
+   "essenceSi": "විද්‍යාගාරයේ දී ඔක්සිජන් නිපදවීමට මැංගනීස් ඩයොක්සයිඩ් මතට බිංදු වශයෙන් හෙළන ද්‍රවය කුමක්දැයි අසයි.",
+   "pointSi": "හයිඩ්‍රජන් පෙරොක්සයිඩ් ද්‍රාවණය එක් කෙරේ. මැංගනීස් ඩයොක්සයිඩ් එය ජලය හා ඔක්සිජන් බවට වියෝජනය වීම උත්ප්‍රේරණය කරන බැවින් බුබුලු ඉතා වේගයෙන් ඇති වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -666,6 +690,8 @@
    "q": "3 (A)(ii)",
    "essence": "Asks what remains, besides water, after hydrogen peroxide is dripped onto manganese dioxide to make oxygen.",
    "point": "Manganese dioxide is a catalyst: it is left unchanged, with the same mass, at the end of the reaction.",
+   "essenceSi": "හයිඩ්‍රජන් පෙරොක්සයිඩ් මැංගනීස් ඩයොක්සයිඩ් මතට හෙළා ඔක්සිජන් සෑදූ පසු, ජලයට අමතරව ප්‍රතික්‍රියා මිශ්‍රණයේ ඉතිරි වන ද්‍රව්‍යය කුමක්දැයි අසයි.",
+   "pointSi": "මැංගනීස් ඩයොක්සයිඩ් උත්ප්‍රේරකයකි; ප්‍රතික්‍රියාව අවසානයේ එය වෙනස් නොවී, එම ස්කන්ධයෙන් ම ඉතිරි වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -675,6 +701,8 @@
    "q": "7 (iv)(a)",
    "essence": "Asks which of three magnesium and hydrochloric acid set-ups, differing in piece size and acid concentration, reacts fastest.",
    "point": "Rate increases with greater surface area (smaller pieces) and higher acid concentration, so the set-up with small pieces in 0.2 mol dm⁻³ acid is fastest.",
+   "essenceSi": "කැබලිවල ප්‍රමාණය හා අම්ලයේ සාන්ද්‍රණය වෙනස් වන මැග්නීසියම් හා හයිඩ්‍රොක්ලෝරික් අම්ල ඇටවුම් තුනෙන් වැඩි ම ශීඝ්‍රතාවෙන් ප්‍රතික්‍රියා කරන්නේ කුමක්දැයි අසයි.",
+   "pointSi": "පෘෂ්ඨ වර්ගඵලය (කුඩා කැබලි) හා අම්ල සාන්ද්‍රණය වැඩි වන විට ශීඝ්‍රතාව වැඩි වේ; එබැවින් 0.2 mol dm⁻³ අම්ලයේ කුඩා කැබලි ඇති ඇටවුම වේගවත් ම වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   },
   {
@@ -684,6 +712,8 @@
    "q": "7 (iv)(b)(I)",
    "essence": "Asks which rate factor is tested by comparing set-ups that differ only in the size of the magnesium pieces.",
    "point": "Surface area: smaller pieces expose more surface, so gas forms faster.",
+   "essenceSi": "මැග්නීසියම් කැබලිවල ප්‍රමාණය පමණක් වෙනස් වන ඇටවුම් දෙක සැසඳීමෙන් පරීක්ෂා කෙරෙන්නේ ප්‍රතික්‍රියා ශීඝ්‍රතාවට බලපාන කුමන සාධකයදැයි අසයි.",
+   "pointSi": "පෘෂ්ඨ වර්ගඵලය: කුඩා කැබලිවල නිරාවරණය වන පෘෂ්ඨය වැඩි බැවින් වායුව වේගයෙන් සෑදේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   },
   {
@@ -693,6 +723,8 @@
    "q": "7 (iv)(b)(II)",
    "essence": "Asks which rate factor is tested by comparing set-ups that differ only in acid concentration.",
    "point": "Concentration: the more concentrated acid gives gas bubbles faster.",
+   "essenceSi": "අම්ලයේ සාන්ද්‍රණය පමණක් වෙනස් වන ඇටවුම් දෙක සැසඳීමෙන් පරීක්ෂා කෙරෙන්නේ ප්‍රතික්‍රියා ශීඝ්‍රතාවට බලපාන කුමන සාධකයදැයි අසයි.",
+   "pointSi": "සාන්ද්‍රණය: වඩා සාන්ද්‍ර අම්ලය වායු බුබුළු වඩා වේගයෙන් ලබා දෙයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   },
   {
@@ -702,6 +734,8 @@
    "q": "7 (iv)(d)",
    "essence": "Asks how to identify the fastest reaction if the gas produced cannot be collected.",
    "point": "Watch the bubbling and time how long the magnesium takes to disappear; the fastest reaction fizzes most and the metal disappears soonest.",
+   "essenceSi": "ප්‍රතික්‍රියාවේ දී පිට වන වායුව එක්රැස් කළ නොහැකි අවස්ථාවක, වේගවත් ම ප්‍රතික්‍රියාව සිදු වන ඇටවුම හඳුනා ගත හැකි ආකාරය කුමක්දැයි අසයි.",
+   "pointSi": "බුබුළු පිට වීම නිරීක්ෂණය කර මැග්නීසියම් අතුරුදහන් වීමට ගත වන කාලය මැනිය යුතු ය; වේගවත් ම ප්‍රතික්‍රියාවේ වැඩි ම බුබුළු පිට වන අතර ලෝහය ඉක්මනින් ම අතුරුදහන් වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   }
  ]

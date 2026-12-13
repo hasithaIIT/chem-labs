@@ -421,6 +421,8 @@
    "q": "3 (B)(ii)",
    "essence": "Asks how the colourless gas released when the metal reacts with hydrochloric acid is identified experimentally.",
    "point": "The gas is hydrogen: bring a lighted splint to it and it burns with a squeaky pop.",
+   "essenceSi": "ලෝහය හයිඩ්‍රොක්ලෝරික් අම්ලය සමඟ ප්‍රතික්‍රියා කළ විට පිට වන අවර්ණ වායුව පරීක්‍ෂණාත්මකව හඳුනා ගන්නේ කෙසේදැයි අසයි.",
+   "pointSi": "එම වායුව හයිඩ්‍රජන් ය. දැල්වෙන හීරයක් ළං කළ විට එය 'පොප්' හඬක් සහිතව දැවේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -430,6 +432,8 @@
    "q": "20",
    "essence": "Asks the student to identify a laboratory gas from a short description of its flammability, density and solubility in water.",
    "point": "Hydrogen burns with a squeaky pop and, being only slightly soluble in water, is collected over water in the laboratory.",
+   "essenceSi": "දහනය වීමේ හැකියාව, ඝනත්වය හා ජලයේ ද්‍රාව්‍යතාව පිළිබඳ කෙටි විස්තරයක් ඇසුරෙන් විද්‍යාගාරයේ නිපදවන වායුවක් හඳුනා ගැනීමට අසයි.",
+   "pointSi": "හයිඩ්‍රජන් \"පොප්\" හඬක් සහිතව දැවේ. එය ජලයේ ඉතා මඳ වශයෙන් ද්‍රාව්‍ය බැවින් විද්‍යාගාරයේ දී ජලයේ යටිකුරු විස්ථාපනයෙන් එක්‍රැස් කරයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -439,6 +443,8 @@
    "q": "6 (B)(i)",
    "essence": "For a gas set-up with thistle funnel, flask and water trough, asks what change stops the gas escaping through the thistle funnel.",
    "point": "The bottom of the thistle funnel must dip below the liquid in the flask, so gas leaves only through the delivery tube.",
+   "essenceSi": "තිසල් පුනීලය, කේතු ප්ලාස්කුව හා ජල බඳුනක් සහිත වායු ඇටවුමක, සෑදෙන වායුව තිසල් පුනීලය දිගේ ඉවතට නොයන ලෙස ඇටවුමේ කළ යුතු වෙනස කුමක්දැයි අසයි.",
+   "pointSi": "තිසල් පුනීලයේ පහළ කෙළවර ප්ලාස්කුවේ ද්‍රවයේ ගිලී තිබිය යුතු ය; එවිට වායුව පිට වන්නේ විසර්ජක නළය හරහා පමණි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -448,6 +454,8 @@
    "q": "6 (D)(i)",
    "essence": "Shows a student's apparatus for making hydrogen from zinc and dilute hydrochloric acid and asks for two mistakes in it.",
    "point": "The thistle funnel must dip below the acid so gas cannot escape, and hydrogen should be collected over water (or in an inverted jar), not in an upright jar.",
+   "essenceSi": "සින්ක් හා තනුක හයිඩ්‍රොක්ලෝරික් අම්ලයෙන් හයිඩ්‍රජන් වායුව පිළියෙළ කිරීමට ශිෂ්‍යයකු සකස් කළ උපකරණ ඇටවුමක් දී, එහි ඇති දෝෂ දෙකක් සඳහන් කරන ලෙස අසයි.",
+   "pointSi": "වායුව පිට නොවන සේ තිසල් පුනීලයේ කෙළවර අම්ලයේ ගිලී තිබිය යුතු ය. හයිඩ්‍රජන් එකතු කළ යුත්තේ ජලයේ යටිකුරු විස්ථාපනයෙන් (හෝ යටිකුරු කළ වායු සරාවකට) මිස උඩුකුරු සරාවකට නොවේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -457,6 +465,8 @@
    "q": "6 (D)(iii)",
    "essence": "Asks for a test, with its observation, to confirm that the gas produced is hydrogen.",
    "point": "Bring a lighted splint to the gas: it burns with a squeaky pop, showing hydrogen.",
+   "essenceSi": "නිපදවූ වායුව හයිඩ්‍රජන් බව තහවුරු කිරීමට පරීක්ෂාවක් හා එහි නිරීක්ෂණය අසයි.",
+   "pointSi": "දැල්වෙන ගිනිකූරක් වායුව අසලට ගෙන ගිය විට එය 'පොප්' හඬක් සහිතව දැවේ. මෙයින් වායුව හයිඩ්‍රජන් බව පෙන්වයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -466,6 +476,8 @@
    "q": "3 (A)(iv)",
    "essence": "Asks which metal reacts with dilute acid to give hydrogen and leave zinc chloride solution.",
    "point": "Hydrogen is prepared from zinc and dilute hydrochloric acid, leaving zinc chloride in solution.",
+   "essenceSi": "තනුක අම්ලයක් සමඟ ප්‍රතික්‍රියා කර හයිඩ්‍රජන් ලබා දී සින්ක් ක්ලෝරයිඩ් ද්‍රාවණය ඉතිරි කරන ලෝහය කුමක්දැයි අසයි.",
+   "pointSi": "හයිඩ්‍රජන් පිළියෙල කරනු ලබන්නේ සින්ක් හා තනුක හයිඩ්‍රොක්ලෝරික් අම්ලයෙනි; ද්‍රාවණයේ සින්ක් ක්ලෝරයිඩ් ඉතිරි වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -475,6 +487,8 @@
    "q": "3 (A)(v)",
    "essence": "Asks which dilute acid is added to the metal to prepare hydrogen and leave zinc chloride.",
    "point": "Dilute hydrochloric acid is added to zinc through the thistle funnel; the chloride shows the acid was hydrochloric.",
+   "essenceSi": "හයිඩ්‍රජන් පිළියෙල කිරීමට ලෝහයට එක් කරන, සින්ක් ක්ලෝරයිඩ් ඉතිරි කරන තනුක අම්ලය කුමක්දැයි අසයි.",
+   "pointSi": "තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය තිසල් පුනීලය හරහා සින්ක්වලට එක් කෙරේ. ක්ලෝරයිඩ් සෑදීමෙන් අම්ලය හයිඩ්‍රොක්ලෝරික් අම්ලය බව පෙනේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -484,6 +498,8 @@
    "q": "3 (A)(vi)",
    "essence": "Asks what is observed when a lighted splint is held to the hydrogen gas.",
    "point": "Hydrogen burns with a squeaky pop when a lighted splint is brought near.",
+   "essenceSi": "හයිඩ්‍රජන් වායුවට දැල්වෙන ඉරටුවක් ඇල්ලූ විට ලැබෙන නිරීක්ෂණය කුමක්දැයි අසයි.",
+   "pointSi": "දැල්වෙන ඉරටුවක් ළං කළ විට හයිඩ්‍රජන් 'පොප්' හඬක් සහිතව දැවේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -493,6 +509,8 @@
    "q": "3 (B)(iv)",
    "essence": "Asks the name of the laboratory method used to collect the oxygen produced.",
    "point": "A gas that is not very soluble is collected over water, by downward displacement of water, as with hydrogen in this practical.",
+   "essenceSi": "නිපදවෙන ඔක්සිජන් වායුව එක්රැස් කිරීමට විද්‍යාගාරයේ දී භාවිත කරන ක්‍රමය කුමන නමකින් හැඳින්වේදැයි අසයි.",
+   "pointSi": "ජලයේ එතරම් ද්‍රාව්‍ය නොවන වායුවක් ජලයේ යටිකුරු විස්ථාපනය මගින් එක්රැස් කෙරේ; මෙම ප්‍රායෝගික පරීක්ෂණයේ හයිඩ්‍රජන් එක්රැස් කරන්නේ ද මෙලෙස ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -502,6 +520,8 @@
    "q": "14",
    "essence": "Asks which method is used to collect oxygen gas in experiments in the school laboratory.",
    "point": "Gases that are only slightly soluble in water, such as hydrogen and oxygen, are collected over water by downward displacement of water.",
+   "essenceSi": "පාසල් විද්‍යාගාරයේ කරන පරීක්ෂණවල දී ඔක්සිජන් වායුව එක්රැස් කර ගන්නා ක්‍රමය කුමක්දැයි අසයි.",
+   "pointSi": "හයිඩ්‍රජන් හා ඔක්සිජන් වැනි, ජලයේ ඉතා අල්ප වශයෙන් ද්‍රාව්‍ය වායු ජලයේ යටිකුරු විස්ථාපනයෙන් එක්රැස් කරනු ලැබේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   },
   {
@@ -511,6 +531,8 @@
    "q": "3 (B)(i)(a)",
    "essence": "Asks in which of four test tubes gas bubbles can clearly be seen; one has zinc added to dilute hydrochloric acid.",
    "point": "Zinc reacts with dilute hydrochloric acid and fizzes steadily, giving off hydrogen gas bubbles.",
+   "essenceSi": "පරීක්ෂා නළ හතරක් අතුරෙන් වායු බුබුළු පැහැදිලිව දැකිය හැක්කේ කුමන නළයේ දැයි අසයි; එක් නළයක තනුක හයිඩ්‍රොක්ලෝරික් අම්ලයට සින්ක් කැබලි එකතු කර ඇත.",
+   "pointSi": "සින්ක් තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය සමග ප්‍රතික්‍රියා කර, හයිඩ්‍රජන් වායු බුබුළු නොකඩවා පිට කරයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   },
   {
@@ -520,6 +542,8 @@
    "q": "3 (B)(ii)",
    "essence": "Asks for the balanced chemical equation for zinc reacting with dilute hydrochloric acid in tube B.",
    "point": "Zn + 2HCl → ZnCl₂ + H₂; zinc and dilute hydrochloric acid give zinc chloride and hydrogen gas.",
+   "essenceSi": "B නළයේ සින්ක් තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය සමග දක්වන ප්‍රතික්‍රියාවට අදාළ තුලිත රසායනික සමීකරණය ලිවීමට අසයි.",
+   "pointSi": "Zn + 2HCl → ZnCl₂ + H₂; සින්ක් හා තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය ප්‍රතික්‍රියා කර සින්ක් ක්ලෝරයිඩ් හා හයිඩ්‍රජන් වායුව සාදයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   }
  ]

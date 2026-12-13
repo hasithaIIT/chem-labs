@@ -378,6 +378,8 @@
    "q": "38",
    "essence": "Asks which statement about a moving object is true, using a table of displacement against time.",
    "point": "Read displacement-time data: average velocity is total displacement divided by total time, here 18 m in 6 s, 3 m/s.",
+   "essenceSi": "කාලය සමඟ විස්ථාපනය දැක්වෙන වගුවක් ඇසුරෙන්, සරල රේඛීයව චලනය වන වස්තුවක් පිළිබඳ සත්‍ය ප්‍රකාශය කුමක්දැයි අසයි.",
+   "pointSi": "විස්ථාපන-කාල දත්ත අනුව මධ්‍යක ප්‍රවේගය = මුළු විස්ථාපනය ÷ මුළු කාලය. මෙහි 18 m ÷ 6 s = 3 m s⁻¹ වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -387,6 +389,8 @@
    "q": "38",
    "essence": "Asks which statement about a child's straight-line motion, given as a table of displacement against time, is false.",
    "point": "On displacement–time data, equal displacement increases per second mean uniform velocity; unchanged displacement means the body is at rest.",
+   "essenceSi": "ළමයකුගේ සරල රේඛීය චලිතයේ විස්ථාපනය හා කාලය දැක්වෙන වගුවක් ඇසුරෙන්, එම චලිතය පිළිබඳ අසත්‍ය ප්‍රකාශය කුමක්දැයි අසයි.",
+   "pointSi": "විස්ථාපන-කාල දත්තවල සෑම තත්පරයක දී ම විස්ථාපනය සමාන ප්‍රමාණයකින් වැඩි වේ නම් ප්‍රවේගය ඒකාකාර වේ; විස්ථාපනය වෙනස් නොවේ නම් වස්තුව නිශ්චලව පවතී.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   }
  ]

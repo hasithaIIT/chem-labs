@@ -462,6 +462,8 @@
    "q": "8",
    "essence": "Asks what type of reaction a metal displacing zinc from zinc sulphate solution is.",
    "point": "One metal replacing another in a salt solution, like zinc with copper sulphate, is a single displacement reaction.",
+   "essenceSi": "ලෝහයක් සින්ක් සල්ෆේට් ද්‍රාවණයෙන් සින්ක් විස්ථාපනය කිරීම කුමන වර්ගයේ ප්‍රතික්‍රියාවක්දැයි අසයි.",
+   "pointSi": "කොපර් සල්ෆේට් ද්‍රාවණය සමග සින්ක් මෙන්, ලවණ ද්‍රාවණයක එක් ලෝහයක් වෙනුවට තවත් ලෝහයක් පැමිණීම ඒක විස්ථාපන ප්‍රතික්‍රියාවකි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -471,6 +473,8 @@
    "q": "3 (B)(i)",
    "essence": "A metal M burns in oxygen to give a white powder X and reacts with Y to give magnesium chloride and a colourless gas Z; asks to identify M, X, Y and Z.",
    "point": "Magnesium fizzes in dilute hydrochloric acid (Y), giving hydrogen (Z) that burns with a squeaky pop.",
+   "essenceSi": "M ලෝහය ඔක්සිජන් වායුවේ රත් කළ විට සුදු පැහැති X කුඩු ලැබෙන අතර Y සමඟ ප්‍රතික්‍රියාවෙන් මැග්නීසියම් ක්ලෝරයිඩ් හා අවර්ණ Z වායුව ලැබේ; M, X, Y හා Z හඳුනා ගන්නා ලෙස අසයි.",
+   "pointSi": "මැග්නීසියම් තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය (Y) සමඟ බුබුළු දමමින් ප්‍රතික්‍රියා කර හයිඩ්‍රජන් (Z) පිට කරයි; එය 'පොප්' හඬක් සහිතව දැවේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -480,6 +484,8 @@
    "q": "9 (A)(iv)",
    "essence": "Asks which of eight consecutive elements is most suitable for producing a hydrogen sample in the school laboratory.",
    "point": "Magnesium reacts readily but safely with dilute acid, fizzing and giving hydrogen, which burns with a squeaky pop.",
+   "essenceSi": "ආවර්තිතා වගුවේ අනුයාත මූලද්‍රව්‍ය අටක් අතුරෙන්, පාසල් විද්‍යාගාරයේ දී හයිඩ්‍රජන් වායු සාම්පලයක් නිපදවීමට වඩාත් සුදුසු මූලද්‍රව්‍යය කුමක්දැයි අසයි.",
+   "pointSi": "මැග්නීසියම් තනුක අම්ල සමග පහසුවෙන් එහෙත් ආරක්ෂිතව ප්‍රතික්‍රියා කර බුබුළු සහිතව හයිඩ්‍රජන් පිට කරයි; හයිඩ්‍රජන් 'පොප්' හඬක් සහිතව දැවේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   },
   {
@@ -489,6 +495,8 @@
    "q": "3 (B)(i)(c)",
    "essence": "Asks in which test tube a precipitate forms; one has barium chloride solution added to sodium sulphate solution.",
    "point": "Barium chloride and a sulphate solution undergo double displacement, forming a white precipitate of barium sulphate at once.",
+   "essenceSi": "අවක්ෂේපයක් සෑදෙන්නේ කුමන පරීක්ෂා නළයේ දැයි අසයි; එක් නළයක සෝඩියම් සල්ෆේට් ද්‍රාවණයට බේරියම් ක්ලෝරයිඩ් ද්‍රාවණය එකතු කර ඇත.",
+   "pointSi": "බේරියම් ක්ලෝරයිඩ් හා සල්ෆේට් ද්‍රාවණයක් අතර ද්විත්ව විස්ථාපන ප්‍රතික්‍රියාවක් සිදු වී, බේරියම් සල්ෆේට්හි සුදු අවක්ෂේපයක් වහාම සෑදේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   }
  ]

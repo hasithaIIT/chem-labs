@@ -74,6 +74,8 @@ describe.each(labs.map((l) => [l.id, l] as const))('%s', (_id, lab) => {
       expect(p.url).toMatch(/^https:\/\/e-thaksalawa\.moe\.gov\.lk\/lcms\/mod\/resource\/view\.php\?id=\d+$/);
       expect(p.essence.split(/\s+/).length, p.essence).toBeLessThanOrEqual(40);
       expect(p.point.split(/\s+/).length, p.point).toBeLessThanOrEqual(35);
+      // Sinhala mode shows the Sinhala summary: present, really Sinhala, and short.
+      for (const x of [p.essenceSi, p.pointSi]) { expect(x, p.essence).toMatch(/[\u0D80-\u0DFF]/); expect(x!.split(/\s+/).length).toBeLessThanOrEqual(45); }
     }
   });
   it('writes names in full', () => {

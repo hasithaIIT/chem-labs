@@ -386,6 +386,8 @@
    "q": "12",
    "essence": "Asks the student to pick the incorrect statement about the factors that the resistance of a metal conductor depends on.",
    "point": "Resistance increases with length and decreases with thickness (cross-sectional area) and depends on material; it does not depend on the voltage applied.",
+   "essenceSi": "ලෝහ සන්නායකයක ප්‍රතිරෝධය රඳා පවතින සාධක පිළිබඳ ප්‍රකාශ අතරින් වැරදි ප්‍රකාශය තෝරා ගන්නා ලෙස අසයි.",
+   "pointSi": "ප්‍රතිරෝධය සන්නායකයේ දිග සමඟ වැඩි වන අතර හරස්කඩ වර්ගඵලය (ඝනකම) වැඩි වන විට අඩු වේ; එය ද්‍රව්‍යය මත ද රඳා පවතී. නමුත් යොදන විභව අන්තරය මත රඳා නොපවතී.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -395,6 +397,8 @@
    "q": "22",
    "essence": "Asks which of several statements about what the resistance of a conductor depends on are correct.",
    "point": "Resistance depends on the wire's length, thickness and material, not on the voltage or current; a longer wire gives a smaller current, so resistance increases with length.",
+   "essenceSi": "සන්නායකයක ප්‍රතිරෝධය රඳා පවතින සාධක පිළිබඳ ප්‍රකාශ කිහිපයක් අතරින් සත්‍ය ඒවා මොනවාදැයි අසයි.",
+   "pointSi": "ප්‍රතිරෝධය කම්බියේ දිග, ඝනකම හා ද්‍රව්‍යය මත රඳා පවතී; විභව අන්තරය හෝ ධාරාව මත නොවේ. දිගු කම්බියකින් ලැබෙන ධාරාව කුඩා බැවින් දිග වැඩි වන විට ප්‍රතිරෝධය වැඩි වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -404,6 +408,8 @@
    "q": "34",
    "essence": "Asks the order of increasing bulb brightness for thin-long, thick-short and thin-short wires of the same metal.",
    "point": "Resistance increases with length and decreases with thickness; thin long wire gives least current, then thin short, then thick short most.",
+   "essenceSi": "එකම ලෝහයෙන් සෑදූ සිහින් දිග, මහත කෙටි හා සිහින් කෙටි කම්බි සම්බන්ධ කළ විට බල්බයේ දීප්තිය වැඩි වන අනුපිළිවෙළ අසයි.",
+   "pointSi": "කම්බියේ දිග වැඩි වන විට ප්‍රතිරෝධය වැඩි වන අතර මහත වැඩි වන විට අඩු වේ; සිහින් දිග කම්බියෙන් අඩුම ධාරාව, ඊළඟට සිහින් කෙටි, මහත කෙටි කම්බියෙන් වැඩිම ධාරාව ගලයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   }
  ]

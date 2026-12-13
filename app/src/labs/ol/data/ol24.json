@@ -442,6 +442,8 @@
    "q": "2 (B)(i)",
    "essence": "Asks what is observed some time after setting up a water plant under a funnel and test tube in sunlight.",
    "point": "Gas bubbles rise from the plant and collect in the test tube, pushing the water level down.",
+   "essenceSi": "ජලය සහිත බීකරයක පුනීලයකින් වසා, ඒ මත ජලය පිරවූ පරීක්‍ෂා නළයක් යටිකුරු කර ඇති හයිඩ්‍රිල්ලා ශාක ඇටවුම හිරු එළියේ ටික වේලාවක් තැබූ පසු දැකිය හැකි වෙනස කුමක්දැයි අසයි.",
+   "pointSi": "ශාකයෙන් වායු බුබුළු නිකුත් වී පරීක්‍ෂා නළයේ ඉහළට ගොස් එක්රැස් වන අතර, එමගින් නළයේ ජල මට්ටම පහළට තල්ලු වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -451,6 +453,8 @@
    "q": "2 (B)(ii)",
    "essence": "Asks which test should be done on the collected gas to reach a conclusion.",
    "point": "Insert a glowing splint into the collected gas; it relights, showing the gas is oxygen.",
+   "essenceSi": "පරීක්‍ෂා නළයේ එක්රැස් වූ වායුව කුමක්දැයි තහවුරු කර ගැනීමට කළ යුතු පරීක්‍ෂාව කුමක්දැයි අසයි.",
+   "pointSi": "එක්රැස් කළ වායුවට ගිනි පුපුරු සහිත හීරයක් (glowing splint) ඇතුළු කළ විට එය නැවත දැල්වේ; එමගින් වායුව ඔක්සිජන් බව තහවුරු වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -460,6 +464,8 @@
    "q": "2 (B)(iii)",
    "essence": "Asks what conclusion can be drawn from the photosynthesis gas-collection experiment.",
    "point": "Oxygen is produced (given off) by green plants during photosynthesis.",
+   "essenceSi": "ප්‍රභාසංශ්ලේෂණයේ දී පිට වන වායුව එක්රැස් කරන මෙම පරීක්‍ෂණයෙන් එළඹිය හැකි නිගමනය කුමක්දැයි අසයි.",
+   "pointSi": "ප්‍රභාසංශ්ලේෂණයේ දී හරිත ශාක ඔක්සිජන් නිපදවා පිට කරයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -469,6 +475,8 @@
    "q": "2 (A)(i)",
    "essence": "Asks for the chemical used to detect starch when a variegated leaf is tested.",
    "point": "Iodine solution is added to the decolourised leaf; starch-containing parts turn blue-black.",
+   "essenceSi": "සුදු පැහැති හා කොළ පැහැති ප්‍රදේශ සහිත පත්‍රයක පිෂ්ටය හඳුනා ගැනීමට යොදන රසායන ද්‍රව්‍යය කුමක්දැයි අසයි.",
+   "pointSi": "අවර්ණ කළ පත්‍රයට අයඩින් ද්‍රාවණය එක් කරයි; පිෂ්ටය ඇති කොටස් නිල්-කළු පැහැයට හැරේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -478,6 +486,8 @@
    "q": "2 (A)(i)(a)",
    "essence": "Asks why the leaf is boiled in water in the first step of a starch test.",
    "point": "Boiling in water kills the cells and softens the leaf (it goes limp), letting alcohol and iodine get in.",
+   "essenceSi": "පිෂ්ටය සඳහා පරීක්ෂාවේ පළමු පියවරේදී ශාක පත්‍රය ජලයේ තම්බන්නේ ඇයිදැයි අසයි.",
+   "pointSi": "ජලයේ තැම්බීමෙන් සෛල මිය ගොස් පත්‍රය මෘදු වේ (ලිහිල් වේ); එවිට මද්‍යසාරය හා අයඩින් පත්‍රය තුළට ඇතුළු විය හැක.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -487,6 +497,8 @@
    "q": "2 (A)(i)(b)",
    "essence": "Asks why the leaf is then boiled in alcohol in the second step.",
    "point": "Hot alcohol removes the chlorophyll, leaving the leaf pale so the iodine colour change can be seen.",
+   "essenceSi": "දෙවන පියවරේදී ශාක පත්‍රය මද්‍යසාරයේ තම්බන්නේ ඇයිදැයි අසයි.",
+   "pointSi": "උණු මද්‍යසාරය හරිතප්‍රද ඉවත් කරයි; පත්‍රය සුදුමැලි වන බැවින් අයඩින් සමග සිදු වන වර්ණ වෙනස පැහැදිලිව දැකිය හැක.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -496,6 +508,8 @@
    "q": "2 (A)(i)(c)",
    "essence": "Asks why a water bath is used to heat the alcohol in the second step.",
    "point": "Alcohol is flammable, so it is heated indirectly in a hot water bath, never over a naked flame.",
+   "essenceSi": "දෙවන පියවරේදී මද්‍යසාරය රත් කිරීමට ජලතාපකයක් භාවිත කරන්නේ ඇයිදැයි අසයි.",
+   "pointSi": "මද්‍යසාරය පහසුවෙන් ගිනි ගන්නා බැවින් එය කිසි විටෙක සෘජුව දැල්ලෙන් රත් නොකර, උණු ජලතාපකයක් තුළ වක්‍රව රත් කෙරේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -505,6 +519,8 @@
    "q": "2 (A)(ii)",
    "essence": "Asks what colour change is seen in the alcohol in the boiling tube during the second step.",
    "point": "The colourless alcohol turns green as chlorophyll dissolves out of the leaf.",
+   "essenceSi": "පත්‍රය මද්‍යසාරයේ තැම්බීමේදී කැකෑරුම් නළයේ ඇති මද්‍යසාරයේ පැහැය වෙනස් වන ආකාරය අසයි.",
+   "pointSi": "පත්‍රයෙන් හරිතප්‍රද දිය වී එන විට අවර්ණ මද්‍යසාරය කොළ පැහැ වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -514,6 +530,8 @@
    "q": "2 (C)(i)",
    "essence": "Hydrilla under an inverted funnel and test tube is placed in sunlight; asks which gas collects in the test tube.",
    "point": "Oxygen, produced by photosynthesis, collects in the test tube.",
+   "essenceSi": "යටිකුරු කළ වීදුරු පුනීලයක් හා පරීක්ෂා නළයක් යට ඇති හයිඩ්‍රිල්ලා ශාක හිරු එළියේ තැබූ විට පරීක්ෂා නළය තුළ එකතු වන වායුව කුමක්දැයි අසයි.",
+   "pointSi": "ප්‍රභාසංශ්ලේෂණයෙන් නිපදවෙන ඔක්සිජන් පරීක්ෂා නළයේ එකතු වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -523,6 +541,8 @@
    "q": "2 (C)(ii)",
    "essence": "Asks for a test to identify the gas collected from the water plant and the observation expected.",
    "point": "Insert a glowing splint into the gas: it relights, showing oxygen.",
+   "essenceSi": "ජලජ ශාකයෙන් එකතු කළ වායුව හඳුනා ගැනීමට පරීක්ෂාවක් හා අපේක්ෂිත නිරීක්ෂණය අසයි.",
+   "pointSi": "ගිනි පුපුරු සහිත ගිනිකූරක් වායුවට ඇතුළු කළ විට එය නැවත දැල්වේ. මෙයින් වායුව ඔක්සිජන් බව පෙන්වයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -532,6 +552,8 @@
    "q": "8 (A)(ii)(a)",
    "essence": "Asks which gas is mainly present in the bubbles released by submerged pond plants on a sunny day.",
    "point": "The bubbles from submerged plants in light are mainly oxygen, shown by a glowing splint relighting.",
+   "essenceSi": "හොඳින් හිරු පායා ඇති දිනක පොකුණක ජලයේ නිමග්නව වැඩෙන ශාකවලින් පිට වන වායු බුබුළුවල ප්‍රධාන වශයෙන් අඩංගු වායුව කුමක්දැයි අසයි.",
+   "pointSi": "ආලෝකයේ ඇති නිමග්න ශාකවලින් පිට වන බුබුළු ප්‍රධාන වශයෙන් ඔක්සිජන් ය. ගිනි පුපුරු සහිත ගිනිකූරක් නැවත දැල්වීමෙන් එය පෙන්විය හැකි ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -541,6 +563,8 @@
    "q": "8 (A)(ii)(b)",
    "essence": "Asks which process produces the gas bubbles released by submerged aquatic plants.",
    "point": "The oxygen is given off by photosynthesis in the green plant in light.",
+   "essenceSi": "ජලයේ නිමග්නව වැඩෙන ජලජ ශාකවලින් පිට වන වායු බුබුළු නිපදවෙන ක්‍රියාවලිය කුමක්දැයි අසයි.",
+   "pointSi": "එම ඔක්සිජන් පිට වන්නේ ආලෝකයේ දී හරිත ශාකයේ සිදු වන ප්‍රභාසංශ්ලේෂණය මගිනි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -550,6 +574,8 @@
    "q": "2 (B)(i)",
    "essence": "Asks the student to draw the set-up, using a beaker, boiling tube, funnel, Hydrilla and water, to show oxygen is produced in photosynthesis.",
    "point": "An inverted funnel covers the Hydrilla in a beaker of water, with a water-filled boiling tube upside down over the funnel stem to collect the gas.",
+   "essenceSi": "බීකරයක්, කැකෑරුම් නළයක්, වීදුරු පුනීලයක්, හයිඩ්‍රිල්ලා ශාකයක් හා ජලය යොදා, ප්‍රභාසංශ්ලේෂණයේ දී ඔක්සිජන් නිපදවෙන බව පෙන්වන ඇටවුමේ දළ සටහනක් අඳින ලෙස අසයි.",
+   "pointSi": "ජලය සහිත බීකරයක ඇති හයිඩ්‍රිල්ලා ශාකය යටිකුරු කළ පුනීලයකින් වසා, ජලයෙන් පිරවූ කැකෑරුම් නළයක් පුනීලයේ කඳ මතට යටිකුරු කර තබනු ලැබේ; නිපදවෙන වායුව එහි එක්රැස් වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -559,6 +585,8 @@
    "q": "2 (B)(ii)",
    "essence": "Asks what is observed when the Hydrilla set-up is kept in sunlight.",
    "point": "Gas bubbles rise from the plant and collect at the top of the tube, pushing the water level down.",
+   "essenceSi": "හයිඩ්‍රිල්ලා ඇටවුම හිරු එළියට නිරාවරණය වන පරිදි තැබූ විට ලැබෙන නිරීක්ෂණය කුමක්දැයි අසයි.",
+   "pointSi": "ශාකයෙන් වායු බුබුලු නිකුත් වී නළයේ ඉහළට ගොස් එක්රැස් වන අතර, එමගින් නළයේ ජල මට්ටම පහළට තල්ලු වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -568,6 +596,8 @@
    "q": "2 (B)(iii)",
    "essence": "Asks how to confirm that the gas collected from the water plant is oxygen.",
    "point": "Insert a glowing splint into the gas; it relights, showing the gas is oxygen.",
+   "essenceSi": "ජලජ ශාකයෙන් එක්රැස් කළ වායුව ඔක්සිජන් බව තහවුරු කරන්නේ කෙසේදැයි අසයි.",
+   "pointSi": "පුළිඟු කීරක් වායුව තුළට ඇතුළු කළ විට එය නැවත දැල්වේ. එයින් වායුව ඔක්සිජන් බව තහවුරු වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   }
  ]

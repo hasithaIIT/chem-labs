@@ -450,6 +450,8 @@
    "q": "2 (B)(iv)",
    "essence": "Asks why adding soda water to the beaker makes the gas collect faster in the photosynthesis set-up.",
    "point": "Soda water supplies dissolved carbon dioxide, a raw material needed for photosynthesis, so the rate of photosynthesis and oxygen production increases.",
+   "essenceSi": "ප්‍රභාසංශ්ලේෂණ ඇටවුමේ බීකරයේ ජලයට සෝඩා වතුර ස්වල්පයක් එක් කළ විට වායුව වේගයෙන් එක්රැස් වන්නේ ඇයිදැයි අසයි.",
+   "pointSi": "සෝඩා වතුරෙහි ද්‍රාවිත කාබන් ඩයොක්සයිඩ් ඇත; එය ප්‍රභාසංශ්ලේෂණයට අවශ්‍ය අමුද්‍රව්‍යයකි. එබැවින් ප්‍රභාසංශ්ලේෂණ ශීඝ්‍රතාව හා ඔක්සිජන් නිපදවීම වැඩි වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -459,6 +461,8 @@
    "q": "2 (A)(ii)",
    "essence": "Asks what is observed in the green and the white regions of a variegated leaf after the iodine test.",
    "point": "Green parts turn blue-black (starch present); white parts show no change and stay the yellow-brown colour of iodine.",
+   "essenceSi": "අයඩින් පරීක්‍ෂාවෙන් පසු, සුදු හා කොළ පැහැති ප්‍රදේශ සහිත පත්‍රයක කොළ පැහැති හා සුදු පැහැති ප්‍රදේශවල දක්නට ලැබෙන නිරීක්‍ෂණ මොනවාදැයි අසයි.",
+   "pointSi": "කොළ පැහැති කොටස් නිල්-කළු පැහැයට හැරේ (පිෂ්ටය ඇත). සුදු පැහැති කොටස්වල වෙනසක් නොවී අයඩින්වල කහ-දුඹුරු පැහැයෙන් ම පවතී.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -468,6 +472,8 @@
    "q": "2 (A)(iii)",
    "essence": "Asks what conclusion follows from the different starch-test results in the green and white parts of a variegated leaf.",
    "point": "Only the green parts made starch, so chlorophyll is needed for photosynthesis.",
+   "essenceSi": "සුදු හා කොළ පැහැති ප්‍රදේශ සහිත පත්‍රයේ ප්‍රදේශ දෙකෙහි පිෂ්ට පරීක්‍ෂා ප්‍රතිඵල වෙනස් වීම අනුව එළඹිය හැකි නිගමනය කුමක්දැයි අසයි.",
+   "pointSi": "පිෂ්ටය නිපදවූයේ කොළ පැහැති කොටස් පමණි. එබැවින් ප්‍රභාසංශ්ලේෂණයට හරිතප්‍රදය (chlorophyll) අවශ්‍ය වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -477,6 +483,8 @@
    "q": "29",
    "essence": "Asks which photosynthesis factor is tested by a set-up with two leaves in polythene bags, one over aqueous KOH.",
    "point": "Potassium hydroxide absorbs carbon dioxide, so the set-up tests whether carbon dioxide is needed for photosynthesis.",
+   "essenceSi": "ශාක පත්‍ර දෙකක් පොලිතීන් බෑගවල බහා, එකක් ජලීය KOH ද්‍රාවණයක් සමග තබා ඇති ඇටවුමෙන් ප්‍රභාසංශ්ලේෂණයට කුමන සාධකයේ අවශ්‍යතාව පරීක්ෂා කෙරේදැයි අසයි.",
+   "pointSi": "පොටෑසියම් හයිඩ්‍රොක්සයිඩ් කාබන් ඩයොක්සයිඩ් අවශෝෂණය කරයි; එබැවින් මෙම ඇටවුමෙන් ප්‍රභාසංශ්ලේෂණයට කාබන් ඩයොක්සයිඩ් අවශ්‍ය දැයි පරීක්ෂා කෙරේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -486,6 +494,8 @@
    "q": "30",
    "essence": "Asks what substance X is in the control bag of the carbon dioxide set-up.",
    "point": "The control leaf's bag holds a liquid that does not absorb carbon dioxide, such as water, so only CO2 differs.",
+   "essenceSi": "කාබන් ඩයොක්සයිඩ් ඇටවුමේ පාලක බෑගයේ ඇති X ද්‍රව්‍යය කුමක්දැයි අසයි.",
+   "pointSi": "පාලක පත්‍රයේ බෑගයේ ඇත්තේ ජලය වැනි, කාබන් ඩයොක්සයිඩ් අවශෝෂණය නොකරන ද්‍රවයකි; එවිට වෙනස් වන්නේ CO₂ පමණි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -495,6 +505,8 @@
    "q": "5 (B)(iii)",
    "essence": "Asks whether the student agrees that a simple lab experiment cannot show water is essential for photosynthesis, with a reason.",
    "point": "Agree: CO2, light and chlorophyll can each be removed from a leaf, but water cannot be removed without the leaf dying, so it cannot be tested this way.",
+   "essenceSi": "ප්‍රභාසංශ්ලේෂණයට ජලය අත්‍යවශ්‍ය බව සරල විද්‍යාගාර පරීක්ෂණයකින් පෙන්විය නොහැකි ය යන අදහසට එකඟ වන්නේ දැයි හේතුවක් සහිතව අසයි.",
+   "pointSi": "එකඟ වේ: CO₂, ආලෝකය හා හරිතප්‍රද පත්‍රයකින් වෙන වෙනම ඉවත් කළ හැකි නමුත් පත්‍රය මිය නොයා ජලය ඉවත් කළ නොහැකි බැවින් මේ ආකාරයෙන් එය පරීක්ෂා කළ නොහැක.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -504,6 +516,8 @@
    "q": "2 (C)(iii)(a)",
    "essence": "Asks how bubbling from the water plant would compare if water saturated with carbon dioxide replaced ordinary water.",
    "point": "Carbon dioxide is a raw material of photosynthesis, so more CO₂ gives faster photosynthesis and more oxygen bubbles.",
+   "essenceSi": "සාමාන්‍ය ජලය වෙනුවට කාබන් ඩයොක්සයිඩ් වායුවෙන් සන්තෘප්ත කළ ජලය යෙදූ විට ජලජ ශාකයෙන් වායු බුබුළු පිට වීම කෙසේ වෙනස් වේදැයි අසයි.",
+   "pointSi": "කාබන් ඩයොක්සයිඩ් ප්‍රභාසංශ්ලේෂණයේ අමුද්‍රව්‍යයකි. එබැවින් CO₂ වැඩි වන විට ප්‍රභාසංශ්ලේෂණය වේගවත් වී ඔක්සිජන් බුබුළු වැඩි ප්‍රමාණයක් පිට වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -513,6 +527,8 @@
    "q": "2 (B)(i)",
    "essence": "A leaf partly covered by black and clear glass strips is starch-tested; asks which factor needed for photosynthesis the set-up investigates.",
    "point": "Covering part of a leaf with an opaque cover tests whether light is needed for photosynthesis.",
+   "essenceSi": "පත්‍රයක කොටසක් කළු වීදුරු තහඩුවලින් ද තවත් කොටසක් අවර්ණ වීදුරු තහඩුවලින් ද වසා පිෂ්ට පරීක්ෂාව කරන ඇටවුමකින් ප්‍රභාසංශ්ලේෂණයට අවශ්‍ය කුමන සාධකය පරීක්ෂා කෙරේදැයි අසයි.",
+   "pointSi": "පත්‍රයේ කොටසක් ආලෝකය විනිවිද නොයන ආවරණයකින් වැසීමෙන් පරීක්ෂා කරන්නේ ප්‍රභාසංශ්ලේෂණයට ආලෝකය අවශ්‍ය දැයි යන්නයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -522,6 +538,8 @@
    "q": "2 (B)(ii)",
    "essence": "Asks why the plant was kept in darkness for 48 hours before the experiment.",
    "point": "Keeping the plant in the dark destarches it, so any starch found later must have been made during the experiment.",
+   "essenceSi": "පරීක්ෂණයට පෙර ශාකය පැය 48 ක් අඳුරේ තැබුවේ ඇයිදැයි අසයි.",
+   "pointSi": "ශාකය අඳුරේ තැබීමෙන් පත්‍රවල ඇති පිෂ්ටය ඉවත් වේ. එබැවින් පසුව හමු වන ඕනෑම පිෂ්ටයක් පරීක්ෂණය අතරතුර නිපදවූවක් විය යුතු ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -531,6 +549,8 @@
    "q": "2 (B)(iii)",
    "essence": "Asks the colour seen after the iodine starch test in the part under black glass, under clear glass, and in the part exposed directly to light.",
    "point": "Parts that received light turn blue-black with iodine (starch made); the part kept dark stays the yellow-brown colour of iodine (no starch).",
+   "essenceSi": "පිෂ්ට පරීක්ෂාවෙන් පසු කළු වීදුරුවලින් වැසූ කොටසේ, අවර්ණ වීදුරුවලින් වැසූ කොටසේ සහ ආලෝකයට සෘජුව නිරාවරණය වූ කොටසේ දැකිය හැකි වර්ණ මොනවාදැයි අසයි.",
+   "pointSi": "ආලෝකය ලැබුණු කොටස් අයඩින් සමඟ නිල්-කළු පැහැ ගනී (පිෂ්ටය සෑදී ඇත). අඳුරේ තිබූ කොටස අයඩින්හි කහ-දුඹුරු පැහැයෙන් ම පවතී (පිෂ්ටය නැත).",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -540,6 +560,8 @@
    "q": "19",
    "essence": "Asks how a variegated leaf, partly covered with black paper and left in sunlight, looks after a starch test.",
    "point": "Only green parts that received light turn blue-black; white parts and the covered part give no starch colour.",
+   "essenceSi": "සුදු හා කොළ පැහැයෙන් යුත් පත්‍රයක කොටසක් කළු කඩදාසියකින් වසා හිරු එළියේ තැබූ පසු, පිෂ්ටය සඳහා පරීක්ෂා කළ විට එය දිස් වන ආකාරය කුමක්දැයි අසයි.",
+   "pointSi": "ආලෝකය ලැබුණු කොළ පැහැති කොටස් පමණක් නිල්-කළු පැහැ වේ. සුදු කොටස් හා වසා තැබූ කොටස පිෂ්ටය සඳහා වර්ණයක් නොදක්වයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -549,6 +571,8 @@
    "q": "2 (C)(i)",
    "essence": "Asks for the aim of an experiment where a potted plant is kept in light under a glass jar containing aqueous KOH.",
    "point": "KOH absorbs carbon dioxide, so the set-up tests whether carbon dioxide is needed for photosynthesis (starch production).",
+   "essenceSi": "ජලීය KOH ද්‍රාවණයක් සහිත වීදුරු භාජනයකින් වසා ආලෝකයේ තැබූ පැළයක් යොදා කරන පරීක්ෂණයේ අරමුණ කුමක්දැයි අසයි.",
+   "pointSi": "KOH මගින් කාබන් ඩයොක්සයිඩ් අවශෝෂණය කරන බැවින්, ප්‍රභාසංශ්ලේෂණයට (පිෂ්ටය නිපදවීමට) කාබන් ඩයොක්සයිඩ් අවශ්‍ය දැයි මෙම ඇටවුමෙන් පරීක්ෂා කෙරේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -558,6 +582,8 @@
    "q": "2 (C)(ii)",
    "essence": "Asks the student to draw and label a suitable control set-up for the KOH photosynthesis experiment.",
    "point": "The control is identical but with water (not KOH) in the dish, so carbon dioxide stays available and the leaves make starch.",
+   "essenceSi": "KOH යොදා කරන ප්‍රභාසංශ්ලේෂණ පරීක්ෂණයට සුදුසු පාලක ඇටවුමක, කොටස් නම් කළ රූපසටහනක් අඳින ලෙස අසයි.",
+   "pointSi": "පාලක ඇටවුම සර්වසම වන නමුත් බඳුනේ KOH වෙනුවට ජලය ඇත. එවිට කාබන් ඩයොක්සයිඩ් ලැබෙන බැවින් පත්‍රවල පිෂ්ටය නිපදවේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   }
  ]

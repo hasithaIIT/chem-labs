@@ -388,6 +388,8 @@
    "q": "26",
    "essence": "Asks what condition must be met for a solid object to float in a liquid.",
    "point": "Upthrust equals the weight of liquid displaced; for a floating object this upthrust balances its whole weight.",
+   "essenceSi": "ඝන වස්තුවක් ද්‍රවයක ඉපිලීමට සපුරාලිය යුතු කොන්දේසිය කුමක්දැයි අසයි.",
+   "pointSi": "උඩුකුරු තෙරපුම විස්ථාපිත ද්‍රවයේ බරට සමාන වේ. ඉපිලෙන වස්තුවක දී මෙම උඩුකුරු තෙරපුම වස්තුවේ මුළු බර ම තුලනය කරයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -397,6 +399,8 @@
    "q": "9 (B)(i)",
    "essence": "Asks the student to state Archimedes' principle.",
    "point": "An object partly or fully immersed in a fluid feels an upthrust equal to the weight of fluid it displaces.",
+   "essenceSi": "ආකිමිඩීස් මූලධර්මය ප්‍රකාශ කරන්නට අසයි.",
+   "pointSi": "තරලයක කොටසක් හෝ සම්පූර්ණයෙන් ගිලී ඇති වස්තුවක් මත, එයින් විස්ථාපනය වූ තරලයේ බරට සමාන උඩුකුරු තෙරපුමක් ක්‍රියා කරයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -406,6 +410,8 @@
    "q": "9 (B)(ii)(a)",
    "essence": "Asks which force makes a rubber ball released from the bottom of still water rise to the surface.",
    "point": "Upthrust from the water acts upward on the ball and is greater than its weight.",
+   "essenceSi": "නිසල ජලාශයක පතුලේ සිට නිදහස් කළ රබර් බෝලයක් ජලය මතුපිටට එන්නේ එය මත කුමන බලයක් ක්‍රියා කිරීම නිසාදැයි අසයි.",
+   "pointSi": "ජලයේ උඩුකුරු තෙරපුම බෝලය මත ඉහළට ක්‍රියා කරන අතර එය බෝලයේ බරට වඩා වැඩි ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -415,6 +421,8 @@
    "q": "9 (B)(ii)(b)",
    "essence": "Asks for two factors on which the size of the upthrust depends.",
    "point": "Upthrust depends on the volume of the object immersed (more when fully submerged) and on the density of the liquid.",
+   "essenceSi": "උඩුකුරු තෙරපුමේ විශාලත්වය රඳා පවතින සාධක දෙකක් සඳහන් කරන්නට අසයි.",
+   "pointSi": "උඩුකුරු තෙරපුම වස්තුවේ ගිලී ඇති පරිමාව (සම්පූර්ණයෙන් ගිලුණු විට වැඩි ය) හා ද්‍රවයේ ඝනත්වය මත රඳා පවතී.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -424,6 +432,8 @@
    "q": "8 (B)(iii)(b)",
    "essence": "In a tank's float valve, asks what extra force acts on the float once rising water starts to submerge it.",
    "point": "A body immersed in water experiences an upward upthrust equal to the weight of water displaced.",
+   "essenceSi": "ජල ටැංකියක ලීවර සැකසුමේ බෝයාව ඉහළ යන ජලයෙන් වැසීමට පටන් ගත් පසු එය මත ක්‍රියා කරන අමතර බලය කුමක්දැයි අසයි.",
+   "pointSi": "ජලයේ ගිලී ඇති වස්තුවක් මත, විස්ථාපනය වූ ජලයේ බරට සමාන උඩුකුරු තෙරපුමක් ක්‍රියා කරයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   }
  ]

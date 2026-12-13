@@ -386,6 +386,8 @@
    "q": "14",
    "essence": "Asks for the nature of the image of a real object that a convex mirror always forms.",
    "point": "A convex mirror always gives a small, upright (virtual) image, smaller than the object, wherever the object is placed.",
+   "essenceSi": "තාත්වික වස්තුවක් සඳහා උත්තල දර්පණයක් සෑම විටම සාදන ප්‍රතිබිම්බයේ ස්වභාවය කුමක්දැයි අසයි.",
+   "pointSi": "වස්තුව කොතැනක තැබුව ද උත්තල දර්පණයක් සෑම විටම සාදන්නේ වස්තුවට වඩා කුඩා, උඩුකුරු, අතාත්වික ප්‍රතිබිම්බයකි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -395,6 +397,8 @@
    "q": "7 (A)(iv)",
    "essence": "Asks which type of mirror could replace the hand lens to burn cotton wool using sunlight.",
    "point": "A concave mirror converges parallel rays from a distant source to its focus, so it can concentrate sunlight like a convex lens.",
+   "essenceSi": "හිරු එළියෙන් කපු පුළුන් දැවීමට අත්කාචය වෙනුවට යොදා ගත හැකි දර්පණ වර්ගය කුමක්දැයි අසයි.",
+   "pointSi": "අවතල දර්පණයක් දුර ප්‍රභවයකින් එන සමාන්තර කිරණ එහි නාභියට අභිසාරී කරයි. එබැවින් උත්තල කාචයක් මෙන් හිරු එළිය එක් ලක්ෂ්‍යයකට එක් රැස් කළ හැකි ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -404,6 +408,8 @@
    "q": "7 (v)(a)",
    "essence": "Asks which type of curved mirror is used as a vehicle side mirror.",
    "point": "A convex mirror is used; it always gives a small, upright image.",
+   "essenceSi": "වාහනවල පැති කණ්ණාඩි සඳහා භාවිත කරන වක්‍ර දර්පණ වර්ගය කුමක්දැයි අසයි.",
+   "pointSi": "උත්තල දර්පණයක් භාවිත කෙරේ; එය සැම විට ම කුඩා, උඩුකුරු ප්‍රතිබිම්බයක් සාදයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -413,6 +419,8 @@
    "q": "7 (v)(b)",
    "essence": "Asks how watching the side mirrors helps a driver avoid accidents.",
    "point": "A convex mirror always forms a small, upright image, so it shows a wide field of view behind and beside the vehicle.",
+   "essenceSi": "පැති කණ්ණාඩි කෙරෙහි අවධානය යොමු කිරීම රියදුරෙකුට රිය අනතුරු වළක්වා ගැනීමට උපකාරී වන්නේ කෙසේදැයි අසයි.",
+   "pointSi": "උත්තල දර්පණය සැම විට ම කුඩා, උඩුකුරු ප්‍රතිබිම්බයක් සාදන බැවින්, වාහනයේ පිටුපස හා පැතිවල පුළුල් දර්ශන ක්ෂේත්‍රයක් පෙන්වයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -422,6 +430,8 @@
    "q": "19",
    "essence": "Asks the object distance from a mirror of focal length 30 cm when its real image is the same size as the object.",
    "point": "A concave mirror forms a real, inverted, same-size image when the object is at the centre of curvature, 2f = 60 cm.",
+   "essenceSi": "නාභීය දුර 30 cm වන දර්පණයක් වස්තුවට සමාන ප්‍රමාණයේ තාත්ත්වික ප්‍රතිබිම්බයක් සාදයි නම්, දර්පණයේ සිට වස්තුවට ඇති දුර කොපමණදැයි අසයි.",
+   "pointSi": "වස්තුව වක්‍රතා කේන්ද්‍රයේ, එනම් 2f = 60 cm දුරින් ඇති විට, අවතල දර්පණය තාත්ත්වික, යටිකුරු හා වස්තුවට සමාන ප්‍රමාණයේ ප්‍රතිබිම්බයක් සාදයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   },
   {
@@ -431,6 +441,8 @@
    "q": "9 (B)(i)(a)",
    "essence": "Asks in which situation (dentist, surgeon, microscope, spectator) a concave mirror is used.",
    "point": "A dentist holds a concave mirror close to the teeth, inside its focal length, to see a magnified upright image.",
+   "essenceSi": "ප්‍රකාශ අවයව හෝ උපකරණ භාවිත කරන අවස්ථා හතරක් අතුරෙන් අවතල දර්පණයක් යොදා ගන්නේ කුමන අවස්ථාවේදැයි අසයි.",
+   "pointSi": "දන්ත වෛද්‍යවරයා අවතල දර්පණය දත්වලට ආසන්නව, එනම් නාභීය දුරට වඩා ළඟින් තබා, දත්වල විශාලිත හා උඩුකුරු ප්‍රතිබිම්බයක් දකියි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   },
   {
@@ -440,6 +452,8 @@
    "q": "9 (B)(i)(b)",
    "essence": "Asks for a ray diagram showing image formation by the concave mirror in the dentist's use.",
    "point": "With the object closer than the focal length, a concave mirror forms an enlarged, upright, virtual image behind the mirror.",
+   "essenceSi": "දන්ත වෛද්‍යවරයා භාවිත කරන අවස්ථාවේ දී අවතල දර්පණය මගින් ප්‍රතිබිම්බය සෑදෙන අයුරු කිරණ සටහනකින් දැක්වීමට අසයි.",
+   "pointSi": "වස්තුව නාභීය දුරට වඩා ළඟින් ඇති විට අවතල දර්පණය, දර්පණයට පිටුපසින් විශාලිත, උඩුකුරු, අතාත්ත්වික ප්‍රතිබිම්බයක් සාදයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   }
  ]

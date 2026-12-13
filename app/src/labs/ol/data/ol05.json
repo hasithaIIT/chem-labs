@@ -373,6 +373,8 @@
    "q": "5 (A)(i)",
    "essence": "Asks to name the labelled parts of a longitudinal section of a bisexual flower, including the female parts and the stamens.",
    "point": "The carpel (pistil) is made of stigma at the top, style and ovary at the base; the stamens around it carry pollen-producing anthers.",
+   "essenceSi": "දර්ශීය (ද්විලිංගික) පුෂ්පයක දික්කඩක A සිට E දක්වා ලකුණු කළ කොටස් නම් කරන ලෙස අසයි; ඒ අතර පුෂ්පයේ ස්ත්‍රී කොටස් හා කේසර ද වේ.",
+   "pointSi": "ජායාංගය (pistil) ඉහළින් ඇති කලංකය, කීලය හා පතුලේ ඇති ඩිම්බකෝෂය යන කොටස්වලින් සමන්විත ය; එය වටා ඇති කේසරවල පරාග නිපදවන පරාගකෝෂ ඇත.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -382,6 +384,8 @@
    "q": "5 (B)(ii)(a)",
    "essence": "Asks the student to name the three parts that make up the gynoecium of a flower.",
    "point": "The carpel (gynoecium) is made of the stigma, the style and the ovary, which holds the ovules.",
+   "essenceSi": "පුෂ්පයක ජායාංගය සමන්විත වන කොටස් තුන නම් කරන ලෙස අසයි.",
+   "pointSi": "ජායාංගය (gynoecium) කලංකය, කීලය සහ ඩිම්බ අඩංගු ඩිම්බකෝෂය යන කොටස් තුනෙන් සමන්විත වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -391,6 +395,8 @@
    "q": "24",
    "essence": "Asks the student to pick, from a labelled longitudinal section of a bisexual flower, one part of the gynoecium and one of the androecium.",
    "point": "Gynoecium (carpel): stigma, style, ovary with ovules. Androecium: stamens, each with an anther and filament.",
+   "essenceSi": "ද්විලිංගික පුෂ්පයක නම් කළ දික්කඩ රූප සටහනකින් ජායාංගයට අයත් එක් කොටසක් හා පුමාංගයට අයත් එක් කොටසක් තෝරා ගැනීමට අසයි.",
+   "pointSi": "ජායාංගය: කලංකය, කීලය හා ඩිම්බ සහිත ඩිම්බ කෝෂය. පුමාංගය: කේසර; එක් එක් කේසරයේ පරාග කෝෂයක් හා සූත්‍රිකාවක් ඇත.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   }
  ]

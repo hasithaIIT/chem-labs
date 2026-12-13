@@ -401,6 +401,8 @@
    "q": "8 (A)(ii)",
    "essence": "Asks for an artificial vegetative propagation method to get a new plant from a jasmine vine that does not set fruit.",
    "point": "A stem cutting cut just below a node and planted grows new roots from the node in about two weeks.",
+   "essenceSi": "මල් පිපුණ ද ඵල හට නොගන්නා සමන් පිච්ච වැලකින් අලුත් පැළ ලබා ගැනීමට සුදුසු කෘත්‍රිම වර්ධක ප්‍රචාරණ ක්‍රමයක් කුමක්දැයි අසයි.",
+   "pointSi": "පර්වයකට මඳක් පහළින් කපා සිටුවන කඳ කැබැල්ලක පර්වයෙන් සති දෙකක් පමණ ඇතුළත නව මුල් හට ගනී.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -410,6 +412,8 @@
    "q": "5 (A)(ii)",
    "essence": "Asks for a common feature that identifies ginger and potato as underground stems.",
    "point": "They bear buds (the potato's eyes) at nodes, which roots do not have.",
+   "essenceSi": "ඉඟුරු හා අර්තාපල් භූගත කඳන් ලෙස හඳුනා ගැනීමට උපකාරී වන පොදු ලක්ෂණයක් කුමක්දැයි අසයි.",
+   "pointSi": "ඒවායේ පර්වවල අංකුර (අර්තාපල්වල 'ඇස්') පිහිටයි; මුල්වල එවැනි අංකුර නොමැත.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   },
   {
@@ -419,6 +423,8 @@
    "q": "5 (A)(iii)",
    "essence": "Asks by which method of reproduction these underground stems produce new plants.",
    "point": "Natural vegetative propagation: buds on the stem (potato eyes) sprout into new plants without seeds.",
+   "essenceSi": "ඉඟුරු හා අර්තාපල් භූගත කඳන්වලින් නව ශාක ඇති වන්නේ කුමන ප්‍රජනන ක්‍රමයක් මගින් දැයි අසයි.",
+   "pointSi": "ස්වාභාවික වර්ධක ප්‍රචාරණය: කඳේ ඇති අංකුර (අර්තාපල් ඇස්) බීජ නොමැතිව පැළ වී නව ශාක ඇති කරයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   }
  ]

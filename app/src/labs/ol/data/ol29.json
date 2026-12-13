@@ -495,6 +495,8 @@
    "q": "9 (A)(i)",
    "essence": "Asks why the temperature rises when hydrochloric acid and sodium hydroxide solutions are mixed in a polystyrene cup.",
    "point": "Neutralisation is exothermic: heat is given out, so the temperature in the cup rises.",
+   "essenceSi": "පොලිස්ටයිරීන් කෝප්පයක දී හයිඩ්‍රොක්ලෝරික් අම්ල හා සෝඩියම් හයිඩ්‍රොක්සයිඩ් ද්‍රාවණ මිශ්‍ර කළ විට උෂ්ණත්වය ඉහළ යන්නේ ඇයිදැයි අසයි.",
+   "pointSi": "උදාසීනීකරණය තාපදායක ප්‍රතික්‍රියාවකි: තාපය පිට වන බැවින් කෝප්පය තුළ උෂ්ණත්වය ඉහළ යයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -504,6 +506,8 @@
    "q": "9 (A)(ii)",
    "essence": "Asks what change to the polystyrene-cup set-up, and to the reactant concentrations, would make the neutralisation mixture reach a higher maximum temperature.",
    "point": "Cover the cup with an insulating lid to cut heat loss; more concentrated acid and alkali give out more heat in the same volume, so the temperature rises further.",
+   "essenceSi": "උදාසීනීකරණ මිශ්‍රණය වඩා ඉහළ උපරිම උෂ්ණත්වයකට ළඟා වීමට පොලිස්ටයිරීන් කෝප්ප ඇටවුමේ හා ප්‍රතික්‍රියකවල සාන්ද්‍රණයේ කළ යුතු වෙනස්කම් මොනවාදැයි අසයි.",
+   "pointSi": "තාප හානිය අඩු කිරීමට කෝප්පය තාප පරිවාරක පියනකින් වැසිය යුතු ය. වඩා සාන්ද්‍ර අම්ලය හා භස්මය එම පරිමාවෙන් ම වැඩි තාපයක් පිට කරන බැවින් උෂ්ණත්වය තවත් ඉහළ යයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -513,6 +517,8 @@
    "q": "9 (A)(iii)",
    "essence": "Asks whether using solid sodium hydroxide (same moles) instead of solution would give the same maximum temperature, and why.",
    "point": "No: dissolving solid sodium hydroxide itself gives out heat (temperature rises on dissolving), so the final temperature would be higher.",
+   "essenceSi": "ද්‍රාවණය වෙනුවට සමාන මවුල ප්‍රමාණයක් ඇති ඝන සෝඩියම් හයිඩ්‍රොක්සයිඩ් යෙදුවහොත් එම උපරිම උෂ්ණත්වය ම ලැබේද යන්න හා ඊට හේතුව අසයි.",
+   "pointSi": "නැත. ඝන සෝඩියම් හයිඩ්‍රොක්සයිඩ් ජලයේ දිය වීමේ දී ම තාපය පිට කරන (උෂ්ණත්වය ඉහළ යන) බැවින් අවසාන උෂ්ණත්වය වඩා ඉහළ වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -522,6 +528,8 @@
    "q": "32",
    "essence": "Asks what type of reaction takes place between a strong acid and a strong base.",
    "point": "It is a neutralisation that gives out heat (exothermic); the temperature of the mixture rises.",
+   "essenceSi": "ප්‍රබල අම්ලයක් හා ප්‍රබල භස්මයක් අතර සිදු වන්නේ කුමන වර්ගයේ ප්‍රතික්‍රියාවක්දැයි අසයි.",
+   "pointSi": "එය තාපය පිට කරන (තාපදායක) උදාසීනීකරණ ප්‍රතික්‍රියාවකි; මිශ්‍රණයේ උෂ්ණත්වය ඉහළ යයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -531,6 +539,8 @@
    "q": "6 (B)(iv)(a)",
    "essence": "Shows an apparatus for measuring the heat change of an acid-base reaction and asks what feature reduces heat loss.",
    "point": "The reaction is done in a heat-insulating container such as a polystyrene cup, which reduces heat loss to the surroundings.",
+   "essenceSi": "අම්ල-භස්ම ප්‍රතික්‍රියාවක තාප විපර්යාසය නිර්ණය කිරීමේ ඇටවුමක් දී, එහි තාප හානිය අඩු කිරීමට යොදා ඇති උපක්‍රමය කුමක්දැයි අසයි.",
+   "pointSi": "ප්‍රතික්‍රියාව සිදු කරන්නේ පොලිස්ටයිරීන් කෝප්පයක් වැනි තාප පරිවාරක බඳුනක ය. එමගින් වටපිටාවට සිදු වන තාප හානිය අඩු වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -540,6 +550,8 @@
    "q": "6 (B)(iv)(b)",
    "essence": "Asks for a further step to reduce heat loss from the insulated reaction container.",
    "point": "Cover the cup with a lid (with holes for the thermometer and stirrer) and work quickly to cut heat loss.",
+   "essenceSi": "තාප පරිවාරක බඳුනෙන් සිදු වන තාප හානිය තවදුරටත් අඩු කිරීමට ගත හැකි ක්‍රියාමාර්ගයක් අසයි.",
+   "pointSi": "උෂ්ණත්වමානයට හා වීදුරු කූරට සිදුරු සහිත පියනකින් බඳුන වසා, පරීක්ෂණය ඉක්මනින් සිදු කිරීමෙන් තාප හානිය අඩු කළ හැකි ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -549,6 +561,8 @@
    "q": "6 (B)(v)(a)",
    "essence": "Equal volumes of acid and base are mixed in the insulated cup; asks which readings are needed to find the temperature change.",
    "point": "Record the initial temperature of the acid and base solutions and the highest temperature reached after mixing; the difference is the temperature rise.",
+   "essenceSi": "සමාන පරිමා ඇති අම්ල හා භස්ම ද්‍රාවණ තාප පරිවාරක බඳුනේ මිශ්‍ර කරයි; උෂ්ණත්ව වෙනස නිර්ණය කිරීමට ලබා ගත යුතු පාඨාංක මොනවාදැයි අසයි.",
+   "pointSi": "අම්ල හා භස්ම ද්‍රාවණවල ආරම්භක උෂ්ණත්වය ද මිශ්‍ර කිරීමෙන් පසු ළඟා වන උපරිම උෂ්ණත්වය ද සටහන් කරන්න. එම වෙනස උෂ්ණත්ව වැඩි වීම යි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
@@ -558,6 +572,8 @@
    "q": "6 (A)(iv)(b)",
    "essence": "Asks for an observation made when sodium hydroxide reacts with hydrochloric acid.",
    "point": "Neutralisation is exothermic: the mixture and container get warmer and the thermometer reading rises.",
+   "essenceSi": "සෝඩියම් හයිඩ්‍රොක්සයිඩ් හා හයිඩ්‍රොක්ලෝරික් අම්ලය අතර ප්‍රතික්‍රියාවේ දී ලැබෙන නිරීක්ෂණයක් කුමක්දැයි අසයි.",
+   "pointSi": "උදාසීනීකරණය තාපදායක ප්‍රතික්‍රියාවකි. මිශ්‍රණය හා බඳුන උණුසුම් වන අතර උෂ්ණත්වමාන පාඨාංකය ඉහළ යයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -567,6 +583,8 @@
    "q": "9 (A)(ii)(b)",
    "essence": "Asks to calculate the heat change when NaOH and HCl solutions are mixed in an insulated vessel and the temperature rises 5 degrees C.",
    "point": "Heat released = mass of solution x specific heat capacity x temperature rise (200 g of solution, 4200 J/kg/degree C, 5 degrees C = 4200 J).",
+   "essenceSi": "තාප පරිවරණය කළ බඳුනක NaOH හා HCl ද්‍රාවණ මිශ්‍ර කළ විට උෂ්ණත්වය 5 °C කින් ඉහළ ගියේ නම්, සිදු වූ තාප විපර්යාසය ගණනය කරන ලෙස අසයි.",
+   "pointSi": "මුදා හැරෙන තාපය = ද්‍රාවණයේ ස්කන්ධය × විශිෂ්ට තාප ධාරිතාව × උෂ්ණත්ව වැඩිවීම = 0.200 kg × 4200 J kg⁻¹ °C⁻¹ × 5 °C = 4200 J.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -576,6 +594,8 @@
    "q": "9 (A)(iii)",
    "essence": "Asks for two assumptions made when finding the heat change of the NaOH and HCl reaction.",
    "point": "Assume no heat is lost to the surroundings or taken by the cup, and that the solution has the density and specific heat capacity of water.",
+   "essenceSi": "NaOH හා HCl අතර ප්‍රතික්‍රියාවේ තාප විපර්යාසය නිර්ණය කිරීමේ දී සිදු කළ උපකල්පන දෙකක් ලියන ලෙස අසයි.",
+   "pointSi": "පරිසරයට හෝ බඳුනට තාපය හානි නොවන බවත්, ද්‍රාවණයේ ඝනත්වය හා විශිෂ්ට තාප ධාරිතාව ජලයේ අගයන්ට සමාන බවත් උපකල්පනය කෙරේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {
@@ -585,6 +605,8 @@
    "q": "22",
    "essence": "Asks which energy-level diagram matches the reaction of solid sodium hydroxide with dilute hydrochloric acid, which gives out heat.",
    "point": "Neutralisation of NaOH by HCl is exothermic (temperature rises), so the products lie at a lower energy level than the reactants.",
+   "essenceSi": "ඝන සෝඩියම් හයිඩ්‍රොක්සයිඩ් තනුක හයිඩ්‍රොක්ලෝරික් අම්ලය සමග ප්‍රතික්‍රියා කර තාපය නිදහස් කරයි. මෙම ප්‍රතික්‍රියාවට ගැළපෙන ශක්ති සටහන කුමක්දැයි අසයි.",
+   "pointSi": "NaOH හා HCl අතර උදාසීනීකරණය තාපදායක (exothermic) ප්‍රතික්‍රියාවකි; උෂ්ණත්වය ඉහළ යයි. එබැවින් ඵලවල ශක්ති මට්ටම ප්‍රතික්‍රියකවල ශක්ති මට්ටමට වඩා පහළින් පිහිටයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   }
  ]

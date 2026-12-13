@@ -319,6 +319,8 @@
    "q": "35",
    "essence": "Asks for the size and direction of the resultant turning effect of two forces acting on a pivoted rectangular plate.",
    "point": "Moment = force × perpendicular distance from the pivot; a force whose line of action passes through the pivot has no turning effect, so only the other force contributes.",
+   "essenceSi": "O ලක්‍ෂ්‍යයෙන් විවර්තනය කළ සෘජුකෝණාස්‍රාකාර තහඩුවක් මත ක්‍රියා කරන බල දෙකක සම්ප්‍රයුක්ත බල ඝූර්ණයේ විශාලත්වය හා දිශාව සොයන ලෙස අසයි.",
+   "pointSi": "බල ඝූර්ණය = බලය × විවර්තන ලක්‍ෂ්‍යයේ සිට ලම්බ දුර. ක්‍රියා රේඛාව විවර්තන ලක්‍ෂ්‍යය හරහා යන බලයකට භ්‍රමණ ආචරණයක් නැති බැවින් අනෙක් බලය පමණක් ඝූර්ණයට දායක වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
@@ -328,6 +330,8 @@
    "q": "18",
    "essence": "Asks the advantage of using the handle fixed on a door when opening or closing it.",
    "point": "Turning effect depends on force and distance from the pivot; a handle far from the hinge gives the needed moment with less force.",
+   "essenceSi": "දොර ඇරීමේදී හා වැසීමේදී එයට සවි කළ හැඬලයෙන් අල්ලා බලය යෙදීමේ වාසිය කුමක්දැයි අසයි.",
+   "pointSi": "භ්‍රමණ ආචරණය බලය හා භ්‍රමණ ලක්ෂ්‍යයේ සිට දුර මත රඳා පවතී; අසව්වෙන් ඈතින් ඇති හැඬලය නිසා අවශ්‍ය ඝූර්ණය අඩු බලයකින් ලැබේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
@@ -337,6 +341,8 @@
    "q": "29",
    "essence": "Asks at which point on a cylindrical concrete ring a force should be applied so it can be rolled up a step with the least force.",
    "point": "Turning effect = force x perpendicular distance from the pivot; applying the force farthest from the pivot (step edge) needs the least force.",
+   "essenceSi": "පඩිපෙළක තබා ඇති සිලින්ඩරාකාර කොන්ක්‍රීට් වළල්ලක් අඩුම බලයක් යොදා ඉහළ පඩියට පෙරළීමට බලය යෙදිය යුතු ස්ථානය කුමක්දැයි අසයි.",
+   "pointSi": "ඝූර්ණය = බලය × භ්‍රමණ ලක්ෂ්‍යයේ සිට ලම්බ දුර. භ්‍රමණ ලක්ෂ්‍යයේ (පඩියේ දාරයේ) සිට වැඩිම දුරින් බලය යෙදූ විට අවශ්‍ය වන්නේ අඩුම බලයයි.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -346,6 +352,8 @@
    "q": "4 (B)(iii)(a)",
    "essence": "Asks for the moment of a 50 kg mass about the pivot of a platform scale, using its distance from the pivot.",
    "point": "Moment = force x perpendicular distance from the pivot: 500 N x 0.05 m = 25 N m.",
+   "essenceSi": "බිම් තරාදියක O ලක්ෂ්‍යය වටා 50 kg ස්කන්ධය ඇති කරන ඝූර්ණය, එයට O සිට ඇති දුර ඇසුරෙන් සොයන්නට අසයි.",
+   "pointSi": "ඝූර්ණය = බලය × භ්‍රමණ ලක්ෂ්‍යයේ සිට ලම්බ දුර: 500 N × 0.05 m = 25 N m.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -355,6 +363,8 @@
    "q": "4 (B)(iii)(b)",
    "essence": "Asks for an expression, in terms of the hanging mass m, for the moment of the weight about the pivot of a platform scale, using its distance from the pivot.",
    "point": "Moment = force x perpendicular distance from the pivot: weight 10m newtons x 1.00 m = 10m N m.",
+   "essenceSi": "බිම් තරාදියේ එල්ලා ඇති, ස්කන්ධය m වන පඩිය O ලක්ෂ්‍යය වටා ඇති කරන ඝූර්ණය සඳහා m ඇසුරෙන් ප්‍රකාශනයක් ලියන්නට අසයි.",
+   "pointSi": "ඝූර්ණය = බලය × භ්‍රමණ ලක්ෂ්‍යයේ සිට ලම්බ දුර: බර 10m N × 1.00 m = 10m N m.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -364,6 +374,8 @@
    "q": "4 (B)(iii)(c)",
    "essence": "Asks for the mass m of the hanging weight that balances the scale, using equal clockwise and anticlockwise moments.",
    "point": "At balance, anticlockwise moment = clockwise moment: 500 N x 0.05 m = (m x 10) x 1.00 m, so m = 2.5 kg.",
+   "essenceSi": "වාමාවර්ත හා දක්ෂිණාවර්ත ඝූර්ණ සමාන වන බව යොදා, තරාදිය සංතුලනය කරන පඩියේ m ස්කන්ධය සොයන්නට අසයි.",
+   "pointSi": "සංතුලිතව ඇති විට වාමාවර්ත ඝූර්ණය = දක්ෂිණාවර්ත ඝූර්ණය: 500 N × 0.05 m = (m × 10) × 1.00 m, එබැවින් m = 2.5 kg.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
@@ -373,6 +385,8 @@
    "q": "4 (B)(v)",
    "essence": "For the statue resting on two balances 2 m apart, asks for the moment about one end produced by the 150 N reaction at the other end.",
    "point": "Moment = force × perpendicular distance from the pivot: 150 N × 2 m = 300 N m, the same calculation used to balance weights on the metre rule.",
+   "essenceSi": "එකිනෙකට 2 m දුරින් ඇති තුලා දෙකක් මත තබා ඇති ප්‍රතිමාවේ එක් කෙළවරක් වටා, අනෙක් කෙළවරේ ඇති 150 N ප්‍රතික්‍රියාවෙන් ඇති වන ඝූර්ණය කොපමණදැයි අසයි.",
+   "pointSi": "ඝූර්ණය = බලය × භ්‍රමණ ලක්ෂ්‍යයේ සිට ලම්බ දුර: 150 N × 2 m = 300 N m. මීටර කෝදුව මත බර තුලනය කිරීමේ දී ද යොදන්නේ මෙම ගණනය ම ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -382,6 +396,8 @@
    "q": "4 (B)(vi)",
    "essence": "A statue rests on two balances reading 250 N and 150 N, 2 m apart; asks for the distance from one end to its centre of gravity using moments.",
    "point": "At balance, clockwise moment equals anticlockwise moment: 400 N × d = 150 N × 2 m, so d = 0.75 m (moment = force × distance from pivot).",
+   "essenceSi": "පිළිවෙළින් 250 N හා 150 N පාඨාංක දෙන, 2 m දුරින් ඇති තුලා දෙකක් මත ප්‍රතිමාවක් තබා ඇත. ඝූර්ණ ඇසුරෙන් එක් කෙළවරක සිට එහි ගුරුත්ව කේන්ද්‍රයට ඇති දුර සොයන ලෙස අසයි.",
+   "pointSi": "සමතුලිතතාවේ දී දක්ෂිණාවර්ත ඝූර්ණය වාමාවර්ත ඝූර්ණයට සමාන වේ: 400 N × d = 150 N × 2 m, එබැවින් d = 0.75 m (ඝූර්ණය = බලය × දුර).",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
@@ -391,6 +407,8 @@
    "q": "7 (B)(i)(a)",
    "essence": "Asks for the moment of a 10 N force applied at the end of a 30 cm spanner, in SI units.",
    "point": "Moment = force x perpendicular distance from the pivot = 10 N x 0.30 m = 3 N m.",
+   "essenceSi": "30 cm දිග ස්පැනරයක කෙළවරට යොදන 10 N බලයක ඝූර්ණය SI ඒකකවලින් ගණනය කරන ලෙස අසයි.",
+   "pointSi": "බල ඝූර්ණය = බලය × භ්‍රමණ අක්ෂයේ සිට බලයේ ක්‍රියා රේඛාවට ලම්බ දුර = 10 N × 0.30 m = 3 N m.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -400,6 +418,8 @@
    "q": "7 (B)(ii)",
    "essence": "Asks how to increase the turning effect on the spanner using the same 10 N force.",
    "point": "The turning effect depends on force and distance from the pivot, so apply the force further from the bolt (a longer handle).",
+   "essenceSi": "එම ස්පැනරය හා එම 10 N බලය ම යොදා බල ඝූර්ණය වැඩි කර ගත හැකි ක්‍රමයක් යෝජනා කරන ලෙස අසයි.",
+   "pointSi": "බල ඝූර්ණය බලය හා භ්‍රමණ අක්ෂයේ සිට ලම්බ දුර මත රඳා පවතී. එබැවින් මිට දිගු කරන උපක්‍රමයක් යොදා, බලය බෝල්ට් ඇණයෙන් වඩා ඈතින් යෙදිය යුතු ය.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
@@ -409,6 +429,8 @@
    "q": "8 (B)(ii)(b)",
    "essence": "Asks for the moments on a see-saw where two 25 kg children sit 1.5 m either side of the pivot.",
    "point": "Moment = force × distance from pivot: 250 N × 1.5 m = 375 N m on each side; equal opposite moments balance the see-saw.",
+   "essenceSi": "භ්‍රමණ ලක්ෂ්‍යයේ සිට දෙපසින් 1.5 m බැගින් ඈතින් වාඩි වී සිටින 25 kg ළමයින් දෙදෙනකු සහිත සීසෝවක ක්‍රියා කරන ඝූර්ණ සොයන ලෙස අසයි.",
+   "pointSi": "ඝූර්ණය = බලය × භ්‍රමණ ලක්ෂ්‍යයේ සිට දුර: එක් එක් පැත්තේ 250 N × 1.5 m = 375 N m; සමාන හා ප්‍රතිවිරුද්ධ ඝූර්ණ නිසා සීසෝව සමතුලිත වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   },
   {
@@ -418,6 +440,8 @@
    "q": "4 (A)(i)",
    "essence": "True/false: a door opens most easily when a perpendicular force is applied very close to the hinge.",
    "point": "False: turning effect = force × distance from the pivot, so a force far from the hinge has the greatest turning effect.",
+   "essenceSi": "දොරේ අසව්වට ඉතා ළඟින්, දොරට ලම්බව බලය යෙදූ විට දොර වඩාත් පහසුවෙන් විවෘත වේ යන ප්‍රකාශය නිවැරදි ද වැරදි ද යන්න අසයි.",
+   "pointSi": "වැරදි ය: භ්‍රමණ ආචරණය (ඝූර්ණය) = බලය × භ්‍රමණ ලක්ෂ්‍යයේ සිට දුර. එබැවින් අසව්වෙන් ඈතින් යොදන බලයක භ්‍රමණ ආචරණය උපරිම වේ.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   }
  ]
