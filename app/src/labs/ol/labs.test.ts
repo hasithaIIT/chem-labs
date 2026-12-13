@@ -3,7 +3,8 @@ import { OL } from '../../catalogue/ordinary';
 import room from '../../rooms/ol-lab.json';
 import type { ActivityLabData } from './runtime';
 import { ART } from './kit';
-import { BENCH_KINDS, drawBench } from './draw';
+import { BENCH_KINDS, drawBench, type Vessel } from './draw';
+import { actions, frame, mixColour, mixText } from './animate';
 
 const packs = import.meta.glob<{ default: ActivityLabData }>('./data/*.json', { eager: true });
 const labs = Object.values(packs).map((m) => m.default);
@@ -11,6 +12,21 @@ const ABBR = /\b(?!NPN\b|PNP\b)[A-Z]{2,}\b/;
 /** Oxidation states such as copper(II) are part of a chemical's full name, not abbreviations. */
 const full = (t: string) => t.replace(/\((I|II|III|IV|V|VI|VII)\)/g, '');
 const zones = new Set(room.zones.map((z) => z.id));
+
+describe('step animations', () => {
+  it('counts a reading up in the same units', () => {
+    expect(mixText('28.0 °C', '36.0 °C', .5)).toBe('32.0 °C');
+    expect(mixText('0.12 A', '0.36 A', 1)).toBe('0.36 A');
+    expect(mixText('Still', 'Moves away', .2)).toBe('Still');
+  });
+  it('blends colours', () => { expect(mixColour('#000000', '#FFFFFF', .5)).toBe('#808080'); });
+  it('pours when a level rises, tips in a solid, and drops in when only the colour changes', () => {
+    const v = (props: Record<string, unknown>): Vessel => ({ id: 'a', kind: 'beaker', label: 'A', props });
+    expect(actions([v({ level: 0 })], [v({ level: .5, colour: '#EEF6FA' })])[0].kind).toBe('pour');
+    expect(actions([v({ level: .5 })], [v({ level: .5, solid: '#888888' })])[0].kind).toBe('solid');
+    expect(actions([v({ level: .5, colour: '#3F8FD2' })], [v({ level: .5, colour: '#A9C9E4' })])[0].kind).toBe('drops');
+  });
+});
 
 describe('Ordinary Level Science', () => {
   it('has a playable data pack for every practical in the list, Grade 10 and Grade 11', () => {
@@ -36,6 +52,14 @@ describe.each(labs.map((l) => [l.id, l] as const))('%s', (_id, lab) => {
       expect(['device', 'meter'], `${v.id} (${v.label}) uses a stand-in drawing`).not.toContain(v.kind);
     }
     expect(drawBench(lab.vessels)).not.toMatch(/NaN|undefined/);
+  });
+  it('animates every step cleanly, from the bench before it to the bench after it', () => {
+    let vs: Vessel[] = lab.vessels.map((v) => ({ ...v, props: { ...v.props } }));
+    for (const st of lab.steps) {
+      const next = vs.map((v) => ({ ...v, props: { ...v.props, ...(st.set[v.id] ?? {}) } }));
+      for (const t of [0, .2, .4, .6, .8, .99]) expect(frame(vs, next, t), st.do).not.toMatch(/NaN|undefined|Infinity/);
+      vs = next;
+    }
   });
 
   it('uses areas that exist in the science lab', () => {

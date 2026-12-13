@@ -84,3 +84,6 @@ button,input,select,textarea{font:inherit}
 .lang-toggle button:focus-visible{outline:3px solid #7FE0D3;outline-offset:1px}
 .sh-soon{margin:0;padding:12px 14px;border-radius:12px;background:#FDF0DD;color:#6A3C05;font-weight:600}
 :lang(si) body,:lang(si) .lab-root,:lang(si) .rx-root{line-height:1.6}
+
+/* Beta tag next to the app name: a square label (information, not a button). */
+.sh-top h1 .beta{display:inline-block;vertical-align:middle;margin-left:8px;padding:2px 7px;border-radius:4px;background:#F2B544;color:#1B2A31;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-family:inherit}

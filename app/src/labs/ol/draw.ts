@@ -364,15 +364,23 @@ const DRAW: Record<string, (v: Vessel, cx: number, base: number) => string> = {
 export const BENCH_KINDS = Object.keys(DRAW);
 
 /** The whole bench: up to three items per row, one or two rows, each with its label underneath. */
-export function drawBench(vessels: Vessel[]): string {
+/** Where each vessel stands on the bench: its centre and the line it stands on. Used by drawBench and the step animations. */
+export function benchSlots(count: number): { cx: number; base: number }[] {
+  const rows = count > 3 ? 2 : 1, perRow = Math.ceil(count / rows);
+  return Array.from({ length: count }, (_, i) => {
+    const row = Math.floor(i / perRow), col = i % perRow, n = row === rows - 1 ? count - perRow * (rows - 1) : perRow;
+    return { cx: 200 + (col - (n - 1) / 2) * (380 / Math.max(n, 1)) * (n === 1 ? 0 : 1), base: rows === 1 ? 380 : row === 0 ? 200 : 395 };
+  });
+}
+/** Height of each container's mouth above the bench line, so a pour or a drop lands in it. */
+export const MOUTH: Record<string, number> = { tube: 120, beaker: 86, flask: 100, genflask: 100, vflask: 118, dish: 24, cup: 80, cell: 60, trough: 60, crucible: 34, eureka: 70, leafflask: 100, narrowflask: 100, airflask: 100, spottile: 14 };
+
+export function drawBench(vessels: Vessel[], extra = ''): string {
   let s = '<rect width="400" height="500" fill="url(#wall)"/><rect y="452" width="400" height="48" fill="#3A4A54"/><rect y="446" width="400" height="8" fill="#5B6D77"/>';
-  const rows = vessels.length > 3 ? 2 : 1;
-  const perRow = Math.ceil(vessels.length / rows);
+  const slots = benchSlots(vessels.length);
   vessels.forEach((v, i) => {
-    const row = Math.floor(i / perRow), col = i % perRow, n = row === rows - 1 ? vessels.length - perRow * (rows - 1) : perRow;
-    const cx = 200 + (col - (n - 1) / 2) * (380 / Math.max(n, 1)) * (n === 1 ? 0 : 1);
-    const base = rows === 1 ? 380 : row === 0 ? 200 : 395;
+    const { cx, base } = slots[i];
     s += `<g aria-label="${esc(v.label)}">${(DRAW[v.kind] ?? device)(v, cx, base)}${wrapText(cx, base + 38, v.label, 10.5, 20)}</g>`;
   });
-  return s;
+  return s + extra;
 }

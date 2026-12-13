@@ -7,6 +7,7 @@ import { enhanceSheets } from '../../toolkit/sheet';
 import room from '../../rooms/ol-lab.json';
 import type { RoomData, RoomZone } from '../../rooms/types';
 import { drawBench, wrapText, type Vessel } from './draw';
+import { frame as stepFrame } from './animate';
 import { ART } from './kit';
 
 /** Shown only if an item ever lacks a picture; labs.test.ts fails before that can ship. */
@@ -143,7 +144,8 @@ export function mount(root: HTMLElement, data: ActivityLabData, ctx: LabContext)
   /** The bench as it is now: the starting vessels with every completed step's changes applied in order. */
   function vessels(): Vessel[] {
     const vs: Vessel[] = data.vessels.map((v) => ({ ...v, props: { ...v.props } }));
-    data.steps.forEach((st, i) => { if (!S.done[i]) return; for (const [id, ch] of Object.entries(st.set)) { const v = vs.find((x) => x.id === id); if (v) Object.assign(v.props, ch); } });
+    // A step waiting for its reading already shows its result, so the student can read it off the bench.
+    data.steps.forEach((st, i) => { if (!S.done[i] && !(S.awaitRead && i === cur())) return; for (const [id, ch] of Object.entries(st.set)) { const v = vs.find((x) => x.id === id); if (v) Object.assign(v.props, ch); } });
     if (S.cleaned) vs.forEach((v) => { v.props.flame = false; v.props.bubbles = false; });
     return vs;
   }
@@ -179,12 +181,19 @@ export function mount(root: HTMLElement, data: ActivityLabData, ctx: LabContext)
   }
   function sStore(zone: string) {
     const items = data.equipment.filter((e) => e.zone === zone);
-    let s = '<rect width="400" height="500" fill="url(#wall)"/>' + wrapText(200, 30, W.store(zone), 14, 40) + wrapText(200, 48, t('lab.storeTap'), 11, 40);
-    const cols = 3, rowH = 112;
+    const need = items.filter((e) => e.needed).length, got = items.filter((e) => e.needed && S.inv[e.id]).length;
+    let s = '<rect width="400" height="500" fill="url(#wall)"/>' + wrapText(150, 24, W.store(zone), 14, 30) + wrapText(150, 42, t('lab.storeTap'), 10.5, 44) + `<text x="150" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#0E7C74">${esc(t('lab.storeCount', { n: got, m: need }))}</text>`;
+    // Three to a row, with the rows squeezed to fit, so every item in the store is on screen (up to 12).
+    const cols = 3, rows = Math.max(1, Math.ceil(items.length / cols)), rowH = Math.min(112, (500 - 70) / rows), k = Math.min(1, (rowH - 22) / 90);
     items.forEach((e, i) => {
-      const x = 70 + (i % cols) * 130, y = 80 + Math.floor(i / cols) * rowH, has = S.inv[e.id];
-      const art = (ART[e.id] ?? missingArt)(x, y + 54);
-      s += `<g data-tap="take:${e.id}" style="cursor:pointer;opacity:${has ? .4 : 1}">${hit(x - 60, y - 6, 120, rowH - 8)}<rect x="${x - 58}" y="${y - 6}" width="116" height="${rowH - 10}" rx="10" fill="#FFFFFF" fill-opacity=".6" stroke="#C9D6DA"/>${art}${wrapText(x, y + 66, e.name, 10, 20)}${has ? tick(x + 44, y + 6) : ''}</g>`;
+      const x = 70 + (i % cols) * 130, y = 70 + Math.floor(i / cols) * rowH, has = S.inv[e.id];
+      const art = (ART[e.id] ?? missingArt)(0, 0);
+      const pic = `<g transform="translate(${x} ${y + 6 + 54 * k}) scale(${k.toFixed(3)})">${art}</g>`;
+      // A collected item stays clearly visible, outlined in teal with a large tick, so it reads as "taken", not "disabled".
+      const tile = has
+        ? `<rect x="${x - 60}" y="${y}" width="120" height="${rowH - 6}" rx="10" fill="#DFF3EE" stroke="#0E7C74" stroke-width="3"/>`
+        : `<rect x="${x - 60}" y="${y}" width="120" height="${rowH - 6}" rx="10" fill="#FFFFFF" fill-opacity=".75" stroke="#C9D6DA"/>`;
+      s += `<g data-tap="take:${e.id}" style="cursor:pointer">${hit(x - 60, y, 120, rowH - 6)}${tile}${pic}${wrapText(x, y + 20 + 54 * k, e.name, 10, 20)}${has ? `<circle cx="${x + 46}" cy="${y + 14}" r="11" fill="#0E7C74"/><path d="M${x + 40} ${y + 14} l4 4 l7 -8" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/>` : ''}</g>`;
     });
     return s;
   }
@@ -257,11 +266,13 @@ export function mount(root: HTMLElement, data: ActivityLabData, ctx: LabContext)
   const startHtml = () => `<p>${esc(t('lab.start', { where: W.at() }))}</p><p>${t('lab.startModes')}</p><div class="row"><button class="btn go" type="button" data-ov="practice">${t('lab.startPractice')}</button><button class="btn" type="button" data-ov="exam">${t('lab.startExam')}</button></div>`;
 
   function render() {
+    cancelAnimationFrame(anim);
     const svg = $('sc');
     const body = S.scene === 'map' ? sMap() : S.scene === 'entry' ? sEntry() : S.scene === 'work' ? drawBench(vessels()) : sStore(S.scene);
     svg.innerHTML = `<defs><linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6F0F2"/><stop offset="1" stop-color="#D3E2E6"/></linearGradient></defs>` + body;
     $('back').style.display = S.scene === 'map' ? 'none' : '';
-    $('hint').innerHTML = hint();
+    const now = STEPS().findIndex((x) => !x.ok());
+    $('hint').innerHTML = hint() + (now >= 0 && !S.cleaned && placeFor(now) !== S.scene ? `<button class="btn go go-there" type="button" data-go>${t('lab.goThere')} ›</button>` : '');
     $('card').innerHTML = card();
     $('notes').innerHTML = S.scene === 'work' || allDone() ? notes() : '';
     $('steps').innerHTML = steps();
@@ -321,10 +332,41 @@ export function mount(root: HTMLElement, data: ActivityLabData, ctx: LabContext)
     const i = cur(); if (i < 0) return;
     const st = data.steps[i];
     if (k !== 'ok') { const w = st.wrong[Number(k.slice(1))]; mistake(`w${i}-${k}`, w.text, w.why); render(); return; }
-    if (st.read) { S.awaitRead = true; render(); return; }
+    const before = vessels();
+    if (st.read) { S.awaitRead = true; render(); play(before); return; }
     S.done[i] = true;
     toast(st.see);
     render();
+    play(before);
+  }
+  /** Plays the step on the bench: pouring, tipping in a solid, adding drops, a reading counting up (about 1.6 s). */
+  let anim = 0;
+  /** The area where a step in the list is done, or the area that has to come first (safety clothing, then the stores). */
+  function placeFor(k: number): string {
+    const store = () => stores.find((z) => data.equipment.some((e) => e.zone === z && e.needed && !S.inv[e.id])) ?? stores[0];
+    if (k === 0 || !dressed()) return 'entry';
+    if (k === 1 || !collected()) return store();
+    return 'work';
+  }
+  /** Tapping a step takes the student to the right area of the lab, and brings the picture into view. */
+  function goTo(k: number) {
+    if (k < 0 || S.cleaned) return;
+    const scene = placeFor(k);
+    if (scene !== S.scene) { S.scene = scene; S.at = scene === 'work' ? data.zone : scene; render(); }
+    root.querySelector('.stage')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+  function play(before: Vessel[]) {
+    cancelAnimationFrame(anim);
+    if (S.scene !== 'work' || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const after = vessels(), svg = $('sc'), defs = svg.innerHTML.slice(0, svg.innerHTML.indexOf('</defs>') + 7), t0 = performance.now(), D = 1600;
+    if (JSON.stringify(before) === JSON.stringify(after)) return;
+    const tickFrame = (now: number) => {
+      const t = Math.min(1, (now - t0) / D);
+      if (S.scene !== 'work') return;
+      svg.innerHTML = defs + (t < 1 ? stepFrame(before, after, t) : drawBench(after));
+      if (t < 1) anim = requestAnimationFrame(tickFrame);
+    };
+    anim = requestAnimationFrame(tickFrame);
   }
 
   const onClick = (e: Event) => {
@@ -337,7 +379,8 @@ export function mount(root: HTMLElement, data: ActivityLabData, ctx: LabContext)
     const o = el.closest<HTMLElement>('[data-ov]'); if (o) { S.mode = o.dataset.ov as State['mode']; S.intro = false; render(); return; }
     const br = el.closest<HTMLElement>('[data-brief]');
     if (br) { const n = briefingStep(br.dataset.brief!, S.brief, W.briefing(), S.review); if (n == null) { S.review = false; S.brief = 0; } else S.brief = n; render(); root.querySelector('.ov .card')?.scrollTo(0, 0); return; }
-    const w = el.closest<HTMLElement>('[data-why]'); if (w) { const st = STEPS()[Number(w.dataset.why)]; toast(st.title, exam() ? undefined : st.why); return; }
+    const w = el.closest<HTMLElement>('[data-why]'); if (w) { const k = Number(w.dataset.why), st = STEPS()[k]; goTo(k); toast(st.title, exam() ? undefined : st.why); return; }
+    if (el.closest('[data-go]')) { goTo(STEPS().findIndex((x) => !x.ok())); return; }
     if (el.closest('#pastQ')) { if (!S.intro) { S.review = false; showPast = true; render(); root.querySelector('.ov .card')?.scrollTo(0, 0); } return; }
     if (el.closest('[data-past]')) { showPast = false; render(); return; }
     if (el.closest('#overview')) { showPast = false; if (!S.intro) { S.review = true; S.brief = 0; render(); } return; }

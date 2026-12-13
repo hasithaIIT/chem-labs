@@ -157,3 +157,5 @@ th:first-child,td:first-child{text-align:left}
 .lang-toggle{display:inline-flex;padding:3px;border-radius:999px;background:#24363F;gap:2px}
 .lang-toggle button{border:0;background:transparent;padding:5px 11px;min-height:32px;border-radius:999px;font:inherit;font-size:13px;font-weight:700;color:#C9D6DA;cursor:pointer}
 .lang-toggle button[aria-pressed=true]{background:#0E7C74;color:#fff}
+
+.hint .go-there{margin-left:auto;flex:none;min-height:36px;padding:6px 14px;font-size:14px}

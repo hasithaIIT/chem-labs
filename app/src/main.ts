@@ -34,7 +34,7 @@ function toast(msg: string) { const t = document.getElementById('shToast')!; t.t
 
 function header(active: string) {
   const link = (h: string, label: string) => `<a href="#${h}" ${active === h ? 'aria-current="page"' : ''}>${label}</a>`;
-  return `<header class="sh-top"><div><h1>${CONFIG.appName}</h1><p>${user ? `${esc(t('app.hi', { name: user.name }))} · <a class="sh-who" href="#name">${t('app.changeName')}</a>` : t('app.tagline')}</p></div><div class="sh-right">${langToggle('dark')}<nav class="sh-nav" aria-label="Main">${link('ol', t('nav.ol'))}${link('labs', t('nav.chem'))}${link('tech', t('nav.tech'))}${CONFIG.subscriptionsEnabled ? link('subscribe', ent.active ? t('nav.plan') : t('nav.subscribe')) : ''}${link('improve', t('nav.improve'))}</nav></div></header>`;
+  return `<header class="sh-top"><div><h1>${CONFIG.appName} <span class="beta" title="${esc(t('app.betaNote'))}">${t('app.beta')}</span></h1><p>${user ? `${esc(t('app.hi', { name: user.name }))} · <a class="sh-who" href="#name">${t('app.changeName')}</a>` : t('app.tagline')}</p></div><div class="sh-right">${langToggle('dark')}<nav class="sh-nav" aria-label="Main">${link('ol', t('nav.ol'))}${link('labs', t('nav.chem'))}${link('tech', t('nav.tech'))}${CONFIG.subscriptionsEnabled ? link('subscribe', ent.active ? t('nav.plan') : t('nav.subscribe')) : ''}${link('improve', t('nav.improve'))}</nav></div></header>`;
 }
 
 /** Shown on sections that are not translated yet, only when Sinhala is chosen. */
@@ -70,7 +70,7 @@ async function catalogueScreen() {
 
 /** Every section is locked until the student enters a name. */
 function nameScreen(changing = false) {
-  app.innerHTML = `<header class="sh-top"><div><h1>${CONFIG.appName}</h1><p>${t('app.tagline')}</p></div><div class="sh-right">${langToggle('dark')}</div></header><main class="sh-main"><section class="sh-panel sh-name">
+  app.innerHTML = `<header class="sh-top"><div><h1>${CONFIG.appName} <span class="beta" title="${esc(t('app.betaNote'))}">${t('app.beta')}</span></h1><p>${t('app.tagline')}</p></div><div class="sh-right">${langToggle('dark')}</div></header><main class="sh-main"><section class="sh-panel sh-name">
     <h2>${changing ? t('name.change') : t('name.welcome')}</h2>
     <p>${changing ? t('name.introChange') : t('name.intro')}</p>
     <form id="nameForm" novalidate><div class="sh-field"><label for="nameIn">${t('name.label')}</label><input id="nameIn" maxlength="40" autocomplete="given-name" value="${changing && user ? esc(user.name) : ''}" placeholder="${t('name.placeholder')}"></div>
