@@ -370,5 +370,24 @@
    ]
   }
  },
- "past": []
+ "past": [
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "I",
+   "q": "38",
+   "essence": "Asks which statement about a moving object is true, using a table of displacement against time.",
+   "point": "Read displacement-time data: average velocity is total displacement divided by total time, here 18 m in 6 s, 3 m/s.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  },
+  {
+   "year": 2016,
+   "held": null,
+   "paper": "I",
+   "q": "38",
+   "essence": "Asks which statement about a child's straight-line motion, given as a table of displacement against time, is false.",
+   "point": "On displacement–time data, equal displacement increases per second mean uniform velocity; unchanged displacement means the body is at rest.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
+  }
+ ]
 }

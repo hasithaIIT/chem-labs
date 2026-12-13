@@ -389,6 +389,15 @@
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {
+   "year": 2020,
+   "held": null,
+   "paper": "II",
+   "q": "7 (A)(iv)",
+   "essence": "Asks which type of mirror could replace the hand lens to burn cotton wool using sunlight.",
+   "point": "A concave mirror converges parallel rays from a distant source to its focus, so it can concentrate sunlight like a convex lens.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
    "year": 2017,
    "held": null,
    "paper": "II",
@@ -396,6 +405,42 @@
    "essence": "Asks which type of curved mirror is used as a vehicle side mirror.",
    "point": "A convex mirror is used; it always gives a small, upright image.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "II",
+   "q": "7 (v)(b)",
+   "essence": "Asks how watching the side mirrors helps a driver avoid accidents.",
+   "point": "A convex mirror always forms a small, upright image, so it shows a wide field of view behind and beside the vehicle.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  },
+  {
+   "year": 2016,
+   "held": null,
+   "paper": "I",
+   "q": "19",
+   "essence": "Asks the object distance from a mirror of focal length 30 cm when its real image is the same size as the object.",
+   "point": "A concave mirror forms a real, inverted, same-size image when the object is at the centre of curvature, 2f = 60 cm.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
+  },
+  {
+   "year": 2016,
+   "held": null,
+   "paper": "II",
+   "q": "9 (B)(i)(a)",
+   "essence": "Asks in which situation (dentist, surgeon, microscope, spectator) a concave mirror is used.",
+   "point": "A dentist holds a concave mirror close to the teeth, inside its focal length, to see a magnified upright image.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
+  },
+  {
+   "year": 2016,
+   "held": null,
+   "paper": "II",
+   "q": "9 (B)(i)(b)",
+   "essence": "Asks for a ray diagram showing image formation by the concave mirror in the dentist's use.",
+   "point": "With the object closer than the focal length, a concave mirror forms an enlarged, upright, virtual image behind the mirror.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   }
  ]
 }

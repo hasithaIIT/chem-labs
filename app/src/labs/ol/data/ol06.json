@@ -361,6 +361,15 @@
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "8 (A)(v)",
+   "essence": "Asks the student to explain with a Punnett square why seeds of a round-seeded bean plant grow into mostly round-seeded and some wrinkled-seeded plants.",
+   "point": "A heterozygous parent self-crossed gives genotypes in a 1 : 2 : 1 ratio; with round dominant this gives about 3 round : 1 wrinkled.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
    "year": 2020,
    "held": null,
    "paper": "I",
@@ -377,6 +386,15 @@
    "essence": "After crossing two heterozygous round-seeded pea plants, asks for the genotype ratio of the F2 generation.",
    "point": "Crossing two Rr parents gives RR : Rr : rr in the ratio 1 : 2 : 1, the pattern modelled by drawing bead pairs.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "II",
+   "q": "8 (A)(iii)(b)",
+   "essence": "Asks for the genotypes and phenotypes of the F2 offspring from Mendel's round-wrinkled pea cross.",
+   "point": "Selfing Rr gives RR, Rr and rr in a 1 : 2 : 1 ratio, as the bead draws show; RR and Rr are round, rr wrinkled.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   }
  ]
 }

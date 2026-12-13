@@ -396,5 +396,24 @@
    ]
   }
  },
- "past": []
+ "past": [
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "II",
+   "q": "4 (A)(i)",
+   "essence": "A trolley on a table is pulled by masses over two pulleys in three situations; asks to state its type of motion in each and the Newton's law describing it.",
+   "point": "A net forward pull gives uniform acceleration and a net backward pull uniform deceleration (second law); with no net force the trolley moves at uniform velocity (first law).",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "7 (A)(v)",
+   "essence": "Asks for the acceleration of a 200 kg block when an unbalanced force of 100 N acts on it.",
+   "point": "Acceleration is proportional to force and inversely to mass: a = F/m = 100 / 200 = 0.5 m/s2.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  }
+ ]
 }

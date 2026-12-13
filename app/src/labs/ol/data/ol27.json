@@ -458,6 +458,15 @@
   {
    "year": 2017,
    "held": null,
+   "paper": "I",
+   "q": "22",
+   "essence": "Asks for the molar concentration of a glucose solution given its mass concentration and the molar mass of glucose.",
+   "point": "Concentration in mol per dm3 = mass per dm3 divided by molar mass, so 90 g per dm3 of glucose (180) is 0.50 mol per dm3.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  },
+  {
+   "year": 2017,
+   "held": null,
    "paper": "II",
    "q": "6 (C)(ii)(a)",
    "essence": "Asks for the mass of sodium chloride needed to make 100 cm3 of 1.00 mol dm-3 solution.",

@@ -554,6 +554,15 @@
   {
    "year": 2024,
    "held": 2025,
+   "paper": "I",
+   "q": "37",
+   "essence": "Asks which graph shows how the mass of a zinc plate reacting in hydrochloric acid changes with time when more acid is added partway through.",
+   "point": "Reaction rate falls as the acid gets used up and rises again when fresh acid raises the concentration; higher acid concentration gives a faster reaction.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2024,
+   "held": 2025,
    "paper": "II",
    "q": "6 (A)(i)",
    "essence": "Asks the advantage of finely powdering the ore, limestone and coke mixture before heating in the blast furnace.",
@@ -565,7 +574,7 @@
    "held": 2024,
    "paper": "I",
    "q": "32",
-   "essence": "Asks whether a catalyst increases reaction rate and whether its chemical composition changes by the end of the reaction.",
+   "essence": "Asks the student to judge two statements about how a catalyst affects a reaction and whether the catalyst itself is changed by the end.",
    "point": "Manganese dioxide makes gas form much faster, and its mass is unchanged at the end: a catalyst speeds a reaction without being used up.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
@@ -576,6 +585,15 @@
    "q": "6 (A)(ii)",
    "essence": "Asks for the role of manganese dioxide in the decomposition of hydrogen peroxide.",
    "point": "Manganese dioxide is a catalyst: it makes oxygen form much faster and is not used up.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
+   "q": "6 (A)(iii)(c)",
+   "essence": "Asks why the volume of gas produced in each time interval falls as the reaction goes on.",
+   "point": "Rate depends on concentration; as hydrogen peroxide is used up its concentration falls, so gas forms more slowly.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {
@@ -591,6 +609,15 @@
    "year": 2021,
    "held": 2022,
    "paper": "I",
+   "q": "27",
+   "essence": "Judges two statements: rising temperature increases reaction rate, and rising temperature increases the kinetic energy of reactant particles.",
+   "point": "Heating speeds up a reaction, as the heated permanganate tube decolourises sooner; the particles move faster with more kinetic energy, so both statements are true.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "I",
    "q": "30",
    "essence": "Asks what conclusion follows from iron wool burning at once when heated while an iron nail only glows red-hot.",
    "point": "Rate depends on the physical state of the reactant: a larger surface area (wool, powder) reacts faster than a lump (nail, chips).",
@@ -601,7 +628,7 @@
    "held": null,
    "paper": "I",
    "q": "31",
-   "essence": "Compares zinc pieces or powder with dilute or concentrated hydrochloric acid and asks which combination releases hydrogen fastest.",
+   "essence": "Asks which combination of zinc form and hydrochloric acid strength gives off hydrogen fastest at room temperature.",
    "point": "Larger surface area (powder) and higher acid concentration both increase the rate, so zinc powder with concentrated acid is fastest.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
@@ -613,6 +640,33 @@
    "essence": "Asks for two ways to increase the rate of the reaction between zinc and dilute hydrochloric acid in the flask.",
    "point": "Rate increases with powdered zinc (larger surface area), more concentrated acid, warming, or adding a catalyst.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "I",
+   "q": "10",
+   "essence": "Asks which statements about catalysts are true, including whether they are used up in a reaction.",
+   "point": "Manganese dioxide speeds up the reaction but has the same mass at the end: a catalyst is not used up, so a little is enough.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "3 (A)(i)",
+   "essence": "Asks which liquid is dripped onto manganese dioxide to prepare oxygen in the laboratory.",
+   "point": "Hydrogen peroxide solution is added; manganese dioxide catalyses its breakdown into water and oxygen, making bubbles form much faster.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "3 (A)(ii)",
+   "essence": "Asks what remains, besides water, after hydrogen peroxide is dripped onto manganese dioxide to make oxygen.",
+   "point": "Manganese dioxide is a catalyst: it is left unchanged, with the same mass, at the end of the reaction.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
    "year": 2015,

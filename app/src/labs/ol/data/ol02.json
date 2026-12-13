@@ -438,6 +438,15 @@
    "year": 2021,
    "held": 2022,
    "paper": "II",
+   "q": "2 (B)(i)",
+   "essence": "Asks which compound amylase produces when it acts on starch in water.",
+   "point": "Amylase breaks starch down into the sugar maltose, which is why the iodine test stops turning blue-black.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
    "q": "2 (B)(ii)(a)",
    "essence": "Asks why the iodine test still gives a blue colour at 15 minutes in the starch-amylase mixture.",
    "point": "A blue-black colour with iodine means starch is still present; the enzyme has not yet broken all of it down.",
@@ -456,10 +465,37 @@
    "year": 2021,
    "held": 2022,
    "paper": "II",
+   "q": "2 (B)(iii)",
+   "essence": "Asks why the starch-amylase mixture is kept in a water bath at 37 °C.",
+   "point": "37 °C is body temperature, the optimum temperature at which amylase works fastest; a water bath keeps it constant.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
    "q": "2 (B)(iv)",
    "essence": "Asks which substance in the experiment takes part in the reaction but is not chemically changed.",
    "point": "Amylase, the enzyme, acts as a catalyst: it speeds up starch breakdown and remains chemically unchanged.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "I",
+   "q": "9",
+   "essence": "Asks what catalyses the biochemical reactions that take place inside living organisms.",
+   "point": "Enzymes are biological catalysts, as amylase shows by speeding up the breakdown of starch.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  },
+  {
+   "year": 2016,
+   "held": null,
+   "paper": "II",
+   "q": "5 (A)(ii)(b)",
+   "essence": "Asks which enzyme is added to a biscuit in the mouth, where digestion begins, and which nutrient it acts on.",
+   "point": "Salivary amylase breaks down starch (carbohydrate), as the iodine test shows when amylase removes starch.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   }
  ]
 }

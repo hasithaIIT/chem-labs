@@ -444,6 +444,15 @@
  },
  "past": [
   {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "2 (B)(iv)",
+   "essence": "Asks why adding soda water to the beaker makes the gas collect faster in the photosynthesis set-up.",
+   "point": "Soda water supplies dissolved carbon dioxide, a raw material needed for photosynthesis, so the rate of photosynthesis and oxygen production increases.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
    "year": 2023,
    "held": 2024,
    "paper": "II",
@@ -471,6 +480,15 @@
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
+   "year": 2022,
+   "held": 2023,
+   "paper": "I",
+   "q": "30",
+   "essence": "Asks what substance X is in the control bag of the carbon dioxide set-up.",
+   "point": "The control leaf's bag holds a liquid that does not absorb carbon dioxide, such as water, so only CO2 differs.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
    "year": 2021,
    "held": 2022,
    "paper": "II",
@@ -478,6 +496,15 @@
    "essence": "Asks whether the student agrees that a simple lab experiment cannot show water is essential for photosynthesis, with a reason.",
    "point": "Agree: CO2, light and chlorophyll can each be removed from a leaf, but water cannot be removed without the leaf dying, so it cannot be tested this way.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "II",
+   "q": "2 (C)(iii)(a)",
+   "essence": "Asks how bubbling from the water plant would compare if water saturated with carbon dioxide replaced ordinary water.",
+   "point": "Carbon dioxide is a raw material of photosynthesis, so more CO₂ gives faster photosynthesis and more oxygen bubbles.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   },
   {
    "year": 2019,

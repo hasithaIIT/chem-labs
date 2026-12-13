@@ -501,6 +501,15 @@
    "year": 2023,
    "held": 2024,
    "paper": "II",
+   "q": "9 (A)(ii)",
+   "essence": "Asks what change to the polystyrene-cup set-up, and to the reactant concentrations, would make the neutralisation mixture reach a higher maximum temperature.",
+   "point": "Cover the cup with an insulating lid to cut heat loss; more concentrated acid and alkali give out more heat in the same volume, so the temperature rises further.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
    "q": "9 (A)(iii)",
    "essence": "Asks whether using solid sodium hydroxide (same moles) instead of solution would give the same maximum temperature, and why.",
    "point": "No: dissolving solid sodium hydroxide itself gives out heat (temperature rises on dissolving), so the final temperature would be higher.",
@@ -528,6 +537,15 @@
    "year": 2020,
    "held": null,
    "paper": "II",
+   "q": "6 (B)(iv)(b)",
+   "essence": "Asks for a further step to reduce heat loss from the insulated reaction container.",
+   "point": "Cover the cup with a lid (with holes for the thermometer and stirrer) and work quickly to cut heat loss.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "II",
    "q": "6 (B)(v)(a)",
    "essence": "Equal volumes of acid and base are mixed in the insulated cup; asks which readings are needed to find the temperature change.",
    "point": "Record the initial temperature of the acid and base solutions and the highest temperature reached after mixing; the difference is the temperature rise.",
@@ -549,6 +567,15 @@
    "q": "9 (A)(ii)(b)",
    "essence": "Asks to calculate the heat change when NaOH and HCl solutions are mixed in an insulated vessel and the temperature rises 5 degrees C.",
    "point": "Heat released = mass of solution x specific heat capacity x temperature rise (200 g of solution, 4200 J/kg/degree C, 5 degrees C = 4200 J).",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "II",
+   "q": "9 (A)(iii)",
+   "essence": "Asks for two assumptions made when finding the heat change of the NaOH and HCl reaction.",
+   "point": "Assume no heat is lost to the surroundings or taken by the cup, and that the solution has the density and specific heat capacity of water.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
   },
   {

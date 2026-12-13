@@ -399,6 +399,15 @@
  },
  "past": [
   {
+   "year": 2024,
+   "held": 2025,
+   "paper": "I",
+   "q": "24",
+   "essence": "Asks why a small diver-like object in a sealed water bottle sinks when the bottle is squeezed.",
+   "point": "An object sinks when its weight is greater than the upthrust; squeezing compresses the trapped air, less water is displaced, so upthrust falls below the weight.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
    "year": 2023,
    "held": 2024,
    "paper": "I",
@@ -412,8 +421,26 @@
    "held": 2023,
    "paper": "II",
    "q": "9 (B)(iii)(a)",
-   "essence": "Explains, in terms of forces, why a device with an air chamber and a partly filled tank floats in water.",
-   "point": "A floating object's weight equals the upthrust on it, so its apparent weight in water is zero.",
+   "essence": "Asks the student to explain, in terms of the forces on it, why a device with an air chamber and a partly filled water tank floats fully submerged in water.",
+   "point": "A floating object's weight equals the upthrust on it, so its apparent weight is zero, like an object that floats fully submerged.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "9 (B)(iii)(b)",
+   "essence": "Asks what happens to the floating device if more water is let into its tank.",
+   "point": "Adding water increases its weight; once weight exceeds the maximum upthrust, the device sinks.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "9 (B)(iii)(c)",
+   "essence": "Asks for the force-based reason for that change in position of the device.",
+   "point": "An object sinks when its weight is greater than the upthrust on it when fully submerged, as with object C.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {

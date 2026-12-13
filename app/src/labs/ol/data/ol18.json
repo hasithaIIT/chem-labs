@@ -351,6 +351,15 @@
  },
  "past": [
   {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "4 (A)(iii)",
+   "essence": "Asks for the unbalanced force on a trolley pulled by a 12 N force against 4 N of friction.",
+   "point": "Forces along the same line in opposite directions give a resultant equal to their difference: 12 - 4 = 8 N.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
    "year": 2020,
    "held": null,
    "paper": "I",

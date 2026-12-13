@@ -382,6 +382,15 @@
  },
  "past": [
   {
+   "year": 2023,
+   "held": 2024,
+   "paper": "I",
+   "q": "26",
+   "essence": "Asks what condition must be met for a solid object to float in a liquid.",
+   "point": "Upthrust equals the weight of liquid displaced; for a floating object this upthrust balances its whole weight.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
    "year": 2022,
    "held": 2023,
    "paper": "II",
@@ -398,6 +407,24 @@
    "essence": "Asks which force makes a rubber ball released from the bottom of still water rise to the surface.",
    "point": "Upthrust from the water acts upward on the ball and is greater than its weight.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "9 (B)(ii)(b)",
+   "essence": "Asks for two factors on which the size of the upthrust depends.",
+   "point": "Upthrust depends on the volume of the object immersed (more when fully submerged) and on the density of the liquid.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "II",
+   "q": "8 (B)(iii)(b)",
+   "essence": "In a tank's float valve, asks what extra force acts on the float once rising water starts to submerge it.",
+   "point": "A body immersed in water experiences an upward upthrust equal to the weight of water displaced.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
   }
  ]
 }

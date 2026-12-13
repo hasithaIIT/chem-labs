@@ -347,6 +347,15 @@
  },
  "past": [
   {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
+   "q": "9 (B)(ii)(b)",
+   "essence": "Asks for the rule used to find the direction of the force on a current-carrying conductor in a magnetic field.",
+   "point": "The force direction depends on both current and field directions (reversing either reverses it); Fleming's left-hand rule gives it.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
    "year": 2021,
    "held": 2022,
    "paper": "II",
@@ -354,6 +363,33 @@
    "essence": "With a battery and switch connected across metal rails, asks what is observed when current flows through the rod lying in the magnetic field.",
    "point": "A current-carrying conductor in a magnetic field feels a force, so the rod moves along the rails.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "8 (B)(iv)(b)",
+   "essence": "Asks for a device built using the effect of a force on a current-carrying conductor in a magnetic field.",
+   "point": "The force on a current-carrying conductor in a magnetic field is the principle of the electric motor.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2020,
+   "held": null,
+   "paper": "I",
+   "q": "33",
+   "essence": "A current-carrying conductor lies at right angles to a magnetic field; asks the direction of the force on it.",
+   "point": "The force is perpendicular to both current and field (Fleming's left-hand rule); reversing current or field reverses the force.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "I",
+   "q": "28",
+   "essence": "Asks which device works on the force acting on a current-carrying conductor placed in a magnetic field.",
+   "point": "A conductor carrying current in a magnetic field feels a force and moves; this motor effect is the working principle of the direct-current motor.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   }
  ]
 }

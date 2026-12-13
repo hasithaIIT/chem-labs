@@ -556,7 +556,7 @@
    "held": 2024,
    "paper": "I",
    "q": "17",
-   "essence": "Asks which statement about metals is false, including the claim that every metal reacts with acid to release hydrogen.",
+   "essence": "Asks the student to pick the incorrect general statement about the properties and reactions of metals.",
    "point": "Not all metals react with dilute acid: magnesium, aluminium and zinc fizz, iron slowly, but copper gives no hydrogen bubbles.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
@@ -579,12 +579,39 @@
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "3 (B)(iv)",
+   "essence": "Asks to complete the equation for magnesium reacting with steam.",
+   "point": "Magnesium reacts with hot water or steam giving hydrogen gas; with steam the products are magnesium oxide and hydrogen.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
    "year": 2021,
    "held": 2022,
    "paper": "II",
    "q": "9 (A)(i)",
    "essence": "From how copper and two metals react with water and dilute acid, asks for the three metals in decreasing order of reactivity.",
    "point": "A metal reacting fast with cold water (like sodium) is most reactive, one reacting only with hot water (like magnesium) next, copper least.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "9 (A)(iii)(a)",
+   "essence": "Asks which of the metals must be stored under paraffin oil or kerosene away from air.",
+   "point": "A very reactive metal like sodium, which quickly loses its lustre in air and reacts with water, is stored under kerosene.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "9 (A)(iv)",
+   "essence": "Asks for the balanced equation of a divalent metal (like magnesium) reacting with dilute hydrochloric acid.",
+   "point": "Magnesium fizzes in dilute acid giving hydrogen: Mg + 2HCl -> MgCl2 + H2.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
   },
   {

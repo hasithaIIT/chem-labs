@@ -384,7 +384,7 @@
    "held": 2025,
    "paper": "I",
    "q": "12",
-   "essence": "Asks which statement about the resistance of a metal conductor is wrong, among dependence on temperature, length, cross-sectional area and applied potential difference.",
+   "essence": "Asks the student to pick the incorrect statement about the factors that the resistance of a metal conductor depends on.",
    "point": "Resistance increases with length and decreases with thickness (cross-sectional area) and depends on material; it does not depend on the voltage applied.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
@@ -393,8 +393,8 @@
    "held": 2024,
    "paper": "I",
    "q": "22",
-   "essence": "Asks which statements about the resistance of a conductor are true: dependence on voltage, on length, or on current.",
-   "point": "Resistance depends on the conductor's length, thickness and material; a longer wire gives a smaller current, so resistance is proportional to length.",
+   "essence": "Asks which of several statements about what the resistance of a conductor depends on are correct.",
+   "point": "Resistance depends on the wire's length, thickness and material, not on the voltage or current; a longer wire gives a smaller current, so resistance increases with length.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
   },
   {

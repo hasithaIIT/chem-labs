@@ -407,6 +407,15 @@
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
+   "year": 2024,
+   "held": 2025,
+   "paper": "II",
+   "q": "8 (B)(ii)(c)",
+   "essence": "Asks for the reason why the magnified image of the insect seen through the convex lens cannot be caught on a screen.",
+   "point": "The magnifying-glass image is virtual: the rays only appear to come from it and do not actually meet, so no image forms on a screen.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
    "year": 2022,
    "held": 2023,
    "paper": "II",
@@ -468,6 +477,15 @@
    "essence": "Asks the student to describe a simple activity to find the approximate focal length of a convex lens.",
    "point": "Focus a sharp image of a distant object (window or sun) on a screen and measure the lens-to-screen distance; this is the focal length.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "I",
+   "q": "25",
+   "essence": "Asks which lens changes one of three given light beam shapes (parallel, converging, diverging) into another.",
+   "point": "A convex lens brings a parallel beam to a focus, which is how a distant window is focused to find its focal length.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
    "year": 2018,

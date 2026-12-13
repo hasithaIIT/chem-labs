@@ -494,6 +494,24 @@
    "year": 2023,
    "held": 2024,
    "paper": "II",
+   "q": "1 (B)(vi)",
+   "essence": "Asks the student to suggest a method for separating microplastic particles from a sample of urea fertiliser.",
+   "point": "Dissolve the soluble urea in water and filter; insoluble particles stay on the filter paper as residue while the solution passes through.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
+   "q": "3 (A)(i)",
+   "essence": "Asks the student to identify which distillation method (simple, fractional or steam) each of three apparatus set-ups shows.",
+   "point": "Simple distillation heats the mixture in a flask and condenses the vapour in a condenser, with no fractionating column or steam inlet.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48858"
+  },
+  {
+   "year": 2023,
+   "held": 2024,
+   "paper": "II",
    "q": "3 (A)(ii)",
    "essence": "Asks for the name of the labelled apparatus with water flowing in and out, used in all three distillation set-ups.",
    "point": "The vapour is cooled in a (Liebig) condenser, from which pure distilled water drips.",
@@ -527,6 +545,24 @@
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
   },
   {
+   "year": 2019,
+   "held": null,
+   "paper": "I",
+   "q": "29",
+   "essence": "Asks which statement about the uses of common separation techniques in industry and the laboratory is incorrect.",
+   "point": "Paper chromatography separates coloured, dissolved components such as leaf pigments into bands; volatile liquid mixtures are separated by distillation, not chromatography.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "6 (C)(iii)",
+   "essence": "Asks for a technique to turn vinegar (about 5% acetic acid, boiling point 118 °C) into a solution of about 10% acetic acid.",
+   "point": "Water boils off first, so evaporation or distillation removes water and leaves a more concentrated acetic acid solution.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
    "year": 2018,
    "held": null,
    "paper": "II",
@@ -534,6 +570,33 @@
    "essence": "Asks which separation technique is best for identifying three pigments added to a food, the pigments being soluble in ethanol.",
    "point": "Paper chromatography separates a coloured mixture into separate bands, as the green leaf extract separates.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "II",
+   "q": "6 (C)(i)",
+   "essence": "Asks for the separation methods used in three cases, including obtaining distilled water from well water.",
+   "point": "Distillation gives pure water from well water: water boils off and condenses, while dissolved salts stay in the flask.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  },
+  {
+   "year": 2016,
+   "held": null,
+   "paper": "I",
+   "q": "26",
+   "essence": "Asks which statements about steam, fractional and simple distillation uses (cinnamon oil, petrol, distilled water from well water) are correct.",
+   "point": "Simple distillation of well water gives pure distilled water; dissolved salts remain in the flask.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
+  },
+  {
+   "year": 2016,
+   "held": null,
+   "paper": "II",
+   "q": "6 (iii)",
+   "essence": "Asks for the two separation techniques used to produce salt from seawater.",
+   "point": "Evaporation of the water, then crystallisation, leaves solid salt behind.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   }
  ]
 }

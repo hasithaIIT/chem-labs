@@ -313,6 +313,51 @@
  },
  "past": [
   {
+   "year": 2024,
+   "held": 2025,
+   "paper": "I",
+   "q": "35",
+   "essence": "Asks for the size and direction of the resultant turning effect of two forces acting on a pivoted rectangular plate.",
+   "point": "Moment = force × perpendicular distance from the pivot; a force whose line of action passes through the pivot has no turning effect, so only the other force contributes.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "I",
+   "q": "18",
+   "essence": "Asks the advantage of using the handle fixed on a door when opening or closing it.",
+   "point": "Turning effect depends on force and distance from the pivot; a handle far from the hinge gives the needed moment with less force.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "I",
+   "q": "29",
+   "essence": "Asks at which point on a cylindrical concrete ring a force should be applied so it can be rolled up a step with the least force.",
+   "point": "Turning effect = force x perpendicular distance from the pivot; applying the force farthest from the pivot (step edge) needs the least force.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "4 (B)(iii)(a)",
+   "essence": "Asks for the moment of a 50 kg mass about the pivot of a platform scale, using its distance from the pivot.",
+   "point": "Moment = force x perpendicular distance from the pivot: 500 N x 0.05 m = 25 N m.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "4 (B)(iii)(b)",
+   "essence": "Asks for an expression, in terms of the hanging mass m, for the moment of the weight about the pivot of a platform scale, using its distance from the pivot.",
+   "point": "Moment = force x perpendicular distance from the pivot: weight 10m newtons x 1.00 m = 10m N m.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
    "year": 2021,
    "held": 2022,
    "paper": "II",
@@ -320,6 +365,24 @@
    "essence": "Asks for the mass m of the hanging weight that balances the scale, using equal clockwise and anticlockwise moments.",
    "point": "At balance, anticlockwise moment = clockwise moment: 500 N x 0.05 m = (m x 10) x 1.00 m, so m = 2.5 kg.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "4 (B)(v)",
+   "essence": "For the statue resting on two balances 2 m apart, asks for the moment about one end produced by the 150 N reaction at the other end.",
+   "point": "Moment = force × perpendicular distance from the pivot: 150 N × 2 m = 300 N m, the same calculation used to balance weights on the metre rule.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "4 (B)(vi)",
+   "essence": "A statue rests on two balances reading 250 N and 150 N, 2 m apart; asks for the distance from one end to its centre of gravity using moments.",
+   "point": "At balance, clockwise moment equals anticlockwise moment: 400 N × d = 150 N × 2 m, so d = 0.75 m (moment = force × distance from pivot).",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   },
   {
    "year": 2018,
@@ -338,6 +401,15 @@
    "essence": "Asks how to increase the turning effect on the spanner using the same 10 N force.",
    "point": "The turning effect depends on force and distance from the pivot, so apply the force further from the bolt (a longer handle).",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2016,
+   "held": null,
+   "paper": "II",
+   "q": "8 (B)(ii)(b)",
+   "essence": "Asks for the moments on a see-saw where two 25 kg children sit 1.5 m either side of the pivot.",
+   "point": "Moment = force × distance from pivot: 250 N × 1.5 m = 375 N m on each side; equal opposite moments balance the see-saw.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   },
   {
    "year": 2015,

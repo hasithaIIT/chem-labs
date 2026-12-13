@@ -488,6 +488,15 @@
    "essence": "Asks the reason for the colour change of copper(II) sulphate solution during electrolysis with carbon electrodes.",
    "point": "Blue copper(II) ions are removed as copper metal deposited on the cathode, and carbon anodes do not replace them, so the colour fades.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9053"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
+   "q": "9 (A)(iii)",
+   "essence": "Asks for the half reaction at the carbon anode during electrolysis of aqueous sodium chloride.",
+   "point": "Chloride ions lose electrons at the anode to form chlorine gas: 2Cl⁻ → Cl₂ + 2e⁻.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
   }
  ]
 }

@@ -398,5 +398,33 @@
    ]
   }
  },
- "past": []
+ "past": [
+  {
+   "year": 2022,
+   "held": 2023,
+   "paper": "II",
+   "q": "2 (B)(iv)",
+   "essence": "Asks which structure is absent from animal cells but present in every plant cell.",
+   "point": "Every plant cell has a cell wall, seen clearly in onion peel cells; chloroplasts are not in all plant cells (onion peel has none).",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
+   "year": 2021,
+   "held": 2022,
+   "paper": "II",
+   "q": "2 (C)(iii)",
+   "essence": "On an electron-microscope diagram of a plant cell, asks which labelled organelle can also be seen with a light microscope.",
+   "point": "Under the light microscope a stained plant cell shows its cell wall and a darker round nucleus, as in the onion peel.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9051"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "4 (B)(iii)",
+   "essence": "Asks for the special names of the two lenses of the compound microscope used to observe onion peel cells: the one nearest the peel and the one nearest the eye.",
+   "point": "The lens nearest the specimen is the objective lens; the lens you look through is the eyepiece (ocular) lens. The peel is first focused under low power.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  }
+ ]
 }

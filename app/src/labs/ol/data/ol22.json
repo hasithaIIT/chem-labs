@@ -409,6 +409,15 @@
   {
    "year": 2024,
    "held": 2025,
+   "paper": "I",
+   "q": "12",
+   "essence": "Asks which statement about the resistance of a metal conductor is wrong, including whether it depends on the potential difference across it.",
+   "point": "V/I stays constant (0.6/0.12 = 1.8/0.36 = 3.0/0.60 = 5 ohms) as voltage changes, so resistance does not depend on the applied potential difference.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
+  },
+  {
+   "year": 2024,
+   "held": 2025,
    "paper": "II",
    "q": "4 (A)(i)",
    "essence": "Asks to name the pictured instruments (ammeter, voltmeter, switch) used to measure the current through and voltage across a bulb.",
@@ -473,10 +482,28 @@
    "year": 2019,
    "held": null,
    "paper": "II",
+   "q": "4 (A)(iv)",
+   "essence": "Asks what could happen if the switch were left closed for a long time in the voltage-current experiment.",
+   "point": "The coil heats up, so its resistance and readings change, and the cells run down; the switch should be closed only while taking readings.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2019,
+   "held": null,
+   "paper": "II",
    "q": "4 (A)(v)",
    "essence": "Shows a straight-line graph of voltage against current for the coil and asks what physical quantity its gradient represents.",
    "point": "V ÷ I is constant for the coil, so the gradient of the V against I graph is the resistance of the nichrome coil.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9056"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "I",
+   "q": "35",
+   "essence": "Asks which statements about a car bulb marked 12 V, 0.5 A are true, involving current, power and resistance.",
+   "point": "Resistance is voltage divided by current (V = IR): 12 V / 0.5 A = 24 ohms.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
    "year": 2015,
@@ -485,6 +512,15 @@
    "q": "4 (B)(v)(a)",
    "essence": "Asks the student to draw, with standard symbols, the circuit used to verify Ohm's law.",
    "point": "Cell, switch, rheostat, ammeter in series with the resistance coil, and a voltmeter connected in parallel across the coil.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "4 (B)(v)(b)",
+   "essence": "Asks why the switch should be opened for a while after each reading when verifying Ohm's law.",
+   "point": "Current heats the coil, and a rise in temperature changes its resistance; opening the switch lets it cool so resistance stays constant.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   }
  ]

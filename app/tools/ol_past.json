@@ -1,5 +1,21 @@
 [
  {
+  "lab": "ol01",
+  "year": 2015,
+  "paper": "II",
+  "q": "2 (A)(v)(a)",
+  "essence": "Asks what is observed when dry cobalt chloride papers are clipped onto the upper and lower surfaces of a leaf.",
+  "point": "Dry blue cobalt chloride paper turns pink when it absorbs water; the paper on the lower surface turns pink faster."
+ },
+ {
+  "lab": "ol02",
+  "year": 2021,
+  "paper": "II",
+  "q": "2 (B)(i)",
+  "essence": "Asks which compound amylase produces when it acts on starch in water.",
+  "point": "Amylase breaks starch down into the sugar maltose, which is why the iodine test stops turning blue-black."
+ },
+ {
   "lab": "ol02",
   "year": 2021,
   "paper": "II",
@@ -19,9 +35,73 @@
   "lab": "ol02",
   "year": 2021,
   "paper": "II",
+  "q": "2 (B)(iii)",
+  "essence": "Asks why the starch-amylase mixture is kept in a water bath at 37 °C.",
+  "point": "37 °C is body temperature, the optimum temperature at which amylase works fastest; a water bath keeps it constant."
+ },
+ {
+  "lab": "ol02",
+  "year": 2021,
+  "paper": "II",
   "q": "2 (B)(iv)",
   "essence": "Asks which substance in the experiment takes part in the reaction but is not chemically changed.",
   "point": "Amylase, the enzyme, acts as a catalyst: it speeds up starch breakdown and remains chemically unchanged."
+ },
+ {
+  "lab": "ol02",
+  "year": 2017,
+  "paper": "I",
+  "q": "9",
+  "essence": "Asks what catalyses the biochemical reactions that take place inside living organisms.",
+  "point": "Enzymes are biological catalysts, as amylase shows by speeding up the breakdown of starch."
+ },
+ {
+  "lab": "ol02",
+  "year": 2016,
+  "paper": "II",
+  "q": "5 (A)(ii)(b)",
+  "essence": "Asks which enzyme is added to a biscuit in the mouth, where digestion begins, and which nutrient it acts on.",
+  "point": "Salivary amylase breaks down starch (carbohydrate), as the iodine test shows when amylase removes starch."
+ },
+ {
+  "lab": "ol03",
+  "year": 2022,
+  "paper": "II",
+  "q": "2 (B)(iv)",
+  "essence": "Asks which structure is absent from animal cells but present in every plant cell.",
+  "point": "Every plant cell has a cell wall, seen clearly in onion peel cells; chloroplasts are not in all plant cells (onion peel has none)."
+ },
+ {
+  "lab": "ol03",
+  "year": 2021,
+  "paper": "II",
+  "q": "2 (C)(iii)",
+  "essence": "On an electron-microscope diagram of a plant cell, asks which labelled organelle can also be seen with a light microscope.",
+  "point": "Under the light microscope a stained plant cell shows its cell wall and a darker round nucleus, as in the onion peel."
+ },
+ {
+  "lab": "ol03",
+  "year": 2015,
+  "paper": "II",
+  "q": "4 (B)(iii)",
+  "essence": "Asks for the special names of the two lenses of the compound microscope used to observe onion peel cells: the one nearest the peel and the one nearest the eye.",
+  "point": "The lens nearest the specimen is the objective lens; the lens you look through is the eyepiece (ocular) lens. The peel is first focused under low power."
+ },
+ {
+  "lab": "ol04",
+  "year": 2022,
+  "paper": "II",
+  "q": "8 (A)(ii)",
+  "essence": "Asks for an artificial vegetative propagation method to get a new plant from a jasmine vine that does not set fruit.",
+  "point": "A stem cutting cut just below a node and planted grows new roots from the node in about two weeks."
+ },
+ {
+  "lab": "ol04",
+  "year": 2015,
+  "paper": "II",
+  "q": "5 (A)(ii)",
+  "essence": "Asks for a common feature that identifies ginger and potato as underground stems.",
+  "point": "They bear buds (the potato's eyes) at nodes, which roots do not have."
  },
  {
   "lab": "ol04",
@@ -30,6 +110,14 @@
   "q": "5 (A)(iii)",
   "essence": "Asks by which method of reproduction these underground stems produce new plants.",
   "point": "Natural vegetative propagation: buds on the stem (potato eyes) sprout into new plants without seeds."
+ },
+ {
+  "lab": "ol05",
+  "year": 2024,
+  "paper": "II",
+  "q": "5 (A)(i)",
+  "essence": "Asks to name the labelled parts of a longitudinal section of a bisexual flower, including the female parts and the stamens.",
+  "point": "The carpel (pistil) is made of stigma at the top, style and ovary at the base; the stamens around it carry pollen-producing anthers."
  },
  {
   "lab": "ol05",
@@ -57,6 +145,14 @@
  },
  {
   "lab": "ol06",
+  "year": 2021,
+  "paper": "II",
+  "q": "8 (A)(v)",
+  "essence": "Asks the student to explain with a Punnett square why seeds of a round-seeded bean plant grow into mostly round-seeded and some wrinkled-seeded plants.",
+  "point": "A heterozygous parent self-crossed gives genotypes in a 1 : 2 : 1 ratio; with round dominant this gives about 3 round : 1 wrinkled."
+ },
+ {
+  "lab": "ol06",
   "year": 2020,
   "paper": "I",
   "q": "10",
@@ -72,12 +168,28 @@
   "point": "Crossing two Rr parents gives RR : Rr : rr in the ratio 1 : 2 : 1, the pattern modelled by drawing bead pairs."
  },
  {
+  "lab": "ol06",
+  "year": 2017,
+  "paper": "II",
+  "q": "8 (A)(iii)(b)",
+  "essence": "Asks for the genotypes and phenotypes of the F2 offspring from Mendel's round-wrinkled pea cross.",
+  "point": "Selfing Rr gives RR, Rr and rr in a 1 : 2 : 1 ratio, as the bead draws show; RR and Rr are round, rr wrinkled."
+ },
+ {
   "lab": "ol08",
   "year": 2023,
   "paper": "I",
   "q": "10",
-  "essence": "Asks which statement about ionic compounds is true, concerning their electrical conductivity, solubility and melting/boiling points.",
+  "essence": "Asks which statement correctly describes a physical property of ionic compounds.",
   "point": "Ionic compounds such as sodium chloride have high melting and boiling points; heated beside wax, the salt crystals do not melt while wax melts quickly."
+ },
+ {
+  "lab": "ol09",
+  "year": 2023,
+  "paper": "II",
+  "q": "6 (A)(i)",
+  "essence": "Asks which type of reaction the breakdown of hydrogen peroxide into water and oxygen is.",
+  "point": "One substance splitting into simpler substances, like heated potassium permanganate giving off oxygen, is a decomposition reaction."
  },
  {
   "lab": "ol09",
@@ -97,6 +209,14 @@
  },
  {
   "lab": "ol09",
+  "year": 2018,
+  "paper": "II",
+  "q": "3 (A)(iii)",
+  "essence": "Asks which gas is produced when a glowing splint held in it relights.",
+  "point": "A gas that relights a glowing splint is oxygen."
+ },
+ {
+  "lab": "ol09",
   "year": 2017,
   "paper": "II",
   "q": "3 (B)(i)",
@@ -110,6 +230,14 @@
   "q": "3 (B)(ii)",
   "essence": "Asks what type of chemical reaction occurs when oxygen is made by heating that single compound.",
   "point": "Heating potassium permanganate alone breaks it into simpler substances and oxygen: a decomposition reaction."
+ },
+ {
+  "lab": "ol09",
+  "year": 2017,
+  "paper": "II",
+  "q": "3 (B)(iii)",
+  "essence": "Asks which piece of apparatus should hold the compound while it is heated to make oxygen.",
+  "point": "The crystals are heated in a hard-glass test tube or boiling tube."
  },
  {
   "lab": "ol10",
@@ -126,6 +254,14 @@
   "q": "3 (B)(i)",
   "essence": "A metal M burns in oxygen to give a white powder X and reacts with Y to give magnesium chloride and a colourless gas Z; asks to identify M, X, Y and Z.",
   "point": "Magnesium fizzes in dilute hydrochloric acid (Y), giving hydrogen (Z) that burns with a squeaky pop."
+ },
+ {
+  "lab": "ol10",
+  "year": 2016,
+  "paper": "II",
+  "q": "9 (A)(iv)",
+  "essence": "Asks which of eight consecutive elements is most suitable for producing a hydrogen sample in the school laboratory.",
+  "point": "Magnesium reacts readily but safely with dilute acid, fizzing and giving hydrogen, which burns with a squeaky pop."
  },
  {
   "lab": "ol10",
@@ -156,7 +292,7 @@
   "year": 2023,
   "paper": "I",
   "q": "17",
-  "essence": "Asks which statement about metals is false, including the claim that every metal reacts with acid to release hydrogen.",
+  "essence": "Asks the student to pick the incorrect general statement about the properties and reactions of metals.",
   "point": "Not all metals react with dilute acid: magnesium, aluminium and zinc fizz, iron slowly, but copper gives no hydrogen bubbles."
  },
  {
@@ -177,11 +313,35 @@
  },
  {
   "lab": "ol11",
+  "year": 2022,
+  "paper": "II",
+  "q": "3 (B)(iv)",
+  "essence": "Asks to complete the equation for magnesium reacting with steam.",
+  "point": "Magnesium reacts with hot water or steam giving hydrogen gas; with steam the products are magnesium oxide and hydrogen."
+ },
+ {
+  "lab": "ol11",
   "year": 2021,
   "paper": "II",
   "q": "9 (A)(i)",
   "essence": "From how copper and two metals react with water and dilute acid, asks for the three metals in decreasing order of reactivity.",
   "point": "A metal reacting fast with cold water (like sodium) is most reactive, one reacting only with hot water (like magnesium) next, copper least."
+ },
+ {
+  "lab": "ol11",
+  "year": 2021,
+  "paper": "II",
+  "q": "9 (A)(iii)(a)",
+  "essence": "Asks which of the metals must be stored under paraffin oil or kerosene away from air.",
+  "point": "A very reactive metal like sodium, which quickly loses its lustre in air and reacts with water, is stored under kerosene."
+ },
+ {
+  "lab": "ol11",
+  "year": 2021,
+  "paper": "II",
+  "q": "9 (A)(iv)",
+  "essence": "Asks for the balanced equation of a divalent metal (like magnesium) reacting with dilute hydrochloric acid.",
+  "point": "Magnesium fizzes in dilute acid giving hydrogen: Mg + 2HCl -> MgCl2 + H2."
  },
  {
   "lab": "ol11",
@@ -206,6 +366,14 @@
   "q": "3 (B)(i)(c)",
   "essence": "Asks to identify the red-brown solid formed when a metal is placed in copper sulphate solution.",
   "point": "A more reactive metal displaces copper from copper sulphate solution, depositing red-brown copper while the blue colour fades."
+ },
+ {
+  "lab": "ol12",
+  "year": 2022,
+  "paper": "I",
+  "q": "7",
+  "essence": "Asks which metal M could displace zinc from zinc sulphate solution in a given equation.",
+  "point": "A metal displaces another from its salt solution only if it is more reactive; magnesium is above zinc, copper is not."
  },
  {
   "lab": "ol12",
@@ -249,6 +417,22 @@
  },
  {
   "lab": "ol13",
+  "year": 2023,
+  "paper": "I",
+  "q": "20",
+  "essence": "Asks the student to identify a laboratory gas from a short description of its flammability, density and solubility in water.",
+  "point": "Hydrogen burns with a squeaky pop and, being only slightly soluble in water, is collected over water in the laboratory."
+ },
+ {
+  "lab": "ol13",
+  "year": 2022,
+  "paper": "II",
+  "q": "6 (B)(i)",
+  "essence": "For a gas set-up with thistle funnel, flask and water trough, asks what change stops the gas escaping through the thistle funnel.",
+  "point": "The bottom of the thistle funnel must dip below the liquid in the flask, so gas leaves only through the delivery tube."
+ },
+ {
+  "lab": "ol13",
   "year": 2019,
   "paper": "II",
   "q": "6 (D)(i)",
@@ -289,6 +473,22 @@
  },
  {
   "lab": "ol13",
+  "year": 2017,
+  "paper": "II",
+  "q": "3 (B)(iv)",
+  "essence": "Asks the name of the laboratory method used to collect the oxygen produced.",
+  "point": "A gas that is not very soluble is collected over water, by downward displacement of water, as with hydrogen in this practical."
+ },
+ {
+  "lab": "ol13",
+  "year": 2015,
+  "paper": "I",
+  "q": "14",
+  "essence": "Asks which method is used to collect oxygen gas in experiments in the school laboratory.",
+  "point": "Gases that are only slightly soluble in water, such as hydrogen and oxygen, are collected over water by downward displacement of water."
+ },
+ {
+  "lab": "ol13",
   "year": 2015,
   "paper": "II",
   "q": "3 (B)(i)(a)",
@@ -306,6 +506,14 @@
  {
   "lab": "ol14",
   "year": 2024,
+  "paper": "I",
+  "q": "37",
+  "essence": "Asks which graph shows how the mass of a zinc plate reacting in hydrochloric acid changes with time when more acid is added partway through.",
+  "point": "Reaction rate falls as the acid gets used up and rises again when fresh acid raises the concentration; higher acid concentration gives a faster reaction."
+ },
+ {
+  "lab": "ol14",
+  "year": 2024,
   "paper": "II",
   "q": "6 (A)(i)",
   "essence": "Asks the advantage of finely powdering the ore, limestone and coke mixture before heating in the blast furnace.",
@@ -316,7 +524,7 @@
   "year": 2023,
   "paper": "I",
   "q": "32",
-  "essence": "Asks whether a catalyst increases reaction rate and whether its chemical composition changes by the end of the reaction.",
+  "essence": "Asks the student to judge two statements about how a catalyst affects a reaction and whether the catalyst itself is changed by the end.",
   "point": "Manganese dioxide makes gas form much faster, and its mass is unchanged at the end: a catalyst speeds a reaction without being used up."
  },
  {
@@ -329,11 +537,27 @@
  },
  {
   "lab": "ol14",
+  "year": 2023,
+  "paper": "II",
+  "q": "6 (A)(iii)(c)",
+  "essence": "Asks why the volume of gas produced in each time interval falls as the reaction goes on.",
+  "point": "Rate depends on concentration; as hydrogen peroxide is used up its concentration falls, so gas forms more slowly."
+ },
+ {
+  "lab": "ol14",
   "year": 2022,
   "paper": "II",
   "q": "6 (B)(iv)",
   "essence": "Asks why calcium carbonate powder gives the needed gas volume sooner than the same mass of chips.",
   "point": "Powder has a larger surface area than chips, so it reacts faster with the acid and gas bubbles form faster."
+ },
+ {
+  "lab": "ol14",
+  "year": 2021,
+  "paper": "I",
+  "q": "27",
+  "essence": "Judges two statements: rising temperature increases reaction rate, and rising temperature increases the kinetic energy of reactant particles.",
+  "point": "Heating speeds up a reaction, as the heated permanganate tube decolourises sooner; the particles move faster with more kinetic energy, so both statements are true."
  },
  {
   "lab": "ol14",
@@ -348,7 +572,7 @@
   "year": 2020,
   "paper": "I",
   "q": "31",
-  "essence": "Compares zinc pieces or powder with dilute or concentrated hydrochloric acid and asks which combination releases hydrogen fastest.",
+  "essence": "Asks which combination of zinc form and hydrochloric acid strength gives off hydrogen fastest at room temperature.",
   "point": "Larger surface area (powder) and higher acid concentration both increase the rate, so zinc powder with concentrated acid is fastest."
  },
  {
@@ -358,6 +582,30 @@
   "q": "6 (D)(ii)",
   "essence": "Asks for two ways to increase the rate of the reaction between zinc and dilute hydrochloric acid in the flask.",
   "point": "Rate increases with powdered zinc (larger surface area), more concentrated acid, warming, or adding a catalyst."
+ },
+ {
+  "lab": "ol14",
+  "year": 2018,
+  "paper": "I",
+  "q": "10",
+  "essence": "Asks which statements about catalysts are true, including whether they are used up in a reaction.",
+  "point": "Manganese dioxide speeds up the reaction but has the same mass at the end: a catalyst is not used up, so a little is enough."
+ },
+ {
+  "lab": "ol14",
+  "year": 2018,
+  "paper": "II",
+  "q": "3 (A)(i)",
+  "essence": "Asks which liquid is dripped onto manganese dioxide to prepare oxygen in the laboratory.",
+  "point": "Hydrogen peroxide solution is added; manganese dioxide catalyses its breakdown into water and oxygen, making bubbles form much faster."
+ },
+ {
+  "lab": "ol14",
+  "year": 2018,
+  "paper": "II",
+  "q": "3 (A)(ii)",
+  "essence": "Asks what remains, besides water, after hydrogen peroxide is dripped onto manganese dioxide to make oxygen.",
+  "point": "Manganese dioxide is a catalyst: it is left unchanged, with the same mass, at the end of the reaction."
  },
  {
   "lab": "ol14",
@@ -392,6 +640,38 @@
   "point": "Watch the bubbling and time how long the magnesium takes to disappear; the fastest reaction fizzes most and the metal disappears soonest."
  },
  {
+  "lab": "ol15",
+  "year": 2017,
+  "paper": "I",
+  "q": "38",
+  "essence": "Asks which statement about a moving object is true, using a table of displacement against time.",
+  "point": "Read displacement-time data: average velocity is total displacement divided by total time, here 18 m in 6 s, 3 m/s."
+ },
+ {
+  "lab": "ol15",
+  "year": 2016,
+  "paper": "I",
+  "q": "38",
+  "essence": "Asks which statement about a child's straight-line motion, given as a table of displacement against time, is false.",
+  "point": "On displacement–time data, equal displacement increases per second mean uniform velocity; unchanged displacement means the body is at rest."
+ },
+ {
+  "lab": "ol16",
+  "year": 2020,
+  "paper": "II",
+  "q": "4 (A)(i)",
+  "essence": "A trolley on a table is pulled by masses over two pulleys in three situations; asks to state its type of motion in each and the Newton's law describing it.",
+  "point": "A net forward pull gives uniform acceleration and a net backward pull uniform deceleration (second law); with no net force the trolley moves at uniform velocity (first law)."
+ },
+ {
+  "lab": "ol16",
+  "year": 2018,
+  "paper": "II",
+  "q": "7 (A)(v)",
+  "essence": "Asks for the acceleration of a 200 kg block when an unbalanced force of 100 N acts on it.",
+  "point": "Acceleration is proportional to force and inversely to mass: a = F/m = 100 / 200 = 0.5 m/s2."
+ },
+ {
   "lab": "ol17",
   "year": 2024,
   "paper": "II",
@@ -406,6 +686,14 @@
   "q": "7 (B)(ii)(b)",
   "essence": "Asks for the reason limiting friction is larger when a second block is placed on top.",
   "point": "The extra weight increases the normal reaction between the surfaces, and limiting friction increases with normal reaction (not with contact area)."
+ },
+ {
+  "lab": "ol17",
+  "year": 2022,
+  "paper": "I",
+  "q": "32",
+  "essence": "Asks how the friction force on a block changes as a horizontal pull is increased from zero.",
+  "point": "Friction matches the pull and rises steadily to the limiting value when the block starts to slide; while sliding it falls slightly to a constant value."
  },
  {
   "lab": "ol17",
@@ -457,11 +745,27 @@
  },
  {
   "lab": "ol17",
+  "year": 2018,
+  "paper": "II",
+  "q": "7 (A)(iv)",
+  "essence": "Asks for two different ways to reduce friction when dragging a large block over a rough surface.",
+  "point": "Friction depends on the surfaces: a rougher surface gives more, so smooth the surfaces, lubricate them, or use rollers."
+ },
+ {
+  "lab": "ol17",
   "year": 2016,
   "paper": "I",
   "q": "31",
   "essence": "Asks what the limiting frictional force between two rough surfaces in contact depends on.",
   "point": "Limiting friction depends on the normal reaction (weight) and the nature of the surfaces, not on the area of contact."
+ },
+ {
+  "lab": "ol18",
+  "year": 2021,
+  "paper": "II",
+  "q": "4 (A)(iii)",
+  "essence": "Asks for the unbalanced force on a trolley pulled by a 12 N force against 4 N of friction.",
+  "point": "Forces along the same line in opposite directions give a resultant equal to their difference: 12 - 4 = 8 N."
  },
  {
   "lab": "ol18",
@@ -489,11 +793,67 @@
  },
  {
   "lab": "ol19",
+  "year": 2024,
+  "paper": "I",
+  "q": "35",
+  "essence": "Asks for the size and direction of the resultant turning effect of two forces acting on a pivoted rectangular plate.",
+  "point": "Moment = force × perpendicular distance from the pivot; a force whose line of action passes through the pivot has no turning effect, so only the other force contributes."
+ },
+ {
+  "lab": "ol19",
+  "year": 2022,
+  "paper": "I",
+  "q": "18",
+  "essence": "Asks the advantage of using the handle fixed on a door when opening or closing it.",
+  "point": "Turning effect depends on force and distance from the pivot; a handle far from the hinge gives the needed moment with less force."
+ },
+ {
+  "lab": "ol19",
+  "year": 2021,
+  "paper": "I",
+  "q": "29",
+  "essence": "Asks at which point on a cylindrical concrete ring a force should be applied so it can be rolled up a step with the least force.",
+  "point": "Turning effect = force x perpendicular distance from the pivot; applying the force farthest from the pivot (step edge) needs the least force."
+ },
+ {
+  "lab": "ol19",
+  "year": 2021,
+  "paper": "II",
+  "q": "4 (B)(iii)(a)",
+  "essence": "Asks for the moment of a 50 kg mass about the pivot of a platform scale, using its distance from the pivot.",
+  "point": "Moment = force x perpendicular distance from the pivot: 500 N x 0.05 m = 25 N m."
+ },
+ {
+  "lab": "ol19",
+  "year": 2021,
+  "paper": "II",
+  "q": "4 (B)(iii)(b)",
+  "essence": "Asks for an expression, in terms of the hanging mass m, for the moment of the weight about the pivot of a platform scale, using its distance from the pivot.",
+  "point": "Moment = force x perpendicular distance from the pivot: weight 10m newtons x 1.00 m = 10m N m."
+ },
+ {
+  "lab": "ol19",
   "year": 2021,
   "paper": "II",
   "q": "4 (B)(iii)(c)",
   "essence": "Asks for the mass m of the hanging weight that balances the scale, using equal clockwise and anticlockwise moments.",
   "point": "At balance, anticlockwise moment = clockwise moment: 500 N x 0.05 m = (m x 10) x 1.00 m, so m = 2.5 kg."
+ },
+ {
+  "lab": "ol19",
+  "year": 2019,
+  "paper": "II",
+  "q": "4 (B)(v)",
+  "essence": "For the statue resting on two balances 2 m apart, asks for the moment about one end produced by the 150 N reaction at the other end.",
+  "point": "Moment = force × perpendicular distance from the pivot: 150 N × 2 m = 300 N m, the same calculation used to balance weights on the metre rule."
+ },
+ {
+  "lab": "ol19",
+  "year": 2019,
+  "paper": "II",
+  "q": "4 (B)(vi)",
+  "essence": "A statue rests on two balances reading 250 N and 150 N, 2 m apart; asks for the distance from one end to its centre of gravity using moments.",
+  "point": "At balance, clockwise moment equals anticlockwise moment: 400 N × d = 150 N × 2 m, so d = 0.75 m (moment = force × distance from pivot)."
  },
  {
   "lab": "ol19",
@@ -513,11 +873,27 @@
  },
  {
   "lab": "ol19",
+  "year": 2016,
+  "paper": "II",
+  "q": "8 (B)(ii)(b)",
+  "essence": "Asks for the moments on a see-saw where two 25 kg children sit 1.5 m either side of the pivot.",
+  "point": "Moment = force × distance from pivot: 250 N × 1.5 m = 375 N m on each side; equal opposite moments balance the see-saw."
+ },
+ {
+  "lab": "ol19",
   "year": 2015,
   "paper": "II",
   "q": "4 (A)(i)",
   "essence": "True/false: a door opens most easily when a perpendicular force is applied very close to the hinge.",
   "point": "False: turning effect = force × distance from the pivot, so a force far from the hinge has the greatest turning effect."
+ },
+ {
+  "lab": "ol20",
+  "year": 2023,
+  "paper": "I",
+  "q": "26",
+  "essence": "Asks what condition must be met for a solid object to float in a liquid.",
+  "point": "Upthrust equals the weight of liquid displaced; for a floating object this upthrust balances its whole weight."
  },
  {
   "lab": "ol20",
@@ -536,6 +912,30 @@
   "point": "Upthrust from the water acts upward on the ball and is greater than its weight."
  },
  {
+  "lab": "ol20",
+  "year": 2022,
+  "paper": "II",
+  "q": "9 (B)(ii)(b)",
+  "essence": "Asks for two factors on which the size of the upthrust depends.",
+  "point": "Upthrust depends on the volume of the object immersed (more when fully submerged) and on the density of the liquid."
+ },
+ {
+  "lab": "ol20",
+  "year": 2020,
+  "paper": "II",
+  "q": "8 (B)(iii)(b)",
+  "essence": "In a tank's float valve, asks what extra force acts on the float once rising water starts to submerge it.",
+  "point": "A body immersed in water experiences an upward upthrust equal to the weight of water displaced."
+ },
+ {
+  "lab": "ol21",
+  "year": 2024,
+  "paper": "I",
+  "q": "24",
+  "essence": "Asks why a small diver-like object in a sealed water bottle sinks when the bottle is squeezed.",
+  "point": "An object sinks when its weight is greater than the upthrust; squeezing compresses the trapped air, less water is displaced, so upthrust falls below the weight."
+ },
+ {
   "lab": "ol21",
   "year": 2023,
   "paper": "I",
@@ -548,8 +948,24 @@
   "year": 2022,
   "paper": "II",
   "q": "9 (B)(iii)(a)",
-  "essence": "Explains, in terms of forces, why a device with an air chamber and a partly filled tank floats in water.",
-  "point": "A floating object's weight equals the upthrust on it, so its apparent weight in water is zero."
+  "essence": "Asks the student to explain, in terms of the forces on it, why a device with an air chamber and a partly filled water tank floats fully submerged in water.",
+  "point": "A floating object's weight equals the upthrust on it, so its apparent weight is zero, like an object that floats fully submerged."
+ },
+ {
+  "lab": "ol21",
+  "year": 2022,
+  "paper": "II",
+  "q": "9 (B)(iii)(b)",
+  "essence": "Asks what happens to the floating device if more water is let into its tank.",
+  "point": "Adding water increases its weight; once weight exceeds the maximum upthrust, the device sinks."
+ },
+ {
+  "lab": "ol21",
+  "year": 2022,
+  "paper": "II",
+  "q": "9 (B)(iii)(c)",
+  "essence": "Asks for the force-based reason for that change in position of the device.",
+  "point": "An object sinks when its weight is greater than the upthrust on it when fully submerged, as with object C."
  },
  {
   "lab": "ol21",
@@ -590,6 +1006,14 @@
   "q": "1 (v)(b)",
   "essence": "Asks why a small piece of iron sinks in water while a ship made of iron floats.",
   "point": "An object floats when the upthrust can equal its weight; the hollow ship displaces enough water for upthrust to match its weight, the small solid piece cannot."
+ },
+ {
+  "lab": "ol22",
+  "year": 2024,
+  "paper": "I",
+  "q": "12",
+  "essence": "Asks which statement about the resistance of a metal conductor is wrong, including whether it depends on the potential difference across it.",
+  "point": "V/I stays constant (0.6/0.12 = 1.8/0.36 = 3.0/0.60 = 5 ohms) as voltage changes, so resistance does not depend on the applied potential difference."
  },
  {
   "lab": "ol22",
@@ -651,9 +1075,25 @@
   "lab": "ol22",
   "year": 2019,
   "paper": "II",
+  "q": "4 (A)(iv)",
+  "essence": "Asks what could happen if the switch were left closed for a long time in the voltage-current experiment.",
+  "point": "The coil heats up, so its resistance and readings change, and the cells run down; the switch should be closed only while taking readings."
+ },
+ {
+  "lab": "ol22",
+  "year": 2019,
+  "paper": "II",
   "q": "4 (A)(v)",
   "essence": "Shows a straight-line graph of voltage against current for the coil and asks what physical quantity its gradient represents.",
   "point": "V ÷ I is constant for the coil, so the gradient of the V against I graph is the resistance of the nichrome coil."
+ },
+ {
+  "lab": "ol22",
+  "year": 2018,
+  "paper": "I",
+  "q": "35",
+  "essence": "Asks which statements about a car bulb marked 12 V, 0.5 A are true, involving current, power and resistance.",
+  "point": "Resistance is voltage divided by current (V = IR): 12 V / 0.5 A = 24 ohms."
  },
  {
   "lab": "ol22",
@@ -664,11 +1104,19 @@
   "point": "Cell, switch, rheostat, ammeter in series with the resistance coil, and a voltmeter connected in parallel across the coil."
  },
  {
+  "lab": "ol22",
+  "year": 2015,
+  "paper": "II",
+  "q": "4 (B)(v)(b)",
+  "essence": "Asks why the switch should be opened for a while after each reading when verifying Ohm's law.",
+  "point": "Current heats the coil, and a rise in temperature changes its resistance; opening the switch lets it cool so resistance stays constant."
+ },
+ {
   "lab": "ol23",
   "year": 2024,
   "paper": "I",
   "q": "12",
-  "essence": "Asks which statement about the resistance of a metal conductor is wrong, among dependence on temperature, length, cross-sectional area and applied potential difference.",
+  "essence": "Asks the student to pick the incorrect statement about the factors that the resistance of a metal conductor depends on.",
   "point": "Resistance increases with length and decreases with thickness (cross-sectional area) and depends on material; it does not depend on the voltage applied."
  },
  {
@@ -676,8 +1124,8 @@
   "year": 2023,
   "paper": "I",
   "q": "22",
-  "essence": "Asks which statements about the resistance of a conductor are true: dependence on voltage, on length, or on current.",
-  "point": "Resistance depends on the conductor's length, thickness and material; a longer wire gives a smaller current, so resistance is proportional to length."
+  "essence": "Asks which of several statements about what the resistance of a conductor depends on are correct.",
+  "point": "Resistance depends on the wire's length, thickness and material, not on the voltage or current; a longer wire gives a smaller current, so resistance increases with length."
  },
  {
   "lab": "ol23",
@@ -787,9 +1235,33 @@
   "lab": "ol24",
   "year": 2017,
   "paper": "II",
+  "q": "2 (B)(i)",
+  "essence": "Asks the student to draw the set-up, using a beaker, boiling tube, funnel, Hydrilla and water, to show oxygen is produced in photosynthesis.",
+  "point": "An inverted funnel covers the Hydrilla in a beaker of water, with a water-filled boiling tube upside down over the funnel stem to collect the gas."
+ },
+ {
+  "lab": "ol24",
+  "year": 2017,
+  "paper": "II",
+  "q": "2 (B)(ii)",
+  "essence": "Asks what is observed when the Hydrilla set-up is kept in sunlight.",
+  "point": "Gas bubbles rise from the plant and collect at the top of the tube, pushing the water level down."
+ },
+ {
+  "lab": "ol24",
+  "year": 2017,
+  "paper": "II",
   "q": "2 (B)(iii)",
   "essence": "Asks how to confirm that the gas collected from the water plant is oxygen.",
   "point": "Insert a glowing splint into the gas; it relights, showing the gas is oxygen."
+ },
+ {
+  "lab": "ol25",
+  "year": 2024,
+  "paper": "II",
+  "q": "2 (B)(iv)",
+  "essence": "Asks why adding soda water to the beaker makes the gas collect faster in the photosynthesis set-up.",
+  "point": "Soda water supplies dissolved carbon dioxide, a raw material needed for photosynthesis, so the rate of photosynthesis and oxygen production increases."
  },
  {
   "lab": "ol25",
@@ -817,11 +1289,27 @@
  },
  {
   "lab": "ol25",
+  "year": 2022,
+  "paper": "I",
+  "q": "30",
+  "essence": "Asks what substance X is in the control bag of the carbon dioxide set-up.",
+  "point": "The control leaf's bag holds a liquid that does not absorb carbon dioxide, such as water, so only CO2 differs."
+ },
+ {
+  "lab": "ol25",
   "year": 2021,
   "paper": "II",
   "q": "5 (B)(iii)",
   "essence": "Asks whether the student agrees that a simple lab experiment cannot show water is essential for photosynthesis, with a reason.",
   "point": "Agree: CO2, light and chlorophyll can each be removed from a leaf, but water cannot be removed without the leaf dying, so it cannot be tested this way."
+ },
+ {
+  "lab": "ol25",
+  "year": 2020,
+  "paper": "II",
+  "q": "2 (C)(iii)(a)",
+  "essence": "Asks how bubbling from the water plant would compare if water saturated with carbon dioxide replaced ordinary water.",
+  "point": "Carbon dioxide is a raw material of photosynthesis, so more CO₂ gives faster photosynthesis and more oxygen bubbles."
  },
  {
   "lab": "ol25",
@@ -873,11 +1361,35 @@
  },
  {
   "lab": "ol26",
+  "year": 2018,
+  "paper": "I",
+  "q": "3",
+  "essence": "Asks which of four mixtures with water is a homogeneous mixture.",
+  "point": "A homogeneous mixture is the same throughout, like a solution; insoluble solids like clay or flour in water give heterogeneous mixtures."
+ },
+ {
+  "lab": "ol26",
+  "year": 2017,
+  "paper": "I",
+  "q": "4",
+  "essence": "Asks which substance, when mixed with water, gives a heterogeneous mixture.",
+  "point": "An insoluble solid such as wheat flour or clay does not dissolve, so it stays unevenly spread and settles: a heterogeneous mixture."
+ },
+ {
+  "lab": "ol26",
   "year": 2016,
   "paper": "II",
   "q": "3 (i)(a)",
-  "essence": "Asks which test tube (salt or sugar in water, sugar or grease in kerosene) forms a solid-liquid heterogeneous mixture.",
+  "essence": "Asks which test tube (magnesium chloride or sugar in water, sugar or grease in kerosene) gives a solid-liquid heterogeneous mixture after stirring.",
   "point": "Sugar stays almost undissolved in kerosene, giving a heterogeneous mixture; in water it dissolves to form a homogeneous solution."
+ },
+ {
+  "lab": "ol26",
+  "year": 2016,
+  "paper": "II",
+  "q": "3 (i)(b)",
+  "essence": "Asks for the solute and solvent in the tube that forms a heterogeneous mixture.",
+  "point": "In the sugar–kerosene tube, sugar is the solute and kerosene is the solvent."
  },
  {
   "lab": "ol26",
@@ -886,6 +1398,14 @@
   "q": "3 (ii)(b)",
   "essence": "Asks which factor affecting solubility each pair of test tubes shows (water at two temperatures; sugar in water vs kerosene; sugar vs grease in kerosene).",
   "point": "Sugar in water vs kerosene shows the nature of the solvent; different solutes in one solvent show the nature of the solute."
+ },
+ {
+  "lab": "ol26",
+  "year": 2015,
+  "paper": "II",
+  "q": "8 (A)(i)(a)",
+  "essence": "Asks why water is chosen as the solvent to make a magnesium chloride solution.",
+  "point": "Solubility depends on the solute and solvent; ionic MgCl₂ dissolves well in polar water but not in non-polar solvents such as kerosene."
  },
  {
   "lab": "ol26",
@@ -942,6 +1462,14 @@
   "q": "14",
   "essence": "Asks for the mass of glucose needed to make 500 cubic centimetres of a 1.0 mol per cubic decimetre solution, given its relative molecular mass of 180.",
   "point": "Mass = concentration × volume in dm³ × molar mass: 1.0 × 0.500 × 180 = 90 g, the same calculation used to prepare a standard solution."
+ },
+ {
+  "lab": "ol27",
+  "year": 2017,
+  "paper": "I",
+  "q": "22",
+  "essence": "Asks for the molar concentration of a glucose solution given its mass concentration and the molar mass of glucose.",
+  "point": "Concentration in mol per dm3 = mass per dm3 divided by molar mass, so 90 g per dm3 of glucose (180) is 0.50 mol per dm3."
  },
  {
   "lab": "ol27",
@@ -1003,6 +1531,22 @@
   "lab": "ol28",
   "year": 2023,
   "paper": "II",
+  "q": "1 (B)(vi)",
+  "essence": "Asks the student to suggest a method for separating microplastic particles from a sample of urea fertiliser.",
+  "point": "Dissolve the soluble urea in water and filter; insoluble particles stay on the filter paper as residue while the solution passes through."
+ },
+ {
+  "lab": "ol28",
+  "year": 2023,
+  "paper": "II",
+  "q": "3 (A)(i)",
+  "essence": "Asks the student to identify which distillation method (simple, fractional or steam) each of three apparatus set-ups shows.",
+  "point": "Simple distillation heats the mixture in a flask and condenses the vapour in a condenser, with no fractionating column or steam inlet."
+ },
+ {
+  "lab": "ol28",
+  "year": 2023,
+  "paper": "II",
   "q": "3 (A)(ii)",
   "essence": "Asks for the name of the labelled apparatus with water flowing in and out, used in all three distillation set-ups.",
   "point": "The vapour is cooled in a (Liebig) condenser, from which pure distilled water drips."
@@ -1033,11 +1577,51 @@
  },
  {
   "lab": "ol28",
+  "year": 2019,
+  "paper": "I",
+  "q": "29",
+  "essence": "Asks which statement about the uses of common separation techniques in industry and the laboratory is incorrect.",
+  "point": "Paper chromatography separates coloured, dissolved components such as leaf pigments into bands; volatile liquid mixtures are separated by distillation, not chromatography."
+ },
+ {
+  "lab": "ol28",
+  "year": 2019,
+  "paper": "II",
+  "q": "6 (C)(iii)",
+  "essence": "Asks for a technique to turn vinegar (about 5% acetic acid, boiling point 118 °C) into a solution of about 10% acetic acid.",
+  "point": "Water boils off first, so evaporation or distillation removes water and leaves a more concentrated acetic acid solution."
+ },
+ {
+  "lab": "ol28",
   "year": 2018,
   "paper": "II",
   "q": "6 (C)(iii)",
   "essence": "Asks which separation technique is best for identifying three pigments added to a food, the pigments being soluble in ethanol.",
   "point": "Paper chromatography separates a coloured mixture into separate bands, as the green leaf extract separates."
+ },
+ {
+  "lab": "ol28",
+  "year": 2017,
+  "paper": "II",
+  "q": "6 (C)(i)",
+  "essence": "Asks for the separation methods used in three cases, including obtaining distilled water from well water.",
+  "point": "Distillation gives pure water from well water: water boils off and condenses, while dissolved salts stay in the flask."
+ },
+ {
+  "lab": "ol28",
+  "year": 2016,
+  "paper": "I",
+  "q": "26",
+  "essence": "Asks which statements about steam, fractional and simple distillation uses (cinnamon oil, petrol, distilled water from well water) are correct.",
+  "point": "Simple distillation of well water gives pure distilled water; dissolved salts remain in the flask."
+ },
+ {
+  "lab": "ol28",
+  "year": 2016,
+  "paper": "II",
+  "q": "6 (iii)",
+  "essence": "Asks for the two separation techniques used to produce salt from seawater.",
+  "point": "Evaporation of the water, then crystallisation, leaves solid salt behind."
  },
  {
   "lab": "ol29",
@@ -1046,6 +1630,14 @@
   "q": "9 (A)(i)",
   "essence": "Asks why the temperature rises when hydrochloric acid and sodium hydroxide solutions are mixed in a polystyrene cup.",
   "point": "Neutralisation is exothermic: heat is given out, so the temperature in the cup rises."
+ },
+ {
+  "lab": "ol29",
+  "year": 2023,
+  "paper": "II",
+  "q": "9 (A)(ii)",
+  "essence": "Asks what change to the polystyrene-cup set-up, and to the reactant concentrations, would make the neutralisation mixture reach a higher maximum temperature.",
+  "point": "Cover the cup with an insulating lid to cut heat loss; more concentrated acid and alkali give out more heat in the same volume, so the temperature rises further."
  },
  {
   "lab": "ol29",
@@ -1075,6 +1667,14 @@
   "lab": "ol29",
   "year": 2020,
   "paper": "II",
+  "q": "6 (B)(iv)(b)",
+  "essence": "Asks for a further step to reduce heat loss from the insulated reaction container.",
+  "point": "Cover the cup with a lid (with holes for the thermometer and stirrer) and work quickly to cut heat loss."
+ },
+ {
+  "lab": "ol29",
+  "year": 2020,
+  "paper": "II",
   "q": "6 (B)(v)(a)",
   "essence": "Equal volumes of acid and base are mixed in the insulated cup; asks which readings are needed to find the temperature change.",
   "point": "Record the initial temperature of the acid and base solutions and the highest temperature reached after mixing; the difference is the temperature rise."
@@ -1094,6 +1694,14 @@
   "q": "9 (A)(ii)(b)",
   "essence": "Asks to calculate the heat change when NaOH and HCl solutions are mixed in an insulated vessel and the temperature rises 5 degrees C.",
   "point": "Heat released = mass of solution x specific heat capacity x temperature rise (200 g of solution, 4200 J/kg/degree C, 5 degrees C = 4200 J)."
+ },
+ {
+  "lab": "ol29",
+  "year": 2017,
+  "paper": "II",
+  "q": "9 (A)(iii)",
+  "essence": "Asks for two assumptions made when finding the heat change of the NaOH and HCl reaction.",
+  "point": "Assume no heat is lost to the surroundings or taken by the cup, and that the solution has the density and specific heat capacity of water."
  },
  {
   "lab": "ol29",
@@ -1152,12 +1760,20 @@
   "point": "Blue copper(II) ions are removed as copper metal deposited on the cathode, and carbon anodes do not replace them, so the colour fades."
  },
  {
+  "lab": "ol31",
+  "year": 2019,
+  "paper": "II",
+  "q": "9 (A)(iii)",
+  "essence": "Asks for the half reaction at the carbon anode during electrolysis of aqueous sodium chloride.",
+  "point": "Chloride ions lose electrons at the anode to form chlorine gas: 2Cl⁻ → Cl₂ + 2e⁻."
+ },
+ {
   "lab": "ol32",
   "year": 2021,
   "paper": "I",
   "q": "34",
   "essence": "Asks which statement about electroplating a metal onto iron is incorrect.",
-  "point": "In electroplating the iron object is the cathode, the electrolyte is a solution of a salt of the plating metal, and direct current is used."
+  "point": "The iron object is the cathode, the electrolyte is a solution of a salt of the plating metal, and direct current is used; a highly concentrated electrolyte is not required."
  },
  {
   "lab": "ol33",
@@ -1174,6 +1790,14 @@
   "q": "6 (B)(iv)",
   "essence": "Asks what advantage is gained by adding sodium chloride to the gel used in the iron-corrosion experiment.",
   "point": "Salt speeds up rusting; the nail in salt water rusts more."
+ },
+ {
+  "lab": "ol33",
+  "year": 2018,
+  "paper": "II",
+  "q": "9 (A)(ii)(c)",
+  "essence": "Asks why sodium chloride is added to the jelly medium in an experiment on the corrosion of iron.",
+  "point": "Salt speeds up rusting (it makes the medium conduct), so results appear sooner; a nail in salt water rusts more."
  },
  {
   "lab": "ol34",
@@ -1249,11 +1873,51 @@
  },
  {
   "lab": "ol35",
+  "year": 2020,
+  "paper": "II",
+  "q": "7 (A)(iv)",
+  "essence": "Asks which type of mirror could replace the hand lens to burn cotton wool using sunlight.",
+  "point": "A concave mirror converges parallel rays from a distant source to its focus, so it can concentrate sunlight like a convex lens."
+ },
+ {
+  "lab": "ol35",
   "year": 2017,
   "paper": "II",
   "q": "7 (v)(a)",
   "essence": "Asks which type of curved mirror is used as a vehicle side mirror.",
   "point": "A convex mirror is used; it always gives a small, upright image."
+ },
+ {
+  "lab": "ol35",
+  "year": 2017,
+  "paper": "II",
+  "q": "7 (v)(b)",
+  "essence": "Asks how watching the side mirrors helps a driver avoid accidents.",
+  "point": "A convex mirror always forms a small, upright image, so it shows a wide field of view behind and beside the vehicle."
+ },
+ {
+  "lab": "ol35",
+  "year": 2016,
+  "paper": "I",
+  "q": "19",
+  "essence": "Asks the object distance from a mirror of focal length 30 cm when its real image is the same size as the object.",
+  "point": "A concave mirror forms a real, inverted, same-size image when the object is at the centre of curvature, 2f = 60 cm."
+ },
+ {
+  "lab": "ol35",
+  "year": 2016,
+  "paper": "II",
+  "q": "9 (B)(i)(a)",
+  "essence": "Asks in which situation (dentist, surgeon, microscope, spectator) a concave mirror is used.",
+  "point": "A dentist holds a concave mirror close to the teeth, inside its focal length, to see a magnified upright image."
+ },
+ {
+  "lab": "ol35",
+  "year": 2016,
+  "paper": "II",
+  "q": "9 (B)(i)(b)",
+  "essence": "Asks for a ray diagram showing image formation by the concave mirror in the dentist's use.",
+  "point": "With the object closer than the focal length, a concave mirror forms an enlarged, upright, virtual image behind the mirror."
  },
  {
   "lab": "ol36",
@@ -1278,6 +1942,14 @@
   "q": "8 (B)(ii)(b)",
   "essence": "Asks whether the magnified image of the insect seen through the lens can be obtained on a screen.",
   "point": "No; a magnifying glass gives an upright, enlarged virtual image, which cannot be formed on a screen."
+ },
+ {
+  "lab": "ol36",
+  "year": 2024,
+  "paper": "II",
+  "q": "8 (B)(ii)(c)",
+  "essence": "Asks for the reason why the magnified image of the insect seen through the convex lens cannot be caught on a screen.",
+  "point": "The magnifying-glass image is virtual: the rays only appear to come from it and do not actually meet, so no image forms on a screen."
  },
  {
   "lab": "ol36",
@@ -1339,6 +2011,14 @@
   "lab": "ol36",
   "year": 2018,
   "paper": "I",
+  "q": "25",
+  "essence": "Asks which lens changes one of three given light beam shapes (parallel, converging, diverging) into another.",
+  "point": "A convex lens brings a parallel beam to a focus, which is how a distant window is focused to find its focal length."
+ },
+ {
+  "lab": "ol36",
+  "year": 2018,
+  "paper": "I",
   "q": "26",
   "essence": "Asks where a label with very small print should be placed when reading it through a convex lens.",
   "point": "Used as a magnifying glass, the object must be closer to the lens than its focal point, giving a large upright image."
@@ -1350,6 +2030,14 @@
   "q": "18",
   "essence": "Asks which device could form an image of a flower pot on a white vertical screen.",
   "point": "Only a real image can be caught on a screen; a convex lens forms one, while plane mirrors, convex mirrors and concave lenses give only virtual images."
+ },
+ {
+  "lab": "ol37",
+  "year": 2023,
+  "paper": "I",
+  "q": "25",
+  "essence": "Asks how a bimetallic strip changes shape when heated, given which metal expands more.",
+  "point": "Solids expand when heated; in a bimetallic strip the metal that expands more ends up on the outside of the curve."
  },
  {
   "lab": "ol37",
@@ -1365,15 +2053,23 @@
   "paper": "II",
   "q": "4 (B)(ii)",
   "essence": "Asks what changes are seen in the narrow glass tubes of the two set-ups when heated for a while.",
-  "point": "The coloured water level rises up the tube in A, and the water drop is pushed upward in B as the air expands."
+  "point": "In A the coloured water level dips slightly, then rises steadily up the tube; in B the water drop is pushed upward as the air expands."
  },
  {
   "lab": "ol37",
   "year": 2017,
   "paper": "I",
   "q": "37",
-  "essence": "Asks how the coloured water level in a narrow tube changes when the tube's flask is heated in a water bath.",
+  "essence": "Asks how the coloured water level in a narrow glass tube fitted to a test tube changes when the test tube is warmed in a water bath.",
   "point": "The level first drops slightly as the glass expands, then rises steadily past the starting mark as the liquid expands more."
+ },
+ {
+  "lab": "ol37",
+  "year": 2016,
+  "paper": "I",
+  "q": "25",
+  "essence": "Asks which hot and cold water arrangement best separates one glass stuck inside another.",
+  "point": "Solids expand when heated and contract when cooled: heat the outer glass with hot water and cool the inner glass with cold water."
  },
  {
   "lab": "ol37",
@@ -1385,10 +2081,42 @@
  },
  {
   "lab": "ol38",
+  "year": 2023,
+  "paper": "II",
+  "q": "9 (B)(ii)(b)",
+  "essence": "Asks for the rule used to find the direction of the force on a current-carrying conductor in a magnetic field.",
+  "point": "The force direction depends on both current and field directions (reversing either reverses it); Fleming's left-hand rule gives it."
+ },
+ {
+  "lab": "ol38",
   "year": 2021,
   "paper": "II",
   "q": "8 (B)(iv)(a)",
   "essence": "With a battery and switch connected across metal rails, asks what is observed when current flows through the rod lying in the magnetic field.",
   "point": "A current-carrying conductor in a magnetic field feels a force, so the rod moves along the rails."
+ },
+ {
+  "lab": "ol38",
+  "year": 2021,
+  "paper": "II",
+  "q": "8 (B)(iv)(b)",
+  "essence": "Asks for a device built using the effect of a force on a current-carrying conductor in a magnetic field.",
+  "point": "The force on a current-carrying conductor in a magnetic field is the principle of the electric motor."
+ },
+ {
+  "lab": "ol38",
+  "year": 2020,
+  "paper": "I",
+  "q": "33",
+  "essence": "A current-carrying conductor lies at right angles to a magnetic field; asks the direction of the force on it.",
+  "point": "The force is perpendicular to both current and field (Fleming's left-hand rule); reversing current or field reverses the force."
+ },
+ {
+  "lab": "ol38",
+  "year": 2019,
+  "paper": "I",
+  "q": "28",
+  "essence": "Asks which device works on the force acting on a current-carrying conductor placed in a magnetic field.",
+  "point": "A conductor carrying current in a magnetic field feels a force and moves; this motor effect is the working principle of the direct-current motor."
  }
 ]

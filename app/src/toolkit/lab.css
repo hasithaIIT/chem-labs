@@ -17,13 +17,27 @@ button,input{font:inherit}
 .meta{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .chip{padding:6px 12px;border-radius:999px;background:#24363F;font-size:13px;white-space:nowrap}
 .chip b{color:#7FE0D3}
+/* One rule across the labs: anything you can tap is a raised button (fill, border, shadow, hover); anything that only shows information is flat text. */
+span.chip{background:none;border-radius:0;padding:4px 2px;color:#B9CBD1}
+span.chip b{color:#fff}
+span.chip + span.chip{border-left:1px solid #3A4E58;padding-left:10px}
+button.chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;background:#0E7C74;border:1px solid #3FB3A6;color:#fff;font-weight:700;cursor:pointer;box-shadow:0 2px 0 #06302C}
+button.chip:hover{background:#12968C}
+button.chip:active{transform:translateY(1px);box-shadow:0 1px 0 #06302C}
+button.chip b{color:#fff;background:rgba(0,0,0,.25);border-radius:999px;padding:0 7px}
+button.chip.exit{background:transparent;border-color:#7FE0D3;box-shadow:none}
+button.chip.exit:hover{background:#24363F}
 .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;max-width:1240px;margin:0 auto;padding:14px max(16px,2vw) 40px}
 @media(min-width:960px){.wrap{grid-template-columns:minmax(0,1fr) 360px;align-items:start}}
-.hint{display:flex;gap:10px;align-items:center;padding:10px 14px;border-radius:12px;background:var(--panel);border:1px solid var(--line);font-size:15px}
+.hint{display:flex;gap:10px;align-items:center;padding:10px 14px;border-radius:8px;background:#EAF3F4;border:0;border-left:4px solid var(--teal);font-size:15px}
 .hint b{color:var(--teal)}
 .stage{position:relative;background:#EEF4F5;border:1px solid var(--line);border-radius:16px;overflow:hidden}
 #sc{display:block;width:100%;height:auto;max-height:56vh;touch-action:none;user-select:none;-webkit-user-select:none}
 .back{position:absolute;right:10px;top:10px;padding:8px 12px;min-height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:14px;font-weight:700;cursor:pointer}
+.back,.btn,.st{box-shadow:0 2px 0 rgba(22,35,43,.18)}
+.back:hover,.btn:hover,.st:hover{border-color:var(--teal)}
+.back:active,.btn:active,.st:active{transform:translateY(1px);box-shadow:0 1px 0 rgba(22,35,43,.18)}
+.btn.go:hover{background:#12968C}
 .acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .btn{padding:10px 16px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:15px;font-weight:700;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none}
 .btn.go{background:var(--teal);border-color:var(--teal);color:#fff}
@@ -49,6 +63,7 @@ button,input{font:inherit}
 .st.done{background:#F4FBFA}.st.done i{background:var(--teal);color:#fff}
 .st.now{border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
 .st small{display:block;color:var(--teal);font-weight:700;font-size:12px}
+.st::after{content:'ⓘ';margin-left:auto;flex:none;color:var(--teal);font-weight:700}
 
 .ov{position:fixed;inset:0;background:rgba(14,24,30,.55);display:grid;place-items:center;padding:12px;z-index:10}
 .card{width:min(480px,100%);max-height:94vh;overflow:auto;background:#fff;border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
@@ -86,7 +101,7 @@ th:first-child,td:first-child{text-align:left}
 .step .how{font-family:ui-monospace,Menlo,monospace;font-size:14px;margin:6px 0;overflow-wrap:anywhere}
 .step .w{color:#6A3C05;font-size:14px}
 
-.chip.exit{border:0;color:#fff;cursor:pointer;margin-bottom:6px;font:inherit;font-size:13px}
+.chip.exit{color:#fff;cursor:pointer;margin-bottom:6px;font:inherit;font-size:13px}
 
 /* Pre-lab briefing (toolkit/briefing.ts) */
 .brief{gap:12px}
@@ -100,7 +115,7 @@ th:first-child,td:first-child{text-align:left}
 .brief-fig{background:#F4F8F9;border-radius:12px;padding:10px}
 .brief-fig svg{display:block;width:100%;height:auto;max-height:260px}
 .brief-skip{margin-left:auto;border-color:transparent;background:none;color:var(--mute);font-weight:600}
-.chip.overview{border:0;color:#fff;cursor:pointer;font:inherit;font-size:13px}
+.chip.overview{color:#fff;cursor:pointer;font:inherit;font-size:13px}
 .chip.overview:focus-visible{outline:3px solid #7FE0D3;outline-offset:2px}
 .past-list{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:12px}
 .past-list li{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:4px}

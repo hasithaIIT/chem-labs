@@ -24,7 +24,7 @@ button,input,select,textarea{font:inherit}
 .sh-card .t{font-weight:700;font-size:15px;line-height:1.35}
 .sh-card .u{font-size:13px;color:var(--smute)}
 .sh-card .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
-.tag{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:#EEF4F5;color:var(--smute);white-space:nowrap}
+.tag{font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px;background:#EEF4F5;color:var(--smute);white-space:nowrap}
 .tag.free{background:var(--stealS);color:#075A53}.tag.lock{background:#2B3E48;color:#fff}.tag.soon{background:var(--samber);color:#6A3C05}.tag.done{background:#E6E9FB;color:#2E3A8C}
 .sh-panel{background:#fff;border:1px solid var(--sline);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:14px;max-width:760px;width:100%;align-self:center}
 .sh-panel h2{margin:0;font:600 26px/1.15 Fredoka,'Noto Sans Sinhala',Nunito,sans-serif}
@@ -44,9 +44,10 @@ button,input,select,textarea{font:inherit}
 @media(max-width:600px){.sh-filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scroll-snap-type:x proximity}.sh-filters button{flex:none}}
 
 .sh-section{display:flex;align-items:center;gap:8px;font-size:1.15rem;margin:22px 0 10px}
-.sh-count{font-size:.8rem;background:#E2EAED;color:#24363F;border-radius:999px;padding:2px 9px}
+.sh-count{font-size:.8rem;background:#E2EAED;color:#24363F;border-radius:4px;padding:2px 9px}
 .sh-card.ready{border-color:#0E7C74;box-shadow:0 0 0 2px rgba(14,124,116,.15)}
-.tag.play{background:#0E7C74;color:#fff}
+.tag.play{background:#0E7C74;color:#fff;border-radius:999px;padding:3px 11px;box-shadow:0 2px 0 #06302C}
+.tag.play::before{content:'▶ ';font-size:10px}
 
 /* Technology section: subject tabs and the room card */
 .sh-tabs{display:flex;flex-wrap:wrap;gap:8px}

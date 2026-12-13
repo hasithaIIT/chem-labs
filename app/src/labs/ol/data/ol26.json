@@ -429,12 +429,39 @@
  },
  "past": [
   {
+   "year": 2018,
+   "held": null,
+   "paper": "I",
+   "q": "3",
+   "essence": "Asks which of four mixtures with water is a homogeneous mixture.",
+   "point": "A homogeneous mixture is the same throughout, like a solution; insoluble solids like clay or flour in water give heterogeneous mixtures.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2017,
+   "held": null,
+   "paper": "I",
+   "q": "4",
+   "essence": "Asks which substance, when mixed with water, gives a heterogeneous mixture.",
+   "point": "An insoluble solid such as wheat flour or clay does not dissolve, so it stays unevenly spread and settles: a heterogeneous mixture.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9065"
+  },
+  {
    "year": 2016,
    "held": null,
    "paper": "II",
    "q": "3 (i)(a)",
-   "essence": "Asks which test tube (salt or sugar in water, sugar or grease in kerosene) forms a solid-liquid heterogeneous mixture.",
+   "essence": "Asks which test tube (magnesium chloride or sugar in water, sugar or grease in kerosene) gives a solid-liquid heterogeneous mixture after stirring.",
    "point": "Sugar stays almost undissolved in kerosene, giving a heterogeneous mixture; in water it dissolves to form a homogeneous solution.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
+  },
+  {
+   "year": 2016,
+   "held": null,
+   "paper": "II",
+   "q": "3 (i)(b)",
+   "essence": "Asks for the solute and solvent in the tube that forms a heterogeneous mixture.",
+   "point": "In the sugar–kerosene tube, sugar is the solute and kerosene is the solvent.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
   },
   {
@@ -445,6 +472,15 @@
    "essence": "Asks which factor affecting solubility each pair of test tubes shows (water at two temperatures; sugar in water vs kerosene; sugar vs grease in kerosene).",
    "point": "Sugar in water vs kerosene shows the nature of the solvent; different solutes in one solvent show the nature of the solute.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9067"
+  },
+  {
+   "year": 2015,
+   "held": null,
+   "paper": "II",
+   "q": "8 (A)(i)(a)",
+   "essence": "Asks why water is chosen as the solvent to make a magnesium chloride solution.",
+   "point": "Solubility depends on the solute and solvent; ionic MgCl₂ dissolves well in polar water but not in non-polar solvents such as kerosene.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9069"
   },
   {
    "year": 2015,

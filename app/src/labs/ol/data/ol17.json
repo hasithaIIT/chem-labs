@@ -413,6 +413,15 @@
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=48857"
   },
   {
+   "year": 2022,
+   "held": 2023,
+   "paper": "I",
+   "q": "32",
+   "essence": "Asks how the friction force on a block changes as a horizontal pull is increased from zero.",
+   "point": "Friction matches the pull and rises steadily to the limiting value when the block starts to slide; while sliding it falls slightly to a constant value.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9047"
+  },
+  {
    "year": 2020,
    "held": null,
    "paper": "II",
@@ -464,6 +473,15 @@
    "q": "7 (A)(iii)(b)",
    "essence": "Asks for the limiting frictional force on the block, read from a graph of friction against applied force.",
    "point": "Limiting friction is the largest friction, where the block starts to slide and the graph levels off: 4 N here.",
+   "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
+  },
+  {
+   "year": 2018,
+   "held": null,
+   "paper": "II",
+   "q": "7 (A)(iv)",
+   "essence": "Asks for two different ways to reduce friction when dragging a large block over a rough surface.",
+   "point": "Friction depends on the surfaces: a rougher surface gives more, so smooth the surfaces, lubricate them, or use rollers.",
    "url": "https://e-thaksalawa.moe.gov.lk/lcms/mod/resource/view.php?id=9059"
   },
   {
